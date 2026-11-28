@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1057",
+  "created_at": "2026-11-28T22:55:31.261758+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b087c74b-1817-4528-a978-0ae310ec623f",
+      "sample": 1057,
+      "name": "Askılı V Yakalı Çift Renkli Askıları Bağcık Detaylı Bürümcük Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/39f04db1fd509eea5820.jpeg",
+        "https://modayakamoz.com/orj/0a125717488662075200.jpeg",
+        "https://modayakamoz.com/orj/dc0f94aaf25775575117.jpeg",
+        {
+          "id": "cc6b56ea-af8a-4f8c-aaf0-737055a639e2",
+          "url": "https://cdn.meluni.com.tr/ai-products/b087c74b-1817-4528-a978-0ae310ec623f-olcu-oto-6d786790.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-20T05:23:55.115179+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b087c74b-1817-4528-a978-0ae310ec623f/front.jpg",
+          "sha256": "f6f34e9a9e52bf40be95442185fe3eea0dfe083f0f9ccd8619af98a62c9cd405",
+          "qa_status": "pass_source_fidelity_after_one_targeted_correction",
+          "sample": 1057,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/front-qa.json"
+        },
+        "back": {
+          "file": "b087c74b-1817-4528-a978-0ae310ec623f/back.jpg",
+          "sha256": "cfb77061e9b5c6d05a730382de2fca462a0d3e8245bbc81c65752fd6b633d29b",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1057,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "b087c74b-1817-4528-a978-0ae310ec623f/fashion_model.jpg",
+          "sha256": "833ee110d56d53a186f4d56a37179c248acba8d6e4f5a61370826e6385ebda13",
+          "qa_status": "pass_source_fidelity_after_one_targeted_framing_correction",
+          "sample": 1057,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/fashion-model-qa.json"
+        },
+        "fashion_model_back": {
+          "file": "b087c74b-1817-4528-a978-0ae310ec623f/fashion_model_back.jpg",
+          "sha256": "c263caf7eded62bb0aa7d0a0e686cd6c57a1946cd8b1495174865b33ef0ccba9",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1057,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/fashion-model-back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b087c74b-1817-4528-a978-0ae310ec623f/fashion-model-back-qa.json"
+        }
+      }
+    }
+  ]
+}
