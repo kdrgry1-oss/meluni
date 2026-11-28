@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1038",
+  "created_at": "2026-11-28T14:33:47.708701+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2ae06ef5-52ac-4412-aa7d-f4a03647993c",
+      "sample": 1038,
+      "name": "Askılı Yuvarlak Yaka Asimetrik Kesım Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 52,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5053b0a3b2cab6d90d58.jpeg",
+        "https://modayakamoz.com/orj/c23ad011a6932e44e642.jpeg",
+        "https://modayakamoz.com/orj/5b2de702a541286e1aa5.jpeg",
+        "https://modayakamoz.com/orj/c3e7d98d58aefd705dd9.jpeg",
+        "https://modayakamoz.com/orj/1289e28b87d236da9a7d.jpeg",
+        {
+          "id": "2caafa06-8824-46bf-96a1-f4054df48b8b",
+          "url": "https://cdn.meluni.com.tr/ai-products/2ae06ef5-52ac-4412-aa7d-f4a03647993c-olcu-oto-905cc380.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:22:28.304799+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "2ae06ef5-52ac-4412-aa7d-f4a03647993c/fashion_model.jpg",
+          "sha256": "d36f653918b0d65a0061f530555d6268f793844d2d2201fca1eb5eb18fe1c3c7",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1038,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2ae06ef5-52ac-4412-aa7d-f4a03647993c/fashion_model-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
