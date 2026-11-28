@@ -1,0 +1,90 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1048",
+  "created_at": "2026-11-28T15:47:53.434167+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a39068c3-bc0e-4579-875d-2f4879b20f34",
+      "sample": 1048,
+      "name": "Askılı Yuvarlak Yakalı Kısa Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 70,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/a39068c3-bc0e-4579-875d-2f4879b20f34-front-affcfb13c8e5.jpg",
+        "https://cdn.meluni.com.tr/ai-products/a39068c3-bc0e-4579-875d-2f4879b20f34-back-90ac386d35bc.jpg",
+        "https://modayakamoz.com/orj/8b554b3890bb11e39df8.jpeg",
+        "https://modayakamoz.com/orj/95793de35718d35a1f13.jpeg",
+        "https://modayakamoz.com/orj/546240981b532961daa2.jpeg",
+        "https://modayakamoz.com/orj/4368115b8a7426aebceb.jpeg",
+        "https://modayakamoz.com/orj/98626ca351ee7641da3b.jpeg",
+        "https://modayakamoz.com/orj/6f27179aedab5900c0e4.jpeg",
+        "https://modayakamoz.com/orj/0cc74e4c5d6604aaeccc.jpeg",
+        "https://modayakamoz.com/orj/3c89e3e46e5acc1d447f.jpeg",
+        {
+          "id": "31b1a727-200b-44b6-bcfb-1ccca7f5fef4",
+          "url": "https://cdn.meluni.com.tr/ai-products/a39068c3-bc0e-4579-875d-2f4879b20f34-olcu-oto-3559265c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-28T05:17:43.104926+00:00"
+        },
+        {
+          "id": "a9ff3946-d3e1-57ec-b49e-cfa630cd3c66",
+          "url": "https://cdn.meluni.com.tr/ai-products/a39068c3-bc0e-4579-875d-2f4879b20f34-size-chart-b110a4adbfbe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:17:30.364541+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "a39068c3-bc0e-4579-875d-2f4879b20f34/fashion_model.jpg",
+          "sha256": "3bb974fa05710395a7dfbd47ed658b08a61b0d7a13c2f33166132290da6b4d19",
+          "qa_status": "visual_review_pass_after_one_targeted_framing_correction",
+          "sample": 1048,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1023-model-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1023-model-qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "3567bef5-4f7e-463d-a944-9e27be7f3efb",
+      "sample": 1048,
+      "name": "Askılı Yuvarlak Yakalı Kısa Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 17,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/3567bef5-4f7e-463d-a944-9e27be7f3efb-front-0bc88df99cef.jpg",
+        "https://cdn.meluni.com.tr/ai-products/3567bef5-4f7e-463d-a944-9e27be7f3efb-back-2f29102c8143.jpg",
+        "https://modayakamoz.com/orj/c456e3e12ac1b51b2608.jpeg",
+        "https://modayakamoz.com/orj/357751e18973ef551b0f.jpeg",
+        "https://modayakamoz.com/orj/05d9c20d7c4a8fcf2b7c.jpeg",
+        "https://modayakamoz.com/orj/83882711a1b056abeef0.jpeg",
+        {
+          "id": "4e810df5-a9fa-4c7d-8737-5de9972dfe10",
+          "url": "https://cdn.meluni.com.tr/ai-products/a39068c3-bc0e-4579-875d-2f4879b20f34-olcu-oto-3559265c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-28T05:17:43.254659+00:00"
+        },
+        {
+          "id": "22518ca1-f6cd-5ba3-8579-b189cec0b383",
+          "url": "https://cdn.meluni.com.tr/ai-products/3567bef5-4f7e-463d-a944-9e27be7f3efb-size-chart-b110a4adbfbe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:17:30.364541+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "3567bef5-4f7e-463d-a944-9e27be7f3efb/fashion_model.jpg",
+          "sha256": "48ed53e44730cb1868dee7869e1a5abe6fb65caf550fc4aa403185cea8272070",
+          "qa_status": "visual_review_pass_reused_validated_model_frame",
+          "sample": 1048,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1024-model-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1024-model-qa.json"
+        }
+      }
+    }
+  ]
+}
