@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1047",
+  "created_at": "2026-11-28T15:40:27.249449+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "989b4d40-82ba-485a-be35-2f6244b2b951",
+      "sample": 1047,
+      "name": "Askılı Yuvarlak Yaka Viskon Iki Iplik Bluz ve Eşofman Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 125,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/989b4d40-82ba-485a-be35-2f6244b2b951/989b4d40-82ba-485a-be35-2f6244b2b951-hd0-82e7267a.jpg",
+        "https://cdn.meluni.com.tr/products/989b4d40-82ba-485a-be35-2f6244b2b951/989b4d40-82ba-485a-be35-2f6244b2b951-hd1-65962ac6.jpg",
+        "https://cdn.meluni.com.tr/products/989b4d40-82ba-485a-be35-2f6244b2b951/989b4d40-82ba-485a-be35-2f6244b2b951-hd2-fc2a37e4.jpg",
+        "https://cdn.meluni.com.tr/products/989b4d40-82ba-485a-be35-2f6244b2b951/989b4d40-82ba-485a-be35-2f6244b2b951-hd3-646c2965.jpg",
+        {
+          "id": "60cec32f-0715-45a9-92f9-f33beac093c4",
+          "url": "https://cdn.meluni.com.tr/ai-products/707c577b-1b27-43ce-bb63-c968e00a5855-olcu-oto-bc96a36c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:42.070676+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "989b4d40-82ba-485a-be35-2f6244b2b951/back.jpg",
+          "sha256": "24bee2fc09df49f8c25bda6d326dc6419c6425cc0ff5bf0c5760c6d8d40c29d4",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1047,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-989b4d40-82ba-485a-be35-2f6244b2b951/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-989b4d40-82ba-485a-be35-2f6244b2b951/back-qa.json"
+        },
+        "fashion_model_back": {
+          "file": "989b4d40-82ba-485a-be35-2f6244b2b951/fashion_model_back.jpg",
+          "sha256": "f3d6e8f988f960cbe21cd89a1634dc10f2267f08dbfe278537e625a4e7d1942c",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1047,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-989b4d40-82ba-485a-be35-2f6244b2b951/fashion_model_back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-989b4d40-82ba-485a-be35-2f6244b2b951/fashion_model_back-qa.json"
+        }
+      }
+    }
+  ]
+}
