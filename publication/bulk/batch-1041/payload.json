@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1041",
+  "created_at": "2026-11-28T15:00:34.757792+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5da3ac57-a990-4397-91a4-06fc759242d3",
+      "sample": 1041,
+      "name": "Askılı Yuvarlak Yaka Cepli Salaş Uzun Viskon Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 130,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/15d22601c6f106b1a348.jpeg",
+        "https://modayakamoz.com/orj/68f1992d7caca129640f.jpeg",
+        "https://modayakamoz.com/orj/5bb5f364ff9af23ec050.jpeg",
+        "https://modayakamoz.com/orj/458ae670afbcb6356554.jpeg",
+        "https://modayakamoz.com/orj/2a3552b961a672f145e1.jpeg",
+        "https://modayakamoz.com/orj/c507e7fd452aa2242894.jpeg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "5da3ac57-a990-4397-91a4-06fc759242d3/size_chart.jpg",
+          "sha256": "f008bd1f32501a1f4cb1806914ac154275b9ae31d3ae39c8d750f68cbbb5d6dc",
+          "qa_status": "pass_verified_source_values",
+          "sample": 1041,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5da3ac57-a990-4397-91a4-06fc759242d3/size_chart-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
