@@ -544,6 +544,27 @@ def _admin_mfa_break_glass_env() -> bool:
     return (os.environ.get("ADMIN_MFA_ENFORCE") or "").strip().lower() in ("0", "off", "false", "no", "disable")
 
 
+def _iki_adimli_acik() -> bool:
+    """Girişte ikinci adım (MFA) sorulacak mı? VARSAYILAN: HAYIR.
+
+    YÖNETİM KARARI (2026-11): ikinci faktörü teslim edecek ÇALIŞAN BİR KANAL YOK.
+    SMS hiç ulaşmıyor, e-posta için gereken gönderim platformu kurulu değil ve
+    yönetim adresi (admin@meluni.com.tr) okunabilir bir kutu değil. Teslim
+    edilemeyen bir doğrulama kodu güvenlik sağlamaz; yalnızca paneli kilitler —
+    canlıda tam olarak bu oldu.
+
+    MFA altyapısı YERİNDE DURUYOR (kod üretimi, doğrulama uçları, kurtarma
+    kodları). Yalnız giriş akışındaki ikinci adım atlanıyor. Bir gönderim
+    kanalı kurulduğunda tek değişkenle geri açılır:
+
+        ADMIN_MFA_ENFORCE=on
+
+    UYARI: kapalıyken yönetim paneline giriş YALNIZ parolayla korunur.
+    """
+    return (os.environ.get("ADMIN_MFA_ENFORCE") or "").strip().lower() in (
+        "1", "on", "true", "yes", "enforce")
+
+
 async def _mfa_challenge_response(user: dict, *, email: str, ip: str, ua: str, auto: bool) -> dict:
     """Login 2. adım yanıtı: kodu uygun kanaldan gönderir (TOTP hesabında göndermez) ve
     mfa_token döner. Admin hesaplarında kanal politikası (denetim 2026-10, #2) uygulanır:
@@ -674,7 +695,9 @@ async def login(request: Request):
     await reset_failed_login(email, ip)
 
     # MFA aktifse: tam token verme, ikinci adım iste
-    if user.get("mfa_enabled"):
+    # (ikinci adım kapalıyken hesapta mfa_enabled olsa bile sorulmaz — bkz.
+    #  _iki_adimli_acik: teslim edilebilir kanal yok, kod kullanıcıya ulaşmıyor.)
+    if user.get("mfa_enabled") and _iki_adimli_acik():
         try:
             return await _mfa_challenge_response(user, email=email, ip=ip, ua=ua, auto=False)
         except HTTPException:
@@ -692,7 +715,7 @@ async def login(request: Request):
     # _mfa_setup_required=False ile MFA'SIZ tam admin oturumu veriliyordu (fail-open). Artık
     # FAIL-CLOSED: acil kapatma (env) açık değilse giriş 503 ile reddedilir.
     _mfa_setup_required = False
-    if user.get("is_admin"):
+    if user.get("is_admin") and _iki_adimli_acik():
         try:
             from .mfa import admin_mfa_enforced, admin_mfa_plan
             if await admin_mfa_enforced():
