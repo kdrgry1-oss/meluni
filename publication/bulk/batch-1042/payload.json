@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1042",
+  "created_at": "2026-11-28T15:06:38.865152+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d36bd426-d71d-4465-8fc9-b858513627e5",
+      "sample": 1042,
+      "name": "Askılı Yuvarlak Yaka Dantel Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/3ce2fd1162e65b6981a3.jpeg",
+        "https://modayakamoz.com/orj/14fdfaa2d45d50cd689b.jpeg",
+        "https://modayakamoz.com/orj/e66083b6703436d9b15d.jpeg",
+        "https://modayakamoz.com/orj/ddcdf27a6849a0d9ff61.jpeg",
+        "https://modayakamoz.com/orj/f5ba0a02dda808f88612.jpeg",
+        {
+          "id": "141da238-bb75-4cda-b3c1-34348c39ab86",
+          "url": "https://cdn.meluni.com.tr/ai-products/d36bd426-d71d-4465-8fc9-b858513627e5-olcu-oto-d3c4eeac.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:18:31.585825+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "d36bd426-d71d-4465-8fc9-b858513627e5/back.jpg",
+          "sha256": "21182ea0b3e6924e6d11a80c08e3cc3620f3d03b00aaad07c2f339bfba9dccc5",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1042,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d36bd426-d71d-4465-8fc9-b858513627e5/back-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
