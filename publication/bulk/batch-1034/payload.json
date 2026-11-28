@@ -1,0 +1,58 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1034",
+  "created_at": "2026-11-28T13:49:02.269893+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f1c2ffc8-f3c8-4e53-a997-ab529e8da77b",
+      "sample": 1034,
+      "name": "Askılı Yuvarlak Yakalı Kıloş Cepli Uzun Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 108,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/137678c364c71758bb4f.jpeg",
+        "https://modayakamoz.com/orj/2b1c656c368d4c9ec9a0.jpeg",
+        "https://modayakamoz.com/orj/570a0b4925b4b740760e.jpeg",
+        "https://modayakamoz.com/orj/b6e993a8ff830a896330.jpeg",
+        {
+          "id": "403618cb-7d2c-4035-b703-f34f9db2a16d",
+          "url": "https://cdn.meluni.com.tr/ai-products/4cdfb49c-dba2-4bf6-bd58-96550bb7e0e6-olcu-oto-f2d76465.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:21:17.903592+00:00"
+        },
+        {
+          "id": "3d8eb5ee-3cdf-5f5f-98bf-b27651019d6b",
+          "url": "https://cdn.meluni.com.tr/ai-products/f1c2ffc8-f3c8-4e53-a997-ab529e8da77b-size-chart-3f4759605b2a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "f1c2ffc8-f3c8-4e53-a997-ab529e8da77b/front.jpg",
+          "sha256": "012b1a1257ff7f587bb3c2aa75527ed9a199b29c20b10563e91c75c84f6f4fcc",
+          "qa_status": "visual_source_qa_pass",
+          "sample": 1034,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/ghost-1040-front-1200x1800.png"
+        },
+        "back": {
+          "file": "f1c2ffc8-f3c8-4e53-a997-ab529e8da77b/back.jpg",
+          "sha256": "540f23b0bf9885aa17d42f2a6909d6b8b484b38ec5f084a82db626c549f305c7",
+          "qa_status": "visual_source_qa_pass",
+          "sample": 1034,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/ghost-1040-back-1200x1800.png"
+        },
+        "fashion_model": {
+          "file": "f1c2ffc8-f3c8-4e53-a997-ab529e8da77b/fashion_model.jpg",
+          "sha256": "ccd5a3b5cc64982219038804c1e2c4d84544cb65ff69646b672e5239850993f9",
+          "qa_status": "visual_source_qa_pass_after_one_targeted_framing_correction",
+          "sample": 1034,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1040-model-1200x1800.png"
+        }
+      }
+    }
+  ]
+}
