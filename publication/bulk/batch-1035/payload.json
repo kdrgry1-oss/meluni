@@ -1,0 +1,58 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1035",
+  "created_at": "2026-11-28T13:55:20.319305+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0c038bc5-546a-4d0a-a8dd-9abd64abd951",
+      "sample": 1035,
+      "name": "Askılı Yuvarlak Yakalı Kıloş Cepli Uzun Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ab7698fc4b931210864b.jpeg",
+        "https://modayakamoz.com/orj/b5cd89d8a9a134fcc49d.jpeg",
+        "https://modayakamoz.com/orj/97f20f257dad4e53b64e.jpeg",
+        "https://modayakamoz.com/orj/1b0c046c8cbb09e62707.jpeg",
+        {
+          "id": "a9564bb6-0d91-41a0-8cfb-cf895b75a22e",
+          "url": "https://cdn.meluni.com.tr/ai-products/4cdfb49c-dba2-4bf6-bd58-96550bb7e0e6-olcu-oto-f2d76465.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:21:17.853600+00:00"
+        },
+        {
+          "id": "5fb17b37-3ff4-5cd5-ac6d-e2254df39520",
+          "url": "https://cdn.meluni.com.tr/ai-products/0c038bc5-546a-4d0a-a8dd-9abd64abd951-size-chart-3f4759605b2a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "0c038bc5-546a-4d0a-a8dd-9abd64abd951/front.jpg",
+          "sha256": "67e291403c42c3d6a8ee44cb22920af4b12d9e619767963ecf31046116d14999",
+          "qa_status": "visual_source_qa_pass",
+          "sample": 1035,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/ghost-1041-front-1200x1800.png"
+        },
+        "back": {
+          "file": "0c038bc5-546a-4d0a-a8dd-9abd64abd951/back.jpg",
+          "sha256": "03ffb141dba96c3b93677669c6ef8441aeeb4bdc6e5f914d444459920df08974",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1035,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0c038bc5-546a-4d0a-a8dd-9abd64abd951/back-corrected-1200x1800.jpg"
+        },
+        "fashion_model": {
+          "file": "0c038bc5-546a-4d0a-a8dd-9abd64abd951/fashion_model.jpg",
+          "sha256": "9cf79f8ebc91060fab7bac0bb330cd19ad7c3c878aaec0f4361aaa98968b67cc",
+          "qa_status": "visual_source_qa_pass_after_one_targeted_framing_correction",
+          "sample": 1035,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1041-model-1200x1800.png"
+        }
+      }
+    }
+  ]
+}
