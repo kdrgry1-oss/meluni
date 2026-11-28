@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1048",
+  "published_at_utc": "2026-11-28T15:49:41.483443+00:00",
+  "products": [
+    {
+      "product_id": "a39068c3-bc0e-4579-875d-2f4879b20f34",
+      "sample": 1048,
+      "name": "Askılı Yuvarlak Yakalı Kısa Triko Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a39068c3-bc0e-4579-875d-2f4879b20f34-model-3bb974fa0571.jpg"
+      },
+      "gallery_image_count": 13
+    },
+    {
+      "product_id": "3567bef5-4f7e-463d-a944-9e27be7f3efb",
+      "sample": 1048,
+      "name": "Askılı Yuvarlak Yakalı Kısa Triko Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/3567bef5-4f7e-463d-a944-9e27be7f3efb-model-48ed53e44730.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
