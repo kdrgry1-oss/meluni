@@ -1,0 +1,56 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1043",
+  "created_at": "2026-11-28T15:15:08.139584+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c67fcfb4-2777-4467-8b97-110facb27f65",
+      "sample": 1043,
+      "name": "Askılı Yuvarlak Yaka Dantel Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 84,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/4b038f4a0aa4802d63e1.jpeg",
+        "https://modayakamoz.com/orj/c739ca129a106cab32ff.jpeg",
+        "https://modayakamoz.com/orj/7f4ab0a34d6d6b6ccdec.jpeg",
+        "https://modayakamoz.com/orj/75d234196be5412e8c4f.jpeg",
+        "https://modayakamoz.com/orj/f8146b34297560bae3b4.jpeg",
+        "https://modayakamoz.com/orj/cbdcdc06d8dde2a80bc9.jpeg",
+        "https://modayakamoz.com/orj/4807cda57024144bc0c5.jpeg",
+        "https://modayakamoz.com/orj/483b1e44ad7e43e997be.jpeg",
+        "https://modayakamoz.com/orj/cf5599b02e77f4ee75ce.jpeg",
+        {
+          "id": "8843bc7f-80fc-4740-83d1-bd7993cb8e5d",
+          "url": "https://cdn.meluni.com.tr/ai-products/d36bd426-d71d-4465-8fc9-b858513627e5-olcu-oto-d3c4eeac.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:18:31.725291+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "c67fcfb4-2777-4467-8b97-110facb27f65/back.jpg",
+          "sha256": "14ab747c1566bbd5e3ae9051e5ab7181916a13d5a74f7079d2e549e524f0550e",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1043,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c67fcfb4-2777-4467-8b97-110facb27f65/back-1200x1800.jpg"
+        },
+        "fashion_model_back": {
+          "file": "c67fcfb4-2777-4467-8b97-110facb27f65/fashion_model_back.jpg",
+          "sha256": "e2f268499479523327d74b5490f172286c77e4a6bb4eedac4aa975fd56ea534d",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1043,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c67fcfb4-2777-4467-8b97-110facb27f65/fashion_model_back-1200x1800.jpg"
+        },
+        "size_chart": {
+          "file": "c67fcfb4-2777-4467-8b97-110facb27f65/size_chart.jpg",
+          "sha256": "e06530d703a881db743829c33fd3fc92217db189abc2053802d7cb7803aed853",
+          "qa_status": "pass_verified_source_values",
+          "sample": 1043,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c67fcfb4-2777-4467-8b97-110facb27f65/size_chart-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
