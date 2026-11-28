@@ -1,0 +1,56 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1040",
+  "created_at": "2026-11-28T14:53:30.588490+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8a523398-d798-41aa-89b1-d2724d82ee8d",
+      "sample": 1040,
+      "name": "Askılı Yuvarlak Yaka Asimetrik Kesım Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 63,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/499174502897062f3add.jpeg",
+        "https://modayakamoz.com/orj/b6fc56da617cfca12baf.jpeg",
+        "https://modayakamoz.com/orj/3e9c0b887182c1c20053.jpeg",
+        "https://modayakamoz.com/orj/7aaad9ac3049a449cb8b.jpeg",
+        "https://modayakamoz.com/orj/bee01d8912f810213a5d.jpeg",
+        "https://modayakamoz.com/orj/12f5ba2f4f19a468ca17.jpeg",
+        "https://modayakamoz.com/orj/a574cbf4b003169486e0.jpeg",
+        "https://modayakamoz.com/orj/5d2a3e35bbd3bc5ef418.jpeg",
+        "https://modayakamoz.com/orj/03be960d63d0f1bd47d1.jpeg",
+        {
+          "id": "b01f8e6e-90bb-4e88-aa2d-03ca73d81a2e",
+          "url": "https://cdn.meluni.com.tr/ai-products/2ae06ef5-52ac-4412-aa7d-f4a03647993c-olcu-oto-905cc380.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:22:28.487390+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "8a523398-d798-41aa-89b1-d2724d82ee8d/front.jpg",
+          "sha256": "8f9d49b8034aa9e53097c394ea7a82d2d5df354ebc9de7598a71856169a52fb1",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1040,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8a523398-d798-41aa-89b1-d2724d82ee8d/front-1200x1800.jpg"
+        },
+        "back": {
+          "file": "8a523398-d798-41aa-89b1-d2724d82ee8d/back.jpg",
+          "sha256": "c88c16539a43b91e6933ef77ab5466db16361be22782772d55b6e6b104654117",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1040,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8a523398-d798-41aa-89b1-d2724d82ee8d/back-1200x1800.jpg"
+        },
+        "size_chart": {
+          "file": "8a523398-d798-41aa-89b1-d2724d82ee8d/size_chart.jpg",
+          "sha256": "6c1cf5acccf93ad0eb2fd74792b54236f60ac06b26a3c9a2f479cdcf1e8c0479",
+          "qa_status": "pass_verified_source_values",
+          "sample": 1040,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8a523398-d798-41aa-89b1-d2724d82ee8d/size_chart-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
