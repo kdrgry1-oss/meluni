@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1056",
+  "created_at": "2026-11-28T21:18:01.281395+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e1847022-ff19-4df8-bf25-6a82530c00c9",
+      "sample": 1056,
+      "name": "Ip Askılı Dantelli Dalgıç Gecelik Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 100,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e57bf11327d29035c174.jpeg",
+        "https://modayakamoz.com/orj/2780ef1990b8f63f6ecf.jpeg",
+        "https://modayakamoz.com/orj/5f8c795c8f0abc5173d6.jpeg",
+        {
+          "id": "720cc35e-4fdb-4295-953f-c559275da694",
+          "url": "https://cdn.meluni.com.tr/ai-products/e1847022-ff19-4df8-bf25-6a82530c00c9-olcu-oto-ca9fbbd5.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:24:19.256918+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "e1847022-ff19-4df8-bf25-6a82530c00c9/front.jpg",
+          "sha256": "717f3ccd3b9628fa1ce8ac05e7f044297f18c71119598a22cabe67a723ce850c",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1056,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/front-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/qa-and-prompts.json"
+        },
+        "back": {
+          "file": "e1847022-ff19-4df8-bf25-6a82530c00c9/back.jpg",
+          "sha256": "050f7f332bbc67a11c8644e1961de67b79d85db9973ffde3a1e7ca61387aea4a",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1056,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/back-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/qa-and-prompts.json"
+        },
+        "fashion_model": {
+          "file": "e1847022-ff19-4df8-bf25-6a82530c00c9/fashion_model.jpg",
+          "sha256": "1fcd865ffcd55c1144cb14ea66787e41513f84b93d3330a3ccffeb8482d6e8e3",
+          "qa_status": "pass_source_fidelity_after_one_targeted_framing_correction",
+          "sample": 1056,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/fashion-model-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/qa-and-prompts.json"
+        },
+        "fashion_model_back": {
+          "file": "e1847022-ff19-4df8-bf25-6a82530c00c9/fashion_model_back.jpg",
+          "sha256": "99a07d742dae8775853b81189503eff9ad440bac8977428844aa9e06fa51fe9f",
+          "qa_status": "pass_source_fidelity_after_one_targeted_framing_correction",
+          "sample": 1056,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/fashion-model-back-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1847022-ff19-4df8-bf25-6a82530c00c9/qa-and-prompts.json"
+        }
+      }
+    }
+  ]
+}
