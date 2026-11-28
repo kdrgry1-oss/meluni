@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1033",
+  "created_at": "2026-11-28T13:03:36.512002+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e3bbe60b-18b4-43d5-9ba7-38221e836ffc",
+      "sample": 1033,
+      "name": "Askılı Yandan Yırtmaç ve Büzgü Detaylı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 68,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e482a78e36c557b1ecd9.jpeg",
+        "https://modayakamoz.com/orj/58c66eecf5274e4f3d14.jpeg",
+        "https://modayakamoz.com/orj/eb902fa3a0ecab634f28.jpeg",
+        "https://modayakamoz.com/orj/cd0be95a51c62640a8f8.jpeg",
+        "https://modayakamoz.com/orj/9ed69e075a13a8279368.jpeg",
+        "https://modayakamoz.com/orj/d45ee5bc7e3a3fb2be57.jpeg",
+        "https://modayakamoz.com/orj/6958c4a1d78a0d1b11a2.jpeg",
+        "https://modayakamoz.com/orj/5a768cc0d650092da0ce.jpeg",
+        "https://modayakamoz.com/orj/5de600fd314cf08dfbb5.jpeg",
+        "https://modayakamoz.com/orj/8d01744e2c3b6c53ee84.jpeg",
+        {
+          "id": "cc2b3147-af2c-42e4-8b2c-41393d150265",
+          "url": "https://cdn.meluni.com.tr/ai-products/e3bbe60b-18b4-43d5-9ba7-38221e836ffc-olcu-oto-74fe1717.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-10T05:22:26.773537+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "e3bbe60b-18b4-43d5-9ba7-38221e836ffc/front.jpg",
+          "sha256": "3e88440712d34ce05c15d3d3f5d4d1201a6f6729aac065442491288f9d1cbb07",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1033,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3bbe60b-18b4-43d5-9ba7-38221e836ffc/front-selected-1200x1800.jpg"
+        },
+        "back": {
+          "file": "e3bbe60b-18b4-43d5-9ba7-38221e836ffc/back.jpg",
+          "sha256": "ae2dcc96ea75fbc9aa5a519a982e09639a1bbd6835b4091674e09ba525f1fcfb",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1033,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3bbe60b-18b4-43d5-9ba7-38221e836ffc/back-selected-1200x1800.jpg"
+        },
+        "fashion_model": {
+          "file": "e3bbe60b-18b4-43d5-9ba7-38221e836ffc/fashion_model.jpg",
+          "sha256": "131e42d400c7793091e02ce840236d9b99633c63912fdc65ac195f020548d76d",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1033,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3bbe60b-18b4-43d5-9ba7-38221e836ffc/fashion_model-selected-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
