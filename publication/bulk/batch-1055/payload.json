@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1055",
+  "created_at": "2026-11-28T20:51:55.933563+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4d0f3bf2-4940-43fb-8e4c-3932a37c00f8",
+      "sample": 1055,
+      "name": "Kolsuz V Yaka Kuş Gözü Detay Bluz Short Aerobin Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 17,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/65c668cf47af09672f65386bdc7c5d41.jpg",
+        "https://modayakamoz.com/orj/45464438920142a53ae9cd019828f71c.jpg",
+        "https://modayakamoz.com/orj/d775180a543b1f7e8f1ad18ba61b619c.jpg",
+        "https://modayakamoz.com/orj/8ef594fdd0f99a411e73d70ef052f952.jpg",
+        "https://modayakamoz.com/orj/c4bb3b177fcab6ebfd93159b381dde10.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4d0f3bf2-4940-43fb-8e4c-3932a37c00f8/front.jpg",
+          "sha256": "f73bdb0bea540818a8c27303cb269f85b738ac9395bf38cf831645425fe73ec7",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1055,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d0f3bf2-4940-43fb-8e4c-3932a37c00f8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d0f3bf2-4940-43fb-8e4c-3932a37c00f8/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "4d0f3bf2-4940-43fb-8e4c-3932a37c00f8/fashion_model.jpg",
+          "sha256": "ce91637b780f5f242c82a865be2ba4e1ab79cbe90699a6af87e23ba407ea6438",
+          "qa_status": "pass_source_fidelity_after_one_targeted_framing_correction",
+          "sample": 1055,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d0f3bf2-4940-43fb-8e4c-3932a37c00f8/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d0f3bf2-4940-43fb-8e4c-3932a37c00f8/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
