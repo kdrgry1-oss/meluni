@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1050",
+  "created_at": "2026-11-28T19:52:44.230007+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2aece75-38b9-4702-8848-7cbe31f7bd04",
+      "sample": 1050,
+      "name": "Kısa Kollu Yuvarlak Yaka Düğmeli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 21,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/3522bfb15bbef8396edf.jpeg",
+        "https://modayakamoz.com/orj/86d607c02b81774ebe5a.jpeg",
+        "https://modayakamoz.com/orj/e9a5ddf1ec642d63ff93.jpeg",
+        "https://modayakamoz.com/orj/c20442a1afe60925e37e.jpeg",
+        "https://modayakamoz.com/orj/29ad26a7aca1d50639dd.jpeg"
+      ],
+      "assets": {
+        "back": {
+          "file": "b2aece75-38b9-4702-8848-7cbe31f7bd04/back.jpg",
+          "sha256": "96b33442731ea51f1f96c23dab475301a5247b5fc696e304776dcb012b127bd9",
+          "qa_status": "pass_source_fidelity_after_one_targeted_correction",
+          "sample": 1050,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aece75-38b9-4702-8848-7cbe31f7bd04/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aece75-38b9-4702-8848-7cbe31f7bd04/back-qa.json"
+        },
+        "fashion_model_back": {
+          "file": "b2aece75-38b9-4702-8848-7cbe31f7bd04/fashion_model_back.jpg",
+          "sha256": "d48bb47e3d99b33870cd2017469fa3b0c4b45c0958cc0f7bf0e75abc86acba0c",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1050,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aece75-38b9-4702-8848-7cbe31f7bd04/fashion_model_back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aece75-38b9-4702-8848-7cbe31f7bd04/fashion_model_back-qa.json"
+        }
+      }
+    }
+  ]
+}
