@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1037",
+  "created_at": "2026-11-28T14:24:20.308857+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bb094fb0-8f65-4559-89a5-0c5efe489c67",
+      "sample": 1037,
+      "name": "Askılı Yuvarlak V Yakalı Kaşkorse Midi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/b3773ecc7b5f7e23a135.jpeg",
+        "https://modayakamoz.com/orj/223f8a34b1edce24815c.jpeg",
+        "https://modayakamoz.com/orj/3449b180c4cd60b0ac95.jpeg",
+        "https://modayakamoz.com/orj/bcf48f9e8ea79b593c19.jpeg",
+        "https://modayakamoz.com/orj/c44b4f329411e8bdba7a.jpeg",
+        "https://modayakamoz.com/orj/5cb0b5f3d176fd94297e.jpeg",
+        "https://modayakamoz.com/orj/262f803262877acc539c.jpeg",
+        {
+          "id": "1e996f7b-5f1d-43aa-be60-130b9ee73d91",
+          "url": "https://cdn.meluni.com.tr/ai-products/bb094fb0-8f65-4559-89a5-0c5efe489c67-olcu-oto-9d253908.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-11T05:22:43.928068+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "bb094fb0-8f65-4559-89a5-0c5efe489c67/front.jpg",
+          "sha256": "71f2292cdbca9f20b62b0b8c828a2a7776559c070d3e80e62c214f08c0ffaf56",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1037,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb094fb0-8f65-4559-89a5-0c5efe489c67/front-1200x1800.jpg"
+        },
+        "back": {
+          "file": "bb094fb0-8f65-4559-89a5-0c5efe489c67/back.jpg",
+          "sha256": "46d601b3959bcde59402418ae5ad17d29d9bd5198ffeb1aa55150c3a4190b671",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1037,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb094fb0-8f65-4559-89a5-0c5efe489c67/back-1200x1800.jpg"
+        },
+        "fashion_model": {
+          "file": "bb094fb0-8f65-4559-89a5-0c5efe489c67/fashion_model.jpg",
+          "sha256": "101f8f6509bf43bc344a8040ace0e50fbf7b31482ae7669becfa07d8085e4fdd",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1037,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb094fb0-8f65-4559-89a5-0c5efe489c67/fashion_model-1200x1800.jpg"
+        },
+        "size_chart": {
+          "file": "bb094fb0-8f65-4559-89a5-0c5efe489c67/size_chart.jpg",
+          "sha256": "01e271f3c9516b0f402eb582befbba54f6fec63976086723581e85ac7d450872",
+          "qa_status": "pass_verified_source_values",
+          "sample": 1037,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb094fb0-8f65-4559-89a5-0c5efe489c67/size_chart-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
