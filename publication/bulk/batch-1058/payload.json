@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1058",
+  "created_at": "2026-11-28T23:12:23.670559+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29",
+      "sample": 1058,
+      "name": "Ip Askılı Atlet ve Alt Pon Pon Aerobin Şort Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 8,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29-hd0-0518f97c.jpg",
+        "https://cdn.meluni.com.tr/products/d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29-hd1-07540aab.jpg",
+        "https://cdn.meluni.com.tr/products/d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29-hd2-57dbf23d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/front.jpg",
+          "sha256": "fe1ec49bfc743a17cd3cc85240d0af85e1741259e9180c2c487be009bc15748e",
+          "qa_status": "pass_source_fidelity_after_one_targeted_neckline_correction",
+          "sample": 1058,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/front-qa.json"
+        },
+        "back": {
+          "file": "d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/back.jpg",
+          "sha256": "9b0ffafd643032db7ab8a3a5eb6eb26508e53253c198ae5c1b88f163764ca050",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1058,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/fashion_model.jpg",
+          "sha256": "24dbd159e2a62ed77b19aed4ce1f2dd2879f4ea95b45c846cac65fc17a4e3964",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1058,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/model-front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/model-front-qa.json"
+        },
+        "fashion_model_back": {
+          "file": "d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/fashion_model_back.jpg",
+          "sha256": "242a1beaab0f7cbf47b74bf2c581142fc2bc66cc4e05065fb5609487dbf71017",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1058,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/model-back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d9c5a7e0-d0b5-4a7e-a5e2-71755bf77f29/model-back-qa.json"
+        }
+      }
+    }
+  ]
+}
