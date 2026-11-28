@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1049",
+  "published_at_utc": "2026-11-28T15:55:10.318775+00:00",
+  "products": [
+    {
+      "product_id": "c53ab16b-fac8-40a3-815b-95299972e7bd",
+      "sample": 1049,
+      "name": "Askılı Yuvarlak Yakalı Sırttan Çapraz Sarmal Detaylı Dalgıç Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c53ab16b-fac8-40a3-815b-95299972e7bd-model-c2944b3702a9.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "ddc4122c-a386-4595-b6c0-7a0f93802601",
+      "sample": 1049,
+      "name": "Askılı Yuvarlak Yakalı Sırttan Çapraz Sarmal Detaylı Dalgıç Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ddc4122c-a386-4595-b6c0-7a0f93802601-model-46c929ddb87f.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
