@@ -1,0 +1,33 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1046",
+  "created_at": "2026-11-28T15:33:35.392902+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "21f1a819-b8c1-4d20-bc3d-4333cff9356b",
+      "sample": 1046,
+      "name": "Askılı Yuvarlak Yaka Uzun Viskon Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 190,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7df78f23892040a5c31d.jpeg",
+        "https://modayakamoz.com/orj/424666d89f8267e0afdf.jpeg",
+        "https://modayakamoz.com/orj/b03aa10a8540ea49041b.jpeg",
+        "https://modayakamoz.com/orj/207f73ecdfa617bef873.jpeg",
+        "https://modayakamoz.com/orj/4505c848f031ce9031fa.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/21f1a819-b8c1-4d20-bc3d-4333cff9356b/7baedaa344f80990.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "21f1a819-b8c1-4d20-bc3d-4333cff9356b/size_chart.jpg",
+          "sha256": "7baedaa344f809904613689553d44046addaed0f1424bd906eb9ba6fd0873094",
+          "qa_status": "pass_verified_source_values",
+          "sample": 1046,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-21f1a819-b8c1-4d20-bc3d-4333cff9356b/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-21f1a819-b8c1-4d20-bc3d-4333cff9356b/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
