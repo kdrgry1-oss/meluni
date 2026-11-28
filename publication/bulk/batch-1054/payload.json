@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1054",
+  "created_at": "2026-11-28T20:33:49.976361+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d149474a-929d-4753-8879-f61b323ab5c9",
+      "sample": 1054,
+      "name": "Kışlık Bisiklet Yaka Üç İplik SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 241,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66ff0a38ac89f66ff0a38ac8a1.png",
+        "https://modayakamoz.com/orj/TY66ff0a3be613266ff0a3be6134.png",
+        "https://modayakamoz.com/orj/TY66ff0a41e279766ff0a41e2799.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "d149474a-929d-4753-8879-f61b323ab5c9/front.jpg",
+          "sha256": "2986a36ebb992e4264f4103a4cae9c06a6720040e2721fa433db3381cbdc5ccc",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1054,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d149474a-929d-4753-8879-f61b323ab5c9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d149474a-929d-4753-8879-f61b323ab5c9/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "d149474a-929d-4753-8879-f61b323ab5c9/fashion_model.jpg",
+          "sha256": "6bd525c7e1010ceb7c1d1f712f151cadc4bf01a176c761b132cc2eae56379a76",
+          "qa_status": "pass_source_fidelity_after_one_targeted_framing_correction",
+          "sample": 1054,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d149474a-929d-4753-8879-f61b323ab5c9/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d149474a-929d-4753-8879-f61b323ab5c9/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
