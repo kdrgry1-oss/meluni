@@ -1,0 +1,74 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1049",
+  "created_at": "2026-11-28T15:53:03.372232+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c53ab16b-fac8-40a3-815b-95299972e7bd",
+      "sample": 1049,
+      "name": "Askılı Yuvarlak Yakalı Sırttan Çapraz Sarmal Detaylı Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 27,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/c53ab16b-fac8-40a3-815b-95299972e7bd-front-9e51f627c86b.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c53ab16b-fac8-40a3-815b-95299972e7bd-back-4e0d690faccf.jpg",
+        "https://modayakamoz.com/orj/b49effb45eadf0e65f95.jpeg",
+        "https://modayakamoz.com/orj/7be5efe863a021bea618.jpeg",
+        "https://modayakamoz.com/orj/15572f5f34594a8ed70d.jpeg",
+        "https://modayakamoz.com/orj/d40567a64c6e547bbca3.jpeg",
+        "https://modayakamoz.com/orj/69bc731a7111fc7574e9.jpeg",
+        {
+          "id": "71dfcd87-f4f5-5a76-af53-9a2a4461ab20",
+          "url": "https://cdn.meluni.com.tr/ai-products/c53ab16b-fac8-40a3-815b-95299972e7bd-size-chart-35e32816774b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:17:30.364541+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "c53ab16b-fac8-40a3-815b-95299972e7bd/fashion_model.jpg",
+          "sha256": "c2944b3702a9f52c00f8d0c3a586eeb1627197ceb898891ee14480fe56d79600",
+          "qa_status": "visual_review_pass_reused_validated_model_frame",
+          "sample": 1049,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1025-model-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1025-model-qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "ddc4122c-a386-4595-b6c0-7a0f93802601",
+      "sample": 1049,
+      "name": "Askılı Yuvarlak Yakalı Sırttan Çapraz Sarmal Detaylı Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/ddc4122c-a386-4595-b6c0-7a0f93802601-front-dea6d6fe8421.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ddc4122c-a386-4595-b6c0-7a0f93802601-back-d2606de5c3a1.jpg",
+        "https://modayakamoz.com/orj/f0f1286cb61e089a2cb8.jpeg",
+        "https://modayakamoz.com/orj/77dc39ec62896c757e2a.jpeg",
+        "https://modayakamoz.com/orj/25f1131c5c1bf4e08f04.jpeg",
+        "https://modayakamoz.com/orj/8d2b78f5c15605e94230.jpeg",
+        "https://modayakamoz.com/orj/2cc193121e2fef8955f4.jpeg",
+        {
+          "id": "045ee558-0faa-5394-be29-e41fcfa28b64",
+          "url": "https://cdn.meluni.com.tr/ai-products/ddc4122c-a386-4595-b6c0-7a0f93802601-size-chart-35e32816774b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:17:30.364541+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "ddc4122c-a386-4595-b6c0-7a0f93802601/fashion_model.jpg",
+          "sha256": "46c929ddb87f55d1bfb07260e44c369d93e884212bb9b0cffb9aeae83beab821",
+          "qa_status": "visual_review_pass",
+          "sample": 1049,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1026-model-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1026-model-qa.json"
+        }
+      }
+    }
+  ]
+}
