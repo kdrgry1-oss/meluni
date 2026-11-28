@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1035",
+  "published_at_utc": "2026-11-28T13:56:49.918165+00:00",
+  "products": [
+    {
+      "product_id": "0c038bc5-546a-4d0a-a8dd-9abd64abd951",
+      "sample": 1035,
+      "name": "Askılı Yuvarlak Yakalı Kıloş Cepli Uzun Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0c038bc5-546a-4d0a-a8dd-9abd64abd951-front-67e291403c42.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/0c038bc5-546a-4d0a-a8dd-9abd64abd951-back-03ffb141dba9.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0c038bc5-546a-4d0a-a8dd-9abd64abd951-model-9cf79f8ebc91.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
