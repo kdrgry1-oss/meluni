@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1030",
+  "created_at": "2026-11-28T11:39:08.378073+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "31e0e9e4-edac-4611-a26d-9f96cbe84e24",
+      "sample": 1030,
+      "name": "Askılı V Yakalı Asimetrik Detaylı Kısa Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 82,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6038e56737a120b12dd0.jpeg",
+        "https://modayakamoz.com/orj/011aeb58acfe658494c2.jpeg",
+        "https://modayakamoz.com/orj/ebed1045f623b637c267.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "31e0e9e4-edac-4611-a26d-9f96cbe84e24/front.jpg",
+          "sha256": "a8dd8d93f8e828c2280d4d097cb4093b0f2ff945c82b1eb875b2551ee06c6263",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1030,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e0e9e4-edac-4611-a26d-9f96cbe84e24/front-1200x1800.jpg"
+        },
+        "fashion_model": {
+          "file": "31e0e9e4-edac-4611-a26d-9f96cbe84e24/fashion_model.jpg",
+          "sha256": "99e7b0ae79da229a1f1f7d9c02d8bdb757285162a8217637882cc28376a32b96",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1030,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e0e9e4-edac-4611-a26d-9f96cbe84e24/fashion_model-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
