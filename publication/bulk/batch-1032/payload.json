@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1032",
+  "created_at": "2026-11-28T12:48:36.775922+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0c345bf5-eb74-4a86-a6a5-a928fbdff19a",
+      "sample": 1032,
+      "name": "Askılı V Yakalı Uzun Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 68,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/b73d48d94b6d8f8d1544570cb23628d7.jpeg",
+        "https://modayakamoz.com/orj/bee2c281d245d19f5a92.jpeg",
+        "https://modayakamoz.com/orj/de85614ba064d1ad2286.jpeg",
+        "https://modayakamoz.com/orj/b9d7f809ad90789a4a63.jpeg",
+        "https://modayakamoz.com/orj/cd13b4e3f3905c5623f7.jpeg",
+        "https://modayakamoz.com/orj/3483fbb3cef0dc5895d6.jpeg",
+        {
+          "id": "ae5e19f9-0951-49ee-9d04-6ca113bded92",
+          "url": "https://cdn.meluni.com.tr/ai-products/0c345bf5-eb74-4a86-a6a5-a928fbdff19a-olcu-oto-c271136f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:26:43.212613+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "0c345bf5-eb74-4a86-a6a5-a928fbdff19a/fashion_model.jpg",
+          "sha256": "c535a84cbcb5903902ecbe23050e38d657e7884289591c955275ffc89adf085b",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1032,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0c345bf5-eb74-4a86-a6a5-a928fbdff19a/fashion_model-corrected-1200x1800.jpg"
+        }
+      }
+    }
+  ]
+}
