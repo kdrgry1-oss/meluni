@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1112",
+  "created_at": "2026-11-29T11:37:07.912364+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6ba852ab-3c9d-4981-ac76-9705d0907ba8",
+      "sample": 1112,
+      "name": "Kısa Kollu Bisiklet Yakalı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/81989b1239506789a83d.jpeg",
+        "https://modayakamoz.com/orj/ccb4c15a40e7f94df158.jpeg",
+        "https://modayakamoz.com/orj/ffec512c662f7e334ac5.jpeg",
+        "https://modayakamoz.com/orj/88a9f870354863b1db21.jpeg",
+        {
+          "id": "d518f4e3-1659-4f99-a723-275be738d45d",
+          "url": "https://cdn.meluni.com.tr/ai-products/3e6382fa-e8fe-4dbe-a83c-58ca5b796871-olcu-oto-5e7c949d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-18T05:46:56.716004+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "6ba852ab-3c9d-4981-ac76-9705d0907ba8/front.jpg",
+          "sha256": "f63b2b6612cf61543439989a20268ea21bbe8f7a89bcca18b494ab271533d212",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1112,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ba852ab-3c9d-4981-ac76-9705d0907ba8/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ba852ab-3c9d-4981-ac76-9705d0907ba8/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "6ba852ab-3c9d-4981-ac76-9705d0907ba8/fashion_model.jpg",
+          "sha256": "e1d3b4f306a089d0132f95589998ad8056af6dc04091652f51132e5dc337415f",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1112,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ba852ab-3c9d-4981-ac76-9705d0907ba8/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ba852ab-3c9d-4981-ac76-9705d0907ba8/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
