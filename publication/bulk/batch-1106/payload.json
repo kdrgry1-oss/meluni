@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1106",
+  "created_at": "2026-11-29T10:17:01.988625+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3d46c2c5-2fe6-49d3-968b-742aab9b766f",
+      "sample": 1106,
+      "name": "Polo Yaka Pike Düğmeli Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 3988,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a2c36ff5c4856a2c36ff5c487.webp",
+        "https://modayakamoz.com/orj/TY6a2c3701522d46a2c3701522d6.webp",
+        "https://modayakamoz.com/orj/TY6a2c37037759a6a2c37037759c.webp",
+        "https://modayakamoz.com/orj/TY6a2c3707281f06a2c3707281f2.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "3d46c2c5-2fe6-49d3-968b-742aab9b766f/front.jpg",
+          "sha256": "70e57fb06d49fb726cb62c99fbe790a66d922051a802d9d43d7ed7afaca35e8f",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1106,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d46c2c5-2fe6-49d3-968b-742aab9b766f/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d46c2c5-2fe6-49d3-968b-742aab9b766f/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "3d46c2c5-2fe6-49d3-968b-742aab9b766f/fashion_model.jpg",
+          "sha256": "6b001a1989a8f58358865f828ba087f557899a74f286f6f1c923546ea7508e5e",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1106,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d46c2c5-2fe6-49d3-968b-742aab9b766f/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d46c2c5-2fe6-49d3-968b-742aab9b766f/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
