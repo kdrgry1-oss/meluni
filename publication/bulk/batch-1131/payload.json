@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1131",
+  "created_at": "2026-11-29T14:36:05.502320+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "566b84b0-1fcb-430d-8b00-8664a909b652",
+      "sample": 1131,
+      "name": "Kısa Kollu Yuvarlak Yakalı Yırtmaçlı Midi Kaşkorse Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 22,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8ccc9589bd2dfbefa6cc.jpeg",
+        "https://modayakamoz.com/orj/1605ee44ae345244f374.jpeg",
+        "https://modayakamoz.com/orj/da1512e2a4710841e83e.jpeg",
+        {
+          "id": "3aca0472-d464-4532-a8b2-2d08379227a9",
+          "url": "https://cdn.meluni.com.tr/ai-products/566b84b0-1fcb-430d-8b00-8664a909b652-olcu-oto-a7dd7b5c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:21:09.395591+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "566b84b0-1fcb-430d-8b00-8664a909b652/front.jpg",
+          "sha256": "23186a14e3133b141a7b3fd9ca0a1a934d22e1c2c8c8793ee0c63390bc322524",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1131,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-566b84b0-1fcb-430d-8b00-8664a909b652/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-566b84b0-1fcb-430d-8b00-8664a909b652/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
