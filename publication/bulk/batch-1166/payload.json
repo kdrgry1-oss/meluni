@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1166",
+  "created_at": "2026-11-29T21:45:13.305300+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6910923e-be61-465d-a6a6-a2b3210940cb",
+      "sample": 1166,
+      "name": "Yüksek Bel Yırtmaçlı Uzun Viskon Etek",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/fb0714a130ea06e0b177.jpeg",
+        "https://modayakamoz.com/orj/8479701b19ad596082af.jpeg",
+        "https://modayakamoz.com/orj/e68adb0d3c9dcd31924c.jpeg",
+        {
+          "id": "1c1b30c9-d2ba-4cb7-83d9-e75ead455418",
+          "url": "https://cdn.meluni.com.tr/ai-products/6910923e-be61-465d-a6a6-a2b3210940cb-olcu-oto-5017fa8a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T02:37:53.419871+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "6910923e-be61-465d-a6a6-a2b3210940cb/back.jpg",
+          "sha256": "b9043f5ea54d9246ebba25e921726c1d10772bc1c75716dda7699463baf33599",
+          "qa_status": "visual_source_fidelity_pass_after_one_slit_correction",
+          "sample": 1166,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6910923e-be61-465d-a6a6-a2b3210940cb/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6910923e-be61-465d-a6a6-a2b3210940cb/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "6910923e-be61-465d-a6a6-a2b3210940cb/fashion_model.jpg",
+          "sha256": "ecd16c5226e8b455a007e5712887c99d8d6ec1f2984d270be9c1454b99db330d",
+          "qa_status": "visual_source_fidelity_pass_after_one_framing_correction",
+          "sample": 1166,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6910923e-be61-465d-a6a6-a2b3210940cb/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6910923e-be61-465d-a6a6-a2b3210940cb/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
