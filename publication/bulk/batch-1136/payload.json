@@ -1,0 +1,30 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1136",
+  "created_at": "2026-11-29T15:12:37.567264+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c2ad13b1-7da5-486e-9380-b86631f204cc",
+      "sample": 1136,
+      "name": "T-Shirt Bisiklet Yaka Slim Fit Likralı Tişört Body",
+      "active_at_poll": true,
+      "stock_at_poll": 4981,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY699db8ed2286b699db8ed2286d.webp",
+        "https://modayakamoz.com/orj/TY699db8ee242b1699db8ee242b4.webp",
+        "https://modayakamoz.com/orj/TY699db8ef12f7d699db8ef12f80.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "c2ad13b1-7da5-486e-9380-b86631f204cc/front.jpg",
+          "sha256": "182aa1d6f110f8135efa2bc9adfb8116e818cf9eaf38a0e552e861e72eb4e45d",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1136,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2ad13b1-7da5-486e-9380-b86631f204cc/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2ad13b1-7da5-486e-9380-b86631f204cc/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
