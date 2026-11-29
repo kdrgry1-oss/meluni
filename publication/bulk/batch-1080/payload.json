@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1080",
+  "created_at": "2026-11-29T05:55:34.803109+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7c764b71-9304-4e36-b7e1-2f81054b6107",
+      "sample": 1080,
+      "name": "Kısa Kollu Bisiklet Yakalı Önden Asimetrik Detaylı Bürümcük Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 16,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/993e1dbb50dd9a4c45d2.jpeg",
+        "https://modayakamoz.com/orj/83f249ae7b136210e5a6.jpeg",
+        "https://modayakamoz.com/orj/1099cd0f12f185389ab0.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "7c764b71-9304-4e36-b7e1-2f81054b6107/front.jpg",
+          "sha256": "3360ba863ad4c61590c02df99c6cbabd0d4a533848c419fe18cb1038b8b0e0e6",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1080,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c764b71-9304-4e36-b7e1-2f81054b6107/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c764b71-9304-4e36-b7e1-2f81054b6107/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "7c764b71-9304-4e36-b7e1-2f81054b6107/fashion_model.jpg",
+          "sha256": "cd86499ca532074287a6ad14f4c3ef13aab34bbff0d6e4665e8531fb84c8d371",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1080,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c764b71-9304-4e36-b7e1-2f81054b6107/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c764b71-9304-4e36-b7e1-2f81054b6107/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
