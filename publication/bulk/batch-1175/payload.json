@@ -1,0 +1,56 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1175",
+  "created_at": "2026-11-29T23:39:16.990713+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ac23e5f6-1381-46f6-8d87-1f2689b12f9f",
+      "sample": 1175,
+      "name": "Kolsuz Yakadan Halka Detaylı Desenli Midi Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 8,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/d0c991ad4eed7b154f33.jpeg",
+        "https://modayakamoz.com/orj/9bafb7e7d089c0dc57ec.jpeg",
+        "https://modayakamoz.com/orj/d574270d584722dd9531.jpeg",
+        "https://modayakamoz.com/orj/3b77c0425f7bdd257fbf.jpeg",
+        "https://modayakamoz.com/orj/0d0b56fc57f54bbe9088.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ac23e5f6-1381-46f6-8d87-1f2689b12f9f/front.jpg",
+          "sha256": "9e05fae372d11ca2937283e8f22d184fe3bca48ef1fb33db3ad1fe5afb933b4b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1175,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/front-qa.json"
+        },
+        "back": {
+          "file": "ac23e5f6-1381-46f6-8d87-1f2689b12f9f/back.jpg",
+          "sha256": "7709d8522441ff85f22c4d385e2a168c0ceb508f40b9b5d1f97f5a371a03cf27",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1175,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "ac23e5f6-1381-46f6-8d87-1f2689b12f9f/fashion_model.jpg",
+          "sha256": "ab7ac9018479708d2144ae10f499b3aeed8d1adeba7f47f58183922e1e3851a1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1175,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "ac23e5f6-1381-46f6-8d87-1f2689b12f9f/size_chart.jpg",
+          "sha256": "3d7177e467613122e502ea0881c068d897dd5846ab72453cc46ad65794241f47",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1175,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac23e5f6-1381-46f6-8d87-1f2689b12f9f/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
