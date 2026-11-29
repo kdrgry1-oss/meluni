@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1128",
+  "created_at": "2026-11-29T13:58:27.822685+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e1e8a803-4bad-46c2-bcc8-16f1963e0d20",
+      "sample": 1128,
+      "name": "Beli Lastikli Bağcıklı Düğme Detaylı Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192674-2-fe54d12c7d.jpg",
+        "https://modayakamoz.com/orj/janes-192674-7-2367ef00f0.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e1e8a803-4bad-46c2-bcc8-16f1963e0d20/front.jpg",
+          "sha256": "4bc66f3424b2dadf5601e5bcff2dd0f3b2b52ac9313a88653e4ce7d98e3adf1e",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1128,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1e8a803-4bad-46c2-bcc8-16f1963e0d20/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1e8a803-4bad-46c2-bcc8-16f1963e0d20/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
