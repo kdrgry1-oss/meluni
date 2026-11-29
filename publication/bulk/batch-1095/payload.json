@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1095",
+  "created_at": "2026-11-29T08:27:32.221845+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "07cc7f78-80f3-4eb3-ace8-9137140af4db",
+      "sample": 1095,
+      "name": "Osy Modal Yumuşak Dokulu Kumaş Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 381,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6991c63abe4cc6991c63abe4ce.webp",
+        "https://modayakamoz.com/orj/TY6991c63bca78e6991c63bca791.webp",
+        "https://modayakamoz.com/orj/TY6991c63cb0bc06991c63cb0bc2.webp",
+        "https://modayakamoz.com/orj/TY6991c63d9ee056991c63d9ee07.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "07cc7f78-80f3-4eb3-ace8-9137140af4db/front.jpg",
+          "sha256": "96ad8614f57d6db0f0b48ed8c42a3428ef9087bc56470d4c3639c91378398346",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1095,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07cc7f78-80f3-4eb3-ace8-9137140af4db/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07cc7f78-80f3-4eb3-ace8-9137140af4db/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "07cc7f78-80f3-4eb3-ace8-9137140af4db/fashion_model.jpg",
+          "sha256": "9ffa7c47590003cd59fe984854d968b4e646ffc1bc96c474b4eff85ccbad619a",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1095,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07cc7f78-80f3-4eb3-ace8-9137140af4db/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07cc7f78-80f3-4eb3-ace8-9137140af4db/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
