@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1126",
+  "created_at": "2026-11-29T13:42:16.636136+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "094eb54a-8381-42d5-9f72-19cfc9d770c3",
+      "sample": 1126,
+      "name": "Oversize Fermuarlı Uzun Kol Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 1241,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66ff0a26a696a66ff0a26a696c.png",
+        "https://modayakamoz.com/orj/TY66ff0a292f57a66ff0a292f57c.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "094eb54a-8381-42d5-9f72-19cfc9d770c3/front.jpg",
+          "sha256": "3ee9b1aae6cb2c8c1b0e16610864df14a72777f49a69110e55900840b73b9faa",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1126,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-094eb54a-8381-42d5-9f72-19cfc9d770c3/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-094eb54a-8381-42d5-9f72-19cfc9d770c3/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
