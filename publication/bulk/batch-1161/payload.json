@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1161",
+  "created_at": "2026-11-29T19:48:09.974097+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e65aa2af-c6bb-466b-9531-78d79d5e7f13",
+      "sample": 1161,
+      "name": "Askılı Sandy Pareo Plaj Elbisesi",
+      "active_at_poll": true,
+      "stock_at_poll": 19,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/76551cd42ee6716d3614.jpeg",
+        "https://modayakamoz.com/orj/e549a49a50ec3e660132.jpeg",
+        "https://modayakamoz.com/orj/5903b86697ab411c8ffb.jpeg",
+        "https://modayakamoz.com/orj/e3c9207f98a6c4fc2512.jpeg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "e65aa2af-c6bb-466b-9531-78d79d5e7f13/fashion_model.jpg",
+          "sha256": "43053791ce64d48131036a5b7904dd04c12cf6780fed3e58e67d7f66c9c44b60",
+          "qa_status": "visual_source_fidelity_pass_after_one_framing_correction",
+          "sample": 1161,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e65aa2af-c6bb-466b-9531-78d79d5e7f13/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e65aa2af-c6bb-466b-9531-78d79d5e7f13/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
