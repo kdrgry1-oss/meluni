@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1160",
+  "created_at": "2026-11-29T19:37:10.699791+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "19bbabb1-b2ef-4c4b-8376-9be793d1df9f",
+      "sample": 1160,
+      "name": "Oversize Kapüşonlu Hoodie 3 İplik Şardonlu Pamuklu Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 498,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6913a81e4323c6913a81e4323e.png",
+        "https://modayakamoz.com/orj/TY6913a81f48b506913a81f48b54.png",
+        "https://modayakamoz.com/orj/TY6913a8205c32a6913a8205c32b.png",
+        "https://modayakamoz.com/orj/TY6913a8215bc4d6913a8215bc50.png"
+      ],
+      "assets": {
+        "back": {
+          "file": "19bbabb1-b2ef-4c4b-8376-9be793d1df9f/back.jpg",
+          "sha256": "c230c20fe9144d3ed97d3c678c024d3d642862482e18709c683dfa8ab14c65da",
+          "qa_status": "passed",
+          "sample": 1160,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19bbabb1-b2ef-4c4b-8376-9be793d1df9f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19bbabb1-b2ef-4c4b-8376-9be793d1df9f/back-qa.json"
+        }
+      }
+    }
+  ]
+}
