@@ -1,0 +1,43 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1113",
+  "created_at": "2026-11-29T11:44:30.600252+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "465ad376-0c56-46e8-9092-480571d59be2",
+      "sample": 1113,
+      "name": "Kolsuz V Yaka Kuş Gözü Detay Bluz Short Aerobin Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 77,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/465ad376-0c56-46e8-9092-480571d59be2/465ad376-0c56-46e8-9092-480571d59be2-hd0-cad9ef89.jpg",
+        {
+          "id": "fce03800-34c7-4b63-a52e-70443b422eae",
+          "url": "https://cdn.meluni.com.tr/ai-products/ef567f08-2b02-4681-ada0-93bb888bdb61-olcu-oto-8504b930.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:51.600719+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "465ad376-0c56-46e8-9092-480571d59be2/front.jpg",
+          "sha256": "7f941077ea100eb9d056c8dee986f8558a0d977da01c6d6cc48ae29442abfa17",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1113,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-465ad376-0c56-46e8-9092-480571d59be2/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-465ad376-0c56-46e8-9092-480571d59be2/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "465ad376-0c56-46e8-9092-480571d59be2/fashion_model.jpg",
+          "sha256": "24ded70fbd8a1432139d6e3b5d9eac2db5b07877702877a0a268f642502f9347",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1113,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-465ad376-0c56-46e8-9092-480571d59be2/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-465ad376-0c56-46e8-9092-480571d59be2/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
