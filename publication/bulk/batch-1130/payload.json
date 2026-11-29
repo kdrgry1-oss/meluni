@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1130",
+  "created_at": "2026-11-29T14:22:50.979661+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b3a884c9-8579-4fb4-bc43-fea0e4e842ac",
+      "sample": 1130,
+      "name": "Uzun Kollu Balıkçı Yaka Derin Yırtmaç Detay Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 225,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/0f8ac685c744fdd8c4ca.jpeg",
+        "https://modayakamoz.com/orj/065aa29ef087f305425c.jpeg",
+        "https://modayakamoz.com/orj/6b7a780e42a099e451dd.jpeg",
+        {
+          "id": "9f10144e-34ea-42e7-8cd5-72283d5f3f33",
+          "url": "https://cdn.meluni.com.tr/ai-products/b3a884c9-8579-4fb4-bc43-fea0e4e842ac-olcu-oto-4647ada7.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-17T05:23:34.330466+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b3a884c9-8579-4fb4-bc43-fea0e4e842ac/front.jpg",
+          "sha256": "13b63cd48d971e15691340b913f01cbece09e6beed5fb5e8a002cfa2af0974e0",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1130,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3a884c9-8579-4fb4-bc43-fea0e4e842ac/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3a884c9-8579-4fb4-bc43-fea0e4e842ac/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
