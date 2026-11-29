@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1170",
+  "created_at": "2026-11-29T22:34:29.163520+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "24c972eb-14f6-4406-a50c-09ab6afb18a0",
+      "sample": 1170,
+      "name": "Kazayağı Desen Şardonlu Dalgıç Etek",
+      "active_at_poll": true,
+      "stock_at_poll": 202,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193935-1-0486082f94aa.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193935-91a9f5af47ae4e0a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193935-df952f9fd360f976.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193935-7f5aebc775742ea4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193935-26060eafd33ca581.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193935-f5a44078248c2ae2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "24c972eb-14f6-4406-a50c-09ab6afb18a0/front.jpg",
+          "sha256": "ef51fd2a06a82b434cb72a7d85b2f98957fe4657a15375de731d598b2b6c2c81",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1170,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/front-qa.json"
+        },
+        "back": {
+          "file": "24c972eb-14f6-4406-a50c-09ab6afb18a0/back.jpg",
+          "sha256": "4ac96e066550fcfd2162ab68073f9eaf2c23b2e6e10c447ac4173f4c16354a2f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1170,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "24c972eb-14f6-4406-a50c-09ab6afb18a0/fashion_model.jpg",
+          "sha256": "beabfaf11ab41cf423862497ac29cfc95d1e82ebf75eaaa69018eead535514a8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1170,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "24c972eb-14f6-4406-a50c-09ab6afb18a0/size_chart.jpg",
+          "sha256": "f65f7886f8351150f9f1a393555ef96abb896254e89d74a78bf5fb1d094ad57b",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1170,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c972eb-14f6-4406-a50c-09ab6afb18a0/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
