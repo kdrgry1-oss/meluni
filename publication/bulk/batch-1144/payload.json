@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1144",
+  "created_at": "2026-11-29T16:58:10.055963+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "013485ec-c793-4a50-a81e-af4a79b87ece",
+      "sample": 1144,
+      "name": "Çift Kapüşonlu 3 İplik Şardonlu Fermuarlı Oversize Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4990,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a9fae5c94a356a9fae5c94a37.webp",
+        "https://modayakamoz.com/orj/TY6a9fae5ddf5456a9fae5ddf547.webp",
+        "https://modayakamoz.com/orj/TY6a9fae5f297a06a9fae5f297a2.webp",
+        "https://modayakamoz.com/orj/TY6a9fae6097c8e6a9fae6097c91.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "013485ec-c793-4a50-a81e-af4a79b87ece/front.jpg",
+          "sha256": "921e61d4def8b96503c4cf8976eebfa544eff7c93b654e88f47b678e3e5f3b94",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1144,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-013485ec-c793-4a50-a81e-af4a79b87ece/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-013485ec-c793-4a50-a81e-af4a79b87ece/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
