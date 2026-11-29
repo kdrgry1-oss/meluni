@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1066",
+  "created_at": "2026-11-29T03:12:21.185282+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "766e2ed1-84b5-4eac-97c4-435e4349fb83",
+      "sample": 1066,
+      "name": "Askılı Kruvaze Yakalı Kısa Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 22,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e48399612f35c79e41da.jpeg",
+        "https://modayakamoz.com/orj/99217fa8ab8f1e78416d.jpeg",
+        "https://modayakamoz.com/orj/ecbf7d8ba5b53b66a90f.jpeg",
+        {
+          "id": "14a00893-2ae5-44a0-b214-b84cacf3a9af",
+          "url": "https://cdn.meluni.com.tr/ai-products/766e2ed1-84b5-4eac-97c4-435e4349fb83-olcu-oto-dcd4db7a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:21:31.194462+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "766e2ed1-84b5-4eac-97c4-435e4349fb83/front.jpg",
+          "sha256": "f73d3b0d82ff635bcdec1d32c19bafed01b9531b6c50e04ad60d958e8239dbed",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1066,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-766e2ed1-84b5-4eac-97c4-435e4349fb83/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-766e2ed1-84b5-4eac-97c4-435e4349fb83/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "766e2ed1-84b5-4eac-97c4-435e4349fb83/fashion_model.jpg",
+          "sha256": "1dc479efaa2282d7b05cbcd7316441ae91cd4f7b237dd75afaa8b318ed6bd1eb",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1066,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-766e2ed1-84b5-4eac-97c4-435e4349fb83/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-766e2ed1-84b5-4eac-97c4-435e4349fb83/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
