@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1087",
+  "created_at": "2026-11-29T07:03:24.810463+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2e0c3d44-04e0-45c5-b832-5215530a178e",
+      "sample": 1087,
+      "name": "Jogger Eşofman",
+      "active_at_poll": true,
+      "stock_at_poll": 328,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/2e0c3d44-04e0-45c5-b832-5215530a178e-hd0-f28f9720.jpg",
+        "https://cdn.meluni.com.tr/ai-products/2e0c3d44-04e0-45c5-b832-5215530a178e-hd1-05436a3e.jpg",
+        "https://cdn.meluni.com.tr/ai-products/2e0c3d44-04e0-45c5-b832-5215530a178e-hd2-d23a6f12.jpg",
+        "https://cdn.meluni.com.tr/ai-products/2e0c3d44-04e0-45c5-b832-5215530a178e-hd3-657552e6.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "2e0c3d44-04e0-45c5-b832-5215530a178e/front.jpg",
+          "sha256": "c6b46fd2e51574bdbcca518ec260cb8aa51d622d82ae266b87458d61532f9ee3",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1087,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2e0c3d44-04e0-45c5-b832-5215530a178e/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2e0c3d44-04e0-45c5-b832-5215530a178e/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "2e0c3d44-04e0-45c5-b832-5215530a178e/fashion_model.jpg",
+          "sha256": "4b6e87e93cfbeca6be78b82c07df5dd0ca614ff2960f4ed820b44a4d2b32c3cf",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1087,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2e0c3d44-04e0-45c5-b832-5215530a178e/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2e0c3d44-04e0-45c5-b832-5215530a178e/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
