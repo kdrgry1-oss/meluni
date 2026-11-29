@@ -1,0 +1,41 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1075",
+  "created_at": "2026-11-29T04:53:30.052010+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "30eb36e0-5c61-4588-9428-8f322fe21886",
+      "sample": 1075,
+      "name": "Dalgıç Kumaş Kayık Yaka ve Dekolte Detaylı Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/101579-2024-04-18-06-54-01.jpeg",
+        "https://modayakamoz.com/orj/347fa7fd5606b2e6d1178070bf340d2c.jpg",
+        "https://modayakamoz.com/orj/770bdaeb545e9844d13d6a65acc5ea47.jpg",
+        "https://modayakamoz.com/orj/03cce61589eb16657de04c8e731f1b22.jpg",
+        "https://modayakamoz.com/orj/cb53f96a247009af19954b068b0d127a.jpg",
+        "https://modayakamoz.com/orj/33a1807ec2529f75b03f4a1c5cbdad14.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "30eb36e0-5c61-4588-9428-8f322fe21886/front.jpg",
+          "sha256": "13977efb2cfc19cf7f887cf15970e4b49f8f2f25404f49dd38ca9ece8a5af9dd",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1075,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30eb36e0-5c61-4588-9428-8f322fe21886/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30eb36e0-5c61-4588-9428-8f322fe21886/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "30eb36e0-5c61-4588-9428-8f322fe21886/fashion_model.jpg",
+          "sha256": "d83ddc2a95e7d445b11dbff772ab8fe3f4bc77baae62c8ad104793828d187f2a",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1075,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30eb36e0-5c61-4588-9428-8f322fe21886/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30eb36e0-5c61-4588-9428-8f322fe21886/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
