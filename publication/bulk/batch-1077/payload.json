@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1077",
+  "created_at": "2026-11-29T05:21:15.558446+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fd7c7031-3080-47d6-a672-23a8a2bd933a",
+      "sample": 1077,
+      "name": "Diğeri Askılı Yuvarlak Yakalı Kısa Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 62,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/9b368762377ca0745a62.jpeg",
+        "https://modayakamoz.com/orj/0735b54da9dc32707343.jpeg",
+        "https://modayakamoz.com/orj/309b11e8c8f6d2060ea7.jpeg",
+        "https://modayakamoz.com/orj/a138b6b53a84ed4af4a8.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "fd7c7031-3080-47d6-a672-23a8a2bd933a/front.jpg",
+          "sha256": "dd89a279761747d5d4a63e26b9f0fba5a54f925903768df5b82834f671a9fd37",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1077,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd7c7031-3080-47d6-a672-23a8a2bd933a/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd7c7031-3080-47d6-a672-23a8a2bd933a/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "fd7c7031-3080-47d6-a672-23a8a2bd933a/fashion_model.jpg",
+          "sha256": "4a24d09cbff59a3867630ce41e1d0fc17c6820978c8ad4ad5c848f2bfcfdb068",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1077,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd7c7031-3080-47d6-a672-23a8a2bd933a/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd7c7031-3080-47d6-a672-23a8a2bd933a/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
