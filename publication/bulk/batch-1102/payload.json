@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1102",
+  "created_at": "2026-11-29T09:37:42.973249+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "41f3d331-9deb-43e2-8619-15eb1b68f07c",
+      "sample": 1102,
+      "name": "Polar Dik Yaka Yarım Fermuarlı Uzun Kollu Regular Fit Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ac3ccbed6f386ac3ccbed6f3a.webp",
+        "https://modayakamoz.com/orj/TY6ac3ccc0782e26ac3ccc0782e3.webp",
+        "https://modayakamoz.com/orj/TY6ac3ccc25af156ac3ccc25af17.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "41f3d331-9deb-43e2-8619-15eb1b68f07c/front.jpg",
+          "sha256": "f1cd760f6fa13b4f595083058c262d67806f28e13cf7eccd29afff5621893b38",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1102,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-41f3d331-9deb-43e2-8619-15eb1b68f07c/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-41f3d331-9deb-43e2-8619-15eb1b68f07c/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "41f3d331-9deb-43e2-8619-15eb1b68f07c/fashion_model.jpg",
+          "sha256": "dbb4a0129e596c20cf94573e8c11e473ba63108ec59aecdcd21d05fa0afa37b3",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1102,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-41f3d331-9deb-43e2-8619-15eb1b68f07c/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-41f3d331-9deb-43e2-8619-15eb1b68f07c/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
