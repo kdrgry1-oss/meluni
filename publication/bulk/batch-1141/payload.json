@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1141",
+  "created_at": "2026-11-29T15:51:22.327943+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "97cdeddf-5e14-4ab6-985d-eaba2acb16bd",
+      "sample": 1141,
+      "name": "Uzun Kollu Düğmeli Klasik Yaka Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 7022,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69a015c423b2d69a015c423b2f.webp",
+        "https://modayakamoz.com/orj/TY69a015c56c09e69a015c56c0a0.webp",
+        "https://modayakamoz.com/orj/TY69a015c69a7b469a015c69a7b6.webp",
+        "https://modayakamoz.com/orj/TY69a015c7d42f069a015c7d42f2.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "97cdeddf-5e14-4ab6-985d-eaba2acb16bd/front.jpg",
+          "sha256": "3d47884b6377ab245be4e67b4ca333bbd2306b0a2dff789c78696b40cb640065",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1141,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-97cdeddf-5e14-4ab6-985d-eaba2acb16bd/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-97cdeddf-5e14-4ab6-985d-eaba2acb16bd/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
