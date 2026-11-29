@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1105",
+  "created_at": "2026-11-29T10:03:23.928810+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fc2c6930-83c0-4c13-b967-48d00aec7ff4",
+      "sample": 1105,
+      "name": "Polar Dik Yaka Yarım Fermuarlı Cepli Regular Fit Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4994,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aad31dae01b16aad31dae01b4.webp",
+        "https://modayakamoz.com/orj/TY6aad31dc5fbe86aad31dc5fbeb.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "fc2c6930-83c0-4c13-b967-48d00aec7ff4/front.jpg",
+          "sha256": "15f0d0d29d52aa27d8b736d25b05d32284cdc24f89e8caf12661ff22a20538d0",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1105,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc2c6930-83c0-4c13-b967-48d00aec7ff4/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc2c6930-83c0-4c13-b967-48d00aec7ff4/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "fc2c6930-83c0-4c13-b967-48d00aec7ff4/fashion_model.jpg",
+          "sha256": "226535ee5a322fc2eb8f7bb860b465d047344f907622bf11c2ede18d23ccdf96",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1105,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc2c6930-83c0-4c13-b967-48d00aec7ff4/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc2c6930-83c0-4c13-b967-48d00aec7ff4/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
