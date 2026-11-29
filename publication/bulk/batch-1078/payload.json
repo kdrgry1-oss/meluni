@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1078",
+  "created_at": "2026-11-29T05:32:23.337050+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "36e497a6-399d-4c12-a813-fd2d2d443c73",
+      "sample": 1078,
+      "name": "Ip Askılı Düşük Omuz Detaylı Kalp Yaka Formlu Uzun Kiloş Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 11,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/313ccb5f0e5429c93bc5.jpeg",
+        "https://modayakamoz.com/orj/eb311a9a4aea35d5f097.jpeg",
+        "https://modayakamoz.com/orj/15723997cfcbf5a381c4.jpeg",
+        "https://modayakamoz.com/orj/335d25fd96e8312bced4.jpeg",
+        {
+          "id": "63a245dc-7349-4c6e-9c52-54df33c11660",
+          "url": "https://cdn.meluni.com.tr/ai-products/bdb4177d-968c-4469-9db8-b51f29be2229-olcu-oto-83eae9b4.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:25:20.434698+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "36e497a6-399d-4c12-a813-fd2d2d443c73/front.jpg",
+          "sha256": "2b7afee9d5c6e6acbcccd5905f986dd0ed68a5cf3e77bf946a8b8154a967fbc2",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1078,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36e497a6-399d-4c12-a813-fd2d2d443c73/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36e497a6-399d-4c12-a813-fd2d2d443c73/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "36e497a6-399d-4c12-a813-fd2d2d443c73/fashion_model.jpg",
+          "sha256": "3ae9004e6d0e64cbfcfbf6dba532848543532fb280bf4a25aaeb6de1acdda05a",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1078,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36e497a6-399d-4c12-a813-fd2d2d443c73/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36e497a6-399d-4c12-a813-fd2d2d443c73/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
