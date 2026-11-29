@@ -1,0 +1,85 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1159",
+  "created_at": "2026-11-29T19:32:11.236222+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "672ecde3-6cda-458f-ab61-c16562911c79",
+      "sample": 1159,
+      "name": "Askılı Bağcıklı Bluz ve Etek Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 84,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/719629c84a69a7b58a30.jpeg",
+        "https://modayakamoz.com/orj/b6880b7c87a25237fb4e.jpeg",
+        "https://modayakamoz.com/orj/2bae425fa32b180b289e.jpeg",
+        "https://modayakamoz.com/orj/dcdabf910d905d0e54ae.jpeg",
+        "https://modayakamoz.com/orj/9ccde9fed1b3dfee30f4.jpeg",
+        "https://modayakamoz.com/orj/0f8e63c0dedb3857a0c5.jpeg",
+        {
+          "id": "ee5fc94c-10d0-417b-9ad4-1f41e1f686ae",
+          "url": "https://cdn.meluni.com.tr/ai-products/2549b1cb-fdb6-4157-9852-9335eace6ad0-olcu-oto-6a5dd1e2.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:19:35.984702+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "ee5fc94c-10d0-417b-9ad4-1f41e1f686ae",
+        "url": "https://cdn.meluni.com.tr/ai-products/2549b1cb-fdb6-4157-9852-9335eace6ad0-olcu-oto-6a5dd1e2.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-08T05:19:35.984702+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "672ecde3-6cda-458f-ab61-c16562911c79/size_chart.jpg",
+          "sha256": "7e5deb2925927239f18f8511e31c2405300bd1746b8a3ddf407f526be6e0a0d5",
+          "qa_status": "source_values_verified_unit_unspecified",
+          "sample": 1159,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/size-chart-306-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/size-chart-306-manifest.json"
+        }
+      }
+    },
+    {
+      "product_id": "bdfed7c9-f388-456d-8593-17f0efcebaa6",
+      "sample": 1159,
+      "name": "Askılı Bağcıklı Bluz ve Etek Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 92,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/365a25023ddcfe6208f4.jpeg",
+        "https://modayakamoz.com/orj/4b633aed404167453bf7.jpeg",
+        "https://modayakamoz.com/orj/110419b58b48ca8a68ca.jpeg",
+        "https://modayakamoz.com/orj/706b92559daa31127ae9.jpeg",
+        "https://modayakamoz.com/orj/035a5f9451e1b9afe4bc.jpeg",
+        {
+          "id": "4839efb9-1f3c-4857-8005-b89268877aec",
+          "url": "https://cdn.meluni.com.tr/ai-products/2549b1cb-fdb6-4157-9852-9335eace6ad0-olcu-oto-6a5dd1e2.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:19:36.037367+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "4839efb9-1f3c-4857-8005-b89268877aec",
+        "url": "https://cdn.meluni.com.tr/ai-products/2549b1cb-fdb6-4157-9852-9335eace6ad0-olcu-oto-6a5dd1e2.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-08T05:19:36.037367+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "bdfed7c9-f388-456d-8593-17f0efcebaa6/size_chart.jpg",
+          "sha256": "7e5deb2925927239f18f8511e31c2405300bd1746b8a3ddf407f526be6e0a0d5",
+          "qa_status": "source_values_verified_unit_unspecified",
+          "sample": 1159,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/size-chart-307-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/size-chart-307-manifest.json"
+        }
+      }
+    }
+  ]
+}
