@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1121",
+  "created_at": "2026-11-29T12:53:28.368322+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "28248783-d2c5-4deb-9b66-f761bbf1c2c1",
+      "sample": 1121,
+      "name": "Üç İplik Kapüşonlu Fermuarlı Kanguru Hoodie Çepli SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4538,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY68b56bf011e2468b56bf011e26.png",
+        "https://modayakamoz.com/orj/TY68b56bf13538b68b56bf13538d.png",
+        "https://modayakamoz.com/orj/TY68b56bf22ac2168b56bf22ac23.png",
+        "https://modayakamoz.com/orj/TY68b56bf3231cc68b56bf3231ce.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "28248783-d2c5-4deb-9b66-f761bbf1c2c1/front.jpg",
+          "sha256": "9457c2feece35d7a89ed4d4fdfc496724a46598ceb0e36d1649aefb95ee36440",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1121,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28248783-d2c5-4deb-9b66-f761bbf1c2c1/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28248783-d2c5-4deb-9b66-f761bbf1c2c1/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
