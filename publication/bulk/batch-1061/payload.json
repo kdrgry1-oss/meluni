@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1061",
+  "created_at": "2026-11-29T00:50:14.142573+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "24d65472-7913-4613-8a13-920993a427e6",
+      "sample": 1061,
+      "name": "Ip Askılı Kruvaze Yakalı Janjan Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 70,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/fb61aa93841d76bf3672.jpeg",
+        "https://modayakamoz.com/orj/1d9f6904ad7d34fef0f9.jpeg",
+        "https://modayakamoz.com/orj/f771f68220b8728ad7ce.jpeg",
+        {
+          "id": "5b0d7c8c-d70d-4e73-8966-00d148190f53",
+          "url": "https://cdn.meluni.com.tr/ai-products/24d65472-7913-4613-8a13-920993a427e6-olcu-oto-e951d571.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-17T05:26:45.589584+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "24d65472-7913-4613-8a13-920993a427e6/front.jpg",
+          "sha256": "377f4fec3e6e0bdd879d85e8c1b554501f12e057f5dd4294a3c27e9dadb68c24",
+          "qa_status": "pass_source_fidelity_after_one_targeted_pattern_correction",
+          "sample": 1061,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/front-ghost-qa.json"
+        },
+        "back": {
+          "file": "24d65472-7913-4613-8a13-920993a427e6/back.jpg",
+          "sha256": "8f5c71b1c4b9fa45a5160e88c46d91e28e6a292bf8118f84afa8c23ecf08ea1e",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1061,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/back-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/back-ghost-qa.json"
+        },
+        "fashion_model": {
+          "file": "24d65472-7913-4613-8a13-920993a427e6/fashion_model.jpg",
+          "sha256": "d8bf9fc13e0c61019b61b679df2f9336f469d6a2a6ce9e4c26ed1d53e41a3ac7",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1061,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/model-front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/model-front-qa.json"
+        },
+        "fashion_model_back": {
+          "file": "24d65472-7913-4613-8a13-920993a427e6/fashion_model_back.jpg",
+          "sha256": "f8d1e70e55f3fd63448bb48fd4dd2b5c7dc7e1d08904aecb5fc4eea2816f79a7",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1061,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/model-back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/24d65472-7913-4613-8a13-920993a427e6/model-back-qa.json"
+        }
+      }
+    }
+  ]
+}
