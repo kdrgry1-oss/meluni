@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1070",
+  "created_at": "2026-11-29T03:53:41.881620+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7ce9ccac-1d67-43bf-b1d6-feab25b032de",
+      "sample": 1070,
+      "name": "Askılı Kruvaze Yakalı Önden Pile Detaylı Kısa Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/b8138bd308df76f5d045.jpeg",
+        "https://modayakamoz.com/orj/394b1353f1d43a53b1c8.jpeg",
+        "https://modayakamoz.com/orj/6f1e5481781d5e81b2ee.jpeg",
+        "https://modayakamoz.com/orj/87ef7ff48d4a8b3c6671.jpeg",
+        {
+          "id": "872abb82-1875-42c2-8798-581144cfdfc3",
+          "url": "https://cdn.meluni.com.tr/ai-products/983d10e7-9336-46bd-9326-a66474a9780e-olcu-oto-cb04dea6.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-14T05:20:37.455438+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "7ce9ccac-1d67-43bf-b1d6-feab25b032de/front.jpg",
+          "sha256": "8915d858d4be8ffdb64cd51269af32ed258c6957c5d8679efb7d8331d08a315d",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1070,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ce9ccac-1d67-43bf-b1d6-feab25b032de/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ce9ccac-1d67-43bf-b1d6-feab25b032de/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "7ce9ccac-1d67-43bf-b1d6-feab25b032de/fashion_model.jpg",
+          "sha256": "595eb6fd645bc550bda7681fb044ff3ad94b2613f43da8057e2d02ab48a2c462",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1070,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ce9ccac-1d67-43bf-b1d6-feab25b032de/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ce9ccac-1d67-43bf-b1d6-feab25b032de/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
