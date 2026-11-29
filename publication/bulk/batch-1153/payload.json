@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1153",
+  "created_at": "2026-11-29T18:17:44.127407+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e365dcd2-b3f2-4f69-af16-6cbaf85e44c6",
+      "sample": 1153,
+      "name": "V Yaka Kısa Kol Dokuma Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 46,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e049d6312da6e7662cac6e7d93ac0b75.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "e365dcd2-b3f2-4f69-af16-6cbaf85e44c6/front.jpg",
+          "sha256": "5125c29e8f530099a2fcded9dbea2d0bf6e6e2c833cd7dce292718588c76a255",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1153,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e365dcd2-b3f2-4f69-af16-6cbaf85e44c6/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e365dcd2-b3f2-4f69-af16-6cbaf85e44c6/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
