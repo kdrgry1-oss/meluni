@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1115",
+  "created_at": "2026-11-29T12:00:39.738298+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5d3e38ab-1e8c-496d-8c6d-478ba0690333",
+      "sample": 1115,
+      "name": "Üç İplik Düz Bisiklet Yaka SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1979,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY68b4bc458901668b4bc458901a.png",
+        "https://modayakamoz.com/orj/TY68b4bc46d980d68b4bc46d9811.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "5d3e38ab-1e8c-496d-8c6d-478ba0690333/front.jpg",
+          "sha256": "dbac43d3e15a1482bb617d48ede4c5c424663f7746d6e200c3a419369ac55aa2",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1115,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5d3e38ab-1e8c-496d-8c6d-478ba0690333/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5d3e38ab-1e8c-496d-8c6d-478ba0690333/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
