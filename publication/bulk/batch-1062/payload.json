@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1062",
+  "created_at": "2026-11-29T01:08:02.708417+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "887f3c6f-bb5f-4a19-a068-7e5837b0aa8d",
+      "sample": 1062,
+      "name": "Askılı Halka Detaylı Kruvaze Yakalı Desenli Süprem Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 11,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ee412715b02359ff7199.jpeg",
+        "https://modayakamoz.com/orj/3ba57a89506a2120ea47.jpeg",
+        "https://modayakamoz.com/orj/a6c6dbb1c9c84130bfd3.jpeg",
+        "https://modayakamoz.com/orj/93e86bd052fe8689aa78.jpeg",
+        {
+          "id": "b372c10e-d628-4553-8ed2-385c21770318",
+          "url": "https://cdn.meluni.com.tr/ai-products/efaf8529-622a-417c-b225-0930a010cf76-olcu-oto-ee53fbf3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:21:55.091476+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/front.jpg",
+          "sha256": "61cfafde7b8436f1c7a6cb242d9b87024861233b250bb22d9d68d85b30209591",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1062,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/front-ghost-qa.json"
+        },
+        "back": {
+          "file": "887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/back.jpg",
+          "sha256": "5ba98f067e942b4bacdad58f44ee7d305ae527a82358af7fd7be4af5438f4256",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1062,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/back-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/back-ghost-qa.json"
+        },
+        "fashion_model": {
+          "file": "887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/fashion_model.jpg",
+          "sha256": "0c8ca01505863979c0ec085943321cb9d2577f002c27d998043437db14a81692",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1062,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/model-front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/model-front-qa.json"
+        },
+        "fashion_model_back": {
+          "file": "887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/fashion_model_back.jpg",
+          "sha256": "98553a7fdb0f3b7d5223ac7cc9c0b8e5f7c1fb62bcf9e9df78d963bcac3664bd",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1062,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/model-back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/products/887f3c6f-bb5f-4a19-a068-7e5837b0aa8d/model-back-qa.json"
+        }
+      }
+    }
+  ]
+}
