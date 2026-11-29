@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1079",
+  "created_at": "2026-11-29T05:42:40.193972+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c601db0a-7f68-4481-8440-89542c6d6ca3",
+      "sample": 1079,
+      "name": "Yuvarlak Yaka Dar Bel Fırfır Detaylı Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a4f2775461ca137b5d8c.jpeg",
+        "https://modayakamoz.com/orj/78d7ec5e295b91d3e4a9.jpeg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "c601db0a-7f68-4481-8440-89542c6d6ca3/fashion_model.jpg",
+          "sha256": "411a4700a91fcf5e942325aeb34836dd79ac2b5399425fd53f5ccf2763545606",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1079,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c601db0a-7f68-4481-8440-89542c6d6ca3/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c601db0a-7f68-4481-8440-89542c6d6ca3/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
