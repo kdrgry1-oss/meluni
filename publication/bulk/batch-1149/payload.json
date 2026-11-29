@@ -1,0 +1,30 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1149",
+  "created_at": "2026-11-29T17:42:54.183784+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a66f30d7-47eb-4f1d-b269-352927b0e04d",
+      "sample": 1149,
+      "name": "Uzun Kollu Balıkçı Yakalı Yırtmaçlı Kaşkorse Maxi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 8,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/180572-2026-01-10-14-42-02.jpg",
+        "https://modayakamoz.com/orj/312c7f9483bf3b551e4b0b613f513313.jpg",
+        "https://modayakamoz.com/orj/92f5f3bcdde2441a62b2a823b877b23a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a66f30d7-47eb-4f1d-b269-352927b0e04d/front.jpg",
+          "sha256": "30d75c3f080d0deebf097d66db2a72552ec4b54d00b00298c7646140e5d73102",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1149,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a66f30d7-47eb-4f1d-b269-352927b0e04d/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a66f30d7-47eb-4f1d-b269-352927b0e04d/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
