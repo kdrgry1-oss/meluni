@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1084",
+  "created_at": "2026-11-29T06:37:23.582914+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "99b23674-e4fd-4621-b0f0-11f8256a19d4",
+      "sample": 1084,
+      "name": "Kolsuz Eteği Büzgü Detay Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 17,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7ed46a6d0f8233d62051.jpeg",
+        "https://modayakamoz.com/orj/209e8b77515ef3eaba07.jpeg",
+        "https://modayakamoz.com/orj/dac4f57a0c32afa8259b.jpeg",
+        "https://modayakamoz.com/orj/5fbcb16fa2e6c1b46e49.jpeg",
+        "https://modayakamoz.com/orj/862315569b5ceff37673.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "99b23674-e4fd-4621-b0f0-11f8256a19d4/front.jpg",
+          "sha256": "ced4de5306fc385e10c161d773af8a48528d563795e61ddf49f86c860e92709e",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1084,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-99b23674-e4fd-4621-b0f0-11f8256a19d4/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-99b23674-e4fd-4621-b0f0-11f8256a19d4/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "99b23674-e4fd-4621-b0f0-11f8256a19d4/fashion_model.jpg",
+          "sha256": "ee260ddbd6c43a231864ea61b3b6fb73d2375d863322febc0653cb0a96a9e973",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1084,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-99b23674-e4fd-4621-b0f0-11f8256a19d4/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-99b23674-e4fd-4621-b0f0-11f8256a19d4/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
