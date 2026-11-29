@@ -1,0 +1,41 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1155",
+  "created_at": "2026-11-29T18:37:46.734418+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4a0debfe-6172-4384-a700-cf7f4bbceeec",
+      "sample": 1155,
+      "name": "Kısa Kollu Hakim Yakalı Yırtmaçlı Midi Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/fda2f7df071d678f89bc.jpeg",
+        "https://modayakamoz.com/orj/dd7f637b175133748b92.jpeg",
+        "https://modayakamoz.com/orj/f941d0f5e4d3f8071c79.jpeg",
+        "https://modayakamoz.com/orj/01635c6aa0652e625196.jpeg",
+        "https://modayakamoz.com/orj/1d8eb6e08760bd635328.jpeg",
+        "https://modayakamoz.com/orj/c085a42ca733673d0443.jpeg",
+        "https://modayakamoz.com/orj/d35ff344b90134096958.jpeg",
+        {
+          "id": "19365225-a487-46a2-9e37-685f78f75b92",
+          "url": "https://cdn.meluni.com.tr/ai-products/5e81030b-b811-4728-b209-8770358c0a00-olcu-oto-a3411528.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-13T05:21:43.334581+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "4a0debfe-6172-4384-a700-cf7f4bbceeec/back.jpg",
+          "sha256": "1917eb70c5534f9f65e435c6edc25c97fd2c2a20570fd20c7f5fbdd55d9a562b",
+          "qa_status": "visual_source_fidelity_pass_unpublished_draft",
+          "sample": 1155,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a0debfe/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a0debfe/back-qa.json"
+        }
+      }
+    }
+  ]
+}
