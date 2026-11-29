@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1164",
+  "created_at": "2026-11-29T21:05:54.483742+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "45a1d61f-2bcb-4eba-b261-27ff7939d416",
+      "sample": 1164,
+      "name": "Kısa Kollu Bisiklet Yaka Kuşaklı Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/b6114e647b47e288a612.jpeg",
+        "https://modayakamoz.com/orj/8955461404e9146be755.jpeg",
+        "https://modayakamoz.com/orj/c45998748d3ca2b97149.jpeg",
+        {
+          "id": "f6463759-69dc-4f1d-8415-7aa1f73aa936",
+          "url": "https://cdn.meluni.com.tr/ai-products/45a1d61f-2bcb-4eba-b261-27ff7939d416-olcu-oto-8f759e76.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:23:54.212934+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "45a1d61f-2bcb-4eba-b261-27ff7939d416/front.jpg",
+          "sha256": "fdeb75b881795969e9dd9dc5be6c982305573710f166bb7c7715a441ad211793",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1164,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45a1d61f-2bcb-4eba-b261-27ff7939d416/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45a1d61f-2bcb-4eba-b261-27ff7939d416/front-qa.json"
+        },
+        "back": {
+          "file": "45a1d61f-2bcb-4eba-b261-27ff7939d416/back.jpg",
+          "sha256": "01704fd33d2d350f45f2b2264dce1aac2d7280eba8e853c429c42997b62e5175",
+          "qa_status": "visual_source_fidelity_pass_after_one_print_correction",
+          "sample": 1164,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45a1d61f-2bcb-4eba-b261-27ff7939d416/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45a1d61f-2bcb-4eba-b261-27ff7939d416/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "45a1d61f-2bcb-4eba-b261-27ff7939d416/fashion_model.jpg",
+          "sha256": "44ec702a120d7049da06a01dcd31153563dccb4e821253b8457b511abbd5f238",
+          "qa_status": "visual_source_fidelity_pass_after_one_framing_correction",
+          "sample": 1164,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45a1d61f-2bcb-4eba-b261-27ff7939d416/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45a1d61f-2bcb-4eba-b261-27ff7939d416/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
