@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1108",
+  "created_at": "2026-11-29T10:39:58.264681+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c40e3c2a-ca4a-4729-a384-31fde75275af",
+      "sample": 1108,
+      "name": "Flam Kumaş Melanj Dokulu Regular Fit Tişört Bisiklet Yaka T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4980,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69dbbd5f98ba569dbbd5f98ba6.webp",
+        "https://modayakamoz.com/orj/TY69dbbd6169da669dbbd6169da8.webp",
+        "https://modayakamoz.com/orj/TY69dbbd63eb80b69dbbd63eb80c.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "c40e3c2a-ca4a-4729-a384-31fde75275af/front.jpg",
+          "sha256": "670ddb97d1bdbe8aa734fe560043a8bc62160311e3082dc65b6fa3e8f1b223f4",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1108,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c40e3c2a-ca4a-4729-a384-31fde75275af/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c40e3c2a-ca4a-4729-a384-31fde75275af/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "c40e3c2a-ca4a-4729-a384-31fde75275af/fashion_model.jpg",
+          "sha256": "8a33ee6ce9f61f866b450dcf364e5c067fbacc493a33713a1d60e4d2a5a3afce",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1108,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c40e3c2a-ca4a-4729-a384-31fde75275af/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c40e3c2a-ca4a-4729-a384-31fde75275af/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
