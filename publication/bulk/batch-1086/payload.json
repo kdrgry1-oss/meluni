@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1086",
+  "created_at": "2026-11-29T06:55:11.724827+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f5e7e142-85ad-4aca-8cb7-498920224f72",
+      "sample": 1086,
+      "name": "Dokuma Beli Lastikli Bağcıklı Otoban Şort",
+      "active_at_poll": true,
+      "stock_at_poll": 305,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY699d728267d3f699d728267d41.webp",
+        "https://modayakamoz.com/orj/TY699d72834dc30699d72834dc31.webp",
+        "https://modayakamoz.com/orj/TY699d728419f44699d728419f47.webp",
+        "https://modayakamoz.com/orj/TY699d72850949f699d7285094a2.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "f5e7e142-85ad-4aca-8cb7-498920224f72/front.jpg",
+          "sha256": "4b29862f095e63807b7622bdb79967ddb810872c9814cd803344eb15c99c6aa8",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1086,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5e7e142-85ad-4aca-8cb7-498920224f72/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5e7e142-85ad-4aca-8cb7-498920224f72/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "f5e7e142-85ad-4aca-8cb7-498920224f72/fashion_model.jpg",
+          "sha256": "7b89187fc5b913ed4dde870ceae83d5212cf4d47848d9710ddcbd0a6e10818bd",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1086,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5e7e142-85ad-4aca-8cb7-498920224f72/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5e7e142-85ad-4aca-8cb7-498920224f72/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
