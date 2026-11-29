@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1173",
+  "created_at": "2026-11-29T23:14:36.118893+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9d00b56e-8197-4743-8600-95cc28ec0c1a",
+      "sample": 1173,
+      "name": "Kolsuz Etek Ucu Lazer Kesim Çiçek Desenli Midi Boy Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 176,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f75092d970b4396711eb0431c474ba38.jpeg",
+        "https://modayakamoz.com/orj/6fa2bf05b635501d6ea676ac1a2d9110.jpeg",
+        "https://modayakamoz.com/orj/624a3c7365ebd82ec805eabcbe4eea91.jpeg",
+        "https://modayakamoz.com/orj/ed71065100e73a78453ec97199b9a2a3.jpeg",
+        "https://modayakamoz.com/orj/2da4a3053fb0af2182d725ade76274ea.jpeg",
+        "https://modayakamoz.com/orj/a222eefaa74d82230f18f2c8479c11e7.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9d00b56e-8197-4743-8600-95cc28ec0c1a/front.jpg",
+          "sha256": "06dda15ff1983bcde4c58d4b81d81a56193650d6bad452fe2e91fb8ef3a4f685",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1173,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/front-qa.json"
+        },
+        "back": {
+          "file": "9d00b56e-8197-4743-8600-95cc28ec0c1a/back.jpg",
+          "sha256": "c32f8f73ff95c14b5e18bac0aabfdd70e0c39e7bb938de5e5916029956e0186e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1173,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "9d00b56e-8197-4743-8600-95cc28ec0c1a/fashion_model.jpg",
+          "sha256": "a602ede957cc325406a4427643ddf5576b16f0932608f4aac6b16baf283d54ee",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1173,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "9d00b56e-8197-4743-8600-95cc28ec0c1a/size_chart.jpg",
+          "sha256": "042a9201ead094cef1363b32ca0cdbbc8d35bb32cab7fc14b4f6b1e1502b5d99",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1173,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d00b56e-8197-4743-8600-95cc28ec0c1a/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
