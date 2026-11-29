@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1156",
+  "created_at": "2026-11-29T18:46:14.226811+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f42ee20c-7977-49d9-96c5-a964e3c0f64b",
+      "sample": 1156,
+      "name": "Kısa Kollu V Dantel Yakalı Viskon Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 74,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6a04afa7edaf4f0c1984.jpeg",
+        "https://modayakamoz.com/orj/b486b6f059f520f1467f.jpeg",
+        "https://modayakamoz.com/orj/2d31a586f13875a2532e.jpeg",
+        {
+          "id": "de075529-b4f9-46b8-8b99-4fcc1c2fc9e6",
+          "url": "https://cdn.meluni.com.tr/ai-products/f42ee20c-7977-49d9-96c5-a964e3c0f64b-olcu-oto-05f9aa5b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-10T05:20:43.674986+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "f42ee20c-7977-49d9-96c5-a964e3c0f64b/back.jpg",
+          "sha256": "76a1ffef92fb64856861d6b5a2f593b59741c223e5f0f2da0a88f3a366b56daf",
+          "qa_status": "visual_source_fidelity_pass_unpublished_held_for_front",
+          "sample": 1156,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f42ee20c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f42ee20c/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "f42ee20c-7977-49d9-96c5-a964e3c0f64b/fashion_model.jpg",
+          "sha256": "5804e53872ab5f87d0dffd9ead134bc125ccaf8b363902960059ca48258010c8",
+          "qa_status": "visual_source_fidelity_pass_unpublished_held_for_front",
+          "sample": 1156,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f42ee20c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f42ee20c/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
