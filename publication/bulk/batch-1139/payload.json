@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1139",
+  "created_at": "2026-11-29T15:37:14.117944+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "02c7b118-e4f9-402f-9a0a-8d57162a4d06",
+      "sample": 1139,
+      "name": "Yüksek Bel Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 41,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/02c7b118-e4f9-402f-9a0a-8d57162a4d06-hd0-2ae28bb6.jpg",
+        "https://cdn.meluni.com.tr/ai-products/02c7b118-e4f9-402f-9a0a-8d57162a4d06-hd1-da0a2b4d.jpg",
+        "https://cdn.meluni.com.tr/ai-products/02c7b118-e4f9-402f-9a0a-8d57162a4d06-hd2-04bf1ced.jpg",
+        "https://cdn.meluni.com.tr/ai-products/02c7b118-e4f9-402f-9a0a-8d57162a4d06-hd3-c3fd5ccc.jpg",
+        "https://cdn.meluni.com.tr/ai-products/02c7b118-e4f9-402f-9a0a-8d57162a4d06-hd4-cf7329bd.jpg",
+        {
+          "id": "5abdcd80-3a17-47e2-b25c-2968e889e38a",
+          "url": "https://cdn.meluni.com.tr/ai-products/00060a80-4de8-4595-814c-e57717ee29e8-olcu-oto-d7784861.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T02:09:49.140297+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "02c7b118-e4f9-402f-9a0a-8d57162a4d06/front.jpg",
+          "sha256": "9e2a8052c311987a71529ea0b54f90b87b58a870f797ce4ff5b6f12cddf5777a",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1139,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-02c7b118-e4f9-402f-9a0a-8d57162a4d06/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-02c7b118-e4f9-402f-9a0a-8d57162a4d06/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
