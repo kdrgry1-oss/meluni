@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1071",
+  "created_at": "2026-11-29T04:07:11.358293+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0f50b110-938b-4343-a13c-c596d6451add",
+      "sample": 1071,
+      "name": "Askılı Kruvaze Yakalı Önden Çapraz Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 11,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6362fc6a1441ce044703.jpeg",
+        "https://modayakamoz.com/orj/5b3553afb9f16a0ba8ad.jpeg",
+        "https://modayakamoz.com/orj/66d208477bce533b5030.jpeg",
+        "https://modayakamoz.com/orj/a7405e56ca900cbb7296.jpeg",
+        {
+          "id": "439ffc11-f24c-4318-824a-8b65c352a6ee",
+          "url": "https://cdn.meluni.com.tr/ai-products/a4cd40c8-92dd-45eb-a800-0218e4d9a91a-olcu-oto-9d40fa06.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:21:34.846279+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "0f50b110-938b-4343-a13c-c596d6451add/fashion_model.jpg",
+          "sha256": "2ce6a25e8894ad0131fc69fcd6baa3fae31ecaf4ae3b09feb29f5b3ce9172535",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1071,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f50b110-938b-4343-a13c-c596d6451add/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f50b110-938b-4343-a13c-c596d6451add/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
