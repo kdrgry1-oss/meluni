@@ -1,0 +1,59 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1168",
+  "created_at": "2026-11-29T22:13:08.631366+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ce2f9217-a70f-447e-bf0a-edf647f2c48a",
+      "sample": 1168,
+      "name": "Desen Tam Boy Askılı Triko Pareo",
+      "active_at_poll": true,
+      "stock_at_poll": 13,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192720-1-060ea1f663.png",
+        "https://modayakamoz.com/orj/janes-192720-2-484e055b10.png",
+        "https://modayakamoz.com/orj/janes-192720-3-f4b6b2c3fe.png",
+        "https://modayakamoz.com/orj/janes-192720-4-cf062b029f.png",
+        "https://modayakamoz.com/orj/janes-192720-5-196ed9cd77.png",
+        "https://modayakamoz.com/orj/janes-192720-6-9ec6ac4d13.png",
+        "https://modayakamoz.com/orj/janes-192720-7-073c33ac77.png",
+        "https://modayakamoz.com/orj/janes-192720-8-445cfa3e07.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "ce2f9217-a70f-447e-bf0a-edf647f2c48a/front.jpg",
+          "sha256": "2ec224659b26b27cd5dce2fa585dd87c07940e8d15550562c49b7fc66731f553",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1168,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/front-qa.json"
+        },
+        "back": {
+          "file": "ce2f9217-a70f-447e-bf0a-edf647f2c48a/back.jpg",
+          "sha256": "386e321543b1c78008935a72fc398cc29ea8e65a2bbb4faf35a5c2790fcee408",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1168,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "ce2f9217-a70f-447e-bf0a-edf647f2c48a/fashion_model.jpg",
+          "sha256": "2e86362b6ae1892888c667afff06f7aba7cd367870b99c11a4da055d9eb6a542",
+          "qa_status": "visual_source_fidelity_pass_after_one_framing_correction",
+          "sample": 1168,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "ce2f9217-a70f-447e-bf0a-edf647f2c48a/size_chart.jpg",
+          "sha256": "7f3ded2b6db3b68506e775ca8cde4c7b5ac2531fbafe938f138a8f523a03c578",
+          "qa_status": "source_measurements_verified_pass",
+          "sample": 1168,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce2f9217-a70f-447e-bf0a-edf647f2c48a/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
