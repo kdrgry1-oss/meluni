@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1163",
+  "created_at": "2026-11-29T20:39:49.258242+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "339215c0-d5af-4429-b91b-2487d14d608e",
+      "sample": 1163,
+      "name": "Askılı Yuvarlak Yakalı Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 13,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7af2f01c189d7465ddfe.jpeg",
+        "https://modayakamoz.com/orj/6aebe97fc1e9fd6321d0.jpeg",
+        "https://modayakamoz.com/orj/844112be73b2786da045.jpeg",
+        "https://modayakamoz.com/orj/feba9666ed97ba5a5860.jpeg",
+        "https://modayakamoz.com/orj/9c80b09375b4182ffd04.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "339215c0-d5af-4429-b91b-2487d14d608e/front.jpg",
+          "sha256": "f7889bfa7dbbcb6c98294932cc44bc9c1e6bacb9907acaa53fb893193c485817",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1163,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-339215c0-d5af-4429-b91b-2487d14d608e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-339215c0-d5af-4429-b91b-2487d14d608e/front-qa.json"
+        },
+        "back": {
+          "file": "339215c0-d5af-4429-b91b-2487d14d608e/back.jpg",
+          "sha256": "f451fc1c3f9b3b552d21f9de6000fcaf0efa8cf99915550c7bc59468895acd2c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1163,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-339215c0-d5af-4429-b91b-2487d14d608e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-339215c0-d5af-4429-b91b-2487d14d608e/back-qa.json"
+        },
+        "size_chart": {
+          "file": "339215c0-d5af-4429-b91b-2487d14d608e/size_chart.jpg",
+          "sha256": "5297aa7e45661663a460f2055c45ea58a044c44e121fde4545cbd72916eff887",
+          "qa_status": "visual_qa_passed_exact_source_values",
+          "sample": 1163,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-339215c0-d5af-4429-b91b-2487d14d608e/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-339215c0-d5af-4429-b91b-2487d14d608e/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
