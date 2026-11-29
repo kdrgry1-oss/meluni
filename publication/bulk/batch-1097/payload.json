@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1097",
+  "created_at": "2026-11-29T08:45:48.952760+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b4a008d7-515e-4a30-9242-aeb3f867524d",
+      "sample": 1097,
+      "name": "Yarım Boğaz Triko Yumuşak Dokulu Pamuklu Ince Dokuma Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4940,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY691ce2fd6c34b691ce2fd6c34c.png",
+        "https://modayakamoz.com/orj/TY691ce2fe9cad2691ce2fe9cad3.png",
+        "https://modayakamoz.com/orj/TY691ce2ffaf361691ce2ffaf363.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "b4a008d7-515e-4a30-9242-aeb3f867524d/front.jpg",
+          "sha256": "4febba46c1e877161df777703cca737107615524b77e86e1e9cf8e663777e66f",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1097,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4a008d7-515e-4a30-9242-aeb3f867524d/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4a008d7-515e-4a30-9242-aeb3f867524d/front-ghost-qa-history.json"
+        },
+        "back": {
+          "file": "b4a008d7-515e-4a30-9242-aeb3f867524d/back.jpg",
+          "sha256": "5b2031cc65a646305a6a13c69a998be49632c8ac1f82faebf03e4f77bd40085b",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1097,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4a008d7-515e-4a30-9242-aeb3f867524d/back-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4a008d7-515e-4a30-9242-aeb3f867524d/back-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "b4a008d7-515e-4a30-9242-aeb3f867524d/fashion_model.jpg",
+          "sha256": "e02735610331b9d3ee9574c4a1b067d5b1ecdb985e5f1a79fe35d537c26f6a9f",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1097,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4a008d7-515e-4a30-9242-aeb3f867524d/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4a008d7-515e-4a30-9242-aeb3f867524d/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
