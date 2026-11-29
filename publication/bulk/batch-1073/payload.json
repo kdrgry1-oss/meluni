@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1073",
+  "created_at": "2026-11-29T04:31:41.300920+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a977434f-ab60-4c18-bdf5-ad37fa965818",
+      "sample": 1073,
+      "name": "Askılı V Yakalı Halka Detaylı Asimetrik Viskon Maxi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 103,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/da784ac1ce56be768bd8.jpeg",
+        "https://modayakamoz.com/orj/d193174f72a6d4e5dd2a.jpeg",
+        "https://modayakamoz.com/orj/cad9912ab5e388ffe66d.jpeg",
+        {
+          "id": "1c6d9232-73c9-49fc-853a-73b228db8cc3",
+          "url": "https://cdn.meluni.com.tr/ai-products/38e42d7a-7b10-4e49-a771-60372359c138-olcu-oto-01323b6f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-11T05:21:43.354012+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "a977434f-ab60-4c18-bdf5-ad37fa965818/front.jpg",
+          "sha256": "c0f889157e802ced4f1f85b05869b4c57c2f095ed3ec2f38315325c64d202136",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1073,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a977434f-ab60-4c18-bdf5-ad37fa965818/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a977434f-ab60-4c18-bdf5-ad37fa965818/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "a977434f-ab60-4c18-bdf5-ad37fa965818/fashion_model.jpg",
+          "sha256": "fcdacec4bf5daf1e2987493864ff6ce3e510e5c420d5723516362e984b0ce059",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1073,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a977434f-ab60-4c18-bdf5-ad37fa965818/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a977434f-ab60-4c18-bdf5-ad37fa965818/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
