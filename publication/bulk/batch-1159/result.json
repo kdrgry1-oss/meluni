@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1159",
+  "published_at_utc": "2026-11-29T19:33:28.718862+00:00",
+  "products": [
+    {
+      "product_id": "672ecde3-6cda-458f-ab61-c16562911c79",
+      "sample": 1159,
+      "name": "Askılı Bağcıklı Bluz ve Etek Ikili Takım",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/672ecde3-6cda-458f-ab61-c16562911c79-size-chart-7e5deb292592.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "bdfed7c9-f388-456d-8593-17f0efcebaa6",
+      "sample": 1159,
+      "name": "Askılı Bağcıklı Bluz ve Etek Ikili Takım",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/bdfed7c9-f388-456d-8593-17f0efcebaa6-size-chart-7e5deb292592.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
