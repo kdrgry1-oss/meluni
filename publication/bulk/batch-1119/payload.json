@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1119",
+  "created_at": "2026-11-29T12:36:12.737156+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "af3f79ab-5cb8-4519-b735-43bf404d6fa7",
+      "sample": 1119,
+      "name": "Üç İplik Dık Yaka Yarım Fermuarlı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1470,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY68c882dba7f8468c882dba7f86.png",
+        "https://modayakamoz.com/orj/TY68c882dce2fbb68c882dce2fbe.png",
+        "https://modayakamoz.com/orj/TY68c882de1af6468c882de1af67.png",
+        "https://modayakamoz.com/orj/TY68c882df390be68c882df390c1.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "af3f79ab-5cb8-4519-b735-43bf404d6fa7/front.jpg",
+          "sha256": "9b0843e3bf36d5dd15089e3ef8a399b41b42aea1202e9d24601b7fd240dc725a",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1119,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af3f79ab-5cb8-4519-b735-43bf404d6fa7/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af3f79ab-5cb8-4519-b735-43bf404d6fa7/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
