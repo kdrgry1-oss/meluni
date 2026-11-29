@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1094",
+  "created_at": "2026-11-29T08:19:17.476931+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8ad607df-cbbe-425d-a9b1-b1e5c3eb3942",
+      "sample": 1094,
+      "name": "Kolsuz Yuvarlak Yaka Şardonlu Kaşkorse Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 38,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7e3bd24a5e8a3aaf723d.jpeg",
+        "https://modayakamoz.com/orj/11df2b60f5aaec6ccd21.jpeg",
+        "https://modayakamoz.com/orj/e4eedf25c6924b56aa12.jpeg",
+        "https://modayakamoz.com/orj/83747273370a0e59c681.jpeg",
+        {
+          "id": "668c9d17-9a2f-4868-9a97-5e4440e6aa0c",
+          "url": "https://cdn.meluni.com.tr/ai-products/8ad607df-cbbe-425d-a9b1-b1e5c3eb3942-olcu-oto-79f96105.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:22:16.050626+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "8ad607df-cbbe-425d-a9b1-b1e5c3eb3942/front.jpg",
+          "sha256": "55ac4ad28cd17d2255d269db76a5f40af4a9447acf925659c2d96a24ec37b23a",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1094,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ad607df-cbbe-425d-a9b1-b1e5c3eb3942/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ad607df-cbbe-425d-a9b1-b1e5c3eb3942/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "8ad607df-cbbe-425d-a9b1-b1e5c3eb3942/fashion_model.jpg",
+          "sha256": "657d9d4bb1dbc5ab0ccafce01916496c9d0940369f84963c62fd0ac04187f4a0",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1094,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ad607df-cbbe-425d-a9b1-b1e5c3eb3942/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ad607df-cbbe-425d-a9b1-b1e5c3eb3942/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
