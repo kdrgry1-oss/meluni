@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1063",
+  "created_at": "2026-11-29T02:42:30.249726+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "958e819e-be60-4c92-92ad-d20c3e10bf9e",
+      "sample": 1063,
+      "name": "Bodycon Midi Boy Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 12,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f80f5d74d6e5eff0cbc3.jpeg",
+        "https://modayakamoz.com/orj/5bc501c1200a28f84e9a.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "958e819e-be60-4c92-92ad-d20c3e10bf9e/front.jpg",
+          "sha256": "7422f496a06887c3e689e8d7e2f12f5bbe24842cf2c8dbeb8f89ee93e1c04cec",
+          "qa_status": "pass_source_fidelity_after_one_targeted_correction",
+          "sample": 1063,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958e819e-be60-4c92-92ad-d20c3e10bf9e/front-master-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958e819e-be60-4c92-92ad-d20c3e10bf9e/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "958e819e-be60-4c92-92ad-d20c3e10bf9e/fashion_model.jpg",
+          "sha256": "ce7fbbea8e1a3ef68a8abc109403bec2edcbc5d721ab47586c271d844e3f2921",
+          "qa_status": "pass_source_fidelity_and_framing_after_one_targeted_correction",
+          "sample": 1063,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958e819e-be60-4c92-92ad-d20c3e10bf9e/fashion-model-master-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958e819e-be60-4c92-92ad-d20c3e10bf9e/fashion-model-qa.json"
+        },
+        "size_chart": {
+          "file": "958e819e-be60-4c92-92ad-d20c3e10bf9e/size_chart.jpg",
+          "sha256": "558b6839ae2cc601fd9baed759621bfa6da0e92e9fa948bfd242769d9ad86fd9",
+          "qa_status": "pass_all_source_values_verified",
+          "sample": 1063,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958e819e-be60-4c92-92ad-d20c3e10bf9e/size-chart-master-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958e819e-be60-4c92-92ad-d20c3e10bf9e/size-chart-qa.json"
+        }
+      }
+    }
+  ]
+}
