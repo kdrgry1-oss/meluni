@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1145",
+  "created_at": "2026-11-29T17:06:33.318935+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "673d75ee-a102-4ba6-9561-212fdc967c3f",
+      "sample": 1145,
+      "name": "Uzun Kol Yarım Farmuarlı Yakalı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5647,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fb15bd4a16566fb15bd4a168.png",
+        "https://modayakamoz.com/orj/TY66fb15c21220e66fb15c212211.png",
+        "https://modayakamoz.com/orj/TY66fb15c7086ee66fb15c7086f1.png",
+        "https://modayakamoz.com/orj/TY66fb15ca560d666fb15ca560da.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "673d75ee-a102-4ba6-9561-212fdc967c3f/front.jpg",
+          "sha256": "5659e5fc235b1d58a00e84f439d0c6e3d1da27c96753e538c66793042b8886b6",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1145,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-673d75ee-a102-4ba6-9561-212fdc967c3f/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-673d75ee-a102-4ba6-9561-212fdc967c3f/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
