@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1114",
+  "created_at": "2026-11-29T11:52:45.381610+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bcb51292-d6a8-4ecf-98ad-25e3fe48fd06",
+      "sample": 1114,
+      "name": "Uzun Kol Kapşonlu Basic Hoodie Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5702,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66db71bc0818c66db71bc0818e.webp",
+        "https://modayakamoz.com/orj/TY66db71bddc9f366db71bddc9f5.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "bcb51292-d6a8-4ecf-98ad-25e3fe48fd06/front.jpg",
+          "sha256": "b7a16d0e13a6d947c8c13a6f00b3ffea62cc9523c3cf78f01b3b20c7f04f3b79",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1114,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bcb51292-d6a8-4ecf-98ad-25e3fe48fd06/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bcb51292-d6a8-4ecf-98ad-25e3fe48fd06/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "bcb51292-d6a8-4ecf-98ad-25e3fe48fd06/fashion_model.jpg",
+          "sha256": "ee9e8c9a5942df48b7f3856564a5bac2ad51730d353ec5aa23973a1513b4510a",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1114,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bcb51292-d6a8-4ecf-98ad-25e3fe48fd06/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bcb51292-d6a8-4ecf-98ad-25e3fe48fd06/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
