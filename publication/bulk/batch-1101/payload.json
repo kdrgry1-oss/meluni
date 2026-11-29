@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1101",
+  "created_at": "2026-11-29T09:26:08.860224+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bd486491-6194-4cf9-883b-c2069d9c96a4",
+      "sample": 1101,
+      "name": "Yarım Boğaz Triko Yumuşak Dokulu Pamuklu Ince Dokuma Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4990,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY691ce2f257799691ce2f25779a.png",
+        "https://modayakamoz.com/orj/TY691ce2f3921a2691ce2f3921a4.png",
+        "https://modayakamoz.com/orj/TY691ce2f4be216691ce2f4be218.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "bd486491-6194-4cf9-883b-c2069d9c96a4/front.jpg",
+          "sha256": "4ebd98c6bc9208fbb3c8306972bb6a6d30a7c9c1cbb34768931a027dfc141dc2",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1101,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bd486491-6194-4cf9-883b-c2069d9c96a4/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bd486491-6194-4cf9-883b-c2069d9c96a4/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "bd486491-6194-4cf9-883b-c2069d9c96a4/fashion_model.jpg",
+          "sha256": "6adccae81fb22a98b9317756d512012975a4b71fa99e0f75b32465b8a0439f65",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1101,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bd486491-6194-4cf9-883b-c2069d9c96a4/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bd486491-6194-4cf9-883b-c2069d9c96a4/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
