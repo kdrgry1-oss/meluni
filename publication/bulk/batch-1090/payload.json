@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1090",
+  "created_at": "2026-11-29T07:30:49.659801+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "24b3fb2c-fa60-4413-8ffb-5ed74b759d76",
+      "sample": 1090,
+      "name": "Dik Yaka Yarım Fermuarlı Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ac77aba448666ac77aba44868.webp",
+        "https://modayakamoz.com/orj/TY6ac77abbe2d3d6ac77abbe2d3f.webp",
+        "https://modayakamoz.com/orj/TY6ac77abd4bb2e6ac77abd4bb30.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "24b3fb2c-fa60-4413-8ffb-5ed74b759d76/front.jpg",
+          "sha256": "702ba5f1532f1f9ef801eceda2e756f81a41b9b48533208385f813ef4fb6850b",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1090,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24b3fb2c-fa60-4413-8ffb-5ed74b759d76/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24b3fb2c-fa60-4413-8ffb-5ed74b759d76/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "24b3fb2c-fa60-4413-8ffb-5ed74b759d76/fashion_model.jpg",
+          "sha256": "e3484267eeb7898ff97a2c6cc8b8adce318e04aabc8ab7192b46f349d6cb836d",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1090,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24b3fb2c-fa60-4413-8ffb-5ed74b759d76/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24b3fb2c-fa60-4413-8ffb-5ed74b759d76/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
