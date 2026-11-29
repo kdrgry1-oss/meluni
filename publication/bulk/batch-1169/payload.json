@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1169",
+  "created_at": "2026-11-29T22:25:53.852520+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "15c0508f-91ae-4421-8a40-0b0f06496b8a",
+      "sample": 1169,
+      "name": "Kazayağı Desen Şardonlu Dalgıç Etek",
+      "active_at_poll": true,
+      "stock_at_poll": 318,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193553-1-c6810eb3735d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193553-a25433cfcbf77c4a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193553-75ea5be0913da146.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193553-ffb46a64366af6a7.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "15c0508f-91ae-4421-8a40-0b0f06496b8a/front.jpg",
+          "sha256": "df9f9288182f373d52bd5cf80ae97d1302291b0e34a3cd4e0925232527d0dcea",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1169,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15c0508f-91ae-4421-8a40-0b0f06496b8a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15c0508f-91ae-4421-8a40-0b0f06496b8a/front-qa.json"
+        },
+        "back": {
+          "file": "15c0508f-91ae-4421-8a40-0b0f06496b8a/back.jpg",
+          "sha256": "ab65454f0c3885cef8124b468bf689690bcf7bae8af8adc89f05a69e141d8c95",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1169,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15c0508f-91ae-4421-8a40-0b0f06496b8a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15c0508f-91ae-4421-8a40-0b0f06496b8a/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "15c0508f-91ae-4421-8a40-0b0f06496b8a/fashion_model.jpg",
+          "sha256": "567daa7b9084f51b8668f00a8ad8e8bdc9b8bbb1dc81b6a569347ca553849897",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1169,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15c0508f-91ae-4421-8a40-0b0f06496b8a/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15c0508f-91ae-4421-8a40-0b0f06496b8a/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
