@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1167",
+  "created_at": "2026-11-29T21:57:44.772040+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "75a5687a-9849-4f4e-ac4d-ef290e5a1b32",
+      "sample": 1167,
+      "name": "Ip Askılı Yuvarlak Yakalı Cep Detaylı Salaş Süprem Uzun Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 34,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192961-1-c94d3ca935.png",
+        "https://modayakamoz.com/orj/janes-192961-2-7fbaea00f7.png",
+        "https://modayakamoz.com/orj/janes-192961-3-e42c76a46b.png",
+        "https://modayakamoz.com/orj/janes-192961-7-a8cd27b2b4.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "75a5687a-9849-4f4e-ac4d-ef290e5a1b32/front.jpg",
+          "sha256": "d947964dad41dbafc10e19934ef0f02fd2007487ca3d251d38f4f41a8bb619c1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1167,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/front-qa.json"
+        },
+        "back": {
+          "file": "75a5687a-9849-4f4e-ac4d-ef290e5a1b32/back.jpg",
+          "sha256": "22f414a1c743c8082f2dac314d08a8d48b5d58c2ed22dd83b5b5fea73304a94f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1167,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "75a5687a-9849-4f4e-ac4d-ef290e5a1b32/fashion_model.jpg",
+          "sha256": "cafa8168c9436aedf2eb76405019d3f14384a38cfdde95946c0f96111b6e6ec3",
+          "qa_status": "visual_source_fidelity_pass_after_one_framing_correction",
+          "sample": 1167,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "75a5687a-9849-4f4e-ac4d-ef290e5a1b32/size_chart.jpg",
+          "sha256": "2ed747f1ff0941fd619c161aaec1d132b83ac5f4d0d5e59264c2d0e913ed535f",
+          "qa_status": "source_measurements_verified_pass",
+          "sample": 1167,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75a5687a-9849-4f4e-ac4d-ef290e5a1b32/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
