@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1069",
+  "created_at": "2026-11-29T03:41:05.189767+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fb4a22ca-356a-4f5a-aca3-eaee45ad120c",
+      "sample": 1069,
+      "name": "Askılı Kruvaze Yakalı Önden Asimetrik Detaylı Uzun Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 8,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/498e61181e759202aaff.jpeg",
+        "https://modayakamoz.com/orj/1e32574a7c22458e6ef0.jpeg",
+        "https://modayakamoz.com/orj/02b70d7056850a46d286.jpeg",
+        {
+          "id": "f45d3f72-b3f3-410b-902f-1f245418d2fa",
+          "url": "https://cdn.meluni.com.tr/ai-products/fb4a22ca-356a-4f5a-aca3-eaee45ad120c-olcu-oto-c955b563.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-12T05:20:10.316999+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "fb4a22ca-356a-4f5a-aca3-eaee45ad120c/front.jpg",
+          "sha256": "c0c5e576bed95088bf118a6565dbe106293c5bc4ee26b2733c2ae5ab46862102",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1069,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb4a22ca-356a-4f5a-aca3-eaee45ad120c/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb4a22ca-356a-4f5a-aca3-eaee45ad120c/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "fb4a22ca-356a-4f5a-aca3-eaee45ad120c/fashion_model.jpg",
+          "sha256": "abbbe17d34e641a1f0fdc8f625d43b802958a7c573cab9e1323e0022f69d4e74",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1069,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb4a22ca-356a-4f5a-aca3-eaee45ad120c/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb4a22ca-356a-4f5a-aca3-eaee45ad120c/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
