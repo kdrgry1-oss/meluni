@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1158",
+  "created_at": "2026-11-29T19:20:05.585899+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9edc0aaf-f5df-4820-85f2-6551f1904db9",
+      "sample": 1158,
+      "name": "Uzun Kollu Yuvarlak Pulpayet Yaka ve Detaylı Mini Kadife Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 17,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c15129f7dd5581b3550f.jpeg",
+        "https://modayakamoz.com/orj/e6af0b0d6efcb63cd9fe.jpeg",
+        "https://modayakamoz.com/orj/256c814f5a162bbc1cba.jpeg",
+        {
+          "id": "1b18ead3-0d76-4b1c-9db7-7a0f435cc20f",
+          "url": "https://cdn.meluni.com.tr/ai-products/9edc0aaf-f5df-4820-85f2-6551f1904db9-olcu-oto-208e69da.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-16T05:21:00.441050+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "9edc0aaf-f5df-4820-85f2-6551f1904db9/back.jpg",
+          "sha256": "f24a71eb8aae75b0ebd1aa9496c778133372c97eee3c856070d1d91265c30552",
+          "qa_status": "visual_qa_passed",
+          "sample": 1158,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9edc0aaf-f5df-4820-85f2-6551f1904db9/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9edc0aaf-f5df-4820-85f2-6551f1904db9/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "9edc0aaf-f5df-4820-85f2-6551f1904db9/fashion_model.jpg",
+          "sha256": "db1cd7e0444116435da319fed9934347e2cf973b55a1dd90b2d7c3a5af6265ed",
+          "qa_status": "visual_qa_passed",
+          "sample": 1158,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9edc0aaf-f5df-4820-85f2-6551f1904db9/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9edc0aaf-f5df-4820-85f2-6551f1904db9/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
