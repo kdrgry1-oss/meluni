@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1059",
+  "created_at": "2026-11-29T00:01:33.480866+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "074d4052-5cce-41b3-b47f-db35e4389070",
+      "sample": 1059,
+      "name": "Omuzlardan Açık Yaka Yırtmaçlı Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 12,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c9e9346dee7a40e61ace.jpeg",
+        "https://modayakamoz.com/orj/cd308d7645f2d9305a7a.jpeg",
+        "https://modayakamoz.com/orj/85e22562680894ece68f.jpeg",
+        {
+          "id": "6efe1fb5-f921-41ab-95cc-8c4b5be2fbf8",
+          "url": "https://cdn.meluni.com.tr/ai-products/074d4052-5cce-41b3-b47f-db35e4389070-olcu-oto-274894fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:24:41.209439+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "074d4052-5cce-41b3-b47f-db35e4389070/front.jpg",
+          "sha256": "c0af2039f10beace919b36fd2a3167deb04f2162395f70d769fc08cf29994edb",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1059,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/front-qa.json"
+        },
+        "back": {
+          "file": "074d4052-5cce-41b3-b47f-db35e4389070/back.jpg",
+          "sha256": "e7440ee4d7dea3292a65e3832924abe5ffd656e191fe7c6815a409732fd04cb9",
+          "qa_status": "pass_source_fidelity_after_one_targeted_halter_correction",
+          "sample": 1059,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "074d4052-5cce-41b3-b47f-db35e4389070/fashion_model.jpg",
+          "sha256": "d5829c9c9e653279eb8a867382e23dc955db44d3322e86220685dbcd45605672",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1059,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/model-front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/model-front-qa.json"
+        },
+        "fashion_model_back": {
+          "file": "074d4052-5cce-41b3-b47f-db35e4389070/fashion_model_back.jpg",
+          "sha256": "ba50462d2d25ab3b6a7c25c513c2952c8e0e57c159e98a9d59bca3167531f555",
+          "qa_status": "pass_source_fidelity_first_attempt",
+          "sample": 1059,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/model-back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-074d4052-5cce-41b3-b47f-db35e4389070/model-back-qa.json"
+        }
+      }
+    }
+  ]
+}
