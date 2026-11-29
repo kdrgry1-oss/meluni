@@ -1,0 +1,44 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1064",
+  "created_at": "2026-11-29T02:56:23.242983+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "33b5e95f-9ed6-4ef3-852d-bd6f80678b7e",
+      "sample": 1064,
+      "name": "Kolsuz Tek Omuz Damla Detay Ottoman Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ad33cf9c8fd88a11a40573a86851d57d.jpeg",
+        "https://modayakamoz.com/orj/7b383e3d2e1d2e1861c83b2dd5250551.jpeg",
+        {
+          "id": "6dd28727-7f26-4d4e-aea7-688d11dc13a6",
+          "url": "https://cdn.meluni.com.tr/ai-products/2efe79e5-f89d-4888-90aa-91d4f18d5356-olcu-oto-d63cf54f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-17T05:26:18.293916+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "33b5e95f-9ed6-4ef3-852d-bd6f80678b7e/front.jpg",
+          "sha256": "d2e37d90878c1119fa88748f6715de54c05535504b531c80106ddbea99359ead",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1064,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-33b5e95f-9ed6-4ef3-852d-bd6f80678b7e/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-33b5e95f-9ed6-4ef3-852d-bd6f80678b7e/front-ghost-qa.json"
+        },
+        "fashion_model": {
+          "file": "33b5e95f-9ed6-4ef3-852d-bd6f80678b7e/fashion_model.jpg",
+          "sha256": "42aae9efcbe0772361df1571c4800a0d5d43a72f4b064b47c609063ab264f801",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1064,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-33b5e95f-9ed6-4ef3-852d-bd6f80678b7e/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-33b5e95f-9ed6-4ef3-852d-bd6f80678b7e/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
