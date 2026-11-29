@@ -97,6 +97,12 @@ async def main(payload_file, assets_root, result_file):
                             raise RuntimeError(f'unexpected existing size chart position: {pid}')
                         new=[x for x in new if x is not charts[0]]+charts
                     if 'size_chart' in urls:
+                        expected_chart=p.get('replace_existing_size_chart')
+                        if expected_chart is not None:
+                            matching=[x for x in new if isinstance(x,dict) and x.get('is_size_table') is True]
+                            if len(matching)!=1 or canon(matching[0])!=canon(expected_chart):
+                                raise RuntimeError(f'existing size chart changed: {pid}')
+                            new=[x for x in new if x is not matching[0]]
                         new.append({'id':str(uuid.uuid5(uuid.NAMESPACE_URL,f'meluni:{pub}:{pid}:size_chart_gallery')),'url':urls['size_chart'],'is_size_table':True,'alt':'Ölçü Tablosu','created_at':now})
                     filt={'id':pid,'images':old,'stock':{'$gt':0}}
                     if doc.get('is_active') is not None:filt['is_active']=True

@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1157",
+  "created_at": "2026-11-29T19:06:54.183110+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b7189df9-7b97-4acb-a031-0daabebdc415",
+      "sample": 1157,
+      "name": "Askılı Derin V Yakalı Kısa Kaşkorse Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 15,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/42caacd16f35fbcfdf1b.jpeg",
+        "https://modayakamoz.com/orj/62a159f1033ad5fe9a22.jpeg",
+        "https://modayakamoz.com/orj/82df356b7b5953ef77eb.jpeg",
+        "https://modayakamoz.com/orj/b3911fcf4b4d90e5b5ef.jpeg",
+        "https://modayakamoz.com/orj/721556e192d33d9e050f.jpeg",
+        {
+          "id": "c57eb360-c351-4490-94c7-cbeaea7e7aec",
+          "url": "https://cdn.meluni.com.tr/ai-products/119545a7-811c-4def-90cc-bd05928801fc-olcu-oto-a8076315.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-02T05:21:31.751169+00:00"
+        },
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/b7189df9-7b97-4acb-a031-0daabebdc415/b23ba034a3356d85.jpg"
+      ],
+      "replace_existing_size_chart": {
+        "id": "c57eb360-c351-4490-94c7-cbeaea7e7aec",
+        "url": "https://cdn.meluni.com.tr/ai-products/119545a7-811c-4def-90cc-bd05928801fc-olcu-oto-a8076315.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-02T05:21:31.751169+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "b7189df9-7b97-4acb-a031-0daabebdc415/size_chart.jpg",
+          "sha256": "d01397c12940ebec76225a98e54f8ba1c816cc0fac176ea537cd413c9ec2e27c",
+          "qa_status": "pass_exact_verified_source_values",
+          "sample": 1157,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7189df9/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7189df9/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
