@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1082",
+  "published_at_utc": "2026-11-29T06:14:44.757844+00:00",
+  "products": [
+    {
+      "product_id": "b30aafbc-64ef-4adf-a228-c7952aa4a17a",
+      "sample": 1082,
+      "name": "Askılı Bağcıklı Kısa Bürümcük Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b30aafbc-64ef-4adf-a228-c7952aa4a17a-front-962844217f19.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b30aafbc-64ef-4adf-a228-c7952aa4a17a-back-0b619fc52fad.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b30aafbc-64ef-4adf-a228-c7952aa4a17a-model-910d96eb075f.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
