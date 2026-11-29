@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1081",
+  "created_at": "2026-11-29T06:04:49.475100+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "942e6965-d7ef-49ca-8f39-f1033f74a6b9",
+      "sample": 1081,
+      "name": "Askılı Bağcıklı Kısa Bürümcük Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 45,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c705725050ada211bb6d.jpeg",
+        "https://modayakamoz.com/orj/c6dcbf25003d706027af.jpeg",
+        "https://modayakamoz.com/orj/3f22d23d2c8ce8c38975.jpeg",
+        "https://modayakamoz.com/orj/aaede980c6beea017c68.jpeg",
+        "https://modayakamoz.com/orj/05c7db5d9e0f51746448.jpeg",
+        "https://modayakamoz.com/orj/95fb5a5eb953a912c382.jpeg",
+        "https://modayakamoz.com/orj/53ac598cc91cf697c7f6.jpeg",
+        {
+          "id": "383dcdb8-08ee-4f19-b74d-a6d89fa3dd16",
+          "url": "https://cdn.meluni.com.tr/ai-products/b30aafbc-64ef-4adf-a228-c7952aa4a17a-olcu-oto-0c10ab9b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-11T05:22:53.304186+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "942e6965-d7ef-49ca-8f39-f1033f74a6b9/front.jpg",
+          "sha256": "91e340865b9fe566514869758cb6ebf8a4c8551b55e3120012c375943ba12345",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1081,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-942e6965-d7ef-49ca-8f39-f1033f74a6b9/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-942e6965-d7ef-49ca-8f39-f1033f74a6b9/front-ghost-qa-history.json"
+        },
+        "back": {
+          "file": "942e6965-d7ef-49ca-8f39-f1033f74a6b9/back.jpg",
+          "sha256": "2af18b84e3ae8f95ea74e6a8f10657f64a88276b6571f628854e1a9481d4697e",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1081,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-942e6965-d7ef-49ca-8f39-f1033f74a6b9/back-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-942e6965-d7ef-49ca-8f39-f1033f74a6b9/back-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "942e6965-d7ef-49ca-8f39-f1033f74a6b9/fashion_model.jpg",
+          "sha256": "e20f116730c9a4c1c1efdf1cd350714795f151da23bf97af0ff15cb989bc72db",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1081,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-942e6965-d7ef-49ca-8f39-f1033f74a6b9/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-942e6965-d7ef-49ca-8f39-f1033f74a6b9/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
