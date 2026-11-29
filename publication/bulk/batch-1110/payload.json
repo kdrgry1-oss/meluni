@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1110",
+  "created_at": "2026-11-29T11:13:40.087276+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a5c67715-38c6-418b-8748-cf059165210a",
+      "sample": 1110,
+      "name": "Dekolteli Bağcık Detay Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 8,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/21f07998a76f8cd4829d.jpeg",
+        "https://modayakamoz.com/orj/7220c590d77090416a01.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a5c67715-38c6-418b-8748-cf059165210a/front.jpg",
+          "sha256": "7d48796610a1c28b4c21abdeb844ff925b3db44d88fe08f8bef35405f0cfe590",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1110,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5c67715-38c6-418b-8748-cf059165210a/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5c67715-38c6-418b-8748-cf059165210a/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "a5c67715-38c6-418b-8748-cf059165210a/fashion_model.jpg",
+          "sha256": "949d5c864ed59a9c06d08de9202cbb121acfac5f5b30f4630255cf17377a33d5",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1110,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5c67715-38c6-418b-8748-cf059165210a/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5c67715-38c6-418b-8748-cf059165210a/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
