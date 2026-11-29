@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1085",
+  "created_at": "2026-11-29T06:44:33.737057+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1c7e9bc1-4605-40eb-8be9-f04da1e03e60",
+      "sample": 1085,
+      "name": "Kısa Kollu Yuvarlak Yakalı Yırtmaçlı Midi Kaşkorse Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 45,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/921e832d1050a3c11804.jpeg",
+        "https://modayakamoz.com/orj/2af93751ec24053a5a82.jpeg",
+        "https://modayakamoz.com/orj/f11c685d3134138fbf84.jpeg",
+        "https://modayakamoz.com/orj/ed725424816734c3774c.jpeg",
+        "https://modayakamoz.com/orj/961e2f62325189078a8d.jpeg",
+        {
+          "id": "189c3ffa-ffee-43b5-a7ac-1bbe33a885ad",
+          "url": "https://cdn.meluni.com.tr/ai-products/566b84b0-1fcb-430d-8b00-8664a909b652-olcu-oto-a7dd7b5c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:21:09.537163+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "1c7e9bc1-4605-40eb-8be9-f04da1e03e60/front.jpg",
+          "sha256": "74b7ca28c0c00541233a839ce88bcde064390edcd29b315580b59f4b7f53de3c",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1085,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c7e9bc1-4605-40eb-8be9-f04da1e03e60/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c7e9bc1-4605-40eb-8be9-f04da1e03e60/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "1c7e9bc1-4605-40eb-8be9-f04da1e03e60/fashion_model.jpg",
+          "sha256": "5cfeb099e565518bc3a9111b01fae41847f60de31067079767b4de44ca699391",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1085,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c7e9bc1-4605-40eb-8be9-f04da1e03e60/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c7e9bc1-4605-40eb-8be9-f04da1e03e60/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
