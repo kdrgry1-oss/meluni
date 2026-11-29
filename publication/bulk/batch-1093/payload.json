@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1093",
+  "created_at": "2026-11-29T08:01:40.055194+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0164ef25-f633-4b3c-a593-2f3b5ddfe1a1",
+      "sample": 1093,
+      "name": "Balıkcı Yaka Bağazlı Triko Pamuklu Kalın Fitilli Dokuma Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY690bbf3513070690bbf3513072.png",
+        "https://modayakamoz.com/orj/TY690bbf3672647690bbf367264a.png",
+        "https://modayakamoz.com/orj/TY690bbf37c0b12690bbf37c0b14.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "0164ef25-f633-4b3c-a593-2f3b5ddfe1a1/front.jpg",
+          "sha256": "84e7ae622c8dce4443d0e403d2a45ce9a3eb8ffd09ba8f9a99c6c1e0235729da",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1093,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0164ef25-f633-4b3c-a593-2f3b5ddfe1a1/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0164ef25-f633-4b3c-a593-2f3b5ddfe1a1/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "0164ef25-f633-4b3c-a593-2f3b5ddfe1a1/fashion_model.jpg",
+          "sha256": "a0c5f56f07bacf3c6931f8a80a8aec70e49375a098bb151c58543fa03d416fd5",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1093,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0164ef25-f633-4b3c-a593-2f3b5ddfe1a1/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0164ef25-f633-4b3c-a593-2f3b5ddfe1a1/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
