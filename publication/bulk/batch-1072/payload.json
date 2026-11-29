@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1072",
+  "created_at": "2026-11-29T04:22:14.798779+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b7298fd7-cdb1-44db-8f1b-1b7bd48131b6",
+      "sample": 1072,
+      "name": "Askılı V Yakalı Cepli Kısa Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 8,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5564976967ac2bdf8bee.jpeg",
+        "https://modayakamoz.com/orj/39fad0f4731f0e471143.jpeg",
+        "https://modayakamoz.com/orj/068448be22a2a3092256.jpeg",
+        "https://modayakamoz.com/orj/4960e584235d81135548.jpeg",
+        {
+          "id": "1ea9ea3b-cb61-4df2-9411-22da91c56f9c",
+          "url": "https://cdn.meluni.com.tr/ai-products/b0485468-11d1-40de-8098-c283c996545c-olcu-oto-8d9a9440.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-10-09T05:16:31.296609+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b7298fd7-cdb1-44db-8f1b-1b7bd48131b6/front.jpg",
+          "sha256": "375fd05e7a47a246734f32e5237e64ca0ff8eebb6a3bf55a3cdff45f8504ae63",
+          "qa_status": "pass_source_fidelity",
+          "sample": 1072,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7298fd7-cdb1-44db-8f1b-1b7bd48131b6/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7298fd7-cdb1-44db-8f1b-1b7bd48131b6/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "b7298fd7-cdb1-44db-8f1b-1b7bd48131b6/fashion_model.jpg",
+          "sha256": "e01c798d1a70a41b53d95ff26c60f9d67b020686811b07b209b2e847fd674ca8",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1072,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7298fd7-cdb1-44db-8f1b-1b7bd48131b6/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7298fd7-cdb1-44db-8f1b-1b7bd48131b6/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
