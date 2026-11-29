@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1123",
+  "created_at": "2026-11-29T13:09:54.730802+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "76b431c4-035c-4125-b8e1-586b513dce70",
+      "sample": 1123,
+      "name": "Üç İplik Biskilet Yaka SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 710,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66ccf1649313966ccf1649313b.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "76b431c4-035c-4125-b8e1-586b513dce70/front.jpg",
+          "sha256": "fc26a4ce533ef118b449318a9cd4ce00b909f16379dc2800ffeaebd5a40d33b8",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1123,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76b431c4-035c-4125-b8e1-586b513dce70/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76b431c4-035c-4125-b8e1-586b513dce70/front-ghost-qa-history.json"
+        },
+        "fashion_model": {
+          "file": "76b431c4-035c-4125-b8e1-586b513dce70/fashion_model.jpg",
+          "sha256": "c49b4bdfa63f149c9a10cf6e14ad5de36bee8512ca98b4a6cc9d914a4dce8c83",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1123,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76b431c4-035c-4125-b8e1-586b513dce70/fashion-model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76b431c4-035c-4125-b8e1-586b513dce70/fashion-model-qa-history.json"
+        }
+      }
+    }
+  ]
+}
