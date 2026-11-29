@@ -1,0 +1,30 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1132",
+  "created_at": "2026-11-29T14:49:50.961279+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "313e7318-4b0b-4fea-84e9-488a51a88420",
+      "sample": 1132,
+      "name": "Kısa Kollu V Yaka Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 21,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/68e748f8f21311ef9e6caba27a1e70d4.jpg",
+        "https://modayakamoz.com/orj/247ce582d46d63ad4187d000abae6a00.jpg",
+        "https://modayakamoz.com/orj/c3bdf4aeec91dc3f93460dcf07982564.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "313e7318-4b0b-4fea-84e9-488a51a88420/front.jpg",
+          "sha256": "4a3138a00aaa5090f51302c56bdc01ed41c1ba3c6dd645739c7316969f924311",
+          "qa_status": "pass_source_fidelity_and_framing",
+          "sample": 1132,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-313e7318-4b0b-4fea-84e9-488a51a88420/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-313e7318-4b0b-4fea-84e9-488a51a88420/front-ghost-qa-history.json"
+        }
+      }
+    }
+  ]
+}
