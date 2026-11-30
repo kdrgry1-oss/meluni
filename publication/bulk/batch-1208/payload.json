@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1208",
+  "created_at": "2026-11-30T13:34:50.757183+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6177d610-9c23-4eff-8ddd-0effef75f055",
+      "sample": 1208,
+      "name": "Kalın Askılı Asimetrik Yaka Etek Ucu Fırfır Detaylı Krınkıl Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 31,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c91d9421aef12785b238.jpeg",
+        "https://modayakamoz.com/orj/6032fa47760f098cabc5.jpeg",
+        "https://modayakamoz.com/orj/61daab8231ba6e642a7a.jpeg",
+        {
+          "id": "990f0891-c414-45b1-a6f8-6c790099620b",
+          "url": "https://cdn.meluni.com.tr/ai-products/6177d610-9c23-4eff-8ddd-0effef75f055-olcu-oto-c1c632d9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:19:56.211199+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "6177d610-9c23-4eff-8ddd-0effef75f055/front.jpg",
+          "sha256": "2dd3e808bbde312b6cb1c309f00f01851ed9d550275cd45041a7f934e1301c44",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1208,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6177d610-9c23-4eff-8ddd-0effef75f055/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6177d610-9c23-4eff-8ddd-0effef75f055/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "6177d610-9c23-4eff-8ddd-0effef75f055/fashion_model.jpg",
+          "sha256": "f15e2a3e8da193fed4ce3c1c5da83fb8946f9ba23a4654dfa516a83be92ca47f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1208,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6177d610-9c23-4eff-8ddd-0effef75f055/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6177d610-9c23-4eff-8ddd-0effef75f055/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
