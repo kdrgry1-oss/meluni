@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1267",
+  "created_at": "2026-11-30T23:35:53.580766+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe",
+      "sample": 1267,
+      "name": "Kısa Kollu V Yakalı Etnik Şerit Detaylı Uzun Viskon",
+      "active_at_poll": true,
+      "stock_at_poll": 109,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5738e6aa6052add7d94c.jpeg",
+        "https://modayakamoz.com/orj/3e6a85388cf5c4d2ed5d.jpeg",
+        "https://modayakamoz.com/orj/bbb20dbbbf265ed5444e.jpeg",
+        {
+          "id": "497c8833-22ad-42fd-a03d-63055bcabdd2",
+          "url": "https://cdn.meluni.com.tr/ai-products/38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe-olcu-oto-22804322.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:26:59.652721+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe/front.jpg",
+          "sha256": "d1ce8c8193d04a1ac9352087055f39858090481b169faf70ca430f6c3593279a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1267,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe/fashion_model.jpg",
+          "sha256": "d59612f65af9933135ef9eb0cb10db67e9b8b925e2ca91818af433588fdbff3c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1267,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38bf8b41-81da-4b7b-bdd3-cc1d77a8fdbe/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
