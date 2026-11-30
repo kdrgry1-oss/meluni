@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1232",
+  "created_at": "2026-11-30T17:28:01.805440+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d0ce246e-ece6-4fca-a515-845f496dd2ef",
+      "sample": 1232,
+      "name": "Kısa Kollu Bisiklet Yakalı Önden Geometrik Şekil Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 121,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/9b9c7e0dca68f6a6bfe8.jpeg",
+        "https://modayakamoz.com/orj/2e6c17a3d893d9c1cc04.jpeg",
+        "https://modayakamoz.com/orj/90a682200b515c69803e.jpeg",
+        "https://modayakamoz.com/orj/d5b30952283813ec34cd.jpeg",
+        "https://modayakamoz.com/orj/6d832efe0892171e1048.jpeg",
+        "https://modayakamoz.com/orj/797f88fe6842c63e4be8.jpeg",
+        {
+          "id": "30de66cb-8cea-469b-b014-ffc2d512f41b",
+          "url": "https://cdn.meluni.com.tr/ai-products/283b3eeb-1a3b-4969-b42e-d8bbeed3d68e-olcu-oto-55117325.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-10T05:21:00.469680+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "d0ce246e-ece6-4fca-a515-845f496dd2ef/front.jpg",
+          "sha256": "768747b610f74b0019f07602d361bc2ec1010874322c3285dd45dc1b6c55fd7f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1232,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0ce246e-ece6-4fca-a515-845f496dd2ef/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0ce246e-ece6-4fca-a515-845f496dd2ef/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "d0ce246e-ece6-4fca-a515-845f496dd2ef/fashion_model.jpg",
+          "sha256": "5232d6e3a7026c4dc2d976625dfede57db834a10926c2771d7d2adcb63cff9f5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1232,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0ce246e-ece6-4fca-a515-845f496dd2ef/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0ce246e-ece6-4fca-a515-845f496dd2ef/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
