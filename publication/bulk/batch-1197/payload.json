@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1197",
+  "created_at": "2026-11-30T11:22:46.765351+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d426a379-7ad6-4687-80e9-2c90a6c14a4d",
+      "sample": 1197,
+      "name": "Ip Askılı Gipeli Desenli Kısa Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 59,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/2070c6564d63fdca307d.jpeg",
+        "https://modayakamoz.com/orj/71d572c0da36e83c8dc1.jpeg",
+        "https://modayakamoz.com/orj/148ff5f4579e06905631.jpeg",
+        {
+          "id": "bda1a99a-86a9-4005-8ab2-613dc31f4b10",
+          "url": "https://cdn.meluni.com.tr/ai-products/d426a379-7ad6-4687-80e9-2c90a6c14a4d-olcu-oto-d79c174d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:23:00.117414+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "d426a379-7ad6-4687-80e9-2c90a6c14a4d/front.jpg",
+          "sha256": "4cd90928fb9873cd7b95bf90b0b5f777af611ab9ff0774be4f2112568266937f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1197,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d426a379-7ad6-4687-80e9-2c90a6c14a4d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d426a379-7ad6-4687-80e9-2c90a6c14a4d/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "d426a379-7ad6-4687-80e9-2c90a6c14a4d/fashion_model.jpg",
+          "sha256": "099be0c08fd2968d7ec2d8fb3e5672eb2f595d08507a9acd98bc1e49272d8c39",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1197,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d426a379-7ad6-4687-80e9-2c90a6c14a4d/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d426a379-7ad6-4687-80e9-2c90a6c14a4d/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
