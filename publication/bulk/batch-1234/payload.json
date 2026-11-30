@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1234",
+  "created_at": "2026-11-30T17:49:48.595615+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a6552be4-5476-44f3-a67b-d9a2ccb5124f",
+      "sample": 1234,
+      "name": "Kısa Kollu Damla Fiyonk Detaylı Kiloş Krep Midi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 17,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/bd1ea47d69645ca4cc02.jpeg",
+        "https://modayakamoz.com/orj/10cae1ac420c578c1a97.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a6552be4-5476-44f3-a67b-d9a2ccb5124f/front.jpg",
+          "sha256": "020b87a6b4dcfdd43e9f7f1300fd778b815f0356d797943e4d7b06d4112399df",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1234,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6552be4-5476-44f3-a67b-d9a2ccb5124f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6552be4-5476-44f3-a67b-d9a2ccb5124f/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "a6552be4-5476-44f3-a67b-d9a2ccb5124f/fashion_model.jpg",
+          "sha256": "7a7fd9d5f9de058fcd3a8e357374c5d350ed84fb32d99aaaba1344cbc027e255",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1234,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6552be4-5476-44f3-a67b-d9a2ccb5124f/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6552be4-5476-44f3-a67b-d9a2ccb5124f/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
