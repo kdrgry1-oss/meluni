@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1206",
+  "created_at": "2026-11-30T13:14:52.206835+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e218ea4c-5147-403c-8d09-252d354c16ae",
+      "sample": 1206,
+      "name": "Kolsuz Bisiklet Yakalı Kısa Bluz ve Short Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/e218ea4c-5147-403c-8d09-252d354c16ae/e218ea4c-5147-403c-8d09-252d354c16ae-hd0-ecb04aa6.jpg",
+        "https://cdn.meluni.com.tr/products/e218ea4c-5147-403c-8d09-252d354c16ae/e218ea4c-5147-403c-8d09-252d354c16ae-hd1-651f9371.jpg",
+        "https://cdn.meluni.com.tr/products/e218ea4c-5147-403c-8d09-252d354c16ae/e218ea4c-5147-403c-8d09-252d354c16ae-hd2-aeb0641a.jpg",
+        {
+          "id": "4683302f-3ee9-4a9f-ab5f-0bb44266a5cd",
+          "url": "https://cdn.meluni.com.tr/ai-products/e218ea4c-5147-403c-8d09-252d354c16ae-olcu-oto-d162959f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:25.099910+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "e218ea4c-5147-403c-8d09-252d354c16ae/front.jpg",
+          "sha256": "9cfd3a187eb936f9930b967becf7ec7830d43a8d9ce0c3660a8dc0dca5f07b24",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1206,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e218ea4c-5147-403c-8d09-252d354c16ae/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e218ea4c-5147-403c-8d09-252d354c16ae/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "e218ea4c-5147-403c-8d09-252d354c16ae/fashion_model.jpg",
+          "sha256": "42d4f62dde9fce951b049fca5138c956a80357bf5beafce0622e94690347369f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1206,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e218ea4c-5147-403c-8d09-252d354c16ae/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e218ea4c-5147-403c-8d09-252d354c16ae/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "e218ea4c-5147-403c-8d09-252d354c16ae/size_chart.jpg",
+          "sha256": "e5200c58ef3f3716240493230de49bfed36b03cba223d5eca42e312fd6896b8d",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1206,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e218ea4c-5147-403c-8d09-252d354c16ae/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e218ea4c-5147-403c-8d09-252d354c16ae/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
