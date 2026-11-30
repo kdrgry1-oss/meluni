@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1181",
+  "created_at": "2026-11-30T01:37:31.400371+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "06327827-3ca3-4215-a344-6c753fe3fce5",
+      "sample": 1181,
+      "name": "Kısa Kollu Bisiklet Yaka Çiçek Baskılı Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 34,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1667a6fd3a4a008e3835.jpeg",
+        "https://modayakamoz.com/orj/052bb48ce21c2896fc33.jpeg",
+        "https://modayakamoz.com/orj/fd849603e153fd3fb272.jpeg",
+        "https://modayakamoz.com/orj/a0e700e47948e1a340a5.jpeg",
+        "https://modayakamoz.com/orj/aaf24c35b45e00f68080.jpeg",
+        "https://modayakamoz.com/orj/5de95899f0872e76b836.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "06327827-3ca3-4215-a344-6c753fe3fce5/front.jpg",
+          "sha256": "e7c285d3cae3ca67eda32cadcd380450e3102cceb0a76ed10cb3e18e71dbd5bf",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1181,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/front-qa.json"
+        },
+        "back": {
+          "file": "06327827-3ca3-4215-a344-6c753fe3fce5/back.jpg",
+          "sha256": "336cde99c58b0f04229b34f28812584399f2da31791e1c0c88ce6a35a477cd03",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1181,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "06327827-3ca3-4215-a344-6c753fe3fce5/fashion_model.jpg",
+          "sha256": "ab8b00bb48b0849902fab763fa8f32482761795f9b27c589a41c8ce861684237",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1181,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "06327827-3ca3-4215-a344-6c753fe3fce5/size_chart.jpg",
+          "sha256": "b12d717c22d74db4c56eda40185846e5ca5b665a9b0a8b021e3d2918e32e03c9",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1181,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06327827-3ca3-4215-a344-6c753fe3fce5/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
