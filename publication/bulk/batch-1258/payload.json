@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1258",
+  "created_at": "2026-11-30T22:07:29.259430+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "07465b1f-a4ab-4a64-9939-8731c141eaf1",
+      "sample": 1258,
+      "name": "Kısa Kollu V Hakim Yaka Kolları Fırfırlı Dubai Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/72706b8359c43a06a033.jpeg",
+        "https://modayakamoz.com/orj/597703430aca86dc2f2d.jpeg",
+        "https://modayakamoz.com/orj/80765b00574194bd8b3e.jpeg",
+        "https://modayakamoz.com/orj/41cdd34b88f5621a1794.jpeg",
+        {
+          "id": "aa7ab829-016a-41f8-91cb-31ee172caca3",
+          "url": "https://cdn.meluni.com.tr/ai-products/bd4e2e99-6c4d-4a9b-8905-af539a405d06-olcu-oto-46b3029f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-01T05:18:34.808496+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "07465b1f-a4ab-4a64-9939-8731c141eaf1/front.jpg",
+          "sha256": "64709688a0f347f25a54e3a5eac79afce5ac75380d3d552b2c3d443b33b4fe86",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1258,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07465b1f-a4ab-4a64-9939-8731c141eaf1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07465b1f-a4ab-4a64-9939-8731c141eaf1/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "07465b1f-a4ab-4a64-9939-8731c141eaf1/fashion_model.jpg",
+          "sha256": "cfd15fee54850a12e42cba67cc41514243600169beb12c3ccfe33eb9269eadea",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1258,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07465b1f-a4ab-4a64-9939-8731c141eaf1/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07465b1f-a4ab-4a64-9939-8731c141eaf1/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "07465b1f-a4ab-4a64-9939-8731c141eaf1/size_chart.jpg",
+          "sha256": "46726071688120c3e1bd304aced6e2a1c4cb7bab6bd2e20f212431427aa21c6d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1258,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07465b1f-a4ab-4a64-9939-8731c141eaf1/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07465b1f-a4ab-4a64-9939-8731c141eaf1/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
