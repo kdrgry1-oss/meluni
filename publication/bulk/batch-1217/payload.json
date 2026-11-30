@@ -1,0 +1,51 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1217",
+  "created_at": "2026-11-30T15:11:09.375277+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1b9cf224-741d-4684-b5b7-aed77248d44e",
+      "sample": 1217,
+      "name": "Kısa Kollu Bisiklet Yaka Düğmeli Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e0632c8bd0dea9b679da.jpeg",
+        "https://modayakamoz.com/orj/2aefdb28290a251bb5bf.jpeg",
+        "https://modayakamoz.com/orj/a21874f9c6304cde59e3.jpeg",
+        "https://modayakamoz.com/orj/e64b9c129a9045bf02c2.jpeg",
+        "https://modayakamoz.com/orj/a19455609aa4ce8e47a4.jpeg",
+        "https://modayakamoz.com/orj/2555b3824d13b6d0c37a.jpeg",
+        "https://modayakamoz.com/orj/685603d2ba9f6622c657.jpeg",
+        "https://modayakamoz.com/orj/d08bd0a885bdc57c2fb8.jpeg",
+        {
+          "id": "6e322082-c99e-4f52-9c37-760ba848afbc",
+          "url": "https://cdn.meluni.com.tr/ai-products/1d2fcf83-7f2a-4e6b-b5bb-055e92c77032-olcu-oto-56f8373c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:21:50.322656+00:00"
+        },
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/1b9cf224-741d-4684-b5b7-aed77248d44e/6dbf6f609ea951d4.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1b9cf224-741d-4684-b5b7-aed77248d44e/front.jpg",
+          "sha256": "b9dfa57fdf964a49e5f61c62daf8812e20a73685b5f348dd57208e8bac8def16",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1217,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9cf224-741d-4684-b5b7-aed77248d44e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9cf224-741d-4684-b5b7-aed77248d44e/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "1b9cf224-741d-4684-b5b7-aed77248d44e/fashion_model.jpg",
+          "sha256": "b0e9692e27aa747ee5a3e890eca570da2f40d17bed5d351496d7366198d033b4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1217,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9cf224-741d-4684-b5b7-aed77248d44e/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9cf224-741d-4684-b5b7-aed77248d44e/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
