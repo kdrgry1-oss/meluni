@@ -1,0 +1,56 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1265",
+  "created_at": "2026-11-30T23:17:47.012980+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9dea8ed8-0477-4987-b9b1-203f8acb93ca",
+      "sample": 1265,
+      "name": "Kısa Kollu V Yakalı Pul Payetli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 70,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/9dea8ed8-0477-4987-b9b1-203f8acb93ca/9dea8ed8-0477-4987-b9b1-203f8acb93ca-hd0-29041966.jpg",
+        "https://cdn.meluni.com.tr/products/9dea8ed8-0477-4987-b9b1-203f8acb93ca/9dea8ed8-0477-4987-b9b1-203f8acb93ca-hd1-2e18c4e4.jpg",
+        "https://cdn.meluni.com.tr/products/9dea8ed8-0477-4987-b9b1-203f8acb93ca/9dea8ed8-0477-4987-b9b1-203f8acb93ca-hd2-9d0d6923.jpg",
+        "https://cdn.meluni.com.tr/products/9dea8ed8-0477-4987-b9b1-203f8acb93ca/9dea8ed8-0477-4987-b9b1-203f8acb93ca-hd4-d5cefb86.jpg",
+        "https://cdn.meluni.com.tr/products/9dea8ed8-0477-4987-b9b1-203f8acb93ca/9dea8ed8-0477-4987-b9b1-203f8acb93ca-hd5-d1ed7ecb.jpg",
+        "https://cdn.meluni.com.tr/products/9dea8ed8-0477-4987-b9b1-203f8acb93ca/9dea8ed8-0477-4987-b9b1-203f8acb93ca-hd6-e88a864f.jpg",
+        {
+          "id": "b68c98b5-80bb-4e7a-8dbd-d5d706df09c7",
+          "url": "https://cdn.meluni.com.tr/ai-products/9dea8ed8-0477-4987-b9b1-203f8acb93ca-olcu-oto-3b1a4c5a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:31:37.933001+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "9dea8ed8-0477-4987-b9b1-203f8acb93ca/front.jpg",
+          "sha256": "87eafd29a7637f11e994bc12ae7826180c7550e6c142f2983da16a9b1564cb38",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1265,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9dea8ed8-0477-4987-b9b1-203f8acb93ca/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9dea8ed8-0477-4987-b9b1-203f8acb93ca/front-qa.json"
+        },
+        "back": {
+          "file": "9dea8ed8-0477-4987-b9b1-203f8acb93ca/back.jpg",
+          "sha256": "cdcc2a572f5f9f02019bdb390bdb7726c6685f9abe610dbd473e27f723c6842a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1265,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9dea8ed8-0477-4987-b9b1-203f8acb93ca/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9dea8ed8-0477-4987-b9b1-203f8acb93ca/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "9dea8ed8-0477-4987-b9b1-203f8acb93ca/fashion_model.jpg",
+          "sha256": "2f5d6da877492201c6bc02a22067c88f8d26f6c4baede2d9026d8ec871088322",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1265,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9dea8ed8-0477-4987-b9b1-203f8acb93ca/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9dea8ed8-0477-4987-b9b1-203f8acb93ca/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
