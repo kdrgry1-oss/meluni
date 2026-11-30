@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1211",
+  "created_at": "2026-11-30T14:00:54.621459+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4154fb0d-6adf-43f0-933a-e6c9d0f2e729",
+      "sample": 1211,
+      "name": "Kolsuz V Yaka Kuş Gözü Detay Bluz Short Aerobin Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 24,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/4154fb0d-6adf-43f0-933a-e6c9d0f2e729/4154fb0d-6adf-43f0-933a-e6c9d0f2e729-hd0-06b34a70.jpg",
+        "https://cdn.meluni.com.tr/products/4154fb0d-6adf-43f0-933a-e6c9d0f2e729/4154fb0d-6adf-43f0-933a-e6c9d0f2e729-hd1-2386bd9b.jpg",
+        "https://cdn.meluni.com.tr/products/4154fb0d-6adf-43f0-933a-e6c9d0f2e729/4154fb0d-6adf-43f0-933a-e6c9d0f2e729-hd2-9b7e7fd9.jpg",
+        {
+          "id": "a9946363-2509-4145-8675-c4c05db74967",
+          "url": "https://cdn.meluni.com.tr/ai-products/ef567f08-2b02-4681-ada0-93bb888bdb61-olcu-oto-8504b930.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:51.553552+00:00"
+        },
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/4154fb0d-6adf-43f0-933a-e6c9d0f2e729/1122bd1a87aa1621.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4154fb0d-6adf-43f0-933a-e6c9d0f2e729/front.jpg",
+          "sha256": "174fb7b5e7ce9e3245e26b5c7ed60501bbad620882fc8c6eefb302906295e2a2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1211,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4154fb0d-6adf-43f0-933a-e6c9d0f2e729/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4154fb0d-6adf-43f0-933a-e6c9d0f2e729/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "4154fb0d-6adf-43f0-933a-e6c9d0f2e729/fashion_model.jpg",
+          "sha256": "d0e62fb57d0261fca08fda4d02fc5f4910e0fb5c5725c276f4878ffee2013467",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1211,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4154fb0d-6adf-43f0-933a-e6c9d0f2e729/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4154fb0d-6adf-43f0-933a-e6c9d0f2e729/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
