@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1226",
+  "created_at": "2026-11-30T16:32:47.808054+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "deecb553-db00-47d5-a99a-d66cab4a6a72",
+      "sample": 1226,
+      "name": "Kısa Kollu Bisiklet Yakalı Püskül Zikzak Şekilli Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/acf738b53a384c26aa20.jpeg",
+        "https://modayakamoz.com/orj/04b5588525c61b530103.jpeg",
+        "https://modayakamoz.com/orj/1f2fe7cd41825d085a86.jpeg",
+        "https://modayakamoz.com/orj/748d48ada69f55c26290.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "deecb553-db00-47d5-a99a-d66cab4a6a72/front.jpg",
+          "sha256": "072750700176cb5f64b530d06320fd3915d7f49181e091a0f10b3d96de290a72",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1226,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-deecb553-db00-47d5-a99a-d66cab4a6a72/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-deecb553-db00-47d5-a99a-d66cab4a6a72/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "deecb553-db00-47d5-a99a-d66cab4a6a72/fashion_model.jpg",
+          "sha256": "73d615729ea84b2fa174b8548a3f785e266c5cb319a7bb6f1b571126ef99a1e4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1226,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-deecb553-db00-47d5-a99a-d66cab4a6a72/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-deecb553-db00-47d5-a99a-d66cab4a6a72/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
