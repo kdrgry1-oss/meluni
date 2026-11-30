@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1216",
+  "created_at": "2026-11-30T14:58:50.983643+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "24d40a8f-626f-4d4c-b36b-e374c33707ea",
+      "sample": 1216,
+      "name": "Kısa Kollu Asimetrik V Yakalı Düğmeli Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 22,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/fda44764e8f5b6f0a76b.jpeg",
+        "https://modayakamoz.com/orj/6d958ae0e874a7f4ae0e.jpeg",
+        "https://modayakamoz.com/orj/28035cd743fb64afd0d1.jpeg",
+        {
+          "id": "af4701e6-3930-4f6d-9478-9c22e0264f2d",
+          "url": "https://cdn.meluni.com.tr/ai-products/24d40a8f-626f-4d4c-b36b-e374c33707ea-olcu-oto-6ba22c03.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:19:26.084150+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "24d40a8f-626f-4d4c-b36b-e374c33707ea/front.jpg",
+          "sha256": "76e44a7dccc245140f269af92214a0418c5f1713fb59b910ac5a47c8a81f4501",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1216,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24d40a8f-626f-4d4c-b36b-e374c33707ea/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24d40a8f-626f-4d4c-b36b-e374c33707ea/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "24d40a8f-626f-4d4c-b36b-e374c33707ea/fashion_model.jpg",
+          "sha256": "9f83514de589742cbc6ee82027cee6a84d6f54d5309e2af43eb15d96937cbfba",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1216,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24d40a8f-626f-4d4c-b36b-e374c33707ea/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24d40a8f-626f-4d4c-b36b-e374c33707ea/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
