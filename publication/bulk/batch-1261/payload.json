@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1261",
+  "created_at": "2026-11-30T22:34:59.427928+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "09729537-e44f-48d0-a980-6120d485530c",
+      "sample": 1261,
+      "name": "Kısa Kollu V Yaka ve Ribana Detay Midiboy Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7d1d94edcfbbf82e3e84.jpeg",
+        "https://modayakamoz.com/orj/7db4a5ae1858a53b4de0.jpeg",
+        "https://modayakamoz.com/orj/58b26f4e2c17a40ffe53.jpeg",
+        "https://modayakamoz.com/orj/f9a3a1cfa88af321784c.jpeg",
+        {
+          "id": "01a23b7f-f40e-4b14-9cec-6f82f8a5fb7d",
+          "url": "https://cdn.meluni.com.tr/ai-products/d3253309-be6f-4821-817c-28704ada71ce-olcu-oto-0cfdd3c6.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-10-09T05:16:45.275220+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "09729537-e44f-48d0-a980-6120d485530c/front.jpg",
+          "sha256": "9f04d4bddd54de17baf6b877ffde54ba4ab0b53b8bc23235f5e90193a5180772",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1261,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-09729537-e44f-48d0-a980-6120d485530c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-09729537-e44f-48d0-a980-6120d485530c/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "09729537-e44f-48d0-a980-6120d485530c/fashion_model.jpg",
+          "sha256": "c08ad7fd19d3d7158aef31457bb659ae44a7907bb7548f955cbbb58c3f69732a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1261,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-09729537-e44f-48d0-a980-6120d485530c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-09729537-e44f-48d0-a980-6120d485530c/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "09729537-e44f-48d0-a980-6120d485530c/size_chart.jpg",
+          "sha256": "22789902c99dd1985eefcc1de088e9800b7b0118060583d396e7c5d6ddda8857",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1261,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-09729537-e44f-48d0-a980-6120d485530c/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-09729537-e44f-48d0-a980-6120d485530c/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
