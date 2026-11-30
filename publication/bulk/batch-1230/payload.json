@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1230",
+  "created_at": "2026-11-30T17:10:55.089003+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1aae9a85-1de0-41fc-86a9-55472cb3c885",
+      "sample": 1230,
+      "name": "Kısa Kollu Bisiklet Yakalı Önleri Nervürlü Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 42,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/15692c36d06e6b42c0f0.jpeg",
+        "https://modayakamoz.com/orj/b746e6a3c0bb4c71cff6.jpeg",
+        "https://modayakamoz.com/orj/6ed1f8c8c714f62ed8f0.jpeg",
+        {
+          "id": "df03b359-cc09-4777-86fb-0ecb687a7778",
+          "url": "https://cdn.meluni.com.tr/ai-products/1aae9a85-1de0-41fc-86a9-55472cb3c885-olcu-oto-383f2470.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:24.078973+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "1aae9a85-1de0-41fc-86a9-55472cb3c885/front.jpg",
+          "sha256": "8721fd5e134c52f82d8c3feff8101f6c82f405134db74e6517960f728d0639fb",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1230,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1aae9a85-1de0-41fc-86a9-55472cb3c885/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1aae9a85-1de0-41fc-86a9-55472cb3c885/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "1aae9a85-1de0-41fc-86a9-55472cb3c885/fashion_model.jpg",
+          "sha256": "9b0c1af4d67aee8d9fc14b0b68d505d45d0b10dcfdca8a8f0b114a65bd562d78",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1230,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1aae9a85-1de0-41fc-86a9-55472cb3c885/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1aae9a85-1de0-41fc-86a9-55472cb3c885/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
