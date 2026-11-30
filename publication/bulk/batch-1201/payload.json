@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1201",
+  "created_at": "2026-11-30T12:18:25.514680+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6bba5652-f470-473f-886e-a514d5ac9368",
+      "sample": 1201,
+      "name": "Ip Askılı Göğüsten Bağcıklı Leopar Desen Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 29,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/077cc12134466375c3f1.jpeg",
+        "https://modayakamoz.com/orj/5904c3d17a5b458d70b6.jpeg",
+        "https://modayakamoz.com/orj/4a05a03cb2191f01168e.jpeg",
+        "https://modayakamoz.com/orj/53ba2b32e80f3447ae44.jpeg",
+        "https://modayakamoz.com/orj/6efbdd0cc803b385aa29.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "6bba5652-f470-473f-886e-a514d5ac9368/front.jpg",
+          "sha256": "c30f0666bd0cb09320387526c60b278c077823d92aafbe5c9480b491362f0695",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1201,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bba5652-f470-473f-886e-a514d5ac9368/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bba5652-f470-473f-886e-a514d5ac9368/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "6bba5652-f470-473f-886e-a514d5ac9368/fashion_model.jpg",
+          "sha256": "a507e11f783c47ff21c0072e7b1c871346eb7e9cfa172c578a976a4b3e7d2bff",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1201,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bba5652-f470-473f-886e-a514d5ac9368/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bba5652-f470-473f-886e-a514d5ac9368/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
