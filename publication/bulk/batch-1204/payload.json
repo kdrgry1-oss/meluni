@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1204",
+  "created_at": "2026-11-30T12:56:23.723923+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce",
+      "sample": 1204,
+      "name": "Kolsuz Yüksek Yakalı Beli Büzgülü Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/08034dca228d90c3a4f6.jpeg",
+        "https://modayakamoz.com/orj/51bb3bae5b55e5260e46.jpeg",
+        "https://modayakamoz.com/orj/00a26a69f35d75eb9288.jpeg",
+        "https://modayakamoz.com/orj/e5bb1dcd863c928e687d.jpeg",
+        "https://modayakamoz.com/orj/f28c4e599ebe91a75495.jpeg",
+        {
+          "id": "d423664d-78a4-44c0-9775-993fcf7ec471",
+          "url": "https://cdn.meluni.com.tr/ai-products/fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce-olcu-oto-ad41de19.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:17:38.110280+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce/front.jpg",
+          "sha256": "a38bcca2e1c1b15b0299e4685932f61011d5cd3a19fe69052021c2fddbad59b3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1204,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce/fashion_model.jpg",
+          "sha256": "2901bea6c1e5ed1ecaea1e1a0561a0e59b11e25a120633e9357a81394ca127ac",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1204,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd5498c0-fdd2-4c7c-87b1-4e1d678c75ce/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
