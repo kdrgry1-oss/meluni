@@ -1,0 +1,51 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1190",
+  "created_at": "2026-11-30T03:51:38.898211+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fdd6bb95-4891-4db6-9e03-8b5410cb6982",
+      "sample": 1190,
+      "name": "Fırfır Kollu Yakası Açık Leopar Desenli Kısa Kiloş Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/29cd9a760e3e7b04fe20.jpeg",
+        "https://modayakamoz.com/orj/233db7f23f28b2fdb3c6.jpeg",
+        "https://modayakamoz.com/orj/cb8d0e86d2210668a23e.jpeg",
+        "https://modayakamoz.com/orj/6a2e968723e797564617.jpeg",
+        "https://modayakamoz.com/orj/3d9c62067e1d074778c1.jpeg",
+        "https://modayakamoz.com/orj/20eb0e81fd3d7d50b218.jpeg",
+        "https://modayakamoz.com/orj/672dcfcbafecb184ddc3.jpeg",
+        "https://modayakamoz.com/orj/a242c562bf058af2a32c.jpeg",
+        "https://modayakamoz.com/orj/e47d62f42a977919d6da.jpeg",
+        {
+          "id": "e2b7de3e-9721-4043-8b7f-6566348ed625",
+          "url": "https://cdn.meluni.com.tr/ai-products/fdd6bb95-4891-4db6-9e03-8b5410cb6982-olcu-oto-02693289.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-28T05:19:56.301578+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "fdd6bb95-4891-4db6-9e03-8b5410cb6982/front.jpg",
+          "sha256": "6fcdbdb194f80e17d9b1633952950cd0b82605e2d0cae21933017ea540e788fd",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1190,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fdd6bb95-4891-4db6-9e03-8b5410cb6982/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fdd6bb95-4891-4db6-9e03-8b5410cb6982/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "fdd6bb95-4891-4db6-9e03-8b5410cb6982/fashion_model.jpg",
+          "sha256": "d69da5fe168197aced1a580be8be4499086623e66d1414dce0448f5814cc4e44",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1190,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fdd6bb95-4891-4db6-9e03-8b5410cb6982/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fdd6bb95-4891-4db6-9e03-8b5410cb6982/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
