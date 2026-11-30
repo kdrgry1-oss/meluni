@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1237",
+  "created_at": "2026-11-30T18:22:17.133387+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "50a6873e-9238-43b1-9c5d-bcc2278e5786",
+      "sample": 1237,
+      "name": "Kısa Kollu Derin Dekolte V Yakalı Yırtmaçlı Midi Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/fd43297362f5987f7266.jpeg",
+        "https://modayakamoz.com/orj/4113e6af80998ebd9c30.jpeg",
+        "https://modayakamoz.com/orj/a0409c90016a472c7b89.jpeg",
+        "https://modayakamoz.com/orj/170983981a2addf094be.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "50a6873e-9238-43b1-9c5d-bcc2278e5786/front.jpg",
+          "sha256": "dd5b41a1a4f3a06927423c488d8df280577439a225514edb4c2fb521decba071",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1237,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50a6873e-9238-43b1-9c5d-bcc2278e5786/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50a6873e-9238-43b1-9c5d-bcc2278e5786/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "50a6873e-9238-43b1-9c5d-bcc2278e5786/fashion_model.jpg",
+          "sha256": "dad1e59cede9e353eeb974da2edec2031001db1efa98eddb641e76a77ee46225",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1237,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50a6873e-9238-43b1-9c5d-bcc2278e5786/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50a6873e-9238-43b1-9c5d-bcc2278e5786/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
