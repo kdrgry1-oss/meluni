@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1221",
+  "created_at": "2026-11-30T15:37:04.267434+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f753f10f-584d-4432-ac85-509e40b88f5b",
+      "sample": 1221,
+      "name": "Kısa Kollu Bisiklet Yaka Volanlı Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 25,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/722c8e616e797e7db430.jpeg",
+        "https://modayakamoz.com/orj/711bfc6c07f63975528b.jpeg",
+        "https://modayakamoz.com/orj/decc6399953dbeef0e59.jpeg",
+        {
+          "id": "3f442ab4-0f44-40c3-a3dc-6a5d540a399b",
+          "url": "https://cdn.meluni.com.tr/ai-products/6a66f99b-aacb-4e99-bed0-bc7523aa2d4f-olcu-oto-23991de1.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:21:25.664391+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "f753f10f-584d-4432-ac85-509e40b88f5b/front.jpg",
+          "sha256": "552f914ee9a7fb44ed05101b228e33b467f0eab0886f5c370fa1839a5ba61e4e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1221,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f753f10f-584d-4432-ac85-509e40b88f5b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f753f10f-584d-4432-ac85-509e40b88f5b/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "f753f10f-584d-4432-ac85-509e40b88f5b/fashion_model.jpg",
+          "sha256": "2a15aeed932a4ffbf2d2d72eafe190894871009a5cf44c88d9b13048fd62537d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1221,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f753f10f-584d-4432-ac85-509e40b88f5b/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f753f10f-584d-4432-ac85-509e40b88f5b/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
