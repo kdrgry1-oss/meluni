@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1183",
+  "created_at": "2026-11-30T02:07:52.455491+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3ca44760-583e-4b2d-bffa-e46caf165d08",
+      "sample": 1183,
+      "name": "Askılı Yuvarlak Yakalı Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 25,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/9a6ac9dd3e7db9f1c657.jpeg",
+        "https://modayakamoz.com/orj/8a022d225a4f3340e4f9.jpeg",
+        "https://modayakamoz.com/orj/3bd20c2a822fdc126fca.jpeg",
+        "https://modayakamoz.com/orj/147f4c4ebcd85f14e317.jpeg",
+        "https://modayakamoz.com/orj/462c3b47b0d75616ad85.jpeg",
+        {
+          "id": "7032bccd-a929-4a8b-a9d4-ee544517f56a",
+          "url": "https://cdn.meluni.com.tr/ai-products/3ca44760-583e-4b2d-bffa-e46caf165d08-olcu-oto-cb6d2b0a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:18:26.620652+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "3ca44760-583e-4b2d-bffa-e46caf165d08/front.jpg",
+          "sha256": "76a2c8396092bac13f81b0a16966f06cfbfad8ed9df0cc47550c4ae8656ed219",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1183,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ca44760-583e-4b2d-bffa-e46caf165d08/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ca44760-583e-4b2d-bffa-e46caf165d08/front-qa.json"
+        },
+        "back": {
+          "file": "3ca44760-583e-4b2d-bffa-e46caf165d08/back.jpg",
+          "sha256": "16a5a9af06f529c258df1324c3bbc6447e838cda8a672a50deb7a709aa0347f6",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1183,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ca44760-583e-4b2d-bffa-e46caf165d08/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ca44760-583e-4b2d-bffa-e46caf165d08/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "3ca44760-583e-4b2d-bffa-e46caf165d08/fashion_model.jpg",
+          "sha256": "12c22491afefadd8d03e3686a19aaf08d0772957944ae76bf68fd89c602e48e3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1183,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ca44760-583e-4b2d-bffa-e46caf165d08/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ca44760-583e-4b2d-bffa-e46caf165d08/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
