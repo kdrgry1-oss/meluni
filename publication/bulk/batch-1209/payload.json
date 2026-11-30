@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1209",
+  "created_at": "2026-11-30T13:41:45.577573+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b09be40e-42ab-4fd7-9f16-e6b1480c08ff",
+      "sample": 1209,
+      "name": "Kolsuz Bisiklet Yaka Dantelli Mıdı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/0a80e69dd8671a27d6a6.jpeg",
+        "https://modayakamoz.com/orj/075f699470becae60e97.jpeg",
+        "https://modayakamoz.com/orj/0c951d8c8e2bca8458f1.jpeg",
+        "https://modayakamoz.com/orj/dc1210a174b9d3cba249.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b09be40e-42ab-4fd7-9f16-e6b1480c08ff/front.jpg",
+          "sha256": "4ab17de69e13c86bf36f2aac4c8dc8dcd6d1de540843c04b26f1db85f3405bb7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1209,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b09be40e-42ab-4fd7-9f16-e6b1480c08ff/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b09be40e-42ab-4fd7-9f16-e6b1480c08ff/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "b09be40e-42ab-4fd7-9f16-e6b1480c08ff/fashion_model.jpg",
+          "sha256": "be8c9a859d5062e703cedbdf873c2961415c5fb6bbfd3e80f8f37b20d3fddb71",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1209,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b09be40e-42ab-4fd7-9f16-e6b1480c08ff/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b09be40e-42ab-4fd7-9f16-e6b1480c08ff/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
