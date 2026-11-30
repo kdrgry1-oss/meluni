@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1227",
+  "created_at": "2026-11-30T16:47:52.067801+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "330a6dbc-1aac-433d-90f1-ca0072fc6023",
+      "sample": 1227,
+      "name": "Kısa Kollu Bisiklet Yakalı Waffle Bluz ve Short Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 65,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/330a6dbc-1aac-433d-90f1-ca0072fc6023/330a6dbc-1aac-433d-90f1-ca0072fc6023-hd0-b578edbe.jpg",
+        "https://cdn.meluni.com.tr/products/330a6dbc-1aac-433d-90f1-ca0072fc6023/330a6dbc-1aac-433d-90f1-ca0072fc6023-hd1-61e018be.jpg",
+        "https://cdn.meluni.com.tr/products/330a6dbc-1aac-433d-90f1-ca0072fc6023/330a6dbc-1aac-433d-90f1-ca0072fc6023-hd2-3b84be95.jpg",
+        {
+          "id": "678ad4ff-63bc-4ec9-9813-28d23b4ea79f",
+          "url": "https://cdn.meluni.com.tr/ai-products/6fb3e5d6-8e7b-4fdc-bc07-068f48b6352e-olcu-oto-915f9681.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:50.463782+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "330a6dbc-1aac-433d-90f1-ca0072fc6023/front.jpg",
+          "sha256": "0d1a4c143033bdeda982cfc6326f161d45a0d86ce97024044a4f9214c2b19233",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1227,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-330a6dbc-1aac-433d-90f1-ca0072fc6023/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-330a6dbc-1aac-433d-90f1-ca0072fc6023/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "330a6dbc-1aac-433d-90f1-ca0072fc6023/fashion_model.jpg",
+          "sha256": "30852737473e96e94fbcd93d18b3730ed5fcb9e133a6a23c0907fe101af74798",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1227,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-330a6dbc-1aac-433d-90f1-ca0072fc6023/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-330a6dbc-1aac-433d-90f1-ca0072fc6023/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
