@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1189",
+  "created_at": "2026-11-30T03:37:40.021080+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "600ee12e-54cf-4cf1-8f3a-5c8e47593171",
+      "sample": 1189,
+      "name": "Beli Etnik Desen Sıfır Kol Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 87,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5dc6732dfae7a596031c.jpeg",
+        "https://modayakamoz.com/orj/8d4677619fecb7cb551c.jpeg",
+        "https://modayakamoz.com/orj/9958cbe0907aabbf685b.jpeg",
+        "https://modayakamoz.com/orj/e49802c968b5f5752469.jpeg",
+        "https://modayakamoz.com/orj/f119ec7a03d1b701810c.jpeg",
+        {
+          "id": "26cae33b-7ba1-4091-a83e-664bfdf13422",
+          "url": "https://cdn.meluni.com.tr/ai-products/600ee12e-54cf-4cf1-8f3a-5c8e47593171-olcu-oto-c345491a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:27:12.806612+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "600ee12e-54cf-4cf1-8f3a-5c8e47593171/front.jpg",
+          "sha256": "cead1707e3e2e8c087758549e3d47a418cacc5931462f9432d6c88977accd6fc",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1189,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-600ee12e-54cf-4cf1-8f3a-5c8e47593171/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-600ee12e-54cf-4cf1-8f3a-5c8e47593171/front-qa.json"
+        },
+        "back": {
+          "file": "600ee12e-54cf-4cf1-8f3a-5c8e47593171/back.jpg",
+          "sha256": "32272065beb140eb561187fbdb9c5077fd32be67c0edc3c1e396e502383e85aa",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1189,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-600ee12e-54cf-4cf1-8f3a-5c8e47593171/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-600ee12e-54cf-4cf1-8f3a-5c8e47593171/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "600ee12e-54cf-4cf1-8f3a-5c8e47593171/fashion_model.jpg",
+          "sha256": "1b7d67b382e34f517e65f038a56a9d6f5a434b0b199a4b5e657d99d3b1dda6a3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1189,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-600ee12e-54cf-4cf1-8f3a-5c8e47593171/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-600ee12e-54cf-4cf1-8f3a-5c8e47593171/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
