@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1262",
+  "created_at": "2026-11-30T22:44:56.403925+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "36a10aa9-3726-4219-9af1-887131988e7e",
+      "sample": 1262,
+      "name": "Kısa Kollu V Yakalı Bürümcük Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/eba5e1b57949771f8a6c.jpeg",
+        "https://modayakamoz.com/orj/e5c4790be0b9b251e305.jpeg",
+        "https://modayakamoz.com/orj/ba8d4976a0859d27fd2f.jpeg",
+        {
+          "id": "1a3c18cb-8777-4d65-ad3b-8e48a30ec352",
+          "url": "https://cdn.meluni.com.tr/ai-products/36a10aa9-3726-4219-9af1-887131988e7e-olcu-oto-91abb7f4.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-20T05:23:47.550494+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "36a10aa9-3726-4219-9af1-887131988e7e/front.jpg",
+          "sha256": "6448da1a73c617cf6998e04360afe07aae9983e9c03b2d5e80a0f72e0b76d390",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1262,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36a10aa9-3726-4219-9af1-887131988e7e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36a10aa9-3726-4219-9af1-887131988e7e/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "36a10aa9-3726-4219-9af1-887131988e7e/fashion_model.jpg",
+          "sha256": "b1d6be5e017304eab3045639064060818181d9261284477969c46e13f65c170e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1262,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36a10aa9-3726-4219-9af1-887131988e7e/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-36a10aa9-3726-4219-9af1-887131988e7e/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
