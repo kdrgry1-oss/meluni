@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1179",
+  "created_at": "2026-11-30T00:39:43.995634+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a9f2ed75-28e1-4422-9c68-9e1183a111f7",
+      "sample": 1179,
+      "name": "Kısa Kollu Damla Yaka Detaylı Yakası Bağcık Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 15,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/70607a48661684412cb3.jpeg",
+        "https://modayakamoz.com/orj/363249bde9bd1cd36242.jpeg",
+        "https://modayakamoz.com/orj/aa5f67341813a48306d6.jpeg",
+        "https://modayakamoz.com/orj/1af2565bf094daa5c2fa.jpeg",
+        {
+          "id": "e4ecd852-eda0-46c4-802b-6e7f90dc0757",
+          "url": "https://cdn.meluni.com.tr/ai-products/e4d671f5-78f6-424e-9b02-a2fb0cd7aca7-olcu-oto-21f557aa.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-15T05:20:41.265995+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "e4ecd852-eda0-46c4-802b-6e7f90dc0757",
+        "url": "https://cdn.meluni.com.tr/ai-products/e4d671f5-78f6-424e-9b02-a2fb0cd7aca7-olcu-oto-21f557aa.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-15T05:20:41.265995+00:00"
+      },
+      "assets": {
+        "front": {
+          "file": "a9f2ed75-28e1-4422-9c68-9e1183a111f7/front.jpg",
+          "sha256": "bff99acc7ecff5010a115012d2cc85df4fd3c938b22c73caf509387fe373223d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1179,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/front-qa.json"
+        },
+        "back": {
+          "file": "a9f2ed75-28e1-4422-9c68-9e1183a111f7/back.jpg",
+          "sha256": "7c8f67c99d8aea09e0ae196fb813d1e25dd173b2001f37279600946c85c0be82",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1179,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "a9f2ed75-28e1-4422-9c68-9e1183a111f7/fashion_model.jpg",
+          "sha256": "562ad3092c56ea4643c03b34a66425238888dfbfa9c538105ae8d664886476cd",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1179,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "a9f2ed75-28e1-4422-9c68-9e1183a111f7/size_chart.jpg",
+          "sha256": "59295be73fcc9e93f63b2400dfc1609afc9ea3b4a4bdd7aa8b76e69f47f39aba",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1179,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9f2ed75-28e1-4422-9c68-9e1183a111f7/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
