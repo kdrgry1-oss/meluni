@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1182",
+  "created_at": "2026-11-30T01:48:23.172985+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6d9dac5a-f38f-4dae-805c-11825cff9b7f",
+      "sample": 1182,
+      "name": "Kısa Kollu Bisiklet Yaka Çiçek Baskılı Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/14e7515dbba21ef8f3b1.jpeg",
+        "https://modayakamoz.com/orj/e4805c8ca6718e047b29.jpeg",
+        "https://modayakamoz.com/orj/116b3ddb9c73deb57cf0.jpeg",
+        "https://modayakamoz.com/orj/3d4c162dcb7d132a6f37.jpeg",
+        "https://modayakamoz.com/orj/95ab8f8a56ec91e29854.jpeg",
+        {
+          "id": "5ac012ad-13c6-4079-921b-130643a8acde",
+          "url": "https://cdn.meluni.com.tr/ai-products/6d9dac5a-f38f-4dae-805c-11825cff9b7f-olcu-oto-ae966a85.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:22:52.752802+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "5ac012ad-13c6-4079-921b-130643a8acde",
+        "url": "https://cdn.meluni.com.tr/ai-products/6d9dac5a-f38f-4dae-805c-11825cff9b7f-olcu-oto-ae966a85.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-31T05:22:52.752802+00:00"
+      },
+      "assets": {
+        "front": {
+          "file": "6d9dac5a-f38f-4dae-805c-11825cff9b7f/front.jpg",
+          "sha256": "e7c285d3cae3ca67eda32cadcd380450e3102cceb0a76ed10cb3e18e71dbd5bf",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1182,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/front-qa.json"
+        },
+        "back": {
+          "file": "6d9dac5a-f38f-4dae-805c-11825cff9b7f/back.jpg",
+          "sha256": "336cde99c58b0f04229b34f28812584399f2da31791e1c0c88ce6a35a477cd03",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1182,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "6d9dac5a-f38f-4dae-805c-11825cff9b7f/fashion_model.jpg",
+          "sha256": "ab8b00bb48b0849902fab763fa8f32482761795f9b27c589a41c8ce861684237",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1182,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "6d9dac5a-f38f-4dae-805c-11825cff9b7f/size_chart.jpg",
+          "sha256": "b12d717c22d74db4c56eda40185846e5ca5b665a9b0a8b021e3d2918e32e03c9",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1182,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6d9dac5a-f38f-4dae-805c-11825cff9b7f/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
