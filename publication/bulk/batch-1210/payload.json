@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1210",
+  "created_at": "2026-11-30T13:50:35.536652+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a1dd7965-5640-4b4c-aefa-473b43f05709",
+      "sample": 1210,
+      "name": "Kolsuz Omuzlardan Taş Şerit Detaylı Midi Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ae4463f92534d58a750f.jpeg",
+        "https://modayakamoz.com/orj/ae03e6818243a36ce0f0.jpeg",
+        "https://modayakamoz.com/orj/9c9a6feec9f9b754b367.jpeg",
+        "https://modayakamoz.com/orj/eeda9cf2eae9f0f0e044.jpeg",
+        "https://modayakamoz.com/orj/b4509756084f2bbc2ac8.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a1dd7965-5640-4b4c-aefa-473b43f05709/front.jpg",
+          "sha256": "cd688abfab17549eaa5fd91b274f77287ef0e27b5a3dfa5be01e3558c98fe2f2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1210,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1dd7965-5640-4b4c-aefa-473b43f05709/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1dd7965-5640-4b4c-aefa-473b43f05709/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "a1dd7965-5640-4b4c-aefa-473b43f05709/fashion_model.jpg",
+          "sha256": "3f90116e43c09f979febd8b2b4401773ea0b0d8925cab4dd81d827d0bee0dd7d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1210,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1dd7965-5640-4b4c-aefa-473b43f05709/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1dd7965-5640-4b4c-aefa-473b43f05709/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
