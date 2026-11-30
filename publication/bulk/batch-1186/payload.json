@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1186",
+  "created_at": "2026-11-30T02:55:05.029727+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4b3ac39d-7c07-4505-8588-d2af7ea912d1",
+      "sample": 1186,
+      "name": "Kısa Kollu Kruvaze Yaka Beli Lastikli Süprem Maksi Boy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 11,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f6ca42495c0328d7d57c.jpeg",
+        "https://modayakamoz.com/orj/672a6cc30a8db512f6cf.jpeg",
+        "https://modayakamoz.com/orj/8fdaea266523d8468efc.jpeg",
+        "https://modayakamoz.com/orj/201751718a08fae5db01.jpeg",
+        {
+          "id": "9f1aafbb-8b54-4acd-aff6-0c0f6de6db28",
+          "url": "https://cdn.meluni.com.tr/ai-products/86f63ebf-8767-43eb-b8af-d35211f57043-olcu-oto-921788d0.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:16:57.508410+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "4b3ac39d-7c07-4505-8588-d2af7ea912d1/front.jpg",
+          "sha256": "5a543a88d56daa295122bd2010861aa6fd991a6d66f78cbe6afce3ea2e4ba5f6",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1186,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b3ac39d-7c07-4505-8588-d2af7ea912d1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b3ac39d-7c07-4505-8588-d2af7ea912d1/front-qa.json"
+        },
+        "back": {
+          "file": "4b3ac39d-7c07-4505-8588-d2af7ea912d1/back.jpg",
+          "sha256": "3bea87daa7a5ad02e386942fe105cf25df85682367a0ed6f2e254ea6f27c1349",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1186,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b3ac39d-7c07-4505-8588-d2af7ea912d1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b3ac39d-7c07-4505-8588-d2af7ea912d1/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "4b3ac39d-7c07-4505-8588-d2af7ea912d1/fashion_model.jpg",
+          "sha256": "35b580b02a17e2d23261b34bfcf35100ce541a5a9aa1d5fda558d4751058a5d4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1186,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b3ac39d-7c07-4505-8588-d2af7ea912d1/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b3ac39d-7c07-4505-8588-d2af7ea912d1/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
