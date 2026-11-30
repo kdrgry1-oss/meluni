@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1224",
+  "created_at": "2026-11-30T16:05:36.092275+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9c311f54-0031-48be-9218-6512975a88f3",
+      "sample": 1224,
+      "name": "Kısa Kollu Bisiklet Yakalı Kısa Dantel Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 12,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/9abc30874c5d7d85ea20.jpeg",
+        "https://modayakamoz.com/orj/8455f342c5809539c4e2.jpeg",
+        "https://modayakamoz.com/orj/460a76ae9fa1236c3d9f.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9c311f54-0031-48be-9218-6512975a88f3/front.jpg",
+          "sha256": "fe119c5fddce8022a973d7dfc93380231990def250b495cc5850202de178aa56",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1224,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c311f54-0031-48be-9218-6512975a88f3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c311f54-0031-48be-9218-6512975a88f3/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "9c311f54-0031-48be-9218-6512975a88f3/fashion_model.jpg",
+          "sha256": "3d418fb842a72a9b4fb0b2665981086288397d11921e1a4bd16898e4c35b2163",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1224,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c311f54-0031-48be-9218-6512975a88f3/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c311f54-0031-48be-9218-6512975a88f3/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
