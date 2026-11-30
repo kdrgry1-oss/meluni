@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1202",
+  "created_at": "2026-11-30T12:35:18.323612+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "94e8dd13-9956-421a-b3e1-14c6bbff838d",
+      "sample": 1202,
+      "name": "Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 38,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/bd48b8aa2dd6f372ee38.jpeg",
+        "https://modayakamoz.com/orj/4fcb2bd7eefa994dd79b.jpeg",
+        "https://modayakamoz.com/orj/c84d72b3bd0813deb710.jpeg",
+        "https://modayakamoz.com/orj/c58455140a87c297f235.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "94e8dd13-9956-421a-b3e1-14c6bbff838d/front.jpg",
+          "sha256": "b57ca26275ee8f892001c99a7e664e7c82099ec5f565d79831cf8f4905b98eb7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1202,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94e8dd13-9956-421a-b3e1-14c6bbff838d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94e8dd13-9956-421a-b3e1-14c6bbff838d/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "94e8dd13-9956-421a-b3e1-14c6bbff838d/fashion_model.jpg",
+          "sha256": "30d264c2bbce95ece7ab4240c6ca13f224f2ce9fbcdebdeb0b078873fd9187e0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1202,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94e8dd13-9956-421a-b3e1-14c6bbff838d/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94e8dd13-9956-421a-b3e1-14c6bbff838d/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "94e8dd13-9956-421a-b3e1-14c6bbff838d/size_chart.jpg",
+          "sha256": "854d395ba96f5b6b8025fd8c32d15cd707825ed58783b6022fd32b60a854c339",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1202,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94e8dd13-9956-421a-b3e1-14c6bbff838d/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94e8dd13-9956-421a-b3e1-14c6bbff838d/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
