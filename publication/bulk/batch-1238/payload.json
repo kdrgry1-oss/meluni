@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1238",
+  "created_at": "2026-11-30T18:36:45.092918+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "73920bd8-2c58-4391-90f7-bc956f3d64d2",
+      "sample": 1238,
+      "name": "Kısa Kollu Hakim V Yaka Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/317b05cf3461b59943c0.jpeg",
+        "https://modayakamoz.com/orj/d1ea5c5c8a43e85c674b.jpeg",
+        "https://modayakamoz.com/orj/2294889ff03afc6ab05f.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "73920bd8-2c58-4391-90f7-bc956f3d64d2/front.jpg",
+          "sha256": "92740e6ee443250cca172a921de4035a56eae4141064dd5a1187378cb7609cc6",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1238,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73920bd8-2c58-4391-90f7-bc956f3d64d2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73920bd8-2c58-4391-90f7-bc956f3d64d2/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "73920bd8-2c58-4391-90f7-bc956f3d64d2/fashion_model.jpg",
+          "sha256": "073213ec1cb870d3b133b6d97eea25ec4dd9c431477fd825805f424bb7c43492",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1238,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73920bd8-2c58-4391-90f7-bc956f3d64d2/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73920bd8-2c58-4391-90f7-bc956f3d64d2/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
