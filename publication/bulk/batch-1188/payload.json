@@ -1,0 +1,41 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1188",
+  "created_at": "2026-11-30T03:26:52.184327+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "182a99db-6840-4950-bcf4-8d2a72a62f65",
+      "sample": 1188,
+      "name": "Beli Bağlamalı Desenli Süprem Mini Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 29,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/23941c1d6208eed89843.jpeg",
+        "https://modayakamoz.com/orj/0af90c77619cacb58e98.jpeg",
+        "https://modayakamoz.com/orj/e5ea56974cff853269ef.jpeg",
+        "https://modayakamoz.com/orj/8c7be72e70ca058aadb0.jpeg",
+        "https://modayakamoz.com/orj/40ef48feb313901cb286.jpeg",
+        "https://modayakamoz.com/orj/9cfd79aebf2b3d8354d6.jpeg",
+        "https://modayakamoz.com/orj/046864354081ab061889.jpeg",
+        {
+          "id": "92753de4-36c1-43e0-a8ba-b8c88520e1ae",
+          "url": "https://cdn.meluni.com.tr/ai-products/182a99db-6840-4950-bcf4-8d2a72a62f65-olcu-oto-23bb8bc7.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:23:39.987563+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "182a99db-6840-4950-bcf4-8d2a72a62f65/fashion_model.jpg",
+          "sha256": "e9ff9dc04b04fb9359486088a4ae62be26bae9533462b60ec82d1e70def8849f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1188,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-182a99db-6840-4950-bcf4-8d2a72a62f65/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-182a99db-6840-4950-bcf4-8d2a72a62f65/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
