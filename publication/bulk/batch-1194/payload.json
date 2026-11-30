@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1194",
+  "created_at": "2026-11-30T10:50:20.016194+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b5fb0be7-3a9b-411d-99cc-16be29b16d89",
+      "sample": 1194,
+      "name": "Ip Askılı Geniş V Yakalı Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 16,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/afb442e5cfef7e44260e.jpeg",
+        "https://modayakamoz.com/orj/1930b876de7774dee976.jpeg",
+        "https://modayakamoz.com/orj/6537c7f14f4c8e5502b6.jpeg",
+        "https://modayakamoz.com/orj/6d52d211f8432685fed9.jpeg",
+        {
+          "id": "8f2d6e46-b7e6-4781-90b5-5a319606ff9a",
+          "url": "https://cdn.meluni.com.tr/ai-products/ad1e5b6c-8707-465b-b0cf-4236506bd60c-olcu-oto-90808a25.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:18:46.492978+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b5fb0be7-3a9b-411d-99cc-16be29b16d89/front.jpg",
+          "sha256": "38ac9e90767992a89d3d9561b9a16c77327ddd98d6fdc31b5b7d0ae9f71da358",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1194,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5fb0be7-3a9b-411d-99cc-16be29b16d89/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5fb0be7-3a9b-411d-99cc-16be29b16d89/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "b5fb0be7-3a9b-411d-99cc-16be29b16d89/fashion_model.jpg",
+          "sha256": "45729671f54b9755efa0df282ae16a4944ff1caef3806a389489ae7eeff6008c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1194,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5fb0be7-3a9b-411d-99cc-16be29b16d89/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5fb0be7-3a9b-411d-99cc-16be29b16d89/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "b5fb0be7-3a9b-411d-99cc-16be29b16d89/size_chart.jpg",
+          "sha256": "7dc054fc050260fc9aaa16bdb0d498474cc6069a31eb7907f9f9d9702fc0bd49",
+          "qa_status": "verified_supplier_values_and_layout_pass",
+          "sample": 1194,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5fb0be7-3a9b-411d-99cc-16be29b16d89/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5fb0be7-3a9b-411d-99cc-16be29b16d89/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
