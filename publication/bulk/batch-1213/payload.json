@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1213",
+  "created_at": "2026-11-30T14:21:25.974754+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "05640ae6-23e5-46d6-ad55-3b416405a3b9",
+      "sample": 1213,
+      "name": "Kolsuz Yakalı Bağcıklı Ceket ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 25,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/05640ae6-23e5-46d6-ad55-3b416405a3b9/05640ae6-23e5-46d6-ad55-3b416405a3b9-hd0-f323fc22.jpg",
+        "https://cdn.meluni.com.tr/products/05640ae6-23e5-46d6-ad55-3b416405a3b9/05640ae6-23e5-46d6-ad55-3b416405a3b9-hd1-b1cfcabb.jpg",
+        "https://cdn.meluni.com.tr/products/05640ae6-23e5-46d6-ad55-3b416405a3b9/05640ae6-23e5-46d6-ad55-3b416405a3b9-hd2-e92e3468.jpg",
+        "https://cdn.meluni.com.tr/products/05640ae6-23e5-46d6-ad55-3b416405a3b9/05640ae6-23e5-46d6-ad55-3b416405a3b9-hd3-ec605e5d.jpg",
+        {
+          "id": "a7a0e5ee-e694-4606-96e4-ed195c725831",
+          "url": "https://cdn.meluni.com.tr/ai-products/05640ae6-23e5-46d6-ad55-3b416405a3b9-olcu-oto-b68b6394.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:25:53.123952+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "05640ae6-23e5-46d6-ad55-3b416405a3b9/front.jpg",
+          "sha256": "19502b47a54b4494d0bd3b6a2be4729bd692818409669a083a66b71b0cf82910",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1213,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05640ae6-23e5-46d6-ad55-3b416405a3b9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05640ae6-23e5-46d6-ad55-3b416405a3b9/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "05640ae6-23e5-46d6-ad55-3b416405a3b9/fashion_model.jpg",
+          "sha256": "bc9dde8de66619cd74e43750d0144b5c8f00c7c3ebff51ae4207da7374f82ce0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1213,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05640ae6-23e5-46d6-ad55-3b416405a3b9/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05640ae6-23e5-46d6-ad55-3b416405a3b9/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
