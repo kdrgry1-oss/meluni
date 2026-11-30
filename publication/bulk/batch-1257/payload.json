@@ -1,0 +1,41 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1257",
+  "created_at": "2026-11-30T21:59:37.300976+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "95ffafd4-7de6-40d5-be32-193b0e3708a0",
+      "sample": 1257,
+      "name": "Kısa Kollu V Dantel Yakalı Sandy Bluz Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 12,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/95ffafd4-7de6-40d5-be32-193b0e3708a0-front-80b913966e3a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/95ffafd4-7de6-40d5-be32-193b0e3708a0-model-ac6b8d26f5f0.jpg",
+        "https://cdn.meluni.com.tr/products/95ffafd4-7de6-40d5-be32-193b0e3708a0/95ffafd4-7de6-40d5-be32-193b0e3708a0-hd0-e0db8538.jpg",
+        "https://cdn.meluni.com.tr/products/95ffafd4-7de6-40d5-be32-193b0e3708a0/95ffafd4-7de6-40d5-be32-193b0e3708a0-hd1-e994e4fa.jpg",
+        "https://cdn.meluni.com.tr/products/95ffafd4-7de6-40d5-be32-193b0e3708a0/95ffafd4-7de6-40d5-be32-193b0e3708a0-hd2-186348c9.jpg",
+        "https://cdn.meluni.com.tr/products/95ffafd4-7de6-40d5-be32-193b0e3708a0/95ffafd4-7de6-40d5-be32-193b0e3708a0-hd3-d64bb509.jpg",
+        "https://cdn.meluni.com.tr/products/95ffafd4-7de6-40d5-be32-193b0e3708a0/95ffafd4-7de6-40d5-be32-193b0e3708a0-hd4-eb6eec17.jpg",
+        {
+          "id": "fa982e66-d804-4e4a-93ca-6702a529de80",
+          "url": "https://cdn.meluni.com.tr/ai-products/96a0dee8-3461-4ef5-8e79-372c5de3c10a-olcu-oto-41ab243c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:35:11.131527+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "95ffafd4-7de6-40d5-be32-193b0e3708a0/size_chart.jpg",
+          "sha256": "dc3acc5eaae4882f6f04bc291634cbc03324046ad94666e4c9251a30f1c7f855",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1257,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95ffafd4-7de6-40d5-be32-193b0e3708a0/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95ffafd4-7de6-40d5-be32-193b0e3708a0/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
