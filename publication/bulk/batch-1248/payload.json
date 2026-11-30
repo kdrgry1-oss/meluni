@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1248",
+  "created_at": "2026-11-30T20:39:44.377417+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f0e1591a-0c55-462d-8d56-0380d2c4aeac",
+      "sample": 1248,
+      "name": "Kısa Kollu Tek Omuzu Tül Detaylı Incili Yırtmaçlı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/484df39417cb26ca3049.jpeg",
+        "https://modayakamoz.com/orj/82b0177e28ec4217f0e9.jpeg",
+        "https://modayakamoz.com/orj/da51d232b1bc8d15de05.jpeg",
+        {
+          "id": "7671075e-333d-4038-abfb-ff7bc3e68290",
+          "url": "https://cdn.meluni.com.tr/ai-products/f0e1591a-0c55-462d-8d56-0380d2c4aeac-olcu-oto-7bca55fa.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-02T05:20:11.262168+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "f0e1591a-0c55-462d-8d56-0380d2c4aeac/front.jpg",
+          "sha256": "37db4cd5765211777d41f65fa15fa735c62741785595cf7d3bd75683a04d0cea",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1248,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0e1591a-0c55-462d-8d56-0380d2c4aeac/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0e1591a-0c55-462d-8d56-0380d2c4aeac/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "f0e1591a-0c55-462d-8d56-0380d2c4aeac/fashion_model.jpg",
+          "sha256": "bdf06b383d631352100c380f5d9097a69a87d1de414c89a87df29b3fa50615f8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1248,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0e1591a-0c55-462d-8d56-0380d2c4aeac/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0e1591a-0c55-462d-8d56-0380d2c4aeac/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
