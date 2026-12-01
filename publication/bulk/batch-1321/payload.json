@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1321",
+  "created_at": "2026-12-01T14:17:18.707519+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f10c20a0-b23f-4846-b89e-ac5cc7db9995",
+      "sample": 1321,
+      "name": "Omuzlardan Açık Lastikli Uzun Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/f10c20a0-b23f-4846-b89e-ac5cc7db9995-front-1e9a1ab06b1c.jpg",
+        "https://cdn.meluni.com.tr/ai-products/f10c20a0-b23f-4846-b89e-ac5cc7db9995-model-0acb2d1df477.jpg",
+        "https://modayakamoz.com/orj/4c1519c5ef8b93316d10.jpeg",
+        "https://modayakamoz.com/orj/75fd2dfe81c5d3fd917e.jpeg",
+        "https://modayakamoz.com/orj/d0e8bbf74cae2ef1faab.jpeg",
+        {
+          "id": "704c8b1b-77b7-462c-b1b3-6236da9fa2ca",
+          "url": "https://cdn.meluni.com.tr/ai-products/f10c20a0-b23f-4846-b89e-ac5cc7db9995-olcu-oto-0f1afa02.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:25:00.895533+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "f10c20a0-b23f-4846-b89e-ac5cc7db9995/size_chart.jpg",
+          "sha256": "c5addb75d89e37acda19f58ef519322b4bb71afda2f945916302b8734dd55afc",
+          "qa_status": "verified_source_reuse_pass",
+          "sample": 1321,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f10c20a0-b23f-4846-b89e-ac5cc7db9995/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f10c20a0-b23f-4846-b89e-ac5cc7db9995/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
