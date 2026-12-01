@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1271",
+  "created_at": "2026-12-01T00:17:57.438136+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "08a3934f-6683-4782-a692-ec3aa006a56a",
+      "sample": 1271,
+      "name": "Kısa Kollu Yandan Toka Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 31,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/08a3934f-6683-4782-a692-ec3aa006a56a/08a3934f-6683-4782-a692-ec3aa006a56a-hd0-9a3f4d2f.jpg",
+        "https://cdn.meluni.com.tr/products/08a3934f-6683-4782-a692-ec3aa006a56a/08a3934f-6683-4782-a692-ec3aa006a56a-hd1-76714e15.jpg",
+        "https://cdn.meluni.com.tr/products/08a3934f-6683-4782-a692-ec3aa006a56a/08a3934f-6683-4782-a692-ec3aa006a56a-hd2-ccf1109d.jpg",
+        "https://cdn.meluni.com.tr/products/08a3934f-6683-4782-a692-ec3aa006a56a/08a3934f-6683-4782-a692-ec3aa006a56a-hd3-65c5932d.jpg",
+        {
+          "id": "95643be2-b027-4e2d-901b-f6cb5f17e6bb",
+          "url": "https://cdn.meluni.com.tr/ai-products/08a3934f-6683-4782-a692-ec3aa006a56a-olcu-oto-83bba5d3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:31:22.364141+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "08a3934f-6683-4782-a692-ec3aa006a56a/front.jpg",
+          "sha256": "7d90a93f930553b87dd741c53e8b83071c823a6360a094b683181525d00702ef",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1271,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-08a3934f-6683-4782-a692-ec3aa006a56a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-08a3934f-6683-4782-a692-ec3aa006a56a/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "08a3934f-6683-4782-a692-ec3aa006a56a/fashion_model.jpg",
+          "sha256": "32b59bb48f7c464b214d3ecd59c54601ba3418ebb6d2a10e1dfef5f115e76dd3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1271,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-08a3934f-6683-4782-a692-ec3aa006a56a/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-08a3934f-6683-4782-a692-ec3aa006a56a/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "08a3934f-6683-4782-a692-ec3aa006a56a/size_chart.jpg",
+          "sha256": "f52036f36b88f989e65cc066852f4e6680d0286c2eba19c444bcb66076bde904",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1271,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-08a3934f-6683-4782-a692-ec3aa006a56a/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-08a3934f-6683-4782-a692-ec3aa006a56a/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
