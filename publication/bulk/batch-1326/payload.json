@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1326",
+  "created_at": "2026-12-01T19:21:22.434809+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "95fa3756-7d12-457d-92fa-26f2ebdccc82",
+      "sample": 1326,
+      "name": "Omuzlardan Açık V Yakalı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ddbf7bf06c70cdab2cdb.jpeg",
+        "https://modayakamoz.com/orj/df8f34a9ea1756f88d4e.jpeg",
+        "https://modayakamoz.com/orj/73ea5994ea54e3a1e1b2.jpeg",
+        {
+          "id": "6fa86fd4-33c2-49bc-9f21-3e4f03afc123",
+          "url": "https://cdn.meluni.com.tr/ai-products/95fa3756-7d12-457d-92fa-26f2ebdccc82-olcu-oto-9c8bb7f4.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:25:43.569442+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "95fa3756-7d12-457d-92fa-26f2ebdccc82/front.jpg",
+          "sha256": "12ceb5b2709683183d1ad9ecf02679643f063b0a40d6f0d6db5a64c91234ea3c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1326,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95fa3756-7d12-457d-92fa-26f2ebdccc82/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95fa3756-7d12-457d-92fa-26f2ebdccc82/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "95fa3756-7d12-457d-92fa-26f2ebdccc82/fashion_model.jpg",
+          "sha256": "e8c7ecc027973164949b07f26bbeeee69a9b28b702d3badf8cf4207b9f64a7ba",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1326,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95fa3756-7d12-457d-92fa-26f2ebdccc82/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95fa3756-7d12-457d-92fa-26f2ebdccc82/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "95fa3756-7d12-457d-92fa-26f2ebdccc82/size_chart.jpg",
+          "sha256": "dcc35d1864a4f06abe7378e89a1775a1da59c1c1369a39573b699d63ab83391b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1326,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95fa3756-7d12-457d-92fa-26f2ebdccc82/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-95fa3756-7d12-457d-92fa-26f2ebdccc82/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
