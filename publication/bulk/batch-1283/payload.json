@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1283",
+  "created_at": "2026-12-01T02:01:08.357658+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "955eb82f-b749-49ab-bae3-62a51dc989e0",
+      "sample": 1283,
+      "name": "Kısa Kollu Yuvarlak Yakalı Tül Detaylı Midi Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 50,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7454c02d54ad8eedee77.jpeg",
+        "https://modayakamoz.com/orj/89e9f44e0badc88608bf.jpeg",
+        "https://modayakamoz.com/orj/b434f0a59731bf008f14.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "955eb82f-b749-49ab-bae3-62a51dc989e0/front.jpg",
+          "sha256": "4d50f8e725abaf0bd3bd4a23862efba2bc624af20dbe276c08e1ca6b128d7aac",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1283,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-955eb82f-b749-49ab-bae3-62a51dc989e0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-955eb82f-b749-49ab-bae3-62a51dc989e0/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "955eb82f-b749-49ab-bae3-62a51dc989e0/fashion_model.jpg",
+          "sha256": "9d1994fccb2774ceab201db7dbb19c9505a75ae9e602e46bc5d5745104d70603",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1283,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-955eb82f-b749-49ab-bae3-62a51dc989e0/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-955eb82f-b749-49ab-bae3-62a51dc989e0/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
