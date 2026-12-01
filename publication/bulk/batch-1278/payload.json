@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1278",
+  "created_at": "2026-12-01T01:16:39.266399+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a9092fdf-b104-4a81-ac85-2c42c31b092c",
+      "sample": 1278,
+      "name": "Kısa Kollu Yuvarlak Yakalı Düğmeli Kısa Kaşkorse Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 49,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f7c5c8c9e79f9aeacd43.jpeg",
+        "https://modayakamoz.com/orj/e39873b6b63a15863513.jpeg",
+        "https://modayakamoz.com/orj/74c15284b3c8be76478a.jpeg",
+        "https://modayakamoz.com/orj/23e19b57668fd7f9c4eb.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a9092fdf-b104-4a81-ac85-2c42c31b092c/front.jpg",
+          "sha256": "8df59e3266e673e17fa38830ce00bf35a07d0665f4ec86dd744dcb56866320d5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1278,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9092fdf-b104-4a81-ac85-2c42c31b092c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9092fdf-b104-4a81-ac85-2c42c31b092c/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "a9092fdf-b104-4a81-ac85-2c42c31b092c/fashion_model.jpg",
+          "sha256": "773d43124278afb0ed44dd76ff217418583d0b1ab2f5b9a1c430b3c98e8fedfa",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1278,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9092fdf-b104-4a81-ac85-2c42c31b092c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9092fdf-b104-4a81-ac85-2c42c31b092c/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "a9092fdf-b104-4a81-ac85-2c42c31b092c/size_chart.jpg",
+          "sha256": "bdbb8e45f04e636a4039a0a2b094de4944520d8d48af573aa250faddda232f32",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1278,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9092fdf-b104-4a81-ac85-2c42c31b092c/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a9092fdf-b104-4a81-ac85-2c42c31b092c/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
