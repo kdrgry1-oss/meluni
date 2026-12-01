@@ -1,0 +1,44 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1300",
+  "created_at": "2026-12-01T06:48:25.854037+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f604f09b-2ba9-4e48-830e-8a45a1ce5585",
+      "sample": 1300,
+      "name": "Omuz Dekolte Kurdele Detay Uzun Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e29df9dd7cddcbbc42be.jpeg",
+        "https://modayakamoz.com/orj/09cad8aa0c49b58cadfd.jpeg",
+        {
+          "id": "31e00520-e5d7-4333-b741-38092f73217a",
+          "url": "https://cdn.meluni.com.tr/ai-products/f604f09b-2ba9-4e48-830e-8a45a1ce5585-olcu-oto-31313277.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-12T05:23:20.204704+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "f604f09b-2ba9-4e48-830e-8a45a1ce5585/front.jpg",
+          "sha256": "d6d54c419a7b1b759fde9d222ff8637e2ff645a224d1717bd50155de39ae538d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1300,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f604f09b-2ba9-4e48-830e-8a45a1ce5585/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f604f09b-2ba9-4e48-830e-8a45a1ce5585/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "f604f09b-2ba9-4e48-830e-8a45a1ce5585/fashion_model.jpg",
+          "sha256": "a4dfa5abe09852e8a0bec9b00dc659876dc6e5e503afc0ad7ab3f22daec54824",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1300,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f604f09b-2ba9-4e48-830e-8a45a1ce5585/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f604f09b-2ba9-4e48-830e-8a45a1ce5585/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
