@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1324",
+  "created_at": "2026-12-01T19:02:53.942362+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "271a3093-0df0-4dfc-8df5-274d83026efc",
+      "sample": 1324,
+      "name": "Omuzlardan Açık V Yakalı Kosa Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 119,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/4522e26b60ea5e6cf4ec.jpeg",
+        "https://modayakamoz.com/orj/8a6eb961377457b5a407.jpeg",
+        "https://modayakamoz.com/orj/30f563841bf994c467fe.jpeg",
+        {
+          "id": "17131008-0998-47d4-8ee8-d20afcd09254",
+          "url": "https://cdn.meluni.com.tr/ai-products/271a3093-0df0-4dfc-8df5-274d83026efc-olcu-oto-c7343211.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:19:05.754380+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "271a3093-0df0-4dfc-8df5-274d83026efc/front.jpg",
+          "sha256": "2243241130a251adcdc8def0bba39abd6f5c0969ef21f10c2c8623b361822a11",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1324,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-271a3093-0df0-4dfc-8df5-274d83026efc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-271a3093-0df0-4dfc-8df5-274d83026efc/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "271a3093-0df0-4dfc-8df5-274d83026efc/fashion_model.jpg",
+          "sha256": "9fb346788f979675e856e1294f7daa8f4a2b6a5b552d594a120219a46c3745c3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1324,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-271a3093-0df0-4dfc-8df5-274d83026efc/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-271a3093-0df0-4dfc-8df5-274d83026efc/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
