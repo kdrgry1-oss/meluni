@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1298",
+  "created_at": "2026-12-01T06:32:01.282319+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "38944a09-bf4d-4d16-a4a3-d62a1273474a",
+      "sample": 1298,
+      "name": "Madonna Yaka Kısa Kollu Kısa Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/052533a5e6d9bb039be1.jpeg",
+        "https://modayakamoz.com/orj/1323a11028cae7ac2d45.jpeg",
+        "https://modayakamoz.com/orj/449d102a02003a39de68.jpeg",
+        "https://modayakamoz.com/orj/c3a28e37021a72324dbf.jpeg",
+        {
+          "id": "3acd950f-8e97-4061-aa0b-046598c5aba4",
+          "url": "https://cdn.meluni.com.tr/ai-products/b89191fa-abf7-4d2e-88c6-d3f2a0eefe87-olcu-oto-8c28d4e3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:23:48.394281+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "38944a09-bf4d-4d16-a4a3-d62a1273474a/front.jpg",
+          "sha256": "be12d954c3a7929ab0c9d44d12758844beced034fa23b0fae9b375253969a8c7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1298,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38944a09-bf4d-4d16-a4a3-d62a1273474a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38944a09-bf4d-4d16-a4a3-d62a1273474a/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "38944a09-bf4d-4d16-a4a3-d62a1273474a/fashion_model.jpg",
+          "sha256": "b25e41350919965d0b6b6e6cf7335c8583ad9f8ee0e0e3333f549ec46dd24f71",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1298,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38944a09-bf4d-4d16-a4a3-d62a1273474a/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38944a09-bf4d-4d16-a4a3-d62a1273474a/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
