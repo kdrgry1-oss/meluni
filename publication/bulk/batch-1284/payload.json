@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1284",
+  "created_at": "2026-12-01T02:16:50.099489+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d61f56b7-a150-47fa-9d89-aea713a9d393",
+      "sample": 1284,
+      "name": "Kısa Kollu Yuvarlak Yakalı Çift Renkli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 54,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ae364109bc5fa8f58e31.jpeg",
+        "https://modayakamoz.com/orj/7f6659fb10c3c9d7f966.jpeg",
+        "https://modayakamoz.com/orj/83eb7d2abd7e40da459c.jpeg",
+        {
+          "id": "3a32b590-1c53-4179-a70d-b7c09212e748",
+          "url": "https://cdn.meluni.com.tr/ai-products/d61f56b7-a150-47fa-9d89-aea713a9d393-olcu-oto-3cca1e94.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:20:16.588833+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "d61f56b7-a150-47fa-9d89-aea713a9d393/front.jpg",
+          "sha256": "2b93029563596cca5e12dfaa395f4f7928fb2bdf33b6b72ca4ca958db467acb7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1284,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d61f56b7-a150-47fa-9d89-aea713a9d393/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d61f56b7-a150-47fa-9d89-aea713a9d393/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "d61f56b7-a150-47fa-9d89-aea713a9d393/fashion_model.jpg",
+          "sha256": "159cc1baa9807c06930c0a3acc378abe1adf091ef459e07160eb3e152d970eba",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1284,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d61f56b7-a150-47fa-9d89-aea713a9d393/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d61f56b7-a150-47fa-9d89-aea713a9d393/fashion_model-qa.json"
+        }
+      },
+      "move_existing_size_chart_last": true
+    }
+  ]
+}
