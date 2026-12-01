@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1292",
+  "created_at": "2026-12-01T03:32:45.045724+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e646ad06-eac1-4897-9840-e868d590571e",
+      "sample": 1292,
+      "name": "Kısa Kollu Çift Şerit Renk Detaylı Asimetrik Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/51c256a87426c0a43973.jpeg",
+        "https://modayakamoz.com/orj/1b4fce22482613695a8a.jpeg",
+        "https://modayakamoz.com/orj/dbdeaaeb861f6dc7729f.jpeg",
+        "https://modayakamoz.com/orj/88b38ca6df06ef94042b.jpeg",
+        "https://modayakamoz.com/orj/67c4c95962aecc3ef5a1.jpeg",
+        "https://modayakamoz.com/orj/f5e815e58f8a095d113c.jpeg",
+        {
+          "id": "61e3add1-65a0-4fe9-a366-b714cc2ad546",
+          "url": "https://cdn.meluni.com.tr/ai-products/d2bef598-3cc9-40f9-83e3-f06c3766cce4-olcu-oto-175fdf14.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-17T05:26:25.374358+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "e646ad06-eac1-4897-9840-e868d590571e/front.jpg",
+          "sha256": "213aa39e9c0cb33685c7f7a7e3d8f82093fa8744692207f7492a2c0b760be9bd",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1292,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e646ad06-eac1-4897-9840-e868d590571e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e646ad06-eac1-4897-9840-e868d590571e/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "e646ad06-eac1-4897-9840-e868d590571e/fashion_model.jpg",
+          "sha256": "2c8a33b9e26a9e77233fdc0bae3aaad0ba8351ffb563ff1f804e410120774f5d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1292,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e646ad06-eac1-4897-9840-e868d590571e/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e646ad06-eac1-4897-9840-e868d590571e/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
