@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1338",
+  "created_at": "2026-12-01T21:29:26.200507+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "10accf3e-0711-4f82-9587-70a08478d62c",
+      "sample": 1338,
+      "name": "Oversize Üç İplik Bisiklet Yaka Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5747,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fdb89bddc3666fdb89bddc38.png",
+        "https://modayakamoz.com/orj/TY66fdb89ecbc1566fdb89ecbc18.png",
+        "https://modayakamoz.com/orj/TY66fdb8a18bf8e66fdb8a18bf90.png",
+        "https://modayakamoz.com/orj/TY66fdb8a49f19f66fdb8a49f1a2.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "10accf3e-0711-4f82-9587-70a08478d62c/front.jpg",
+          "sha256": "58de9d6e5835102a1907c9989934d72bf73257c0f44fdd6541d25fd7689cf847",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1338,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10accf3e-0711-4f82-9587-70a08478d62c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10accf3e-0711-4f82-9587-70a08478d62c/front-qa.json"
+        },
+        "back": {
+          "file": "10accf3e-0711-4f82-9587-70a08478d62c/back.jpg",
+          "sha256": "d269c0a35014fe3c49f6e600fbdd6d83254eb60449958a6f4ae2cef90a6ff547",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1338,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10accf3e-0711-4f82-9587-70a08478d62c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10accf3e-0711-4f82-9587-70a08478d62c/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "10accf3e-0711-4f82-9587-70a08478d62c/fashion_model.jpg",
+          "sha256": "1d1e95933657c26778cf5b323a8cacc031452690cdf468265553ee0caa0989c3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1338,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10accf3e-0711-4f82-9587-70a08478d62c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10accf3e-0711-4f82-9587-70a08478d62c/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
