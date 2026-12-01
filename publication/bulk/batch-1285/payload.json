@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1285",
+  "created_at": "2026-12-01T02:30:13.046011+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa",
+      "sample": 1285,
+      "name": "Kısa Kollu Yuvarlak Yakalı Çift Renkli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6fcb610abe0ef0278e91.jpeg",
+        "https://modayakamoz.com/orj/01bcfa5a4f96ab22f9cf.jpeg",
+        "https://modayakamoz.com/orj/131a23bba744d75f75e1.jpeg",
+        "https://modayakamoz.com/orj/6dbb67e0fb8794d7fe0a.jpeg",
+        {
+          "id": "0c042761-db9f-4471-9fbd-04eaaf8c080a",
+          "url": "https://cdn.meluni.com.tr/ai-products/d61f56b7-a150-47fa-9d89-aea713a9d393-olcu-oto-3cca1e94.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:20:16.784271+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "0c042761-db9f-4471-9fbd-04eaaf8c080a",
+        "url": "https://cdn.meluni.com.tr/ai-products/d61f56b7-a150-47fa-9d89-aea713a9d393-olcu-oto-3cca1e94.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-30T05:20:16.784271+00:00"
+      },
+      "assets": {
+        "front": {
+          "file": "68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/front.jpg",
+          "sha256": "2c288a4dd890575b414e35bb1d9863a9d684049f2b7d45b90216d0e41eede9e7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1285,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/fashion_model.jpg",
+          "sha256": "94492c38c2db79450da252684f41841937132bf6dc031488499c6da0eedfeeb2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1285,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/size_chart.jpg",
+          "sha256": "d5d87794f0ebe7fb5ab2092c780e6257564edcede10b2f4e4bcfe74236a6643a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1285,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68f8e3b7-9c27-4f46-b3e6-ee908d9b08fa/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
