@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1274",
+  "created_at": "2026-12-01T00:40:20.244479+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6bb21f32-88ba-4710-8dca-69bcc6e82814",
+      "sample": 1274,
+      "name": "Kısa Kollu Yuvarlak Yaka Beyaz Yırtmaç Detaylı Viskon Boy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 13,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/24eadf64a4dd5e6ad177.jpeg",
+        "https://modayakamoz.com/orj/f6956c807a2ad71a5f9e.jpeg",
+        "https://modayakamoz.com/orj/2b9b526c5f3b64b7b17d.jpeg",
+        {
+          "id": "ac74d1d2-1686-4fd0-bceb-89489ef7e25e",
+          "url": "https://cdn.meluni.com.tr/ai-products/6bb21f32-88ba-4710-8dca-69bcc6e82814-olcu-oto-314a3cf5.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:28:42.373471+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "6bb21f32-88ba-4710-8dca-69bcc6e82814/front.jpg",
+          "sha256": "84fad3c07e1475d252bfdf97dfd0cbe6d09f051c9d46c95aca87124fffd0a6a0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1274,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bb21f32-88ba-4710-8dca-69bcc6e82814/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bb21f32-88ba-4710-8dca-69bcc6e82814/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "6bb21f32-88ba-4710-8dca-69bcc6e82814/fashion_model.jpg",
+          "sha256": "98bc550a452ce80a820ac0ec63fce963a4972993e428372bb14c330ecaa50780",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1274,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bb21f32-88ba-4710-8dca-69bcc6e82814/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bb21f32-88ba-4710-8dca-69bcc6e82814/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
