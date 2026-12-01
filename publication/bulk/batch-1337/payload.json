@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1337",
+  "created_at": "2026-12-01T21:17:51.169372+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "71ba9aee-3349-489d-a388-50b86fcf3d4c",
+      "sample": 1337,
+      "name": "Omuzları Açık V Yakalı Yırtmaçlı Midi Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 34,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/71ba9aee-3349-489d-a388-50b86fcf3d4c-front-2338df590cab.jpg",
+        "https://cdn.meluni.com.tr/ai-products/71ba9aee-3349-489d-a388-50b86fcf3d4c-model-24c20bb94f9c.jpg",
+        "https://modayakamoz.com/orj/45453ba596bc18560063.jpeg",
+        "https://modayakamoz.com/orj/bad9fac612502b64f68f.jpeg",
+        "https://modayakamoz.com/orj/63d45803685b583c5779.jpeg",
+        {
+          "id": "a1b1e1a0-9ec4-4d8b-a9b8-686970e22367",
+          "url": "https://cdn.meluni.com.tr/ai-products/71ba9aee-3349-489d-a388-50b86fcf3d4c-olcu-oto-7c4ad556.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-13T05:26:24.264604+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "71ba9aee-3349-489d-a388-50b86fcf3d4c/size_chart.jpg",
+          "sha256": "7cb944706c4b30f48c33586c4cc0e8ed041e2e3fffaf19616700ac18b2087e91",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1337,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71ba9aee-3349-489d-a388-50b86fcf3d4c/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71ba9aee-3349-489d-a388-50b86fcf3d4c/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
