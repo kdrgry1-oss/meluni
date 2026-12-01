@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1306",
+  "created_at": "2026-12-01T09:58:50.297832+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "cf6be698-df71-4e53-a7a4-20f042ee00e8",
+      "sample": 1306,
+      "name": "Omuzdan Açık Kısa Kollu Pileli Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c309e44256786e0bd050.jpeg",
+        "https://modayakamoz.com/orj/742b830b8255f03b7c07.jpeg",
+        "https://modayakamoz.com/orj/0f3d1a54248c7ec415a4.jpeg",
+        {
+          "id": "4769f929-7b0f-4952-9330-c10d1b59bff4",
+          "url": "https://cdn.meluni.com.tr/ai-products/cf6be698-df71-4e53-a7a4-20f042ee00e8-olcu-oto-3bd7f4f0.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:21:03.107190+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "cf6be698-df71-4e53-a7a4-20f042ee00e8/front.jpg",
+          "sha256": "f0531d94f3ba140b180f17640de157c3563e837f58c6b5e3832f90b1cc1316e8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1306,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf6be698-df71-4e53-a7a4-20f042ee00e8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf6be698-df71-4e53-a7a4-20f042ee00e8/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "cf6be698-df71-4e53-a7a4-20f042ee00e8/fashion_model.jpg",
+          "sha256": "4e2eed3cf4d08cdf948d30630d2bc39c53cc28d349158195afab078d78cf5990",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1306,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf6be698-df71-4e53-a7a4-20f042ee00e8/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf6be698-df71-4e53-a7a4-20f042ee00e8/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
