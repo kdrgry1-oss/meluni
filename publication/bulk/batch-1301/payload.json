@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1301",
+  "created_at": "2026-12-01T07:27:18.073818+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ef4b6e93-4a35-4678-b0f8-18c713090c12",
+      "sample": 1301,
+      "name": "Omuzlardan Acık Yandan Buzgulu Yırtmaçlı Uzun Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 36,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/20c93265766acf0bae77.jpeg",
+        "https://modayakamoz.com/orj/f96af219e551a2844b26.jpeg",
+        "https://modayakamoz.com/orj/e38a6323989190412853.jpeg",
+        {
+          "id": "9ace23d3-83ae-48b4-aeab-35ffeaf43263",
+          "url": "https://cdn.meluni.com.tr/ai-products/ef4b6e93-4a35-4678-b0f8-18c713090c12-olcu-oto-d559a0d4.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:18:18.007396+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "ef4b6e93-4a35-4678-b0f8-18c713090c12/fashion_model.jpg",
+          "sha256": "752affbbc3ab0a588e2e37b2478e51cc94cd3594b0ec8ce0d8ce330d811f0852",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1301,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ef4b6e93-4a35-4678-b0f8-18c713090c12/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ef4b6e93-4a35-4678-b0f8-18c713090c12/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
