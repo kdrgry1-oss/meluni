@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1277",
+  "created_at": "2026-12-01T01:02:56.075315+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6bb21f32-88ba-4710-8dca-69bcc6e82814",
+      "sample": 1277,
+      "name": "Kısa Kollu Yuvarlak Yaka Beyaz Yırtmaç Detaylı Viskon Boy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 13,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/6bb21f32-88ba-4710-8dca-69bcc6e82814-front-84fad3c07e14.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6bb21f32-88ba-4710-8dca-69bcc6e82814-model-98bc550a452c.jpg",
+        "https://modayakamoz.com/orj/24eadf64a4dd5e6ad177.jpeg",
+        "https://modayakamoz.com/orj/f6956c807a2ad71a5f9e.jpeg",
+        "https://modayakamoz.com/orj/2b9b526c5f3b64b7b17d.jpeg",
+        {
+          "id": "ac74d1d2-1686-4fd0-bceb-89489ef7e25e",
+          "url": "https://cdn.meluni.com.tr/ai-products/6bb21f32-88ba-4710-8dca-69bcc6e82814-olcu-oto-314a3cf5.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:28:42.373471+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "ac74d1d2-1686-4fd0-bceb-89489ef7e25e",
+        "url": "https://cdn.meluni.com.tr/ai-products/6bb21f32-88ba-4710-8dca-69bcc6e82814-olcu-oto-314a3cf5.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-23T05:28:42.373471+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "6bb21f32-88ba-4710-8dca-69bcc6e82814/size_chart.jpg",
+          "sha256": "0dd263024499a9e0dacb8a41a3207e01c6f842a60b7a333f395433f220a3bdb1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1277,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bb21f32-88ba-4710-8dca-69bcc6e82814/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6bb21f32-88ba-4710-8dca-69bcc6e82814/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
