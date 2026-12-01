@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1280",
+  "created_at": "2026-12-01T01:37:31.129752+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f5d8b8f9-dff7-48c8-b8cc-21e558fab894",
+      "sample": 1280,
+      "name": "Kısa Kollu Yuvarlak Yakalı Omuzlardan Şerit Detaylı Kısa Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/77104bd6d267396f2246.jpeg",
+        "https://modayakamoz.com/orj/1b1b959998567ac6e355.jpeg",
+        "https://modayakamoz.com/orj/d8a7395e2797844e8ed7.jpeg",
+        "https://modayakamoz.com/orj/fc6b2256b1d43202f53e.jpeg",
+        {
+          "id": "a14ab863-018b-4117-9021-842fcde62c57",
+          "url": "https://cdn.meluni.com.tr/ai-products/c108cf6b-8117-46d4-b16d-11d0078ecc35-olcu-oto-3e428667.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:18:05.199810+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "a14ab863-018b-4117-9021-842fcde62c57",
+        "url": "https://cdn.meluni.com.tr/ai-products/c108cf6b-8117-46d4-b16d-11d0078ecc35-olcu-oto-3e428667.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-30T05:18:05.199810+00:00"
+      },
+      "assets": {
+        "front": {
+          "file": "f5d8b8f9-dff7-48c8-b8cc-21e558fab894/front.jpg",
+          "sha256": "8f849c8369ab2c2ee325e35426892489e8c5e42c18079e585e62f343ff611fc0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1280,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5d8b8f9-dff7-48c8-b8cc-21e558fab894/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5d8b8f9-dff7-48c8-b8cc-21e558fab894/front-qa.json"
+        },
+        "size_chart": {
+          "file": "f5d8b8f9-dff7-48c8-b8cc-21e558fab894/size_chart.jpg",
+          "sha256": "b623baafe8779111823be42c3d535ba74e20b03073790f593b1a78a716cfae4b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1280,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5d8b8f9-dff7-48c8-b8cc-21e558fab894/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5d8b8f9-dff7-48c8-b8cc-21e558fab894/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
