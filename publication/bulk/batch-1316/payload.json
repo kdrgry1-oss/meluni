@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1316",
+  "created_at": "2026-12-01T12:45:40.794824+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "68c77155-4476-43a4-add5-53720355a48b",
+      "sample": 1316,
+      "name": "Omuzlardan Açık Halka Yaka Detaylı Yırtmaçlı Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/83167d3f5ad206dd6bf7.jpeg",
+        "https://modayakamoz.com/orj/e011fc9a2a7f93d62549.jpeg",
+        "https://modayakamoz.com/orj/296b23608445a4b921bf.jpeg",
+        "https://modayakamoz.com/orj/6f91499574a138dbbcc6.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "68c77155-4476-43a4-add5-53720355a48b/front.jpg",
+          "sha256": "2792d1019122c2437d39dfe998f88fe06e2b15408505a78f01f201b25f554853",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1316,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68c77155-4476-43a4-add5-53720355a48b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68c77155-4476-43a4-add5-53720355a48b/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "68c77155-4476-43a4-add5-53720355a48b/fashion_model.jpg",
+          "sha256": "4927ca5c124ba72d2ff32eb9512e20dae95bfd96a2daed1f9b5aeb767bc2e943",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1316,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68c77155-4476-43a4-add5-53720355a48b/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68c77155-4476-43a4-add5-53720355a48b/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "68c77155-4476-43a4-add5-53720355a48b/size_chart.jpg",
+          "sha256": "76e4276c6ae2d60795a835141216c8f2b6ccbddf4f24bcee2d747da76d54abb9",
+          "qa_status": "verified_source_transcription_pass",
+          "sample": 1316,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68c77155-4476-43a4-add5-53720355a48b/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68c77155-4476-43a4-add5-53720355a48b/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
