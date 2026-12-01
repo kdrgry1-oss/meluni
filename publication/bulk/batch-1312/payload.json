@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1312",
+  "created_at": "2026-12-01T11:40:39.904409+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f7380a99-82bf-4916-b1c1-785449ce96f0",
+      "sample": 1312,
+      "name": "Omuzlardan Açık Boyundan Zincir Detaylı Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 21,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5953f2cebe339b84b426.jpeg",
+        "https://modayakamoz.com/orj/1536aa3b38faf1791b12.jpeg",
+        "https://modayakamoz.com/orj/7ccf4f7b0efe5b3a18ac.jpeg",
+        "https://modayakamoz.com/orj/ebcfb4c67cf6002c86a4.jpeg",
+        {
+          "id": "ef5bd2d5-cff5-4bdb-8666-11e8691c26f7",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7380a99-82bf-4916-b1c1-785449ce96f0-olcu-oto-65f77aca.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:25:26.450139+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "f7380a99-82bf-4916-b1c1-785449ce96f0/front.jpg",
+          "sha256": "1aaf91cc8df221e3413092fc2634601c7b75cf7393f7bddd72931d1b16a956bc",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1312,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7380a99-82bf-4916-b1c1-785449ce96f0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7380a99-82bf-4916-b1c1-785449ce96f0/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "f7380a99-82bf-4916-b1c1-785449ce96f0/fashion_model.jpg",
+          "sha256": "04bc4e339f2624fad7e1dfad7d092da1bf7333d282f97ab42ae89d9b57a9badf",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1312,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7380a99-82bf-4916-b1c1-785449ce96f0/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7380a99-82bf-4916-b1c1-785449ce96f0/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
