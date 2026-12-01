@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1322",
+  "created_at": "2026-12-01T18:33:43.306079+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "05e03ecc-c8e4-4d1d-940e-db92271774fb",
+      "sample": 1322,
+      "name": "Omuzlardan Açık Ribanalı V Yaka Formunda Kısa Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f24fffe8e101ad23d945.jpeg",
+        "https://modayakamoz.com/orj/99ec9094e7cbdef481f4.jpeg",
+        "https://modayakamoz.com/orj/c731c9101eb7e9d7fdd0.jpeg",
+        "https://modayakamoz.com/orj/b9e3bc098a434ccd1ad7.jpeg",
+        {
+          "id": "f946a256-fabf-4584-9901-a0d502d0b1ac",
+          "url": "https://cdn.meluni.com.tr/ai-products/de5aa6b8-36db-4f04-911e-ca02d2b77989-olcu-oto-c074c48d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:20:21.673197+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "05e03ecc-c8e4-4d1d-940e-db92271774fb/front.jpg",
+          "sha256": "341080bd3180bf91a2700abeb8a197322cf868ad9ef81e737b717ea98674f4b1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1322,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05e03ecc-c8e4-4d1d-940e-db92271774fb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05e03ecc-c8e4-4d1d-940e-db92271774fb/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "05e03ecc-c8e4-4d1d-940e-db92271774fb/fashion_model.jpg",
+          "sha256": "48bccb1fed7e82247dc36cf27b29a6eee5fba0e086e29dc1a854f981649057ef",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1322,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05e03ecc-c8e4-4d1d-940e-db92271774fb/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05e03ecc-c8e4-4d1d-940e-db92271774fb/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "05e03ecc-c8e4-4d1d-940e-db92271774fb/size_chart.jpg",
+          "sha256": "1f83382a25f96a591fe987f93b6d6f7bc8c1d6e42958cbb7d5ebb64d4762f397",
+          "qa_status": "verified_source_transcription_pass",
+          "sample": 1322,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05e03ecc-c8e4-4d1d-940e-db92271774fb/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05e03ecc-c8e4-4d1d-940e-db92271774fb/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
