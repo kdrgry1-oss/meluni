@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1272",
+  "created_at": "2026-12-01T00:26:26.900938+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "57dc6716-2a23-4d80-a79d-d75456c0ea4c",
+      "sample": 1272,
+      "name": "Kısa Kollu Yarı Açık Omuz Inci Detaylı Şort T-shirt Viskon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 66,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/57dc6716-2a23-4d80-a79d-d75456c0ea4c/57dc6716-2a23-4d80-a79d-d75456c0ea4c-hd0-d283c726.jpg",
+        "https://cdn.meluni.com.tr/products/57dc6716-2a23-4d80-a79d-d75456c0ea4c/57dc6716-2a23-4d80-a79d-d75456c0ea4c-hd1-0be59a2e.jpg",
+        "https://cdn.meluni.com.tr/products/57dc6716-2a23-4d80-a79d-d75456c0ea4c/57dc6716-2a23-4d80-a79d-d75456c0ea4c-hd2-c798f0c4.jpg",
+        {
+          "id": "86211160-58e9-499f-949e-a028432c91f4",
+          "url": "https://cdn.meluni.com.tr/ai-products/57dc6716-2a23-4d80-a79d-d75456c0ea4c-olcu-oto-c98b2db9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:31:21.626648+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "57dc6716-2a23-4d80-a79d-d75456c0ea4c/back.jpg",
+          "sha256": "bb96f1a13f102be31c1be5eefd71685930b80085cf86b9bf52648d983f93701c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1272,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57dc6716-2a23-4d80-a79d-d75456c0ea4c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57dc6716-2a23-4d80-a79d-d75456c0ea4c/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "57dc6716-2a23-4d80-a79d-d75456c0ea4c/fashion_model.jpg",
+          "sha256": "00eafe018010eda611fe8a704e6c28b47adb0cb72a515f581146509ec2c8926a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1272,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57dc6716-2a23-4d80-a79d-d75456c0ea4c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57dc6716-2a23-4d80-a79d-d75456c0ea4c/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
