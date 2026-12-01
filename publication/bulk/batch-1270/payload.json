@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1270",
+  "created_at": "2026-12-01T00:11:33.723652+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e97a69f7-7455-45fa-b32d-b26247877ce1",
+      "sample": 1270,
+      "name": "Kısa Kollu Yandan Toka Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 47,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/e97a69f7-7455-45fa-b32d-b26247877ce1/e97a69f7-7455-45fa-b32d-b26247877ce1-hd0-5be49c8f.jpg",
+        "https://cdn.meluni.com.tr/products/e97a69f7-7455-45fa-b32d-b26247877ce1/e97a69f7-7455-45fa-b32d-b26247877ce1-hd1-703df00f.jpg",
+        "https://cdn.meluni.com.tr/products/e97a69f7-7455-45fa-b32d-b26247877ce1/e97a69f7-7455-45fa-b32d-b26247877ce1-hd2-56bc5845.jpg",
+        "https://cdn.meluni.com.tr/products/e97a69f7-7455-45fa-b32d-b26247877ce1/e97a69f7-7455-45fa-b32d-b26247877ce1-hd3-fceee8ef.jpg",
+        {
+          "id": "cd100962-fdb0-4f68-a0f2-7309fa76a06e",
+          "url": "https://cdn.meluni.com.tr/ai-products/08a3934f-6683-4782-a692-ec3aa006a56a-olcu-oto-83bba5d3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:31:22.547833+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "e97a69f7-7455-45fa-b32d-b26247877ce1/front.jpg",
+          "sha256": "c55c6c3de2d5a5a1bb090c4e538616c1431cc76ee4bc7979f4a5d33e70394015",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1270,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97a69f7-7455-45fa-b32d-b26247877ce1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97a69f7-7455-45fa-b32d-b26247877ce1/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "e97a69f7-7455-45fa-b32d-b26247877ce1/fashion_model.jpg",
+          "sha256": "73bf1cee39a9deddcf582d02bba9fcc0e73b4ef739819c1d26e737f42727e529",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1270,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97a69f7-7455-45fa-b32d-b26247877ce1/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97a69f7-7455-45fa-b32d-b26247877ce1/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
