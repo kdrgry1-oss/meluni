@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1331",
+  "created_at": "2026-12-01T20:13:25.962367+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6fba8442-c6c5-40af-b9a8-a9399ef67b36",
+      "sample": 1331,
+      "name": "Omuzlardan Açık Yuvarlak Yakalı Kuş Gözü Detaylı Uzun Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 50,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/91e9c0991939536c166f.jpeg",
+        "https://modayakamoz.com/orj/a60cce8c131bd46f5a01.jpeg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "6fba8442-c6c5-40af-b9a8-a9399ef67b36/fashion_model.jpg",
+          "sha256": "17db754fe46cb23d0daf4fddcea35fb3d93a15f3d951930895ab65b636002f46",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1331,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6fba8442-c6c5-40af-b9a8-a9399ef67b36/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6fba8442-c6c5-40af-b9a8-a9399ef67b36/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "6fba8442-c6c5-40af-b9a8-a9399ef67b36/size_chart.jpg",
+          "sha256": "9afa007d1e9dd26489d6895dcc8f44e3bd9e83fd6ac388ade7f891f311a56f5e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1331,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6fba8442-c6c5-40af-b9a8-a9399ef67b36/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6fba8442-c6c5-40af-b9a8-a9399ef67b36/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
