@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1330",
+  "created_at": "2026-12-01T20:01:10.618505+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "37b6e9cb-173d-4f92-bf2f-f5e6feb9ca3a",
+      "sample": 1330,
+      "name": "Omuzlardan Açık Yakası Açık Beli Dantelli Yırtmaçlı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 68,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/add2ce7a11dc512a9a35.jpeg",
+        "https://modayakamoz.com/orj/c23e5e902c9b09ddd5b1.jpeg",
+        "https://modayakamoz.com/orj/6fe33bc979e98bca8e76.jpeg",
+        "https://modayakamoz.com/orj/cbc9f694751122664776.jpeg",
+        "https://modayakamoz.com/orj/4aefe60106c35cad2f46b2cf07691c6d.jpeg",
+        "https://modayakamoz.com/orj/15567af6eed92024ef06e6aa70852d39.jpeg",
+        "https://modayakamoz.com/orj/a35f3fb0361a09b212678899f7a78521.jpeg",
+        "https://modayakamoz.com/orj/141625bcd509ec85756ed7c5ae487e80.jpeg",
+        "https://modayakamoz.com/orj/8e9b92df86a0ff47678f0e3d480195ec.jpeg",
+        "https://modayakamoz.com/orj/57e0fedd9967aec60b27b5dc6903d112.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "37b6e9cb-173d-4f92-bf2f-f5e6feb9ca3a/front.jpg",
+          "sha256": "abf34af2fa60aea9abaa820e400a901bb0e9b7b038dcc334fbd88a2a4e8d1dd2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1330,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6e9cb-173d-4f92-bf2f-f5e6feb9ca3a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6e9cb-173d-4f92-bf2f-f5e6feb9ca3a/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "37b6e9cb-173d-4f92-bf2f-f5e6feb9ca3a/fashion_model.jpg",
+          "sha256": "eb59b058870c97240b82971d4a6e0002cda0f729034956f876f64f3bb8fc98c6",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1330,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6e9cb-173d-4f92-bf2f-f5e6feb9ca3a/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6e9cb-173d-4f92-bf2f-f5e6feb9ca3a/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
