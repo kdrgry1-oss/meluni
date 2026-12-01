@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1304",
+  "created_at": "2026-12-01T09:24:03.117069+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b110ea45-4730-4623-87bd-3660a6906cd5",
+      "sample": 1304,
+      "name": "Omuzlardan Açık Bisiklet Yaka Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 29,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/926641c03d859475c392.jpeg",
+        "https://modayakamoz.com/orj/65e0cf8353e120327103.jpeg",
+        "https://modayakamoz.com/orj/c2a037545f6129271b49.jpeg",
+        "https://modayakamoz.com/orj/4b5181a4d19498790bbf.jpeg",
+        "https://modayakamoz.com/orj/0df1eb8f2c3ee1611f86.jpeg",
+        "https://modayakamoz.com/orj/5e6fdc9c4fa6c3579177.jpeg",
+        "https://modayakamoz.com/orj/d34308ab8c8351d542ad.jpeg",
+        {
+          "id": "cce2848f-1bb2-4bea-b514-f20f8f56e8eb",
+          "url": "https://cdn.meluni.com.tr/ai-products/40c12242-b63b-4823-a359-545ae86d470d-olcu-oto-e23d2014.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:20:47.400228+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b110ea45-4730-4623-87bd-3660a6906cd5/front.jpg",
+          "sha256": "d2ca70f9b7c3afbe2ec4ab7cb038e318c31f0d08659314c2b53019ddf1f767be",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1304,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b110ea45-4730-4623-87bd-3660a6906cd5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b110ea45-4730-4623-87bd-3660a6906cd5/front-qa.json"
+        },
+        "back": {
+          "file": "b110ea45-4730-4623-87bd-3660a6906cd5/back.jpg",
+          "sha256": "8962bdefed04afa628de86267915a7e3a1deee89b65bab84e398b5fbe1b5fe6e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1304,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b110ea45-4730-4623-87bd-3660a6906cd5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b110ea45-4730-4623-87bd-3660a6906cd5/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "b110ea45-4730-4623-87bd-3660a6906cd5/fashion_model.jpg",
+          "sha256": "5104a5a04870fe285ffbefdd62105214fd853b87e77ace897e917e1fd3996d4e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1304,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b110ea45-4730-4623-87bd-3660a6906cd5/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b110ea45-4730-4623-87bd-3660a6906cd5/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
