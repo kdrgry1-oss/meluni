@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1305",
+  "created_at": "2026-12-01T09:46:01.924304+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "40c12242-b63b-4823-a359-545ae86d470d",
+      "sample": 1305,
+      "name": "Omuzlardan Açık Bisiklet Yaka Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 15,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7bdeb48f00cd601ce3b2.jpeg",
+        "https://modayakamoz.com/orj/a642be122af0602c01ec.jpeg",
+        "https://modayakamoz.com/orj/80b8d62f90b8d7f7c61a.jpeg",
+        {
+          "id": "1af3f2a2-175a-41c9-b942-4ae84c50f96a",
+          "url": "https://cdn.meluni.com.tr/ai-products/40c12242-b63b-4823-a359-545ae86d470d-olcu-oto-e23d2014.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:20:47.260774+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "40c12242-b63b-4823-a359-545ae86d470d/front.jpg",
+          "sha256": "f843f4dae95a7cba7f788cb60db58682576850614375766be4d0df68ad2a4576",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1305,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/front-qa.json"
+        },
+        "back": {
+          "file": "40c12242-b63b-4823-a359-545ae86d470d/back.jpg",
+          "sha256": "a10620c1e84d83198b5d44f3f3f914f39afa2e484de96e8136851d8ac8e05ab4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1305,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "40c12242-b63b-4823-a359-545ae86d470d/fashion_model.jpg",
+          "sha256": "3406be21438163b9b613f667cf3d90ad19cc63177895d9b0abf3aa59ee04fa8b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1305,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "40c12242-b63b-4823-a359-545ae86d470d/size_chart.jpg",
+          "sha256": "c8e4c556d506bcf36e51dca516b99849653e3dfcfb2cf876819a8bbd5876ade6",
+          "qa_status": "verified_source_reuse_pass",
+          "sample": 1305,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c12242-b63b-4823-a359-545ae86d470d/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
