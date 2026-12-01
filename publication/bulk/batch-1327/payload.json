@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1327",
+  "created_at": "2026-12-01T19:30:50.149110+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7a45407c-4cd5-4414-a3dd-3857260582a1",
+      "sample": 1327,
+      "name": "Omuzlardan Açık Yakadan Halka Aksesuar Detaylı Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/934a2c78a2619a64ce16.jpeg",
+        "https://modayakamoz.com/orj/50c6cb32e5b43b26b4c6.jpeg",
+        "https://modayakamoz.com/orj/d76aa9256dad04db4a28.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "7a45407c-4cd5-4414-a3dd-3857260582a1/front.jpg",
+          "sha256": "7800ef050adb8f9f4405b712d5ad988b490ef806f69d0e6587fc512016b76708",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1327,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a45407c-4cd5-4414-a3dd-3857260582a1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a45407c-4cd5-4414-a3dd-3857260582a1/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "7a45407c-4cd5-4414-a3dd-3857260582a1/fashion_model.jpg",
+          "sha256": "39b71b5d86824167234f927323f188e118c3edbf40b8f521c5a0ffd1df032391",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1327,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a45407c-4cd5-4414-a3dd-3857260582a1/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a45407c-4cd5-4414-a3dd-3857260582a1/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
