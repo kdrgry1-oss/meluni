@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1289",
+  "created_at": "2026-12-01T03:08:33.959700+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "50f13fc0-5e5e-4d4c-8eb7-d4f77a4dbf23",
+      "sample": 1289,
+      "name": "Kısa Kollu ve Kalın Askılı Ikili Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 46,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/2d0ae87305f12b70a571.jpeg",
+        "https://modayakamoz.com/orj/799e0ab39af278005285.jpeg",
+        "https://modayakamoz.com/orj/092cc959be8bf555cb83.jpeg",
+        "https://modayakamoz.com/orj/9f91c075a7636d75d63b.jpeg",
+        "https://modayakamoz.com/orj/8153b5b22c900cf01ec1.jpeg",
+        {
+          "id": "ca8bfdf3-6ef1-45ea-9af5-5f185d5d72f8",
+          "url": "https://cdn.meluni.com.tr/ai-products/f701ea44-f1e2-41ab-9800-a7844f2bb54b-olcu-oto-173bfc2d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:20:39.793078+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "50f13fc0-5e5e-4d4c-8eb7-d4f77a4dbf23/front.jpg",
+          "sha256": "85fd11f9105eecdf6807f40fbffb837eb4fa381620517e325fc64f92cf0c1d28",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1289,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50f13fc0-5e5e-4d4c-8eb7-d4f77a4dbf23/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50f13fc0-5e5e-4d4c-8eb7-d4f77a4dbf23/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "50f13fc0-5e5e-4d4c-8eb7-d4f77a4dbf23/fashion_model.jpg",
+          "sha256": "0c38be7097e52ef988bf63993edc56b5f55fb0efd9eed5e5bbb0559c93231cbe",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1289,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50f13fc0-5e5e-4d4c-8eb7-d4f77a4dbf23/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50f13fc0-5e5e-4d4c-8eb7-d4f77a4dbf23/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
