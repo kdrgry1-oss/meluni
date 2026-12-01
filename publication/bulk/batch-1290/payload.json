@@ -1,0 +1,43 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1290",
+  "created_at": "2026-12-01T03:18:16.337373+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "190f954d-e99e-4635-b1f8-bcb8ee94447e",
+      "sample": 1290,
+      "name": "Kısa Kollu Çift Renk Şerit Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd0-6e53dcf9.jpg",
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd1-566d2e57.jpg",
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd2-7d37256b.jpg",
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd3-3e2fe852.jpg",
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd4-642e52f7.jpg",
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd5-488348e6.jpg",
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd6-e2208fb3.jpg",
+        "https://cdn.meluni.com.tr/products/190f954d-e99e-4635-b1f8-bcb8ee94447e/190f954d-e99e-4635-b1f8-bcb8ee94447e-hd7-2918b04f.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "190f954d-e99e-4635-b1f8-bcb8ee94447e/front.jpg",
+          "sha256": "a87651714a4dfe3ff6a927a9d257aa327e36dc4c7c9d1cf2ee8a2566f70b9ba9",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1290,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-190f954d-e99e-4635-b1f8-bcb8ee94447e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-190f954d-e99e-4635-b1f8-bcb8ee94447e/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "190f954d-e99e-4635-b1f8-bcb8ee94447e/fashion_model.jpg",
+          "sha256": "53d70de21a5f9ecff53bd3d765a3d52e5c770d7f45a9dbb5e6c32b3b7a805a5c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1290,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-190f954d-e99e-4635-b1f8-bcb8ee94447e/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-190f954d-e99e-4635-b1f8-bcb8ee94447e/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
