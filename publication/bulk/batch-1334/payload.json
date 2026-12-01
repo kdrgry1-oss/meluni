@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1334",
+  "created_at": "2026-12-01T20:50:48.793133+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "20b57e2d-8895-4156-a373-cfa7fbbf36c0",
+      "sample": 1334,
+      "name": "Omuzlardan Açık Şerit Detaylı Kısa Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 60,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f06ac2e6b7b3581af68f.jpeg",
+        "https://modayakamoz.com/orj/704bbd174324d4e18887.jpeg",
+        "https://modayakamoz.com/orj/ecf4e6fe6c859e11f396.jpeg",
+        {
+          "id": "d7805d0f-f840-4d15-95b9-6cf18eee5675",
+          "url": "https://cdn.meluni.com.tr/ai-products/20b57e2d-8895-4156-a373-cfa7fbbf36c0-olcu-oto-f42dffaf.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:25:45.578916+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "20b57e2d-8895-4156-a373-cfa7fbbf36c0/back.jpg",
+          "sha256": "dea8c7963990f022e9d5beb76e31203d584c9ef9be08b2de43d9ed997d35844d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1334,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-20b57e2d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-20b57e2d/back-qa-1334.json"
+        }
+      }
+    }
+  ]
+}
