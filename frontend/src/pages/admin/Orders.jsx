@@ -99,7 +99,11 @@ export default function AdminOrders({ unpaidView = false }) {
   const [orders, setOrders] = useState([]);
   const [riskMap, setRiskMap] = useState({});  // FAZ 6 — müşteri risk skorları
   const [loading, setLoading] = useState(true);
-  const [page, setPage] = useState(() => _loadOrdersView().page || 1);
+  // Sayfa numarası KASITLI olarak saklanmaz: liste en yeniden eskiye sıralı, yani
+  // 1. sayfa = GÜNCEL siparişler. Eskiden son bakılan sayfa (ör. 4) localStorage'dan
+  // geri yükleniyordu; panel açılınca eski siparişler görünüp "güncel siparişler
+  // gelmiyor" izlenimi doğuyordu. Arama/filtreler de aynı gerekçeyle sıfırlanıyor.
+  const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(() => _loadOrdersView().pageSize || 20);
   const [total, setTotal] = useState(0);
   // Varsayılan görünümde gizlenen iade/iptal sayıları — ilgili sayfalara linkle gösterilir
@@ -209,11 +213,11 @@ export default function AdminOrders({ unpaidView = false }) {
     fetchOrders();
   }, [page, pageSize, unpaidView, searchTick]);
 
-  // Görünüm kalıcılığı: yenilemede YALNIZ sayfa + sayfa boyutu korunur.
+  // Görünüm kalıcılığı: yenilemede YALNIZ sayfa BOYUTU korunur (sayfa numarası değil).
   // NOT: arama ve gelişmiş filtreler BİLİNÇLİ olarak saklanmaz → yenilemede sıfırlanır.
   useEffect(() => {
-    try { localStorage.setItem(ORDERS_VIEW_KEY, JSON.stringify({ page, pageSize })); } catch (e) {}
-  }, [page, pageSize]);
+    try { localStorage.setItem(ORDERS_VIEW_KEY, JSON.stringify({ pageSize })); } catch (e) {}
+  }, [pageSize]);
 
   /**
    * fetchOrders — Siparişleri arka uçtan çeker.
