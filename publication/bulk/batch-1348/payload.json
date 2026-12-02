@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1348",
+  "created_at": "2026-12-02T05:21:51.184279+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c2b4d20f-3364-440b-abf7-5c907d74c4a1",
+      "sample": 1348,
+      "name": "Uzun Kollu Yakalı Düğmeli Geniş Detaylı Uzun Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/69005159b57516424438.jpeg",
+        "https://modayakamoz.com/orj/13dcb384f080fe3cb31f.jpeg",
+        "https://modayakamoz.com/orj/a2433edd407c18f898bc.jpeg",
+        "https://modayakamoz.com/orj/1ca32cc82f384657eaa7.jpeg",
+        "https://modayakamoz.com/orj/23c37b6fed5d89259813.jpeg",
+        "https://modayakamoz.com/orj/c12127aedc1b3e4ef9bf.jpeg",
+        "https://modayakamoz.com/orj/1b8c3f36cc87e72fa3fa.jpeg",
+        {
+          "id": "a44a6493-aef7-4a8b-b0a8-f939b1d832be",
+          "url": "https://cdn.meluni.com.tr/ai-products/2ae9ca50-6661-4b16-b7eb-e146657004af-olcu-oto-8f0f6413.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:20:15.488438+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "c2b4d20f-3364-440b-abf7-5c907d74c4a1/front.jpg",
+          "sha256": "158e1619f56b1cd632d92bf9911c347eb9d0007315be358a1ad7ad7743a9e911",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1348,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2b4d20f-3364-440b-abf7-5c907d74c4a1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2b4d20f-3364-440b-abf7-5c907d74c4a1/front-qa.json"
+        },
+        "back": {
+          "file": "c2b4d20f-3364-440b-abf7-5c907d74c4a1/back.jpg",
+          "sha256": "5935d815f363d52e4fa5167bf0502248223b3b04da576dd55fa6183bb1fc344d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1348,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2b4d20f-3364-440b-abf7-5c907d74c4a1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2b4d20f-3364-440b-abf7-5c907d74c4a1/back-qa.json"
+        },
+        "size_chart": {
+          "file": "c2b4d20f-3364-440b-abf7-5c907d74c4a1/size_chart.jpg",
+          "sha256": "c8e44634e1f9cecd4877456454a6d1caa8964fa642c7a6f70119a581b1be0078",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1348,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2b4d20f-3364-440b-abf7-5c907d74c4a1/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2b4d20f-3364-440b-abf7-5c907d74c4a1/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
