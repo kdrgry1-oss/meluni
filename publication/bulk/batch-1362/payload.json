@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1362",
+  "created_at": "2026-12-02T11:51:12.540200+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a47ef71e-f2fa-4c35-844a-83e6d1416519",
+      "sample": 1362,
+      "name": "Uzun Kollu Pul Payetli Kruvaze Yaka Düğmeli Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 96,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192480-1-159208a332.jpg",
+        "https://modayakamoz.com/orj/janes-192480-2-368c67a15a.jpg",
+        "https://modayakamoz.com/orj/janes-192480-3-1634357920.jpg",
+        "https://modayakamoz.com/orj/janes-192480-4-75fd401b96.jpg",
+        "https://modayakamoz.com/orj/janes-192480-7-e1c4dcc57c.jpg",
+        "https://modayakamoz.com/orj/janes-192480-8-ecd97f2485.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a47ef71e-f2fa-4c35-844a-83e6d1416519/front.jpg",
+          "sha256": "4ab7ca8b08abfce7fbcbaad2f4fb39073eff31d740c3cb05f65397d64030f139",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1362,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a47ef71e-f2fa-4c35-844a-83e6d1416519/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a47ef71e-f2fa-4c35-844a-83e6d1416519/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "a47ef71e-f2fa-4c35-844a-83e6d1416519/fashion_model.jpg",
+          "sha256": "0cd66f4942b1a3c128d962e1aff4a31fa64314cb68055e0dc79f670f4d6d1ba1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1362,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a47ef71e-f2fa-4c35-844a-83e6d1416519/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a47ef71e-f2fa-4c35-844a-83e6d1416519/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "a47ef71e-f2fa-4c35-844a-83e6d1416519/size_chart.jpg",
+          "sha256": "cf4be75b142d160f3918527a1439db5082424a2571a6db2ea90cf3af74a1db59",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1362,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a47ef71e-f2fa-4c35-844a-83e6d1416519/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a47ef71e-f2fa-4c35-844a-83e6d1416519/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
