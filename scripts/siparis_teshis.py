@@ -325,6 +325,69 @@ async def main() -> int:
         print(f"  Trendyol sorgusu başarısız: {type(e).__name__}: {str(e)[:200]}")
     print()
 
+    # ── 8. Zamanlayıcı canlı mı? (lider lease + son cron aktivitesi) ──────
+    # Bayraklar AÇIK olmasına rağmen _last_orders_sync boş kalıyorsa tick hiç
+    # koşmuyor demektir. İki şüpheli: (a) scheduler hiç başlamamış, (b) lider
+    # lease'i ölü bir instance tutuyor → _lead sarmalı her turu atlıyor.
+    print("=" * 72)
+    print("8) Zamanlayıcı canlı mı?")
+    print("=" * 72)
+    try:
+        ld = await db.scheduler_leader.find_one({"_id": "scheduler_leader"}) or {}
+        if not ld:
+            print("  scheduler_leader kaydı YOK → zamanlayıcı hiç çalışmamış olabilir.")
+        else:
+            print(f"  lider etiketi : {ld.get('holder_label') or (str(ld.get('holder'))[:8])}")
+            print(f"  renewed_at    : {_kisa(ld.get('renewed_at'))}")
+            print(f"  expires_at    : {_kisa(ld.get('expires_at'))}")
+            try:
+                _r = datetime.fromisoformat(str(ld.get("renewed_at")))
+                if _r.tzinfo is None:
+                    _r = _r.replace(tzinfo=timezone.utc)
+                _sn = (simdi - _r).total_seconds()
+                print(f"  son yenileme  : {_sn:.0f} sn önce"
+                      f"{'   <<< BAYAT: zamanlayıcı KOŞMUYOR' if _sn > 120 else '   (canlı)'}")
+            except Exception:
+                pass
+            try:
+                _e = datetime.fromisoformat(str(ld.get("expires_at")))
+                if _e.tzinfo is None:
+                    _e = _e.replace(tzinfo=timezone.utc)
+                if _e > simdi + timedelta(minutes=10):
+                    print(f"  !!! expires_at {(_e - simdi).total_seconds()/60:.0f} dk SONRASINDA —")
+                    print("      ölü bir instance lease'i tutuyor, tüm lider işleri atlanıyor.")
+            except Exception:
+                pass
+    except Exception as e:
+        print(f"  okunamadı: {e}")
+    print()
+    print("  --- liderlik el değiştirme kaydı (son 5) ---")
+    try:
+        bos = True
+        async for r in db.scheduler_leader_log.find({}, {"_id": 0}).sort("at", -1).limit(5):
+            bos = False
+            print(f"    {_kisa(r.get('at')):<20} {r.get('from')} → {r.get('to')}")
+        if bos:
+            print("    (kayıt yok)")
+    except Exception as e:
+        print(f"    okunamadı: {e}")
+    print()
+    print("  --- integration_logs: EN YENİ 10 kayıt (her türlü iş) ---")
+    try:
+        bos = True
+        async for r in db.integration_logs.find(
+                {}, {"_id": 0, "marketplace": 1, "action": 1, "status": 1,
+                     "created_at": 1, "message": 1}).sort("created_at", -1).limit(10):
+            bos = False
+            print(f"    {_kisa(r.get('created_at')):<20} {str(r.get('marketplace')):<12} "
+                  f"{str(r.get('action')):<14} {str(r.get('status')):<8} "
+                  f"{str(r.get('message'))[:60]}")
+        if bos:
+            print("    (kayıt yok)")
+    except Exception as e:
+        print(f"    okunamadı: {e}")
+    print()
+
     print("TEŞHİS BİTTİ (hiçbir şey yazılmadı).")
     return 0
 
