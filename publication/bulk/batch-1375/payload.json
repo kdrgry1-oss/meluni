@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1375",
+  "created_at": "2026-12-02T15:05:47.123148+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f0f59a39-0316-42d3-9f6b-e6602c4bb412",
+      "sample": 1375,
+      "name": "Önden Çapraz Detaylı Iki Renkli Uzun Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 163,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/586972371604e71facd0.jpeg",
+        "https://modayakamoz.com/orj/331cfe81cd45934d00f4.jpeg",
+        "https://modayakamoz.com/orj/07df6edbace244b1b86f.jpeg",
+        "https://modayakamoz.com/orj/f23fa697463c9570653f.jpeg",
+        {
+          "id": "580c6d6b-9efd-43e5-b28e-57850b265663",
+          "url": "https://cdn.meluni.com.tr/ai-products/ec4c8d38-15d6-4b57-a2a9-e30da3147b49-olcu-oto-ccc036ba.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:18:59.579521+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "f0f59a39-0316-42d3-9f6b-e6602c4bb412/front.jpg",
+          "sha256": "9b79f301cbbcd62e681de87b5026c323102489649a32819b9612d17315712f0d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1375,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0f59a39-0316-42d3-9f6b-e6602c4bb412/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0f59a39-0316-42d3-9f6b-e6602c4bb412/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "f0f59a39-0316-42d3-9f6b-e6602c4bb412/fashion_model.jpg",
+          "sha256": "e66a2e752f8a09dd55c09164f4ac141c54ec77a68f36eade5d4662cbd2205706",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1375,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0f59a39-0316-42d3-9f6b-e6602c4bb412/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0f59a39-0316-42d3-9f6b-e6602c4bb412/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "f0f59a39-0316-42d3-9f6b-e6602c4bb412/size_chart.jpg",
+          "sha256": "533d14a3f40a363f0a560295e2765d01ee250063cf1a03db2736272b58ce6912",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1375,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0f59a39-0316-42d3-9f6b-e6602c4bb412/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0f59a39-0316-42d3-9f6b-e6602c4bb412/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
