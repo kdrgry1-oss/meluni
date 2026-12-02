@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1378",
+  "created_at": "2026-12-02T15:46:37.929214+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3",
+      "sample": 1378,
+      "name": "Ip Askılı V Yakalı Sırtı Açık Bağlamalı Uzun Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 67,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1daecdc0375f1484a5d3.jpeg",
+        "https://modayakamoz.com/orj/8fd10085edfd6a8d68a2.jpeg",
+        "https://modayakamoz.com/orj/c821c9c0bbe6fb749edb.jpeg",
+        "https://modayakamoz.com/orj/af41381e74674a71b13b.jpeg",
+        "https://modayakamoz.com/orj/d8baf4c17d57a97b6a3f.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/front.jpg",
+          "sha256": "251a36db0f741c7043a88e4aba2337cf4cbca0f04a7680c891aa7226686d4c5d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1378,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/front-qa.json"
+        },
+        "back": {
+          "file": "5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/back.jpg",
+          "sha256": "5cfd09e8c1e5ca99fc86dbb935a446e8655721206591c8ed6bf08e9809cd9166",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1378,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/fashion_model.jpg",
+          "sha256": "87d627bc77c3480a7e4f22e2f09b41c8baa4dcd6d68284f4f349d8f648fca6fc",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1378,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5fc4bd71-6bfc-4b1f-b75d-78f843dc17b3/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
