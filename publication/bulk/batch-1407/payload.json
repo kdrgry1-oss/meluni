@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1407",
+  "created_at": "2026-12-02T23:29:40.350513+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1f13fcd2-6aa4-4299-ad70-8c1d1890c7b8",
+      "sample": 1407,
+      "name": "Uzun Kollu Yaka Düğme Detay Güpürlü Kol Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 133,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/50447c83b61ab4677dd1.jpeg",
+        "https://modayakamoz.com/orj/cbe5f28e40d63351d276.jpeg",
+        "https://modayakamoz.com/orj/aa46090a0d357b2fce04.jpeg",
+        "https://modayakamoz.com/orj/a179c5c3c0b69a1bc7b0.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1f13fcd2-6aa4-4299-ad70-8c1d1890c7b8/front.jpg",
+          "sha256": "92c29b177c36a22f627746605a813117182fc71b0903dde1cd4e0e34a663b351",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1407,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f13fcd2-6aa4-4299-ad70-8c1d1890c7b8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f13fcd2-6aa4-4299-ad70-8c1d1890c7b8/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "1f13fcd2-6aa4-4299-ad70-8c1d1890c7b8/fashion_model.jpg",
+          "sha256": "844bde41c6ef354401cac3664d6b16d028989d4245e01a16887d12bf2f6ce27a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1407,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f13fcd2-6aa4-4299-ad70-8c1d1890c7b8/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f13fcd2-6aa4-4299-ad70-8c1d1890c7b8/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
