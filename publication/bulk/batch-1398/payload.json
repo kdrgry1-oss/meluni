@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1398",
+  "created_at": "2026-12-02T21:14:08.850112+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7c5477d9-0bab-4056-9a60-af69cdf7a9ce",
+      "sample": 1398,
+      "name": "Yakalı Omuzlardan Açık Fermuarlı Kravat Detaylı Dubai Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 195,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/cb15e9cd51d978878f7d.jpeg",
+        "https://modayakamoz.com/orj/94c175f68679662a703b.jpeg",
+        "https://modayakamoz.com/orj/f2e370aa35b76316eed4.jpeg",
+        "https://modayakamoz.com/orj/170e7d1c1a8b4d6e9156.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "7c5477d9-0bab-4056-9a60-af69cdf7a9ce/front.jpg",
+          "sha256": "4e67fa499191c82279062c845670cb9018ed991b3d499b7d17cf07e5cd7e8cff",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1398,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/front-qa.json"
+        },
+        "back": {
+          "file": "7c5477d9-0bab-4056-9a60-af69cdf7a9ce/back.jpg",
+          "sha256": "a9ec1fff57e8dfe3f853c0f87f59cafe296e3a9ad99d120723996e4ff304d231",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1398,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "7c5477d9-0bab-4056-9a60-af69cdf7a9ce/fashion_model.jpg",
+          "sha256": "e439ede2fdd6a3745c95f2df2d59c88389e6d7e2a3ff0a31b53a9b891c6f7044",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1398,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "7c5477d9-0bab-4056-9a60-af69cdf7a9ce/size_chart.jpg",
+          "sha256": "f2df597092d58e4a4eaade018ef56290facf31575f92516e71e67ad7bdd77648",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1398,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7c5477d9-0bab-4056-9a60-af69cdf7a9ce/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
