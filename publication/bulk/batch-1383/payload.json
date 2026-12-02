@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1383",
+  "created_at": "2026-12-02T17:06:30.417238+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "29ca6c7f-eff2-4f99-bc40-bdb05c7c0dff",
+      "sample": 1383,
+      "name": "Basic Tişört Bisiklet Yaka Kısa Kol Slim Fit T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 498,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a09a2ea7b18c6a09a2ea7b18e.webp",
+        "https://modayakamoz.com/orj/TY6a09a2eb70a386a09a2eb70a3c.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "29ca6c7f-eff2-4f99-bc40-bdb05c7c0dff/front.jpg",
+          "sha256": "cbc5a20e9587bb5d0d0568404af3ffae34580e8d06344954e21632dfc5bb8b30",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1383,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29ca6c7f-eff2-4f99-bc40-bdb05c7c0dff/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29ca6c7f-eff2-4f99-bc40-bdb05c7c0dff/front-qa.json"
+        }
+      }
+    }
+  ]
+}
