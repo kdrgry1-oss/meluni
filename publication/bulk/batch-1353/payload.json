@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1353",
+  "created_at": "2026-12-02T08:31:21.423747+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1ecfb695-df5c-4a37-bbc9-d8022c76dc33",
+      "sample": 1353,
+      "name": "Uzun Kollu Yarı Hakim Yakalı Geometrik Desenli Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 107,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193176-1-604d756c1eb1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193176-74b94537682f179f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193176-22f41d68ae9929cc.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1ecfb695-df5c-4a37-bbc9-d8022c76dc33/front.jpg",
+          "sha256": "0382dd683ca74ac4700cc6a8c4acf72211700d3396812aebff6f9f455ba84c5f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1353,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ecfb695-df5c-4a37-bbc9-d8022c76dc33/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ecfb695-df5c-4a37-bbc9-d8022c76dc33/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "1ecfb695-df5c-4a37-bbc9-d8022c76dc33/fashion_model.jpg",
+          "sha256": "0cb3d5e790551e19bf487521fefac156b2eed523fd3968ce36f864954992a20a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1353,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ecfb695-df5c-4a37-bbc9-d8022c76dc33/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ecfb695-df5c-4a37-bbc9-d8022c76dc33/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
