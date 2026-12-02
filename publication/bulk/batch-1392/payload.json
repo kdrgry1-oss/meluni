@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1392",
+  "created_at": "2026-12-02T20:13:01.763060+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "13b453f1-14f8-46b6-bb0a-7155163c726a",
+      "sample": 1392,
+      "name": "Uzun Kollu V Yaka Düğme Detaylı Yumoş Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 11,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8cf69d5448d0835ad390.jpeg",
+        "https://modayakamoz.com/orj/ed55c8de27cfd9eaf6c1.jpeg",
+        "https://modayakamoz.com/orj/335b22c99f5504a89e1d.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "13b453f1-14f8-46b6-bb0a-7155163c726a/front.jpg",
+          "sha256": "cf5b6cfef451f91f6229eaaffacb142c4cd24db2cc1518c79b6efc222f5f09fd",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1392,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13b453f1-14f8-46b6-bb0a-7155163c726a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13b453f1-14f8-46b6-bb0a-7155163c726a/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "13b453f1-14f8-46b6-bb0a-7155163c726a/fashion_model.jpg",
+          "sha256": "973b8dc912eb884daec46675b61319ddb1e64e4a7c45325f718b9388f34435cb",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1392,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13b453f1-14f8-46b6-bb0a-7155163c726a/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13b453f1-14f8-46b6-bb0a-7155163c726a/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
