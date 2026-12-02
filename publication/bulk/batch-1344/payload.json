@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1344",
+  "created_at": "2026-12-02T03:27:46.218200+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "af83c9d7-ed8a-4ed5-a251-c93f8294826c",
+      "sample": 1344,
+      "name": "Uzun Kollu Yuvarlak Yaka Etek Ucu Gipe Detaylı Aerobin Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 93,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193192-1-d47b0e41b9b3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193192-ad8cb60e8849dfe2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193192-3c97202b3d10c626.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193192-12ee08a8e6993947.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193192-767b3f74285d5c3d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193192-aee1326adab371f0.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "af83c9d7-ed8a-4ed5-a251-c93f8294826c/front.jpg",
+          "sha256": "dff49549b764c91422ed13260cc73a8b5ea13ae9be59bb5b46b7cfbeae9097c1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1344,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/front-qa.json"
+        },
+        "back": {
+          "file": "af83c9d7-ed8a-4ed5-a251-c93f8294826c/back.jpg",
+          "sha256": "e58482e6825c516648172687e54d858571dbe963d5ecfa1345bbc4a82c31316b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1344,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "af83c9d7-ed8a-4ed5-a251-c93f8294826c/fashion_model.jpg",
+          "sha256": "12e96804b7ec629fef2d45c7478ebb17d0ae9c1f86056e0f88a5f621a3b07b3c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1344,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "af83c9d7-ed8a-4ed5-a251-c93f8294826c/size_chart.jpg",
+          "sha256": "e0415d207711b30f43aa5a7f515f2f9f709fdef896bd87b60eb91eca064443c4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1344,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af83c9d7-ed8a-4ed5-a251-c93f8294826c/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
