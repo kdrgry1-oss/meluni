@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1343",
+  "created_at": "2026-12-02T03:20:07.168136+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "88c32055-9755-413d-ba65-11845d974aea",
+      "sample": 1343,
+      "name": "Uzun Kollu Yuvarlak Yaka Etek Ucu Gipe Detaylı Aerobin Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193286-1-2056ddca2e7d.jpg",
+        "https://modayakamoz.com/orj/janes-193286-2-0c97a186f302.jpg",
+        "https://modayakamoz.com/orj/janes-193286-3-b224ab20542c.jpg",
+        "https://modayakamoz.com/orj/janes-193286-4-144c054778d5.jpg",
+        "https://modayakamoz.com/orj/janes-193286-6-0fa0ee1d019a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "88c32055-9755-413d-ba65-11845d974aea/front.jpg",
+          "sha256": "9a1a1ff816ae2fe1a9961c55d52fb65e10afc6f359b53ffbe06ceff426eaa2c9",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1343,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88c32055-9755-413d-ba65-11845d974aea/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88c32055-9755-413d-ba65-11845d974aea/front-qa.json"
+        },
+        "back": {
+          "file": "88c32055-9755-413d-ba65-11845d974aea/back.jpg",
+          "sha256": "42715282d57767e22b44032106f6a7bcd6affed20181f01b2d0f50797b0d7a36",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1343,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88c32055-9755-413d-ba65-11845d974aea/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88c32055-9755-413d-ba65-11845d974aea/back-qa.json"
+        },
+        "size_chart": {
+          "file": "88c32055-9755-413d-ba65-11845d974aea/size_chart.jpg",
+          "sha256": "e6a7cadd72c3338fe0826c9e58324f82c17f2593d49679f4508883cda9f4ed37",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1343,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88c32055-9755-413d-ba65-11845d974aea/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88c32055-9755-413d-ba65-11845d974aea/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
