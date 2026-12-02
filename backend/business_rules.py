@@ -333,6 +333,32 @@ RULE_CATALOG = [
      "help": "Müşteri butona tıklayınca WhatsApp'ta hazır gelen mesaj."},
 
     # ---- Pazarlama & Stok ----
+    {"group": "Pazarlama & Stok", "key": "stock.marketplace_order_deduct",
+     "label": "Pazaryeri siparişinde stok düş",
+     "type": "toggle", "default": False, "options": [True, False],
+     "help": "KAPALI (varsayılan): Trendyol/Hepsiburada/Amazon'dan içe aktarılan sipariş "
+             "stoktan düşmez — stok tedarikçi XML beslemesinden geliyor ve her turda "
+             "üzerine yazılıyor, elle düşüm yalnız iki tur arasında yanlış sayı gösterir. "
+             "AÇIK: içe aktarılan sipariş kalemleri stoktan düşülür (depodan kendi "
+             "stoğunu yönetenler için). İptalde stok iadesi KAYITLI düşüm kadar yapılır; "
+             "düşüm yoksa iade de yapılmaz (hayalet stok koruması), bu yüzden kuralı "
+             "kapatmak iptallerde stok şişirmez."},
+    {"group": "Pazarlama & Stok", "key": "supplier.feed_overwrite_images",
+     "label": "Tedarikçi beslemesi mevcut ürünün görsellerini güncellesin",
+     "type": "toggle", "default": False, "options": [True, False],
+     "help": "KAPALI (varsayılan): ürün bir kez sisteme girdikten sonra besleme "
+             "görsellerine ASLA dokunmaz — panelden değiştirilen/iyileştirilen "
+             "fotoğraflar tedarikçi turunda geri alınmaz. AÇIK: besleme, görseli "
+             "panelde özel olarak işaretlenmemiş (images_custom) ürünlerin "
+             "fotoğraflarını her turda tedarikçinin fotoğraflarıyla değiştirir. "
+             "Yeni ürün ilk kez açılırken görseller her hâlükârda beslemeden gelir."},
+    {"group": "Pazarlama & Stok", "key": "supplier.stock_sync_interval_min",
+     "label": "Tedarikçi beslemesi stok eşitleme sıklığı",
+     "type": "number", "default": 30, "unit": "dakika", "options": [15, 30, 60, 120, 240],
+     "help": "Tedarikçi XML'inden stok/fiyat bu sıklıkla eşitlenir; beslemede artık "
+             "bulunmayan ürünlerin stoğu aynı turda 0'a çekilir. Zamanlayıcı 5 dakikada "
+             "bir bakar ve süresi gelmişse turu başlatır (sunucu yeniden başlatmak "
+             "gerekmez). Küçük değer stoğu tazeler ama beslemeyi daha sık indirir."},
     {"group": "Pazarlama & Stok", "key": "marketing.abandoned_cart_email_enabled", "label": "Terkedilmiş sepet e-postası",
      "type": "toggle", "default": True, "options": [True, False],
      "help": "Açıkken sepete ürün ekleyip satın almayan, e-posta ticari ileti izni olan ÜYELERE \"Seçtiklerin seni bekliyor\" e-postası gider (izinsiz/üye olmayana asla gitmez)."},

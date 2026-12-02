@@ -1370,7 +1370,11 @@ async def _run_trendyol_auto_products_sync():
             return
         # PERFORMANS: tam belge yerine hafif projeksiyon (görsel/açıklama/Ticimax blob'ları hariç).
         products = await db.products.find({"$or": [{"is_active": True}, {"trendyol_product_id": {"$exists": True, "$nin": [None, ""]}}, {"marketplace_ids.trendyol": {"$exists": True, "$nin": [None, ""]}}]}, _LIGHT_PRODUCT_PROJ).to_list(length=None)
-        res = await _sync_inventory_to_trendyol(products)
+        # only_changed: yalnız stok/fiyatı DEĞİŞEN barkodlar gönderilir. Senkron
+        # sıklığı 2 dakikaya çekildi; tüm katalog her turda itilirse günde ~10 bin
+        # istek ve neredeyse tamamı değişmemiş veri olur (Trendyol kotası kaldırmaz).
+        # Elle/toplu gönderimler etkilenmez — onlar her şeyi gönderir.
+        res = await _sync_inventory_to_trendyol(products, only_changed=True)
         await log_integration_event(
             marketplace="trendyol", action="stock_update",
             status=("success" if res.get("success") else "failed"),
@@ -4607,9 +4611,37 @@ async def _supplier_xml_enabled() -> bool:
 
 
 async def _supplier_xml_stock_tick():
-    """Tedarikçi beslemesinden stok/fiyat eşitleme (her 4 saatte bir)."""
+    """Tedarikçi beslemesinden stok/fiyat eşitleme.
+
+    Zamanlayıcı bu işi her 5 dk çağırır; TUR BAŞLATMA kararını İşletme
+    Kuralları'ndaki `supplier.stock_sync_interval_min` (varsayılan 30 dk)
+    verir. Böylece sıklık panelden değiştirilebilir ve sunucuyu yeniden
+    başlatmak gerekmez (eski hâl sabit 4 saatlik cron'du).
+
+    Aynı tur beslemede artık bulunmayan ürünlerin stoğunu 0'a çeker
+    (sync_stock → absent_products_zeroed; besleme önceki anahtarların
+    %90'ını içermiyorsa emniyet freni devreye girer, sıfırlama yapılmaz)."""
     if not await _supplier_xml_enabled():
         return
+    try:
+        from routes.deps import db as _db
+        from business_rules import get_rule as _get_rule
+        _aralik = max(5, int(await _get_rule(_db, "supplier.stock_sync_interval_min", 30) or 30))
+        _cfg = await _db.settings.find_one({"id": "supplier_xml"},
+                                           {"_id": 0, "last_stock_sync": 1}) or {}
+        _son = ((_cfg.get("last_stock_sync") or {}) or {}).get("at")
+        if _son:
+            try:
+                _sd = datetime.fromisoformat(str(_son))
+                if _sd.tzinfo is None:
+                    _sd = _sd.replace(tzinfo=timezone.utc)
+                _gecen = (datetime.now(timezone.utc) - _sd).total_seconds() / 60.0
+                if _gecen < _aralik:
+                    return      # süresi gelmedi — sessizce atla
+            except Exception:
+                pass            # damga okunamadıysa turu çalıştır
+    except Exception as _due_e:
+        logger.warning(f"[cron] stok senkron aralığı okunamadı, tur çalıştırılıyor: {_due_e}")
     try:
         from routes.supplier_xml import sync_stock
         res = await sync_stock()
@@ -5657,10 +5689,15 @@ def start_scheduler():
     # Stok/fiyat: İstanbul saatine göre her 4 saatte bir.
     # Yeni ürünler: günde 1 kez (04:30 UTC) — stok turlarından ayrı saatte,
     # ikisi aynı anda çalışıp beslemeyi iki kez indirmesin.
+    # Stok/fiyat: zamanlayıcı 5 dk'da bir BAKAR, turu başlatıp başlatmamaya
+    # İşletme Kuralları'ndaki supplier.stock_sync_interval_min karar verir
+    # (varsayılan 30 dk). Panelden değiştirilince yeniden başlatma gerekmez.
     _add(
         _supplier_xml_stock_tick,
-        CronTrigger(hour="0,4,8,12,16,20", minute=15, timezone="Europe/Istanbul"),
+        "interval",
+        minutes=5,
         id="supplier_xml_stock_sync",
+        next_run_time=datetime.now(timezone.utc) + timedelta(seconds=90),
         max_instances=1, coalesce=True,
     )
     _add(

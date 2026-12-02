@@ -36,6 +36,14 @@ on:
         type: boolean
         required: false
         default: false
+      siparis_dk:
+        description: "Sipariş çekme sıklığı (dk) — 0 = dokunma"
+        required: false
+        default: "0"
+      urun_dk:
+        description: "Trendyol'a stok/fiyat gönderme sıklığı (dk) — 0 = dokunma"
+        required: false
+        default: "0"
 
 concurrency:
   group: trendyol-siparis-backfill
@@ -101,6 +109,8 @@ jobs:
           UYGULA: ${{ github.event.inputs.uygula }}
           AC_SIPARIS: ${{ github.event.inputs.ac_siparis }}
           AC_URUN: ${{ github.event.inputs.ac_urun }}
+          SIPARIS_DK: ${{ github.event.inputs.siparis_dk }}
+          URUN_DK: ${{ github.event.inputs.urun_dk }}
         run: |
           set -euo pipefail
           KOK="${DEPLOY_PATH:-/home/${DEPLOY_USER}/apps/meluni}"
@@ -109,6 +119,7 @@ jobs:
           [ "${UYGULA}" = "true" ]     && ARGS="${ARGS} --uygula"      || true
           [ "${AC_SIPARIS}" = "true" ] && ARGS="${ARGS} --ac-siparis"  || true
           [ "${AC_URUN}" = "true" ]    && ARGS="${ARGS} --ac-urun"     || true
+          ARGS="${ARGS} --siparis-dk ${SIPARIS_DK:-0} --urun-dk ${URUN_DK:-0}"
           echo "sunucu kökü: ${KOK}"
           echo "argümanlar : ${ARGS}"
           ssh -i ~/.ssh/id_deploy -p "${DEPLOY_PORT}" \

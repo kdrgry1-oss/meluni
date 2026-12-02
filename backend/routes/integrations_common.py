@@ -628,8 +628,23 @@ def _ms_to_iso(v):
 async def _decrement_stock_for_imported_order(order_data: dict, source: str):
     """Meluni stok master — yeni içe aktarılan pazaryeri/Ticimax siparişi için
     idempotent stok DÜŞÜMÜ. Aynı sipariş tekrar senkronlanırsa stock_movements
-    guard'ı çift düşümü engeller. Kalemde barkod yoksa o kalem atlanır."""
+    guard'ı çift düşümü engeller. Kalemde barkod yoksa o kalem atlanır.
+
+    VARSAYILAN OLARAK KAPALI (İşletme Kuralları → stock.marketplace_order_deduct):
+    stok tedarikçi XML beslemesinden geliyor ve her eşitleme turunda üzerine
+    yazılıyor, dolayısıyla elle düşüm yalnız iki tur arasında yanlış sayı
+    gösteriyor. Kapalı olması iptallerde stok ŞİŞİRMEZ: _restock_order_once
+    yalnız KAYITLI düşümün kalanını iade eder ve düşüm kaydı yoksa hiç stok
+    eklemez (hayalet stok koruması, routes/orders.py::_restock_order_once)."""
     try:
+        try:
+            from business_rules import get_rule as _get_rule
+            _dus = bool(await _get_rule(db, "stock.marketplace_order_deduct", False))
+        except Exception as _gr_e:
+            logger.warning(f"[stock] pazaryeri düşüm kuralı okunamadı, DÜŞÜLMEYECEK: {_gr_e}")
+            _dus = False
+        if not _dus:
+            return
         oid = order_data.get("id") or order_data.get("order_number")
         if not oid:
             return

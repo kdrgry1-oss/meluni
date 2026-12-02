@@ -1176,6 +1176,14 @@ async def import_products(*, only_new: bool = True, limit: int = 0) -> Dict[str,
     tek_beden_esik = int(cfg.get("single_size_max_stock", SINGLE_SIZE_MAX_STOCK_DEFAULT))
     kdv_dahil = bool(cfg.get("supplier_vat_included", SUPPLIER_VAT_INCLUDED_DEFAULT))
     low_stock = deactivated = deleted = retired = 0
+    # Mevcut ürünün görselleri beslemeden TAZELENSİN mi? Varsayılan HAYIR —
+    # görseller panelden yönetiliyor (bkz. aşağıdaki yazma bloğu).
+    try:
+        from business_rules import get_rule as _get_rule
+        _gorsel_ustune_yaz = bool(await _get_rule(db, "supplier.feed_overwrite_images", False))
+    except Exception as _gr_e:
+        logger.warning(f"[supplier_xml] görsel kuralı okunamadı, görsellere DOKUNULMAYACAK: {_gr_e}")
+        _gorsel_ustune_yaz = False
     _CAT_CACHE["map"] = None  # taze oku: panelden kategori eklenmiş olabilir
     records, _ = await load_items()
     await _set_status(phase=f"{len(records)} ürün işleniyor", total=len(records))
@@ -1239,9 +1247,16 @@ async def import_products(*, only_new: bool = True, limit: int = 0) -> Dict[str,
                     if str(existing.get(_alan) or "").strip() or not doc.get(_alan):
                         doc.pop(_alan, None)
                 await db.products.update_one({"id": existing["id"]}, {"$set": doc})
+                # GÖRSELLER: ürün bir kez sisteme girdikten sonra besleme
+                # fotoğraflara VARSAYILAN OLARAK DOKUNMAZ (İşletme Kuralları →
+                # supplier.feed_overwrite_images, varsayılan KAPALI). Görselleri
+                # panelden biz değiştiriyoruz; eski davranışta `images_custom`
+                # işareti taşımayan her ürünün fotoğrafı her turda tedarikçinin
+                # fotoğraflarına geri dönüyordu. Kural açılırsa eski davranış
+                # aynen geri gelir (yalnız images_custom olmayanlar güncellenir).
                 # Kilidi yazma anında denetle: okuma sırasında başlayan bir
                 # görsel yüklemesini XML turu eski bilgiyle ezmemeli.
-                if feed_images is not None and not existing.get("images_custom"):
+                if feed_images is not None and _gorsel_ustune_yaz and not existing.get("images_custom"):
                     await db.products.update_one(
                         {"id": existing["id"], "images_custom": {"$ne": True}},
                         {"$set": {"images": feed_images}})

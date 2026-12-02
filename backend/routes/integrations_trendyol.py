@@ -3448,10 +3448,15 @@ async def sync_single_product_inventory(
             message=f"Trendyol stok senkronu başarısız ({type(exc).__name__})",
         )
         raise
-async def _sync_inventory_to_trendyol(products: list, force_quantity: int = None):
+async def _sync_inventory_to_trendyol(products: list, force_quantity: int = None,
+                                      only_changed: bool = False):
     """Ürünlerin stok+fiyatını Trendyol'a gönderir. force_quantity verilirse (ör. 0)
     her kalemin miktarı DB stoğu yerine o değere ZORLANIR (pasife-alma → 0 stok).
-    Fiyat mantığı (markup/price_diff) DEĞİŞMEZ — Trendyol salePrice/listPrice zorunlu."""
+    Fiyat mantığı (markup/price_diff) DEĞİŞMEZ — Trendyol salePrice/listPrice zorunlu.
+
+    only_changed=True ise yalnız (miktar|satış|liste) imzası son KABUL EDİLEN
+    gönderimden farklı olan barkodlar gider. Sık çalışan cron için: elle/toplu
+    gönderimler VARSAYILAN olarak her şeyi gönderir (only_changed=False)."""
     config = await get_trendyol_config()
     if not config["is_active"]:
         raise HTTPException(status_code=400, detail="Trendyol entegrasyonu yapılandırılmamış")
@@ -3508,7 +3513,37 @@ async def _sync_inventory_to_trendyol(products: list, force_quantity: int = None
     
     from datetime import datetime, timezone
     started_at = datetime.now(timezone.utc).isoformat()
-    
+
+    # ── DEĞİŞEN KALEM SÜZGECİ (yalnız cron yolunda; only_changed=True) ──────────
+    # Gönderim normalde TÜM kataloğu itiyor (değişen/değişmeyen ayrımı yok). Senkron
+    # sıklığı 2 dakikaya çekilince bu, günde ~10 bin istek ve neredeyse tamamı
+    # değişmemiş veri demek — Trendyol kotası kaldırmaz. Burada her barkodun
+    # (miktar|satış|liste) imzası saklanıp yalnız DEĞİŞENLER gönderilir.
+    # Sürüklenme koruması: imza yalnız Trendyol'un KABUL ettiği (batchRequestId
+    # dönen) gönderimden sonra yazılır; ayrıca `tam_gonderim` ile periyodik tam tur
+    # yapılabilir (çağıran only_changed=False verir).
+    atlanan_degismeyen = 0
+    if only_changed and items_to_send:
+        _onceki = {}
+        try:
+            async for _d in db.trendyol_push_state.find({}, {"_id": 0, "barcode": 1, "imza": 1}):
+                if _d.get("barcode"):
+                    _onceki[_d["barcode"]] = _d.get("imza")
+        except Exception as _ps_e:
+            logger.warning(f"[trendyol] push-state okunamadı, TAM gönderim yapılacak: {_ps_e}")
+            _onceki = None
+        if _onceki is not None:
+            def _imza(it):
+                return f"{it.get('quantity')}|{it.get('salePrice')}|{it.get('listPrice')}"
+            _degisen = [it for it in items_to_send if _onceki.get(it.get("barcode")) != _imza(it)]
+            atlanan_degismeyen = len(items_to_send) - len(_degisen)
+            items_to_send = _degisen
+            if not items_to_send:
+                # Hata DEĞİL: gönderilecek bir şey yok çünkü hiçbir şey değişmedi.
+                return {"success": True, "batch_id": "",
+                        "skipped_unchanged": atlanan_degismeyen,
+                        "message": f"Değişen stok/fiyat yok — {atlanan_degismeyen} kalem atlandı"}
+
     if not items_to_send:
         # Log failure to sync screen
         log_doc = {
@@ -3571,7 +3606,33 @@ async def _sync_inventory_to_trendyol(products: list, force_quantity: int = None
         }
         await db.trendyol_sync_logs.insert_one({**log_doc, "instance": _instance_tag()})
 
-        return {"success": True, "message": f"{len(items_to_send)} kalem ürünün stok/fiyat bilgisi Trendyol'a gönderildi.", "batch_id": batch_id}
+        # İMZA KAYDI — yalnız Trendyol KABUL ettiyse (batch_id var) yazılır. Böylece
+        # reddedilen/yarıda kalan gönderim "gönderilmiş" sayılmaz ve bir sonraki turda
+        # tekrar denenir (sessiz stok/fiyat sürüklenmesi olmaz).
+        try:
+            from pymongo import UpdateOne as _UpdateOne
+            _stamp = datetime.now(timezone.utc).isoformat()
+            _ops = [
+                _UpdateOne(
+                    {"barcode": it.get("barcode")},
+                    {"$set": {"barcode": it.get("barcode"),
+                              "imza": f"{it.get('quantity')}|{it.get('salePrice')}|{it.get('listPrice')}",
+                              "at": _stamp}},
+                    upsert=True)
+                for it in items_to_send if it.get("barcode")
+            ]
+            for _i in range(0, len(_ops), 1000):
+                await db.trendyol_push_state.bulk_write(_ops[_i:_i + 1000], ordered=False)
+        except Exception as _ps_w:
+            # İmza yazılamazsa bir sonraki tur aynı kalemleri tekrar gönderir —
+            # fazladan istek olur ama veri bozulmaz. Bu yüzden gönderim BAŞARILI sayılır.
+            logger.warning(f"[trendyol] push-state yazılamadı: {_ps_w}")
+
+        _msg = f"{len(items_to_send)} kalem ürünün stok/fiyat bilgisi Trendyol'a gönderildi."
+        if atlanan_degismeyen:
+            _msg += f" ({atlanan_degismeyen} kalem değişmediği için atlandı)"
+        return {"success": True, "message": _msg, "batch_id": batch_id,
+                "skipped_unchanged": atlanan_degismeyen}
     except Exception as e:
         logger.error(f"Trendyol inventory sync error: {str(e)}")
         log_doc = {

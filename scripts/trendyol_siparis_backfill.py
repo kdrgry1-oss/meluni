@@ -64,6 +64,35 @@ def _kisa(v, n=19):
     return ("" if v is None else str(v))[:n]
 
 
+async def _ayarlari_uygula(db, args) -> None:
+    """marketplace_accounts → trendyol otomatik senkron bayrak/sıklık güncellemesi."""
+    yaz = {}
+    if args.ac_siparis:
+        yaz["auto_sync.orders_enabled"] = True
+    if args.ac_urun:
+        yaz["auto_sync.products_enabled"] = True
+    if args.siparis_dk > 0:
+        yaz["auto_sync.orders_interval_min"] = int(args.siparis_dk)
+    if args.urun_dk > 0:
+        yaz["auto_sync.products_interval_min"] = int(args.urun_dk)
+    if not yaz:
+        return
+    print("=" * 72)
+    print("Otomatik senkron ayarları")
+    print("=" * 72)
+    r = await db.marketplace_accounts.update_one({"key": "trendyol"}, {"$set": yaz})
+    print(f"  yazılan alanlar  : {', '.join(sorted(yaz))}")
+    print(f"  güncellenen kayıt: {r.modified_count} (eşleşen: {r.matched_count})")
+    acc = await db.marketplace_accounts.find_one({"key": "trendyol"}, {"_id": 0}) or {}
+    s = acc.get("auto_sync") or {}
+    print(f"  enabled          = {bool(acc.get('enabled'))}")
+    print(f"  orders_enabled   = {bool(s.get('orders_enabled'))}  "
+          f"(aralık {s.get('orders_interval_min') or '-'} dk)")
+    print(f"  products_enabled = {bool(s.get('products_enabled'))}  "
+          f"(aralık {s.get('products_interval_min') or '-'} dk)")
+    print()
+
+
 async def _siparisleri_getir(istemci, bas_ms, bit_ms, log=print):
     """Bir tarih diliminin TÜM sayfalarını toplar."""
     hepsi = []
@@ -95,6 +124,10 @@ async def main() -> int:
                     help="auto_sync.orders_enabled = True yapar.")
     ap.add_argument("--ac-urun", action="store_true",
                     help="auto_sync.products_enabled = True yapar.")
+    ap.add_argument("--siparis-dk", type=int, default=0,
+                    help="auto_sync.orders_interval_min (0 = dokunma).")
+    ap.add_argument("--urun-dk", type=int, default=0,
+                    help="auto_sync.products_interval_min (0 = dokunma).")
     args = ap.parse_args()
 
     print(f"# .env      : {_env_yukle()}")
@@ -118,6 +151,19 @@ async def main() -> int:
                              api_secret=cfg["api_secret"], mode=cfg["mode"])
 
     # ── 1. Geçmişi dilim dilim tara ───────────────────────────────────────
+    # --gun 0 → geçmiş taraması YOK; betik yalnız ayar değiştirmek için çalışır
+    # (sıklık/bayrak güncellemesi). Beslemeyi boşuna indirmez.
+    if args.gun <= 0:
+        print("(--gun 0 → geçmiş taraması atlandı; yalnız ayarlar uygulanacak)")
+        print()
+        tum_siparisler = {}
+        yeni, mevcut = [], []
+        if not args.uygula:
+            print("PLAN KİPİ — hiçbir şey yazılmadı. Uygulamak için --uygula ver.")
+            return 0
+        await _ayarlari_uygula(db, args)
+        return 0
+
     print("=" * 72)
     print("1) Trendyol geçmişi taranıyor")
     print("=" * 72)
@@ -205,26 +251,8 @@ async def main() -> int:
     print(f"  hata         : {hata}")
     print()
 
-    # ── 4. Otomatik senkronu aç ───────────────────────────────────────────
-    if args.ac_siparis or args.ac_urun:
-        print("=" * 72)
-        print("4) Otomatik senkron açılıyor")
-        print("=" * 72)
-        yaz = {}
-        if args.ac_siparis:
-            yaz["auto_sync.orders_enabled"] = True
-        if args.ac_urun:
-            yaz["auto_sync.products_enabled"] = True
-        r = await db.marketplace_accounts.update_one({"key": "trendyol"}, {"$set": yaz})
-        print(f"  güncellenen kayıt: {r.modified_count} (eşleşen: {r.matched_count})")
-        acc = await db.marketplace_accounts.find_one({"key": "trendyol"}, {"_id": 0}) or {}
-        s = acc.get("auto_sync") or {}
-        print(f"  enabled          = {bool(acc.get('enabled'))}")
-        print(f"  orders_enabled   = {bool(s.get('orders_enabled'))}  "
-              f"(aralık {s.get('orders_interval_min') or '-'} dk)")
-        print(f"  products_enabled = {bool(s.get('products_enabled'))}  "
-              f"(aralık {s.get('products_interval_min') or '-'} dk)")
-        print()
+    # ── 4. Otomatik senkron ayarları ──────────────────────────────────────
+    await _ayarlari_uygula(db, args)
 
     # ── 5. Sonuç ──────────────────────────────────────────────────────────
     print("=" * 72)
