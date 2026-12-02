@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1402",
+  "created_at": "2026-12-02T22:14:42.990121+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "24c98532-3fce-4e0b-b342-d6ecacd3dafd",
+      "sample": 1402,
+      "name": "Üçgen Bağlamalı Çiçek Desen Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/edb747d9fc019d10972f.jpeg",
+        "https://modayakamoz.com/orj/2edb545d8673bfc1a481.jpeg",
+        "https://modayakamoz.com/orj/f17f031f2aa37521ca05.jpeg",
+        {
+          "id": "e95d3152-4542-430b-84dc-77793807a8c8",
+          "url": "https://cdn.meluni.com.tr/ai-products/24c98532-3fce-4e0b-b342-d6ecacd3dafd-olcu-oto-ab8613a8.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:23:08.020110+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "24c98532-3fce-4e0b-b342-d6ecacd3dafd/front.jpg",
+          "sha256": "52b2181ae4104eb89e635340374dc85a448c9a7d48241978aa4223d9512c954e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1402,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c98532-3fce-4e0b-b342-d6ecacd3dafd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c98532-3fce-4e0b-b342-d6ecacd3dafd/front-qa.json"
+        },
+        "back": {
+          "file": "24c98532-3fce-4e0b-b342-d6ecacd3dafd/back.jpg",
+          "sha256": "4ab6da09b9730eb4a16ba264596a65ceb59e8c515f03e544467dd453d2401e2c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1402,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c98532-3fce-4e0b-b342-d6ecacd3dafd/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c98532-3fce-4e0b-b342-d6ecacd3dafd/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "24c98532-3fce-4e0b-b342-d6ecacd3dafd/fashion_model.jpg",
+          "sha256": "b1d2b735ff4bb1a57ded8dcbb6f9b664bd5110a1d52cfbf8fd613cb794684bb0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1402,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c98532-3fce-4e0b-b342-d6ecacd3dafd/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-24c98532-3fce-4e0b-b342-d6ecacd3dafd/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
