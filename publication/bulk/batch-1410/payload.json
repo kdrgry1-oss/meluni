@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1410",
+  "created_at": "2026-12-02T23:58:49.708630+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "184360ff-7ea0-493d-96b1-a5f1d9c1fa2c",
+      "sample": 1410,
+      "name": "Uzun Kollu Yakalı Belden Tek Düğme Detaylı Atlas Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192982-1-53df41ee78.jpg",
+        "https://modayakamoz.com/orj/janes-192982-2-5a3ea5d1d2.png",
+        "https://modayakamoz.com/orj/janes-192982-3-f9f2c4cb03.png",
+        "https://modayakamoz.com/orj/janes-192982-4-514376fb35.png",
+        "https://modayakamoz.com/orj/janes-192982-5-9addd790cd.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "184360ff-7ea0-493d-96b1-a5f1d9c1fa2c/front.jpg",
+          "sha256": "5d2fead6bec6b67a7632da6137b139db020f31566ff7cdfdad78061c11918845",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1410,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-184360ff-7ea0-493d-96b1-a5f1d9c1fa2c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-184360ff-7ea0-493d-96b1-a5f1d9c1fa2c/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "184360ff-7ea0-493d-96b1-a5f1d9c1fa2c/fashion_model.jpg",
+          "sha256": "2462bfe1e020be8b506cbf1640d95c29f9096344c604c055dd48669484162b0b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1410,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-184360ff-7ea0-493d-96b1-a5f1d9c1fa2c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-184360ff-7ea0-493d-96b1-a5f1d9c1fa2c/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
