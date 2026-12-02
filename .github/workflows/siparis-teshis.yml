@@ -87,10 +87,31 @@ jobs:
               "cd '${KOK}/current/backend' && '${PY}' -" \
               < scripts/siparis_teshis.py | tee /tmp/teshis.txt
 
+      - name: Zamanlayıcı neden kalkmadı (servis + log + bağımlılık)
+        if: always()
+        env:
+          DEPLOY_HOST: ${{ secrets.SSH_HOST }}
+          DEPLOY_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PORT: ${{ secrets.SSH_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          set -euo pipefail
+          KOK="${DEPLOY_PATH:-/home/${DEPLOY_USER}/apps/meluni}"
+          ssh -i ~/.ssh/id_deploy -p "${DEPLOY_PORT}" \
+              -o StrictHostKeyChecking=yes -o BatchMode=yes \
+              "${DEPLOY_USER}@${DEPLOY_HOST}" "bash -s '${KOK}'" \
+              < scripts/zamanlayici_teshis.sh | tee /tmp/sched.txt || true
+
       - name: Özeti iş sayfasına yaz
         if: always()
         run: |
           {
+            echo '## Zamanlayıcı durumu'
+            echo
+            echo '```'
+            cat /tmp/sched.txt 2>/dev/null || echo '(çıktı yok)'
+            echo '```'
+            echo
             echo '## Sipariş teşhisi'
             echo
             echo '```'
