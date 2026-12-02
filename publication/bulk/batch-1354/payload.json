@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1354",
+  "created_at": "2026-12-02T08:54:03.941108+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3e8a7b32-c459-499a-a6a0-2e8c11338d72",
+      "sample": 1354,
+      "name": "Uzun Kollu Balıkçı Yaka Çizgili Renkli Mini Şardonlu Kaşkorsel Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/385ba138ca97bb2d0a88.jpeg",
+        "https://modayakamoz.com/orj/5ccdfe204e40b716226c.jpeg",
+        "https://modayakamoz.com/orj/c6cb534f25296bf654b2.jpeg",
+        "https://modayakamoz.com/orj/8935a6fc62345a33ea4d.jpeg",
+        "https://modayakamoz.com/orj/2a151fc185c0007b71bb.jpeg",
+        {
+          "id": "a4a38d43-82c0-4f9e-98c2-a47c6b18f355",
+          "url": "https://cdn.meluni.com.tr/ai-products/3e8a7b32-c459-499a-a6a0-2e8c11338d72-olcu-oto-41d0f114.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-16T05:22:49.391939+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "3e8a7b32-c459-499a-a6a0-2e8c11338d72/front.jpg",
+          "sha256": "1f3af2ec345e7ed6fc9845d4532709e369bf3e0ba4d40781ea0a59f4a193ac72",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1354,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3e8a7b32-c459-499a-a6a0-2e8c11338d72/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3e8a7b32-c459-499a-a6a0-2e8c11338d72/front-qa.json"
+        },
+        "back": {
+          "file": "3e8a7b32-c459-499a-a6a0-2e8c11338d72/back.jpg",
+          "sha256": "b13474c54b22ace7578f11743709ccbfc6791e1b26db0c0e3f1ca4747e7ba12a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1354,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3e8a7b32-c459-499a-a6a0-2e8c11338d72/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3e8a7b32-c459-499a-a6a0-2e8c11338d72/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "3e8a7b32-c459-499a-a6a0-2e8c11338d72/fashion_model.jpg",
+          "sha256": "f7cd87c74108f01c4c599ff8948cbd9ec2ccc5304f1d6a0ab7ce70f8b1a3320b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1354,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3e8a7b32-c459-499a-a6a0-2e8c11338d72/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3e8a7b32-c459-499a-a6a0-2e8c11338d72/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
