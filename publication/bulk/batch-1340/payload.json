@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1340",
+  "created_at": "2026-12-02T02:14:36.611463+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c399b536-18b7-4988-acff-b0aa3a3849b2",
+      "sample": 1340,
+      "name": "Uzun Kollu Ribana Detay Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 118,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c4d7c89bc24ecbcabeac.jpeg",
+        "https://modayakamoz.com/orj/e0f32bba6c7e8b0f8956.jpeg",
+        "https://modayakamoz.com/orj/736307b0b6162e937d2b.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "c399b536-18b7-4988-acff-b0aa3a3849b2/front.jpg",
+          "sha256": "daf9c5a8518ab9ab53f5cddca2e3f1cdb2c8f9c9ab206eaac0ad7e3636815d3b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1340,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c399b536-18b7-4988-acff-b0aa3a3849b2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c399b536-18b7-4988-acff-b0aa3a3849b2/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "c399b536-18b7-4988-acff-b0aa3a3849b2/fashion_model.jpg",
+          "sha256": "3a60078b7729a6c6c3e6062a10a390ef84875f1e0eb8f76134ac7326c6bc81ef",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1340,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c399b536-18b7-4988-acff-b0aa3a3849b2/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c399b536-18b7-4988-acff-b0aa3a3849b2/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
