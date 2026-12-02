@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1379",
+  "created_at": "2026-12-02T16:00:09.744548+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0bd3f601-2370-431c-891b-fb5bbc8fc07f",
+      "sample": 1379,
+      "name": "Uzun Kollu Fermuarlı Kısa Modal Mor Ceket ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 87,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8b77515f228286d44be8.jpeg",
+        "https://modayakamoz.com/orj/8dad028535772fac084e.jpeg",
+        "https://modayakamoz.com/orj/5b3b2a5394e7175d6c37.jpeg",
+        "https://modayakamoz.com/orj/cad3245412c8f942f799.jpeg",
+        "https://modayakamoz.com/orj/91c3b7372bf534084e3c.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "0bd3f601-2370-431c-891b-fb5bbc8fc07f/front.jpg",
+          "sha256": "84502264a46146d17102a9dd3283bd8d2dfed99dedab36c1046f9cb2da632f49",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1379,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0bd3f601-2370-431c-891b-fb5bbc8fc07f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0bd3f601-2370-431c-891b-fb5bbc8fc07f/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "0bd3f601-2370-431c-891b-fb5bbc8fc07f/fashion_model.jpg",
+          "sha256": "008a65f93d7f5a83aeb2683e7b72d1c5a6be3ce135cb31f6ad27c413c3f2d7f5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1379,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0bd3f601-2370-431c-891b-fb5bbc8fc07f/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0bd3f601-2370-431c-891b-fb5bbc8fc07f/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "0bd3f601-2370-431c-891b-fb5bbc8fc07f/size_chart.jpg",
+          "sha256": "c23599ef92ade8f7517e9b5d63e1c755169e8ac150c38ccfc169bafdd51dfdd8",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1379,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0bd3f601-2370-431c-891b-fb5bbc8fc07f/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0bd3f601-2370-431c-891b-fb5bbc8fc07f/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
