@@ -1,0 +1,48 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1358",
+  "created_at": "2026-12-02T10:56:59.555193+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e6533429-689a-4b19-a228-f22d5a4b5396",
+      "sample": 1358,
+      "name": "Uzun Kollu Hakim Yaka Detaylı Damlalı Çift Renkli Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192600-1-07ba3b6d37.jpg",
+        "https://modayakamoz.com/orj/janes-192600-2-9222adf115.jpg",
+        "https://modayakamoz.com/orj/janes-192600-3-f75064ab25.jpg",
+        "https://modayakamoz.com/orj/janes-192600-4-6f0dd1aaf4.jpg",
+        "https://modayakamoz.com/orj/janes-192600-8-5e8596df2e.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e6533429-689a-4b19-a228-f22d5a4b5396/front.jpg",
+          "sha256": "74fd31e8d35501d4068248f721cf38c775b9dce452087381e42c5630233c5862",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1358,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6533429-689a-4b19-a228-f22d5a4b5396/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6533429-689a-4b19-a228-f22d5a4b5396/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "e6533429-689a-4b19-a228-f22d5a4b5396/fashion_model.jpg",
+          "sha256": "8e1e004ba7c3f69af0879e17d461efcbaa08d926c494e9cb0fd22aebc96b1767",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1358,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6533429-689a-4b19-a228-f22d5a4b5396/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6533429-689a-4b19-a228-f22d5a4b5396/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "e6533429-689a-4b19-a228-f22d5a4b5396/size_chart.jpg",
+          "sha256": "e6fbbb49a59e3c95c4999d0c02b2202509f1d047ed51960446baeba6b72a75d6",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1358,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6533429-689a-4b19-a228-f22d5a4b5396/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6533429-689a-4b19-a228-f22d5a4b5396/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
