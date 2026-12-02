@@ -4916,7 +4916,23 @@ def start_scheduler():
     def _add(fn, *a, **k):
         # A2.8: her iş lider-sarmalıyla eklenir (çok-instance'ta çift çalışmayı önler).
         # Dış-entegrasyon işleri ayrıca global outbound-pause anahtarına bağlanır (sıklık DEĞİŞMEZ).
-        return _scheduler.add_job(_lead(_outbound_guard(_as_system_job(fn, k.get("id") or ""))), *a, **k)
+        #
+        # DAYANIKLILIK (2026-12): tek bir iş eklenemediğinde İSTİSNA YUKARI ÇIKMAZ.
+        # Önceden çıkıyordu ve start_scheduler() aşağıdaki _scheduler.start()
+        # satırına varmadan kesiliyordu → zamanlayıcı HİÇ başlamıyor, server.py'deki
+        # try/except da hatayı tek satır warning'e indirdiği için sorun 52 gün
+        # görünmedi (çakışan iş kimliği: security_log_retention_purge). Artık
+        # bozuk/çakışan tek bir kayıt diğer ~80 işi öldürmez; hata ERROR seviyesinde
+        # loglanır ki fark edilsin.
+        try:
+            return _scheduler.add_job(
+                _lead(_outbound_guard(_as_system_job(fn, k.get("id") or ""))), *a, **k)
+        except Exception as _add_err:
+            logger.error(
+                "[scheduler] İŞ EKLENEMEDİ id=%s (%s: %s) — diğer işler etkilenmedi",
+                k.get("id") or getattr(fn, "__name__", "?"),
+                type(_add_err).__name__, _add_err)
+            return None
     # Lider lease heartbeat (fencing): lease'i yalnız sahibi uzatır; lider-sarmalı DEĞİL.
     _scheduler.add_job(
         _leader_heartbeat,
@@ -5661,14 +5677,12 @@ def start_scheduler():
         max_instances=1, coalesce=True,
     )
     # §7 — Güvenlik/audit/SP-API log retention: ≥12 ay sakla, aşanı temizle. Haftalık (Pzt 04:00 UTC).
-    _add(
-        _security_log_retention_purge,
-        CronTrigger(day_of_week="mon", hour=4, minute=0),
-        id="security_log_retention_purge",
-        next_run_time=datetime.now(timezone.utc) + timedelta(minutes=5),
-        max_instances=1, coalesce=True,
-    )
-    # §7 — Güvenlik/audit/SP-API log retention: ≥12 ay sakla, aşanı temizle. Haftalık (Pzt 04:00 UTC).
+    # DİKKAT: Bu blok bir dönem İKİ KEZ yapıştırılmıştı. İkinci ekleme APScheduler'da
+    # ConflictingIdError atıyor, istisna start_scheduler()'ı _scheduler.start()
+    # satırına VARMADAN kesiyordu → 11 Eki–2 Ara arası sunucuda HİÇBİR zamanlanmış
+    # iş koşmadı (sipariş çekme, XML aktarımı, ödenmemiş sipariş süpürme, kargo
+    # takibi). Tek belirti server.py'de "Scheduler start warning: ..." satırıydı.
+    # Kopyayı çoğaltma; _add artık çakışmayı yutuyor ama kök neden budur.
     _add(
         _security_log_retention_purge,
         CronTrigger(day_of_week="mon", hour=4, minute=0),
@@ -5748,7 +5762,15 @@ def start_scheduler():
         coalesce=True,
     )
     _scheduler.start()
-    logger.info("[scheduler] Background scheduler started (auto-cancel every 30 min + marketplace auto-sync every 1 min + abandoned cart e-mail every 30 min; Ticimax sync disabled)")
+    # İş SAYISI da loglanır: "started" satırı varken sayı 0/beklenenden düşükse
+    # kayıt aşamasında bir şey elenmiş demektir (bkz. _add içindeki ERROR kaydı).
+    try:
+        _is_sayisi = len(_scheduler.get_jobs())
+    except Exception:
+        _is_sayisi = -1
+    logger.info(
+        "[scheduler] Background scheduler started — %s iş kayıtlı (auto-cancel 30 dk + "
+        "pazaryeri senkron 1 dk + terkedilmiş sepet 30 dk; Ticimax kapalı)", _is_sayisi)
     return _scheduler
 
 

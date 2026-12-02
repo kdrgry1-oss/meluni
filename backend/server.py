@@ -509,7 +509,20 @@ async def lifespan(app: FastAPI):
         except Exception as _llm_e:
             logger.warning(f"loop lag monitor başlatılamadı: {_llm_e}")
     except Exception as e:
-        logger.warning(f"Scheduler start warning: {e}")
+        # ERROR + traceback: bu dal bir kez WARNING olarak sessizce geçtiği için
+        # 11 Eki–2 Ara arası zamanlayıcı hiç başlamadı ve KİMSE fark etmedi
+        # (uygulama normal açılıyor, API 200 dönüyor, panel çalışıyor — yalnız
+        # zamanlanmış işler ölü). Bir daha olursa log'da göze batsın.
+        logger.error("Scheduler BAŞLATILAMADI — zamanlanmış işler ÇALIŞMAYACAK: %s",
+                     e, exc_info=True)
+    # Başlatma istisna atmasa bile gerçekten koşuyor mu? (sessiz ölümü yakalar)
+    try:
+        from scheduler import _scheduler as _sch_chk
+        if _sch_chk is None or not getattr(_sch_chk, "running", False):
+            logger.error("Scheduler ÇALIŞMIYOR (running=False) — zamanlanmış işler ölü; "
+                         "sipariş çekme / stok senkronu / XML aktarımı koşmaz.")
+    except Exception as _sch_chk_e:
+        logger.warning(f"Scheduler durum kontrolü yapılamadı: {_sch_chk_e}")
 
     # Start Trendyol stuck barcode retry queue (saatte bir)
     try:
