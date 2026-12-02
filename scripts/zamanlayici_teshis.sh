@@ -34,6 +34,26 @@ echo "### scheduler / hata log satırları (son 6 saat)"
   || echo '(eşleşen satır yok)'
 echo
 
+# Cron İŞ ÇIKTILARI ayrı desen: "[cron] ..." satırları yukarıdaki desene
+# takılmıyordu (içinde scheduler/error geçmiyor) → bir turun BAŞLAYIP
+# bitmediğini göremiyorduk. Tedarikçi/pazaryeri turları burada görünür.
+echo "### cron iş çıktıları (son 6 saat)"
+{
+  journalctl -u "$SVC" --since '-6h' --no-pager 2>/dev/null \
+    || sudo -n journalctl -u "$SVC" --since '-6h' --no-pager 2>/dev/null \
+    || echo '(journalctl okunamadı)'
+} | grep -iE '\[cron\]|tedarik|supplier_xml|stok senkron|Executing job|Job ".*" executed|Running job|maximum number of running instances' \
+  | tail -40 || echo '(eşleşen satır yok)'
+echo
+
+echo "### servis log kuyruğu (son 25 satır, ham)"
+{
+  journalctl -u "$SVC" --no-pager -n 25 2>/dev/null \
+    || sudo -n journalctl -u "$SVC" --no-pager -n 25 2>/dev/null \
+    || echo '(journalctl okunamadı)'
+} | tail -25 || true
+echo
+
 echo "### apscheduler kurulu mu"
 "$PY" -c 'import apscheduler; print("apscheduler", apscheduler.__version__)' 2>&1 | tail -5 || true
 echo
