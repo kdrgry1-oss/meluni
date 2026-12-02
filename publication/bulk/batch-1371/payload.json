@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1371",
+  "created_at": "2026-12-02T14:11:31.412283+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c907fc97-b31f-4579-b5a2-46faba146369",
+      "sample": 1371,
+      "name": "Sıfır Kol Sırt Çapraz Detay Triko Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 115,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8fb19351102c8bb3a40fbf04fd689b4b.jpeg",
+        "https://modayakamoz.com/orj/e3f847ba238d6167b9f173b7f04b9569.jpeg",
+        "https://modayakamoz.com/orj/71249b8ef6e2a0d35319df996f00df69.jpeg",
+        "https://modayakamoz.com/orj/b1cb8b65cc3e98ad8f63.jpeg",
+        "https://modayakamoz.com/orj/a2567a38260332113714.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "c907fc97-b31f-4579-b5a2-46faba146369/front.jpg",
+          "sha256": "734fecc748780ad207e8340cab1573b11fb8ac671306791fc49285b7deebfbe7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1371,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c907fc97-b31f-4579-b5a2-46faba146369/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c907fc97-b31f-4579-b5a2-46faba146369/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "c907fc97-b31f-4579-b5a2-46faba146369/fashion_model.jpg",
+          "sha256": "c8096d795229d5eb37bb3a0580fa948981b1c7d0c39e31d8263bdf4787ad986c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1371,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c907fc97-b31f-4579-b5a2-46faba146369/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c907fc97-b31f-4579-b5a2-46faba146369/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
