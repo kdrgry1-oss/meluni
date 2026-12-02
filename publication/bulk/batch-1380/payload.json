@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1380",
+  "created_at": "2026-12-02T16:20:51.013288+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a561a59c-3a93-47d0-b020-43ed6376f435",
+      "sample": 1380,
+      "name": "Ip Askılı Beli ve Sırtı Dantelli Leopar Desenli Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1628acba3f35bbdf85d2.jpeg",
+        "https://modayakamoz.com/orj/d103c88b27a6b4ffdee2.jpeg",
+        "https://modayakamoz.com/orj/7d06f3c9d90f1e2dbc6f.jpeg",
+        "https://modayakamoz.com/orj/f8e6e0ed2e877c339c04.jpeg",
+        {
+          "id": "8b8bb4e9-462b-4727-8dba-5aed14b64a31",
+          "url": "https://cdn.meluni.com.tr/ai-products/b661b392-0129-412c-a951-7b31b0b0b92c-olcu-oto-9ce5ef1f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-12T05:19:33.237051+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "a561a59c-3a93-47d0-b020-43ed6376f435/front.jpg",
+          "sha256": "cc53e3e0ad42e664c24325a55a59fc90a19e45eb863468144a7f510e022d6ea3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1380,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/front-qa.json"
+        },
+        "back": {
+          "file": "a561a59c-3a93-47d0-b020-43ed6376f435/back.jpg",
+          "sha256": "2b9e70109577a0f3d74e7930778fdd68561cc30e7f228b37a823cb100d193511",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1380,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "a561a59c-3a93-47d0-b020-43ed6376f435/fashion_model.jpg",
+          "sha256": "f957f6c6fd0c5c3ea13c067e4081e42a32444de94c81ca81df8cc7b0a053dd25",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1380,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "a561a59c-3a93-47d0-b020-43ed6376f435/size_chart.jpg",
+          "sha256": "2612e6f2b2e3610636ce2b0fdf34184d5ef2b95423ec314d93dc24f0e8e127c2",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1380,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a561a59c-3a93-47d0-b020-43ed6376f435/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
