@@ -4621,7 +4621,13 @@ async def _supplier_xml_stock_tick():
     Aynı tur beslemede artık bulunmayan ürünlerin stoğunu 0'a çeker
     (sync_stock → absent_products_zeroed; besleme önceki anahtarların
     %90'ını içermiyorsa emniyet freni devreye girer, sıfırlama yapılmaz)."""
+    # TEŞHİS: turun hangi dalda durduğu log'dan görünsün. Önceden her sessiz
+    # çıkış (besleme kapalı / süresi gelmedi) hiçbir iz bırakmıyordu; iş
+    # "executed successfully" diyip anında bitiyor ve neden koşmadığı
+    # anlaşılmıyordu.
     if not await _supplier_xml_enabled():
+        logger.info("[cron] tedarikçi stok senkronu ATLANDI: besleme kapalı "
+                    "(supplier_xml.enabled / url_enc)")
         return
     try:
         from routes.deps import db as _db
@@ -4637,13 +4643,16 @@ async def _supplier_xml_stock_tick():
                     _sd = _sd.replace(tzinfo=timezone.utc)
                 _gecen = (datetime.now(timezone.utc) - _sd).total_seconds() / 60.0
                 if _gecen < _aralik:
-                    return      # süresi gelmedi — sessizce atla
+                    logger.info("[cron] tedarikçi stok senkronu ATLANDI: süresi gelmedi "
+                                "(%.0f dk geçti, aralık %s dk)", _gecen, _aralik)
+                    return
             except Exception:
                 pass            # damga okunamadıysa turu çalıştır
     except Exception as _due_e:
         logger.warning(f"[cron] stok senkron aralığı okunamadı, tur çalıştırılıyor: {_due_e}")
     try:
         from routes.supplier_xml import sync_stock
+        logger.info("[cron] tedarikçi stok senkronu BAŞLIYOR")
         res = await sync_stock()
         logger.info(f"[cron] tedarikçi stok senkronu: {res}")
     except Exception as e:
