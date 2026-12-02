@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1356",
+  "created_at": "2026-12-02T09:51:56.665484+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4c4b0140-0967-4853-a79c-81436a865dfd",
+      "sample": 1356,
+      "name": "Uzun Kollu Bisiklet Yaka Fırfırlı Puantiyeli Kısa Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/07af685fa4955bbb136a.jpeg",
+        "https://modayakamoz.com/orj/3e764a755a2b1d2c1098.jpeg",
+        "https://modayakamoz.com/orj/0d40f35877601f1be1d3.jpeg",
+        "https://modayakamoz.com/orj/c914388bf5615882c27c.jpeg",
+        "https://modayakamoz.com/orj/5a3e365eabcbe80348ad.jpeg",
+        {
+          "id": "9259e52e-199d-4fab-9460-047495c8c3b2",
+          "url": "https://cdn.meluni.com.tr/ai-products/4c4b0140-0967-4853-a79c-81436a865dfd-olcu-oto-af1ab6a6.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-16T05:21:41.807277+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "9259e52e-199d-4fab-9460-047495c8c3b2",
+        "url": "https://cdn.meluni.com.tr/ai-products/4c4b0140-0967-4853-a79c-81436a865dfd-olcu-oto-af1ab6a6.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-16T05:21:41.807277+00:00"
+      },
+      "assets": {
+        "front": {
+          "file": "4c4b0140-0967-4853-a79c-81436a865dfd/front.jpg",
+          "sha256": "ba88b227f26f87a6bb765ada3be48ccd468ebc0a91a72c0d7d3bae95b5720b01",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1356,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c4b0140-0967-4853-a79c-81436a865dfd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c4b0140-0967-4853-a79c-81436a865dfd/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "4c4b0140-0967-4853-a79c-81436a865dfd/fashion_model.jpg",
+          "sha256": "adfa879c651425770964f4c5ce320ed77f75ed0fc23e681afe59047042a4fdc5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1356,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c4b0140-0967-4853-a79c-81436a865dfd/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c4b0140-0967-4853-a79c-81436a865dfd/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "4c4b0140-0967-4853-a79c-81436a865dfd/size_chart.jpg",
+          "sha256": "d61ff8cf9d64ca3993da031c3dde54c7ba210fb4d63e8ba0b0997e46217e9d94",
+          "qa_status": "visual_and_numeric_source_qa_pass_same_shoot_variant",
+          "sample": 1356,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c4b0140-0967-4853-a79c-81436a865dfd/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c4b0140-0967-4853-a79c-81436a865dfd/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
