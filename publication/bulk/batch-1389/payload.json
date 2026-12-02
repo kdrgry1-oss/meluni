@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1389",
+  "created_at": "2026-12-02T19:36:52.667190+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "16426d57-fa60-48e0-b510-0bb15a1cc3f8",
+      "sample": 1389,
+      "name": "Uzun Kollu Hakim Yaka Düğmeli Kısa Süet Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ee16d9f65fda3cf93dd2.jpeg",
+        "https://modayakamoz.com/orj/08a6260072590a9cfb33.jpeg",
+        "https://modayakamoz.com/orj/a3e4478498a5c1c52d18.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "16426d57-fa60-48e0-b510-0bb15a1cc3f8/front.jpg",
+          "sha256": "ef1d843e3e316eacbd0d4856057cffee785830069fd3a6ee495590c1fc254cae",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1389,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16426d57-fa60-48e0-b510-0bb15a1cc3f8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16426d57-fa60-48e0-b510-0bb15a1cc3f8/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "16426d57-fa60-48e0-b510-0bb15a1cc3f8/fashion_model.jpg",
+          "sha256": "e258d050f923dc9e8fa4f10394c316f96ce8cd8b0135f44f3f9436a09099d501",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1389,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16426d57-fa60-48e0-b510-0bb15a1cc3f8/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16426d57-fa60-48e0-b510-0bb15a1cc3f8/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
