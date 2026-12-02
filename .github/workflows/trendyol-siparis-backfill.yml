@@ -1,0 +1,133 @@
+name: Trendyol Sipariş Backfill
+
+# Otomatik sipariş çekmeyi AÇAR ve geçmiş siparişleri panele alır.
+#
+# Neden gerekli: marketplace_accounts → trendyol üzerinde
+# auto_sync.orders_enabled hiç açılmamıştı, bu yüzden Trendyol siparişleri
+# panele hiç düşmedi. Scheduler açıldığında yalnız SON 14 GÜNE bakar; daha
+# eski siparişler asla gelmez. Bu workflow 3 aylık (ayarlanabilir) geçmişi
+# dilim dilim çeker.
+#
+# VARSAYILAN GÜVENLİ: `uygula` kapalıyken yalnız PLAN basar, hiçbir şey
+# yazılmaz. Yazmak için Run workflow ekranında `uygula` = true seçilmeli.
+#
+# Deploy ile AYNI secret'ları kullanır (SSH_HOST / SSH_USER / SSH_PRIVATE_KEY
+# / SSH_KNOWN_HOSTS, opsiyonel SSH_PORT / DEPLOY_PATH).
+
+on:
+  workflow_dispatch:
+    inputs:
+      gun:
+        description: "Kaç günlük geçmiş çekilsin (92 ≈ 3 ay)"
+        required: false
+        default: "92"
+      uygula:
+        description: "YAZ: siparişleri ekle/güncelle, stok düş (false = yalnız plan)"
+        type: boolean
+        required: false
+        default: false
+      ac_siparis:
+        description: "Otomatik SİPARİŞ çekmeyi aç (orders_enabled)"
+        type: boolean
+        required: false
+        default: false
+      ac_urun:
+        description: "Otomatik ÜRÜN/STOK göndermeyi aç (products_enabled)"
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: trendyol-siparis-backfill
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  backfill:
+    name: Sunucuda backfill
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 45
+
+    steps:
+      - name: Kodu al
+        uses: actions/checkout@v4
+
+      - name: Gerekli secret'ları doğrula
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          eksik=""
+          [ -n "${SSH_HOST}" ]        || eksik="${eksik} SSH_HOST"
+          [ -n "${SSH_USER}" ]        || eksik="${eksik} SSH_USER"
+          [ -n "${SSH_PRIVATE_KEY}" ] || eksik="${eksik} SSH_PRIVATE_KEY"
+          if [ -n "${eksik}" ]; then
+            echo "::error::Eksik secret:${eksik}"
+            exit 1
+          fi
+
+      - name: SSH anahtarını hazırla
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT || '22' }}
+        run: |
+          set -euo pipefail
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          if [ -n "$SSH_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          else
+            echo "::warning::SSH_KNOWN_HOSTS tanımlı değil; host anahtarı doğrulanmadan alınıyor."
+            ssh-keyscan -p "$SSH_PORT" -H "$SSH_HOST" > ~/.ssh/known_hosts 2>/dev/null
+          fi
+          chmod 644 ~/.ssh/known_hosts
+          test -s ~/.ssh/known_hosts
+
+      - name: Backfill'i çalıştır
+        env:
+          DEPLOY_HOST: ${{ secrets.SSH_HOST }}
+          DEPLOY_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PORT: ${{ secrets.SSH_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          GUN: ${{ github.event.inputs.gun }}
+          UYGULA: ${{ github.event.inputs.uygula }}
+          AC_SIPARIS: ${{ github.event.inputs.ac_siparis }}
+          AC_URUN: ${{ github.event.inputs.ac_urun }}
+        run: |
+          set -euo pipefail
+          KOK="${DEPLOY_PATH:-/home/${DEPLOY_USER}/apps/meluni}"
+          PY="${KOK}/shared/venv/bin/python"
+          ARGS="--gun ${GUN:-92}"
+          [ "${UYGULA}" = "true" ]     && ARGS="${ARGS} --uygula"      || true
+          [ "${AC_SIPARIS}" = "true" ] && ARGS="${ARGS} --ac-siparis"  || true
+          [ "${AC_URUN}" = "true" ]    && ARGS="${ARGS} --ac-urun"     || true
+          echo "sunucu kökü: ${KOK}"
+          echo "argümanlar : ${ARGS}"
+          ssh -i ~/.ssh/id_deploy -p "${DEPLOY_PORT}" \
+              -o StrictHostKeyChecking=yes -o BatchMode=yes \
+              "${DEPLOY_USER}@${DEPLOY_HOST}" \
+              "cd '${KOK}/current/backend' && '${PY}' - ${ARGS}" \
+              < scripts/trendyol_siparis_backfill.py | tee /tmp/backfill.txt
+
+      - name: Özeti iş sayfasına yaz
+        if: always()
+        run: |
+          {
+            echo '## Trendyol sipariş backfill'
+            echo
+            echo '```'
+            cat /tmp/backfill.txt 2>/dev/null || echo '(çıktı yok — adım başarısız)'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Anahtarı temizle
+        if: always()
+        run: rm -f ~/.ssh/id_deploy
