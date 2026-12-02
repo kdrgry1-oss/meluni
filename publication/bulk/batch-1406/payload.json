@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1406",
+  "created_at": "2026-12-02T23:17:20.251818+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a5a64c19-4ba2-4309-bf44-21cd228772b4",
+      "sample": 1406,
+      "name": "Uzun Kollu Yarı Balıkçı Yaka Nervürlü Viskon Iki Iplik Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 60,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7a6caf637086801f27be.jpeg",
+        "https://modayakamoz.com/orj/0a38f90349f38161232144c1a6b56402.jpg",
+        "https://modayakamoz.com/orj/c839bea22aebe87dce7d231836b3845b.jpg",
+        "https://modayakamoz.com/orj/a685356f753c1c258671a06637327874.jpg",
+        "https://modayakamoz.com/orj/4e366664726ff417d056.jpeg",
+        "https://modayakamoz.com/orj/b439202f489ded3cfdbe.jpeg",
+        "https://modayakamoz.com/orj/d0019ba5b4f566e74a4f.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a5a64c19-4ba2-4309-bf44-21cd228772b4/front.jpg",
+          "sha256": "5991adf8c30ebbef4921cc8221fae57fa504bac2c2dfbfc416fb08434cbb1dca",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1406,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5a64c19-4ba2-4309-bf44-21cd228772b4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5a64c19-4ba2-4309-bf44-21cd228772b4/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "a5a64c19-4ba2-4309-bf44-21cd228772b4/fashion_model.jpg",
+          "sha256": "b98ba3f0ebcbc60949b88c46eb8886741aac305ce685856406bafffdaaac65dc",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1406,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5a64c19-4ba2-4309-bf44-21cd228772b4/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5a64c19-4ba2-4309-bf44-21cd228772b4/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
