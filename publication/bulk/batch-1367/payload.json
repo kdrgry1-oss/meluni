@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1367",
+  "created_at": "2026-12-02T13:01:00.630673+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5",
+      "sample": 1367,
+      "name": "Uzun Kollu Omuzlardan Şerit Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 53,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194183-1-0463d17b2d99.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194183-6d0bca57ede32d14.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194183-2619a30f2b3e3a25.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194183-acf7f1e917024e02.jpg"
+      ],
+      "assets": {
+        "back": {
+          "file": "b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/back.jpg",
+          "sha256": "a9400363d77762e1854087434ca225a5ab20b6a7ce6d3cf4e762f42ac09bf65d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1367,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/fashion_model.jpg",
+          "sha256": "11bb7aa2b67462331972e39a54a4aaebf0a5a09989a1b33773bae4fbd9c996a5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1367,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/size_chart.jpg",
+          "sha256": "0de245f970170f76d5bf7f39251a48b3c3175c699aa051b881210bd9bb10b992",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1367,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b52a10cf-ef6c-47b1-9fa9-9e40c63e43a5/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
