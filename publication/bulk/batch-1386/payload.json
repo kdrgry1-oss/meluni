@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1386",
+  "created_at": "2026-12-02T18:03:24.140284+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e34dd832-02df-4660-8ab5-b13be237dded",
+      "sample": 1386,
+      "name": "Uzun Kollu Dalgalı V Yakalı Dantelli Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 212,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192913-1-b0671783d6.jpg",
+        "https://modayakamoz.com/orj/janes-192913-2-e1db8b2cac.jpg",
+        "https://modayakamoz.com/orj/janes-192913-3-a1b4b6e753.jpg",
+        "https://modayakamoz.com/orj/janes-192913-6-26ba4ed58f.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e34dd832-02df-4660-8ab5-b13be237dded/front.jpg",
+          "sha256": "819a5ab2dfafe4a9c1182a8cb799c30d80ef91440488dd46faceb75a56dfc5c1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1386,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e34dd832-02df-4660-8ab5-b13be237dded/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e34dd832-02df-4660-8ab5-b13be237dded/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "e34dd832-02df-4660-8ab5-b13be237dded/fashion_model.jpg",
+          "sha256": "9bcc319437a8244098cb9161650bca40a944cee5303bd28c5b1db04d4a853ef1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1386,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e34dd832-02df-4660-8ab5-b13be237dded/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e34dd832-02df-4660-8ab5-b13be237dded/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "e34dd832-02df-4660-8ab5-b13be237dded/size_chart.jpg",
+          "sha256": "e7d8ec49dd2876d3fb5a1922afad1e1e717b0f17b716c08812f266fa44291a69",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1386,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e34dd832-02df-4660-8ab5-b13be237dded/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e34dd832-02df-4660-8ab5-b13be237dded/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
