@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1350",
+  "created_at": "2026-12-02T06:28:57.142945+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2f14873-ce20-437b-ac77-5243a457b156",
+      "sample": 1350,
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Desenli Modal Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 25,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193253-1-7c4cd44a1567.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193253-72117f1db800e8ff.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193253-295accff0161ad43.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193253-f2eea401a8a18199.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193253-dba2349bef7530bc.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b2f14873-ce20-437b-ac77-5243a457b156/front.jpg",
+          "sha256": "f0db45169c0ecda9def5712355c500d3243a81bc7cb18ecf847e27b66c0fd620",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1350,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f14873-ce20-437b-ac77-5243a457b156/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f14873-ce20-437b-ac77-5243a457b156/front-qa.json"
+        },
+        "back": {
+          "file": "b2f14873-ce20-437b-ac77-5243a457b156/back.jpg",
+          "sha256": "574aaa92c2912f6234834c37d105384632295987b568c4ad07f35701fc14f75a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1350,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f14873-ce20-437b-ac77-5243a457b156/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f14873-ce20-437b-ac77-5243a457b156/back-qa.json"
+        }
+      }
+    }
+  ]
+}
