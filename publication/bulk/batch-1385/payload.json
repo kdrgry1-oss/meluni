@@ -1,0 +1,31 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1385",
+  "created_at": "2026-12-02T17:51:13.271982+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8ea19394-9a63-4640-9e8a-7f18c5c51c16",
+      "sample": 1385,
+      "name": "Uzun Kollu Bisiklet Yaka ve Yırtmaç Detaylı Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6cbbafc6ebae16eb8abb.jpeg",
+        "https://modayakamoz.com/orj/3bbd19011f3cf220b02a.jpeg",
+        "https://modayakamoz.com/orj/6c20999dda982e9f109f.jpeg",
+        "https://modayakamoz.com/orj/014c687b4b1d35346a06.jpeg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "8ea19394-9a63-4640-9e8a-7f18c5c51c16/size_chart.jpg",
+          "sha256": "fd137b6aba285f1fbe88a95d816612767e084e96de60243e39840309c8ccce0c",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1385,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ea19394-9a63-4640-9e8a-7f18c5c51c16/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ea19394-9a63-4640-9e8a-7f18c5c51c16/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
