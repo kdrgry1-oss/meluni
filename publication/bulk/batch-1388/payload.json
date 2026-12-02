@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1388",
+  "created_at": "2026-12-02T18:23:36.948303+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fceff613-4d2d-416f-b24e-810790ede617",
+      "sample": 1388,
+      "name": "Uzun Kollu Kayık Yaka Triko Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a23ff67866bfaf731b25.jpeg",
+        "https://modayakamoz.com/orj/d87d8a58202efc7508b742ea590c5d47.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "fceff613-4d2d-416f-b24e-810790ede617/front.jpg",
+          "sha256": "347fd93cfa12be3aa63bd7ab2528e1b94e781816095b1c86ed1d6b73400ad9a4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1388,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fceff613-4d2d-416f-b24e-810790ede617/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fceff613-4d2d-416f-b24e-810790ede617/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "fceff613-4d2d-416f-b24e-810790ede617/fashion_model.jpg",
+          "sha256": "a87db1ff174ef6a8a0bbc1496db327b25e7a6bf04cf4f593fe8912d1952ccae4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1388,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fceff613-4d2d-416f-b24e-810790ede617/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fceff613-4d2d-416f-b24e-810790ede617/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "fceff613-4d2d-416f-b24e-810790ede617/size_chart.jpg",
+          "sha256": "e157ecb45224759e439b6af7fbc1292f8ef352af8f41a67d37d4e8d9d80adeaf",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1388,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fceff613-4d2d-416f-b24e-810790ede617/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fceff613-4d2d-416f-b24e-810790ede617/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
