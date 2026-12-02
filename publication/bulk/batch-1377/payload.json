@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1377",
+  "created_at": "2026-12-02T15:35:40.644062+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bbdcebf5-6f0e-456a-8c57-90b87ba5c758",
+      "sample": 1377,
+      "name": "Ip Askılı Arkadan Çapraz Detaylı Uzun Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 42,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/4d33eca6b8be6c4e144d.jpeg",
+        "https://modayakamoz.com/orj/4e2376b4bf5b7e2f8038.jpeg",
+        "https://modayakamoz.com/orj/e10c62126d54e672ac66.jpeg",
+        "https://modayakamoz.com/orj/36d385851a37c6a73078.jpeg",
+        "https://modayakamoz.com/orj/ed705ecc083a0625978a.jpeg",
+        {
+          "id": "d5d08f8d-4a22-4c35-93f9-30f19ad36292",
+          "url": "https://cdn.meluni.com.tr/ai-products/1f539f7d-f432-447f-b6dd-545b310bc6e8-olcu-oto-e33ccff3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:10.711841+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "bbdcebf5-6f0e-456a-8c57-90b87ba5c758/size_chart.jpg",
+          "sha256": "3e859092e1f9c1ceeee81eb191f52148090061335de3611444d623565cca3357",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1377,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bbdcebf5-6f0e-456a-8c57-90b87ba5c758/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bbdcebf5-6f0e-456a-8c57-90b87ba5c758/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
