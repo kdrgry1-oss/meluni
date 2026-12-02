@@ -1,0 +1,33 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1349",
+  "created_at": "2026-12-02T06:14:55.126808+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c3186736-223f-4fea-b462-0ad374216d55",
+      "sample": 1349,
+      "name": "Uzun Kollu Yakalı Düğmeli Leopar Desenli Modal Gömlek Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193685-1-b90efa37f823.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193685-216799850b939d30.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193685-de27403e0cc87696.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193685-0e31d7989bbcaf49.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193685-39d5f1a665e85a18.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193685-b9133bd61db847c6.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "c3186736-223f-4fea-b462-0ad374216d55/size_chart.jpg",
+          "sha256": "4a490f895e3568b603384985b8445bbc9c735795eb76a0415e08aaabd4d6df3c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1349,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c3186736-223f-4fea-b462-0ad374216d55/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c3186736-223f-4fea-b462-0ad374216d55/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
