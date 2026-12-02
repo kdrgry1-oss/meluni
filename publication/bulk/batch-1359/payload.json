@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1359",
+  "created_at": "2026-12-02T11:15:37.231042+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "92159349-60d0-40e9-806a-229b55acfaaa",
+      "sample": 1359,
+      "name": "Uzun Kollu Yakası Açık Belden Taş Detaylı Kadife Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 134,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192606-1-7a87b26acd.jpg",
+        "https://modayakamoz.com/orj/janes-192606-2-0475e36ace.jpg",
+        "https://modayakamoz.com/orj/janes-192606-3-3e463418f4.jpg",
+        "https://modayakamoz.com/orj/janes-192606-6-eabeee05c0.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "92159349-60d0-40e9-806a-229b55acfaaa/front.jpg",
+          "sha256": "3d3c32a3adc0ab32230b0db1ded62f83aa793e9ec40a14ce3d1d9afcd891c925",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1359,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92159349-60d0-40e9-806a-229b55acfaaa/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92159349-60d0-40e9-806a-229b55acfaaa/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "92159349-60d0-40e9-806a-229b55acfaaa/fashion_model.jpg",
+          "sha256": "5306ccba1c6a3d3d929bda81971aab2298484587f0c1246d51deb45fc43bc21e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1359,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92159349-60d0-40e9-806a-229b55acfaaa/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92159349-60d0-40e9-806a-229b55acfaaa/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "92159349-60d0-40e9-806a-229b55acfaaa/size_chart.jpg",
+          "sha256": "100f789c112e3a2bd4e246bc7a702bb930709d1209dad6b798c346ed7493079b",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1359,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92159349-60d0-40e9-806a-229b55acfaaa/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92159349-60d0-40e9-806a-229b55acfaaa/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
