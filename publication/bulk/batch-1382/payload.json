@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1382",
+  "created_at": "2026-12-02T16:53:05.412479+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b0310d75-eea9-4c97-8580-9a5597fb4b9b",
+      "sample": 1382,
+      "name": "Pamuklu Tişört Bisiklet Yaka Düz Renk Relaxed Fit T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5942,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69ee1d5c6887d69ee1d5c6887f.webp",
+        "https://modayakamoz.com/orj/TY69ee1d5e146b169ee1d5e146b3.webp",
+        "https://modayakamoz.com/orj/TY69ee1d608af8d69ee1d608af8f.webp",
+        "https://modayakamoz.com/orj/TY69ee1d62c81fe69ee1d62c8200.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "b0310d75-eea9-4c97-8580-9a5597fb4b9b/front.jpg",
+          "sha256": "a63408d67214755eccd749087fc34e5c177c637fe3de37d60845f110953eab7b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1382,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b0310d75-eea9-4c97-8580-9a5597fb4b9b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b0310d75-eea9-4c97-8580-9a5597fb4b9b/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "b0310d75-eea9-4c97-8580-9a5597fb4b9b/fashion_model.jpg",
+          "sha256": "161f5964b4bdd06586627014ce86ca07650674a06a5f510a10eba75c236ef909",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1382,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b0310d75-eea9-4c97-8580-9a5597fb4b9b/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b0310d75-eea9-4c97-8580-9a5597fb4b9b/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
