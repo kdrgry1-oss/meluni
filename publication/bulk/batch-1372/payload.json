@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1372",
+  "created_at": "2026-12-02T14:31:57.059141+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b3722f1b-1a99-415b-9e07-ddbf09883526",
+      "sample": 1372,
+      "name": "Sıfır Kollu Bisiklet Yaka Büzgülü Yırtmaç Detaylı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/98b088417fc7449abf14.jpeg",
+        "https://modayakamoz.com/orj/53b09f88c3c448b22171.jpeg",
+        "https://modayakamoz.com/orj/b94ff77752f9c659b776.jpeg",
+        "https://modayakamoz.com/orj/ea87b005db11d61f51b8.jpeg",
+        "https://modayakamoz.com/orj/b1c4c10447e6fc74037b.jpeg",
+        "https://modayakamoz.com/orj/213d83e45c2a5603d898.jpeg",
+        "https://modayakamoz.com/orj/95a19187678f0825ed4b.jpeg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "b3722f1b-1a99-415b-9e07-ddbf09883526/fashion_model.jpg",
+          "sha256": "8f24912eebaa78e0c2ca5b493dd6c497fb5573a7a944ebdcfcbb63c7538dccc8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1372,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3722f1b-1a99-415b-9e07-ddbf09883526/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3722f1b-1a99-415b-9e07-ddbf09883526/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "b3722f1b-1a99-415b-9e07-ddbf09883526/size_chart.jpg",
+          "sha256": "c85519bb5a7bdf9564da1f511bd80db2cb8bc91d64d79177911096cb2520c0e3",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1372,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3722f1b-1a99-415b-9e07-ddbf09883526/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3722f1b-1a99-415b-9e07-ddbf09883526/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
