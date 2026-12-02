@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1384",
+  "created_at": "2026-12-02T17:23:34.822904+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "299c904c-1ce6-4832-9f28-e6025ac46c55",
+      "sample": 1384,
+      "name": "Askılı Kruvaze Yakalı Düğmeli Vizon Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c547bf503e37334aabae.jpeg",
+        "https://modayakamoz.com/orj/c5c705f5dba72d425354.jpeg",
+        "https://modayakamoz.com/orj/e109b58e175df19ae971.jpeg",
+        "https://modayakamoz.com/orj/c3f9e7305a1d9d9d5c5a.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "299c904c-1ce6-4832-9f28-e6025ac46c55/front.jpg",
+          "sha256": "50d99683d090bbe8425c2e673a396fc98125d63a13e9a8948e0d4c6fab833167",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1384,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-299c904c-1ce6-4832-9f28-e6025ac46c55/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-299c904c-1ce6-4832-9f28-e6025ac46c55/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "299c904c-1ce6-4832-9f28-e6025ac46c55/fashion_model.jpg",
+          "sha256": "dc19aa7d5d35e4d64ee209daa7e0c4df73261d292e3b7720e27d2cf77644b2a1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1384,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-299c904c-1ce6-4832-9f28-e6025ac46c55/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-299c904c-1ce6-4832-9f28-e6025ac46c55/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "299c904c-1ce6-4832-9f28-e6025ac46c55/size_chart.jpg",
+          "sha256": "43c0dff997bd1a88efe3d63e68f5a21cf5fda91e36cb5c128d8dd0d3d97b2a49",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1384,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-299c904c-1ce6-4832-9f28-e6025ac46c55/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-299c904c-1ce6-4832-9f28-e6025ac46c55/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
