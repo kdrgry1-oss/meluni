@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1391",
+  "created_at": "2026-12-02T19:59:37.096273+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "83fad485-7fc4-45f0-9fb0-e59b56325587",
+      "sample": 1391,
+      "name": "Uzun Kollu Lazer Kesim Dalga Yakalı Dalgıç Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 102,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193943-1-a5899042134a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193943-c5af6e90609a06b8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193943-eee92a44f7db75e8.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "83fad485-7fc4-45f0-9fb0-e59b56325587/front.jpg",
+          "sha256": "331f104a4465fdd73bdfe9a4fe20a38725c5578ded7b563939ae2fd7ae6cb641",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1391,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83fad485-7fc4-45f0-9fb0-e59b56325587/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83fad485-7fc4-45f0-9fb0-e59b56325587/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "83fad485-7fc4-45f0-9fb0-e59b56325587/fashion_model.jpg",
+          "sha256": "fc884fc68f57c4a3833dff09308db4610a37ea9eb66bb07c5b26f605c7d163e8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1391,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83fad485-7fc4-45f0-9fb0-e59b56325587/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83fad485-7fc4-45f0-9fb0-e59b56325587/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "83fad485-7fc4-45f0-9fb0-e59b56325587/size_chart.jpg",
+          "sha256": "84ec8590474997c33e0edb2749924a1ccf9fa672a30503a5b5a76ef582dd0237",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1391,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83fad485-7fc4-45f0-9fb0-e59b56325587/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83fad485-7fc4-45f0-9fb0-e59b56325587/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
