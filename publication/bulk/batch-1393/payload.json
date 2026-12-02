@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1393",
+  "created_at": "2026-12-02T20:25:43.760444+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "06aac861-ed2a-48a4-859d-1655c91b18c1",
+      "sample": 1393,
+      "name": "Uzun Kollu Yakalı Düğmeli Wellsoft Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 9,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/221fc6b99966aaa3dfe9807281de1514.jpg",
+        "https://modayakamoz.com/orj/f821c580fcdd6a063bb28225a3d34faf.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "06aac861-ed2a-48a4-859d-1655c91b18c1/front.jpg",
+          "sha256": "1da2380884f9cbcb79b26901d1fb3682784d4ead83cd1941792a290a0410659d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1393,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06aac861-ed2a-48a4-859d-1655c91b18c1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06aac861-ed2a-48a4-859d-1655c91b18c1/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "06aac861-ed2a-48a4-859d-1655c91b18c1/fashion_model.jpg",
+          "sha256": "dbda7522306cf70096eb913872f002d97f4889df9c88dcf765d878c7ee18e564",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1393,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06aac861-ed2a-48a4-859d-1655c91b18c1/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-06aac861-ed2a-48a4-859d-1655c91b18c1/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
