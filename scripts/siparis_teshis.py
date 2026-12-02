@@ -221,7 +221,55 @@ async def main() -> int:
             continue
     else:
         print("  order_pull kaydı bulunamadı.")
+    # ── 6. DOĞRU VERİTABANI MI? Katalogla çapraz kontrol ──────────────────
+    # Sipariş tablosu beklenmedik şekilde boşsa ilk şüphe "yanlış/boş veritabanı"
+    # olur. Ürün sayısı canlıdaki kataloğu (~4.2 bin) tutuyorsa veritabanı
+    # DOĞRUDUR ve sipariş geçmişi gerçekten ince demektir.
+    print("=" * 72)
+    print("6) Veritabanı çapraz kontrolü (doğru DB'ye mi bakıyoruz?)")
+    print("=" * 72)
+    try:
+        print(f"  veritabanı adı   : {db.name}")
+    except Exception:
+        pass
+    for ad in ("products", "orders", "users", "categories", "integration_logs"):
+        try:
+            print(f"  {ad:<17}: {await db[ad].count_documents({})} kayıt")
+        except Exception as e:
+            print(f"  {ad:<17}: okunamadı ({e})")
     print()
+    print("  --- tüm zamanlar: platforma göre sipariş ---")
+    try:
+        satir = 0
+        async for g in db.orders.aggregate([
+                {"$group": {"_id": "$platform", "adet": {"$sum": 1},
+                            "en_eski": {"$min": "$created_at"},
+                            "en_yeni": {"$max": "$created_at"}}},
+                {"$sort": {"adet": -1}}]):
+            satir += 1
+            print(f"    {str(g.get('_id') or '(yok/web)'):<14} {g.get('adet'):>6} "
+                  f"| {_kisa(g.get('en_eski'))} → {_kisa(g.get('en_yeni'))}")
+        if not satir:
+            print("    orders KOLEKSİYONU TAMAMEN BOŞ.")
+    except Exception as e:
+        print(f"    okunamadı: {e}")
+    print()
+    print("  --- en yeni 5 sipariş (platform ne olursa olsun) ---")
+    try:
+        cur = db.orders.find({}, {"_id": 0, "order_number": 1, "created_at": 1,
+                                  "status": 1, "platform": 1}) \
+                       .sort("created_at", -1).limit(5)
+        bos = True
+        async for o in cur:
+            bos = False
+            print(f"    {str(o.get('order_number')):<18} {_kisa(o.get('created_at')):<20} "
+                  f"{str(o.get('platform') or '(yok)'):<12} {o.get('status')}")
+        if bos:
+            print("    (yok)")
+    except Exception as e:
+        print(f"    okunamadı: {e}")
+    print()
+
     print("TEŞHİS BİTTİ (hiçbir şey yazılmadı).")
     return 0
 
