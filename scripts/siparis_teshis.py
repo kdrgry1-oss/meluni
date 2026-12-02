@@ -270,6 +270,61 @@ async def main() -> int:
         print(f"    okunamadı: {e}")
     print()
 
+    # ── 7. Trendyol'da BEKLEYEN sipariş var mı? (canlı GET, salt okuma) ───
+    # Otomatik çekmeyi açmanın etkisini ÖNCEDEN ölçmek için: içeri gelecek
+    # sipariş sayısı = açılışta stok düşülecek sipariş sayısı.
+    print("=" * 72)
+    print("7) Trendyol'da bekleyen sipariş (canlı sorgu — SALT OKUMA)")
+    print("=" * 72)
+    try:
+        from routes.integrations import get_trendyol_config
+        from trendyol_client import TrendyolClient
+        cfg = await get_trendyol_config()
+        istemci = TrendyolClient(
+            supplier_id=cfg["supplier_id"], api_key=cfg["api_key"],
+            api_secret=cfg["api_secret"], mode=cfg["mode"])
+        bitis = int(simdi.timestamp() * 1000)
+        baslangic = int((simdi - timedelta(days=14)).timestamp() * 1000)
+        toplam = None
+        ilkler = []
+        durumlar = {}
+        sayfa = 0
+        while sayfa < 50:
+            r = await istemci.get_orders(start_date_ms=baslangic, end_date_ms=bitis,
+                                         size=200, page=sayfa)
+            parca = r.get("content") or []
+            if toplam is None:
+                toplam = r.get("totalElements")
+            for p in parca:
+                durumlar[str(p.get("status"))] = durumlar.get(str(p.get("status")), 0) + 1
+                if len(ilkler) < 8:
+                    _t = p.get("orderDate")
+                    try:
+                        _t = datetime.fromtimestamp(int(_t) / 1000, timezone.utc).isoformat()
+                    except Exception:
+                        pass
+                    ilkler.append((p.get("orderNumber"), _kisa(_t), p.get("status")))
+            sayfa += 1
+            if not parca or sayfa >= (r.get("totalPages") or 0):
+                break
+        print(f"  son 14 günde Trendyol'daki sipariş (totalElements): {toplam}")
+        print(f"  okunan paket: {sum(durumlar.values())}  |  sayfa: {sayfa}")
+        if durumlar:
+            print("  durum dağılımı:")
+            for d, n in sorted(durumlar.items(), key=lambda x: -x[1]):
+                print(f"    {d:<22} {n}")
+            print("  ilk örnekler (no / tarih / durum):")
+            for no, t, d in ilkler:
+                print(f"    {str(no):<18} {t:<20} {d}")
+            print()
+            print(f"  >>> Otomatik çekme AÇILIRSA bu {sum(durumlar.values())} sipariş")
+            print("      içeri gelir; iptal/iade DIŞINDAKİLER için STOK DÜŞÜLÜR.")
+        else:
+            print("  son 14 günde Trendyol'da sipariş YOK — açmanın stok etkisi olmaz.")
+    except Exception as e:
+        print(f"  Trendyol sorgusu başarısız: {type(e).__name__}: {str(e)[:200]}")
+    print()
+
     print("TEŞHİS BİTTİ (hiçbir şey yazılmadı).")
     return 0
 
