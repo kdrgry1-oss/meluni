@@ -1,0 +1,45 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1341",
+  "created_at": "2026-12-02T03:01:50.324492+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5e6c0331-ba6c-4d94-8c75-84921a939838",
+      "sample": 1341,
+      "name": "Uzun Kollu V Yakalı Salaş Midi Akrilik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/560cb5d8997b59f70821.jpeg",
+        "https://modayakamoz.com/orj/10de373b307a98c8c079.jpeg",
+        "https://modayakamoz.com/orj/1a4d4cfb16e09a20b587.jpeg",
+        {
+          "id": "6c038a82-5fb7-44a3-8472-a56146c8c5af",
+          "url": "https://cdn.meluni.com.tr/ai-products/5e6c0331-ba6c-4d94-8c75-84921a939838-olcu-oto-159324d8.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-17T05:21:01.929194+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "5e6c0331-ba6c-4d94-8c75-84921a939838/front.jpg",
+          "sha256": "fe0ce86d82a5050b93d0642b7aba497307e6fcf88a721cdaded95011147a20f5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1341,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e6c0331-ba6c-4d94-8c75-84921a939838/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e6c0331-ba6c-4d94-8c75-84921a939838/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "5e6c0331-ba6c-4d94-8c75-84921a939838/fashion_model.jpg",
+          "sha256": "9db2813051527240e7b7137603f1418c041be2cee9adfe34defa8f06ae82c13a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1341,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e6c0331-ba6c-4d94-8c75-84921a939838/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e6c0331-ba6c-4d94-8c75-84921a939838/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
