@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1370",
+  "created_at": "2026-12-02T13:41:27.559941+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ba5b7f8f-f086-452d-9708-f0fda6a81fad",
+      "sample": 1370,
+      "name": "Uzun Kollu Tek Omuzdan Çapraz Şerit Detaylı Viskon Iki Iplik Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 96,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192589-1-7af9d21808.jpg",
+        "https://modayakamoz.com/orj/janes-192589-2-d58b38ad4f.jpg",
+        "https://modayakamoz.com/orj/janes-192589-3-866019340e.jpg",
+        "https://modayakamoz.com/orj/janes-192589-6-ac27a451f1.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ba5b7f8f-f086-452d-9708-f0fda6a81fad/front.jpg",
+          "sha256": "7e7fba7d8e4d3b8c87b529c2b9a08c87a39db09b82c0b1dd3fb9c4c7854b8952",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1370,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba5b7f8f-f086-452d-9708-f0fda6a81fad/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba5b7f8f-f086-452d-9708-f0fda6a81fad/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "ba5b7f8f-f086-452d-9708-f0fda6a81fad/fashion_model.jpg",
+          "sha256": "891a88975b66880657cb0d20a31218a24704d099d8080971b64ced217e4cf6f9",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1370,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba5b7f8f-f086-452d-9708-f0fda6a81fad/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba5b7f8f-f086-452d-9708-f0fda6a81fad/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "ba5b7f8f-f086-452d-9708-f0fda6a81fad/size_chart.jpg",
+          "sha256": "0db8d494d42064358ae595456ecc858b6c1ad24482bf5613af174afd21d90e8b",
+          "qa_status": "visual_and_numeric_source_qa_pass",
+          "sample": 1370,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba5b7f8f-f086-452d-9708-f0fda6a81fad/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba5b7f8f-f086-452d-9708-f0fda6a81fad/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
