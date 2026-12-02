@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1400",
+  "created_at": "2026-12-02T21:38:22.306815+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a118b768-4ada-4798-9f17-5b282d131935",
+      "sample": 1400,
+      "name": "Yüksek Bel Paçaya Doğru Genişleyen Lazer Çiçek Detaylı Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 28,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/dbabd41f76c6b33092da.jpeg",
+        "https://modayakamoz.com/orj/86ee7bbe1a21f25da349.jpeg",
+        "https://modayakamoz.com/orj/6ed8159e96513d5ad43c.jpeg",
+        "https://modayakamoz.com/orj/e788c56adc8c83b83960.jpeg",
+        {
+          "id": "527e367d-6785-400d-ac8e-c0d6995116b2",
+          "url": "https://cdn.meluni.com.tr/ai-products/a118b768-4ada-4798-9f17-5b282d131935-olcu-oto-4ce3b5da.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T02:08:01.261050+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "a118b768-4ada-4798-9f17-5b282d131935/front.jpg",
+          "sha256": "dffa33f485e8b62da3172e1a14a7d73431a6b00b04be958e97587a576ef86e32",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1400,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a118b768-4ada-4798-9f17-5b282d131935/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a118b768-4ada-4798-9f17-5b282d131935/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "a118b768-4ada-4798-9f17-5b282d131935/fashion_model.jpg",
+          "sha256": "c321183ca7f27e49beef9951f7c979001fd2d746a8a8dfe1a384ab0f98a6b7d6",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1400,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a118b768-4ada-4798-9f17-5b282d131935/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a118b768-4ada-4798-9f17-5b282d131935/fashion_model-qa.json"
+        },
+        "back": {
+          "file": "a118b768-4ada-4798-9f17-5b282d131935/back.jpg",
+          "sha256": "7dbde8797dc842c9508044b138b14abb384ba1cb709747670111eb4af5682eb1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1400,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a118b768-4ada-4798-9f17-5b282d131935/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a118b768-4ada-4798-9f17-5b282d131935/back-qa.json"
+        }
+      }
+    }
+  ]
+}
