@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1405",
+  "created_at": "2026-12-02T23:02:06.415138+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a48e6e43-86ef-4681-a60d-0da68010a699",
+      "sample": 1405,
+      "name": "Yüksek Bel Bei Kuşaklı Yırtmaçlı Uzun Sandy Etek",
+      "active_at_poll": true,
+      "stock_at_poll": 24,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5d6fbc4e354cdb4091854db6cb7f6d62.jpeg",
+        "https://modayakamoz.com/orj/92d2232c08e54866d014.jpeg",
+        "https://modayakamoz.com/orj/e9d4ea0a63739108f053.jpeg",
+        "https://modayakamoz.com/orj/dba724b9d86aa1686f7f.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a48e6e43-86ef-4681-a60d-0da68010a699/front.jpg",
+          "sha256": "8e0f487dbad1d3bb74c346e96a2f2b52f31a62074bb8e799031f79084a7fad40",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1405,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a48e6e43-86ef-4681-a60d-0da68010a699/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a48e6e43-86ef-4681-a60d-0da68010a699/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "a48e6e43-86ef-4681-a60d-0da68010a699/fashion_model.jpg",
+          "sha256": "0c91e642aa8c3fcf38dfe55e23728c6d6bda01fed204e69b47eecd9f4687f3dc",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1405,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a48e6e43-86ef-4681-a60d-0da68010a699/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a48e6e43-86ef-4681-a60d-0da68010a699/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
