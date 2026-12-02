@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1399",
+  "created_at": "2026-12-02T21:23:57.156377+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2917b76-f433-48f1-b97a-8a87276598c5",
+      "sample": 1399,
+      "name": "Yuvarlak Yaka Atlet ve Yarasa Kollu Omuzdan Açık Dantel Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a87d49df0961db21d956.jpeg",
+        "https://modayakamoz.com/orj/aa83b54ad26c1f2bc1bd.jpeg",
+        "https://modayakamoz.com/orj/e3d09201fb44309bea97.jpeg",
+        "https://modayakamoz.com/orj/9cd63e72b6f17ec894a7.jpeg",
+        {
+          "id": "46f1a6bc-650e-4de9-a0c0-84db8d2b82c3",
+          "url": "https://cdn.meluni.com.tr/ai-products/b2917b76-f433-48f1-b97a-8a87276598c5-olcu-oto-aaf0935b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-21T05:25:52.524724+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b2917b76-f433-48f1-b97a-8a87276598c5/front.jpg",
+          "sha256": "0dea56101b5eed34081e90588031c0c3821f3b5c6efe002d120a45687137186a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1399,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2917b76-f433-48f1-b97a-8a87276598c5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2917b76-f433-48f1-b97a-8a87276598c5/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "b2917b76-f433-48f1-b97a-8a87276598c5/fashion_model.jpg",
+          "sha256": "2ecf0d88677e6eeb119eb18cb0ec2fd54e13785a580340859b758d38af2445cd",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1399,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2917b76-f433-48f1-b97a-8a87276598c5/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2917b76-f433-48f1-b97a-8a87276598c5/fashion_model-qa.json"
+        },
+        "back": {
+          "file": "b2917b76-f433-48f1-b97a-8a87276598c5/back.jpg",
+          "sha256": "17e28135f602d1dd4bb916a20d35a8aeccb9efbda051d41f356d6228fa1fa04f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1399,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2917b76-f433-48f1-b97a-8a87276598c5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2917b76-f433-48f1-b97a-8a87276598c5/back-qa.json"
+        }
+      }
+    }
+  ]
+}
