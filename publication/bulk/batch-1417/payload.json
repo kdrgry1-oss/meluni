@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1417",
+  "created_at": "2026-12-03T01:12:58.054001+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c617b246-2988-4f93-965b-e0579efc8571",
+      "sample": 1417,
+      "name": "Uzun Kollu Yuvarlak Yaka Transparan Detaylı Triko Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 23,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/928a4658aa5bbb906c11.jpeg",
+        "https://modayakamoz.com/orj/f6c5f81787897d2174ef.jpeg",
+        "https://modayakamoz.com/orj/e054926131cab85988b8.jpeg",
+        "https://modayakamoz.com/orj/8d882e62161e102aa505.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "c617b246-2988-4f93-965b-e0579efc8571/front.jpg",
+          "sha256": "c6eb4bb684d90751511fcf97ecfc77489e081f32a012b59a121c6b4bc219be64",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1417,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c617b246-2988-4f93-965b-e0579efc8571/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c617b246-2988-4f93-965b-e0579efc8571/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "c617b246-2988-4f93-965b-e0579efc8571/fashion_model.jpg",
+          "sha256": "0c312483117fde623bae42202ab7889eee4a3404b5e63da4ea89b80c18ef26a9",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1417,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c617b246-2988-4f93-965b-e0579efc8571/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c617b246-2988-4f93-965b-e0579efc8571/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
