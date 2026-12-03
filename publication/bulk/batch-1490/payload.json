@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1490",
+  "created_at": "2026-12-03T12:55:28.440503+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "71715429-62fb-4eb2-8ca5-6b1924160546",
+      "sample": 1490,
+      "name": "Yüksek Bel Parlak Deri Tayt",
+      "active_at_poll": true,
+      "stock_at_poll": 46,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194525-1-6338706c8526.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194525-db18c4816afb84d2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194525-60fc5d4788486782.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194525-1095bec955567bd2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "71715429-62fb-4eb2-8ca5-6b1924160546/front.jpg",
+          "sha256": "5ce5ac4039ba89da6b2d505458c452a71641a790f466fe4a770f2d826147584b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1490,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/front-qa.json"
+        },
+        "back": {
+          "file": "71715429-62fb-4eb2-8ca5-6b1924160546/back.jpg",
+          "sha256": "08e2e4a686de5a84c709140c559d0c32cbaf01d6c26135c5a7752b289d649c73",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1490,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "71715429-62fb-4eb2-8ca5-6b1924160546/fashion_model.jpg",
+          "sha256": "d9b1b2697ba8ed61e6b1290b9a4aacc42e28e56a00f9d17285528663f890cae3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1490,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "71715429-62fb-4eb2-8ca5-6b1924160546/size_chart.jpg",
+          "sha256": "ed8d2a08f0a1f256a69fdd92e399cc04fab9eda99a4ed424f8204d5a65dd4962",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1490,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
