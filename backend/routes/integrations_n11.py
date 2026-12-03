@@ -71,10 +71,9 @@ async def preview_n11_orders(
         data = response.json()
         packages = _packages(data)
         await log_integration_event(
-            "n11", "order_preview", "success", "inbound",
-            message=f"N11 sipariş önizlemesi alındı ({len(packages)} paket).",
-            payload_out={"count": len(packages), "page": page, "size": size},
-            duration_ms=int((perf_counter() - started) * 1000),
+            "n11", "order_preview", "orders", "", "success",
+            f"N11 sipariş önizlemesi alındı ({len(packages)} paket).",
+            {"count": len(packages), "page": page, "size": size},
         )
         return {
             "success": True, "orders": packages, "count": len(packages),
@@ -84,16 +83,14 @@ async def preview_n11_orders(
     except httpx.HTTPStatusError as exc:
         code = exc.response.status_code
         await log_integration_event(
-            "n11", "order_preview", "failed", "inbound",
-            message=f"N11 API HTTP {code}.",
-            duration_ms=int((perf_counter() - started) * 1000),
+            "n11", "order_preview", "orders", "", "error",
+            f"N11 API HTTP {code}.",
         )
         raise HTTPException(status_code=502, detail=f"N11 sipariş API'si HTTP {code} döndürdü.")
     except Exception as exc:
         await log_integration_event(
-            "n11", "order_preview", "failed", "inbound",
-            message=f"N11 sipariş önizlemesi başarısız: {type(exc).__name__}.",
-            duration_ms=int((perf_counter() - started) * 1000),
+            "n11", "order_preview", "orders", "", "error",
+            f"N11 sipariş önizlemesi başarısız: {type(exc).__name__}.",
         )
         raise HTTPException(status_code=502, detail="N11 siparişleri alınamadı; API bağlantısını kontrol edin.")
 
@@ -195,14 +192,14 @@ async def import_selected_n11_orders(
                 await db.orders.insert_one(order)
                 imported += 1
             await log_integration_event(
-                "n11", "import_order", "success", "inbound", ref_id=number,
-                message="N11 siparişi Meluni siparişlerine aktarıldı.",
-                payload_out={"order_number": number, "item_count": len(order["items"])},
+                "n11", "import_order", "order", number, "success",
+                "N11 siparişi Meluni siparişlerine aktarıldı.",
+                {"item_count": len(order["items"])},
             )
         except Exception as exc:
             errors.append({"orderNumber": number, "error": str(exc)[:300]})
             await log_integration_event(
-                "n11", "import_order", "failed", "inbound", ref_id=number,
-                message=f"N11 sipariş aktarımı başarısız: {type(exc).__name__}.",
+                "n11", "import_order", "order", number, "error",
+                f"N11 sipariş aktarımı başarısız: {type(exc).__name__}.",
             )
     return {"success": not errors, "imported": imported, "updated": updated, "errors": errors}
