@@ -1,0 +1,56 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1426",
+  "created_at": "2026-12-03T03:21:55.747032+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "29739abb-fd82-4c8b-965d-79c163aa845b",
+      "sample": 1426,
+      "name": "Uzun Kollu Fermuarlı Süs Cepli Detaylı Waffle Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 128,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193661-1-691f2c207c47.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193661-caa3a4eb1cda1696.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193661-785b6ea74566e1a9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193661-273ff5b7b538495b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193661-c85551bc14cce39d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "29739abb-fd82-4c8b-965d-79c163aa845b/front.jpg",
+          "sha256": "a4a96ee85cbacdb9b57730d508501b590651b380c75a1255b4bad0f83b20fac4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1426,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/front-qa.json"
+        },
+        "back": {
+          "file": "29739abb-fd82-4c8b-965d-79c163aa845b/back.jpg",
+          "sha256": "1c05b8137bbde990771e7323bc8e2c94b584837363ce005b1de9af7ac70b0882",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1426,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "29739abb-fd82-4c8b-965d-79c163aa845b/fashion_model.jpg",
+          "sha256": "214a62712f75be2c91e260d9e8e91c13e931cb64464a70584f0c7ebde512e5fb",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1426,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "29739abb-fd82-4c8b-965d-79c163aa845b/size_chart.jpg",
+          "sha256": "8f24322a07aea3d3b2f9abc59717b4471ab7ec5c2a06660e83383cb6223ec55f",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1426,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-29739abb-fd82-4c8b-965d-79c163aa845b/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
