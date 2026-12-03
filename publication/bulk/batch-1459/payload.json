@@ -1,0 +1,56 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1459",
+  "created_at": "2026-12-03T10:08:02.967670+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9bdcbcdf-7dc5-481c-b2c7-07a801541128",
+      "sample": 1459,
+      "name": "Uzun Kollu Kapşonlu Bağcıklı Kadife Uzun Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 83,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192766-1-e10ca7d912.jpg",
+        "https://modayakamoz.com/orj/janes-192766-2-e1d5b88ea4.jpg",
+        "https://modayakamoz.com/orj/janes-192766-3-c6588301d9.jpg",
+        "https://modayakamoz.com/orj/janes-192766-4-ed5e13683b.jpg",
+        "https://modayakamoz.com/orj/janes-192766-8-26133596dd.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9bdcbcdf-7dc5-481c-b2c7-07a801541128/front.jpg",
+          "sha256": "aae42edb2ce1fae0ea6ab16fcfce45c1c6d62d7e4e2e0c6890c0a6de70dbf712",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1459,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/front-qa.json"
+        },
+        "back": {
+          "file": "9bdcbcdf-7dc5-481c-b2c7-07a801541128/back.jpg",
+          "sha256": "ef29f27af9768e813ae3cbb9c4fd8b67865ba67d3ec6262e963e52e4be67f3ff",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1459,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "9bdcbcdf-7dc5-481c-b2c7-07a801541128/fashion_model.jpg",
+          "sha256": "3e49ff9d7302a17dd51c12360690fffefb993524844c61d4fb4e82f7364caa2e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1459,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "9bdcbcdf-7dc5-481c-b2c7-07a801541128/size_chart.jpg",
+          "sha256": "9ddfe68c16261738ce1fec66195b1c44eabf60049b1c8e83baad1df8fcd2934b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1459,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9bdcbcdf-7dc5-481c-b2c7-07a801541128/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
