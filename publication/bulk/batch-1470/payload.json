@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1470",
+  "created_at": "2026-12-03T11:20:09.662595+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "44421ae6-8e60-477c-8604-04e3b5c8e49c",
+      "sample": 1470,
+      "name": "Uzun Kollu Bisiklet Yakalı Belden Kemer Detaylı Janjan Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 15,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192319-1-870b8dab82.jpg",
+        "https://modayakamoz.com/orj/janes-192319-2-59e3a6e519.jpg",
+        "https://modayakamoz.com/orj/janes-192319-3-04f8030f6f.jpg",
+        "https://modayakamoz.com/orj/janes-192319-4-18ae81ca1d.jpg",
+        "https://modayakamoz.com/orj/janes-192319-7-656ea22f06.jpg",
+        "https://modayakamoz.com/orj/janes-192319-8-a687e7e8e0.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "44421ae6-8e60-477c-8604-04e3b5c8e49c/front.jpg",
+          "sha256": "3316375be74d61b1454af9420b556c9fd56dde70d26714dc613f1d97e167cc30",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1470,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/front-qa.json"
+        },
+        "back": {
+          "file": "44421ae6-8e60-477c-8604-04e3b5c8e49c/back.jpg",
+          "sha256": "e84d32edbfdbda92e7f1dcaa9b372086431cbf45d13f2280e291ba86af6e974a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1470,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "44421ae6-8e60-477c-8604-04e3b5c8e49c/fashion_model.jpg",
+          "sha256": "347dc36f5007eac994ed1dbf867cb5ce1947a85f64fcdaa7940ed5fb9ba91bec",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1470,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "44421ae6-8e60-477c-8604-04e3b5c8e49c/size_chart.jpg",
+          "sha256": "eaad7716d9394a5f9685bdedb631b2cb7236674ea300f93f0f4172d8fde5e95e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1470,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-44421ae6-8e60-477c-8604-04e3b5c8e49c/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
