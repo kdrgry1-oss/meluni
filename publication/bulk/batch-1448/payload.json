@@ -1,0 +1,56 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1448",
+  "created_at": "2026-12-03T09:04:29.201071+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "18774c1c-c73b-48db-8b27-5f67c1d1a16c",
+      "sample": 1448,
+      "name": "Uzun Kollu Yuvarlak Yakalı Yırtmaçlı Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 49,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192310-1-19b4016394.jpg",
+        "https://modayakamoz.com/orj/janes-192310-2-557b89f7dd.jpg",
+        "https://modayakamoz.com/orj/janes-192310-3-dd4827670a.jpg",
+        "https://modayakamoz.com/orj/janes-192310-5-97b5ad0a32.jpg",
+        "https://modayakamoz.com/orj/janes-192310-7-862296abbe.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "18774c1c-c73b-48db-8b27-5f67c1d1a16c/front.jpg",
+          "sha256": "0f9c91f01363c9bee3ad7f85764913d4be622d23614776dc666666bb5c8abec2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1448,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/front-qa.json"
+        },
+        "back": {
+          "file": "18774c1c-c73b-48db-8b27-5f67c1d1a16c/back.jpg",
+          "sha256": "f49b1ba227f693487da4a58563bc2687d58bdbc667e30f4a664b1b5989479ac7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1448,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "18774c1c-c73b-48db-8b27-5f67c1d1a16c/fashion_model.jpg",
+          "sha256": "d72b33e379baa003b59ab95e49ef2c88c0e528eb40560f8d989d8155a63f4532",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1448,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "18774c1c-c73b-48db-8b27-5f67c1d1a16c/size_chart.jpg",
+          "sha256": "f94247634ba1c24d458ba992a908014a024aef6acced8fb9ea16e651ec9bad7d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1448,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18774c1c-c73b-48db-8b27-5f67c1d1a16c/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
