@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1411",
+  "created_at": "2026-12-03T00:12:17.649238+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e873236b-f47b-4223-a8d9-2f75bc25e9fe",
+      "sample": 1411,
+      "name": "Yakalı Yırtmaçlı Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 18,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY681536ca1422b681536ca1422d.png",
+        "https://modayakamoz.com/orj/TY681536cc4685e681536cc46861.png",
+        "https://modayakamoz.com/orj/TY681536cd7a0c1681536cd7a0c4.png",
+        "https://modayakamoz.com/orj/TY681536d142aa9681536d142aad.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "e873236b-f47b-4223-a8d9-2f75bc25e9fe/front.jpg",
+          "sha256": "8413fc423af0c934943cd3c3c46b28c24b7fbd34eb637e36b4ac4db3a850c7a5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1411,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e873236b-f47b-4223-a8d9-2f75bc25e9fe/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e873236b-f47b-4223-a8d9-2f75bc25e9fe/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "e873236b-f47b-4223-a8d9-2f75bc25e9fe/fashion_model.jpg",
+          "sha256": "3ba55c13e7feb3a96faa74fc6331251b04051b0336180672b94ae286110be0f7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1411,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e873236b-f47b-4223-a8d9-2f75bc25e9fe/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e873236b-f47b-4223-a8d9-2f75bc25e9fe/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
