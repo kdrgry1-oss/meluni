@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1438",
+  "created_at": "2026-12-03T07:40:58.459110+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "11d8d7ef-30a9-4ff6-ae94-d16b2a87136e",
+      "sample": 1438,
+      "name": "Uzun Kollu Yarı Balıkçı Yaka Tül Detaylı Uzun Sandy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 304,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8a079f60ef0b0153d330.jpeg",
+        "https://modayakamoz.com/orj/d82ad0b59bb4b7cf12ec.jpeg",
+        "https://modayakamoz.com/orj/9fa96a483bc4a0767083.jpeg",
+        "https://modayakamoz.com/orj/b4fb5078901e04794c2a.jpeg",
+        {
+          "id": "e52002ad-7138-4038-9056-2bb30ea67e8b",
+          "url": "https://cdn.meluni.com.tr/ai-products/11d8d7ef-30a9-4ff6-ae94-d16b2a87136e-olcu-oto-ddd4414d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:19:43.425948+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/front.jpg",
+          "sha256": "d0c5f5a6a4cbc0ff08dd5f88edb761056f04e62bef1b61c152648f5687fd6540",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1438,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/front-qa.json"
+        },
+        "back": {
+          "file": "11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/back.jpg",
+          "sha256": "513f5689a2fec2406945497199edb6a2835f37601be57a1a1d576c42fd7ddbe3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1438,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/fashion_model.jpg",
+          "sha256": "4504ec5fe9e5ff67049baad7956f1e17151026fed06f2b217c3b17453b2c9fe9",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1438,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11d8d7ef-30a9-4ff6-ae94-d16b2a87136e/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
