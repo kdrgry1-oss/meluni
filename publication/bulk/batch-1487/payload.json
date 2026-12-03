@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1487",
+  "created_at": "2026-12-03T12:44:19.412066+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "11254284-884a-4642-a648-a8102c6a69e2",
+      "sample": 1487,
+      "name": "Uzun Kollu Yuvarlak Yaka Mini Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 84,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192702-1-087927169f.png",
+        "https://modayakamoz.com/orj/janes-192702-2-4b91e46367.png",
+        "https://modayakamoz.com/orj/janes-192702-3-9d0cd7be4a.png",
+        "https://modayakamoz.com/orj/janes-192702-6-0c60877e18.png",
+        {
+          "id": "564ccd96-daa7-4690-9e75-95f304d71c55",
+          "url": "https://cdn.meluni.com.tr/ai-products/53d03b2e-1785-4355-9207-7be05785a9e7-size-chart-6fc0c23509b2.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:28:28.790481+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "11254284-884a-4642-a648-a8102c6a69e2/front.jpg",
+          "sha256": "b21159f743e11043ea5875bb59cb270ac0f69599f169e3be42b66d7f0f4883a4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1487,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11254284-884a-4642-a648-a8102c6a69e2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11254284-884a-4642-a648-a8102c6a69e2/front-qa.json"
+        },
+        "back": {
+          "file": "11254284-884a-4642-a648-a8102c6a69e2/back.jpg",
+          "sha256": "f85eb8c9496dcde1d00cc794d95582f62e4262e78dfcf0f7f6dfcfccb65d407d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1487,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11254284-884a-4642-a648-a8102c6a69e2/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11254284-884a-4642-a648-a8102c6a69e2/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "11254284-884a-4642-a648-a8102c6a69e2/fashion_model.jpg",
+          "sha256": "9f2a83c0d68153cd8d218f858c02cc26ceb467b8bc238ef4a6d65ff7766271b9",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1487,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11254284-884a-4642-a648-a8102c6a69e2/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11254284-884a-4642-a648-a8102c6a69e2/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
