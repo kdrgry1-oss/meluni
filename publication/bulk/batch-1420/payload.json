@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1420",
+  "created_at": "2026-12-03T01:56:47.660397+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1e9cf747-c9e0-430e-84ab-81fa24391b11",
+      "sample": 1420,
+      "name": "Şişme Fermuarlı Su Itici Kapitone Astarlı Cepli Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 1992,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6926ccf97bd7d6926ccf97bd80.png",
+        "https://modayakamoz.com/orj/TY6926ccfaedb2d6926ccfaedb30.png",
+        "https://modayakamoz.com/orj/TY6926ccfc25bd96926ccfc25bdd.png",
+        "https://modayakamoz.com/orj/TY6926ccfd73e486926ccfd73e4b.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "1e9cf747-c9e0-430e-84ab-81fa24391b11/front.jpg",
+          "sha256": "4eefa9617bf9684f73d67f5d1fd85dc980329c7b7f4dbb16e3514add91d4cb52",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1420,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e9cf747-c9e0-430e-84ab-81fa24391b11/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e9cf747-c9e0-430e-84ab-81fa24391b11/front-qa.json"
+        },
+        "back": {
+          "file": "1e9cf747-c9e0-430e-84ab-81fa24391b11/back.jpg",
+          "sha256": "2477a9d0c4c1d7859e0f9157484376a108963781a69ae094ddc0d98b6a4b9ed2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1420,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e9cf747-c9e0-430e-84ab-81fa24391b11/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e9cf747-c9e0-430e-84ab-81fa24391b11/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "1e9cf747-c9e0-430e-84ab-81fa24391b11/fashion_model.jpg",
+          "sha256": "e26b7d17cc72e8a3d98f798f25dcae2a01f743f3b480ed404b6100191ac578f3",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1420,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e9cf747-c9e0-430e-84ab-81fa24391b11/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e9cf747-c9e0-430e-84ab-81fa24391b11/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
