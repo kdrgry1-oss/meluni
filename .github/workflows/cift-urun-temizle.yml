@@ -1,0 +1,113 @@
+name: Çift Ürün Temizle
+
+# Aynı tedarikçi anahtarından ÇİFT açılmış ürünleri bulur ve (uygula açıkken)
+# fazla kopyayı siler. Sipariş görmüş kopya ASLA silinmez; iki kopya da
+# sipariş görmüşse grup atlanır ve elle inceleme için raporlanır.
+#
+# `uygula` kapalıyken yalnız rapor basar, hiçbir şey silinmez.
+#
+# Deploy ile AYNI secret'ları kullanır.
+
+on:
+  workflow_dispatch:
+    inputs:
+      uygula:
+        description: "SİL: fazla kopyaları kaldır (false = yalnız rapor)"
+        type: boolean
+        required: false
+        default: false
+      ayrinti:
+        description: "Kaç grubun ayrıntısı basılsın (0 = hiç)"
+        required: false
+        default: "15"
+
+concurrency:
+  group: cift-urun-temizle
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  temizle:
+    name: Sunucuda çift kayıt temizliği
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 45
+
+    steps:
+      - name: Kodu al
+        uses: actions/checkout@v4
+
+      - name: Gerekli secret'ları doğrula
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          eksik=""
+          [ -n "${SSH_HOST}" ]        || eksik="${eksik} SSH_HOST"
+          [ -n "${SSH_USER}" ]        || eksik="${eksik} SSH_USER"
+          [ -n "${SSH_PRIVATE_KEY}" ] || eksik="${eksik} SSH_PRIVATE_KEY"
+          if [ -n "${eksik}" ]; then
+            echo "::error::Eksik secret:${eksik}"
+            exit 1
+          fi
+
+      - name: SSH anahtarını hazırla
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT || '22' }}
+        run: |
+          set -euo pipefail
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          if [ -n "$SSH_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          else
+            echo "::warning::SSH_KNOWN_HOSTS tanımlı değil; host anahtarı doğrulanmadan alınıyor."
+            ssh-keyscan -p "$SSH_PORT" -H "$SSH_HOST" > ~/.ssh/known_hosts 2>/dev/null
+          fi
+          chmod 644 ~/.ssh/known_hosts
+          test -s ~/.ssh/known_hosts
+
+      - name: Temizliği çalıştır
+        env:
+          DEPLOY_HOST: ${{ secrets.SSH_HOST }}
+          DEPLOY_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PORT: ${{ secrets.SSH_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          UYGULA: ${{ github.event.inputs.uygula }}
+          AYRINTI: ${{ github.event.inputs.ayrinti }}
+        run: |
+          set -euo pipefail
+          KOK="${DEPLOY_PATH:-/home/${DEPLOY_USER}/apps/meluni}"
+          PY="${KOK}/shared/venv/bin/python"
+          ARGS="--ayrinti ${AYRINTI:-15}"
+          [ "${UYGULA}" = "true" ] && ARGS="${ARGS} --uygula" || true
+          echo "argümanlar: ${ARGS}"
+          ssh -i ~/.ssh/id_deploy -p "${DEPLOY_PORT}" \
+              -o StrictHostKeyChecking=yes -o BatchMode=yes \
+              -o ServerAliveInterval=30 -o ServerAliveCountMax=120 \
+              "${DEPLOY_USER}@${DEPLOY_HOST}" \
+              "cd '${KOK}/current/backend' && '${PY}' -u - ${ARGS}" \
+              < scripts/cift_urun_temizle.py | tee /tmp/cift.txt
+
+      - name: Özeti iş sayfasına yaz
+        if: always()
+        run: |
+          {
+            echo '## Çift ürün temizliği'
+            echo
+            echo '```'
+            tail -120 /tmp/cift.txt 2>/dev/null || echo '(çıktı yok — adım başarısız)'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Anahtarı temizle
+        if: always()
+        run: rm -f ~/.ssh/id_deploy

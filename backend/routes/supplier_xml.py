@@ -1163,11 +1163,136 @@ async def _build_product_doc(rec: Dict[str, Any], supplier: str, markup: float =
     }
 
 
+# ── SÜREÇLER-ARASI KİLİT ─────────────────────────────────────────────────
+# NEDEN: 3 Aralık 2026'da elle tetiklenen aktarım (ayrı bir süreç) ile günlük
+# 04:30 cron turu üst üste bindi ve aynı `supplier_key` için İKİ ürün açıldı.
+# Var olan korumaların ikisi de yetmedi:
+#   • APScheduler `max_instances=1` → yalnız kendi iş havuzunu korur, başka
+#     bir SÜREÇTEKİ aktarımdan haberi yoktur.
+#   • HTTP uçtaki `import_status.running` bayrağı → yalnız panelden başlatılan
+#     işi korur; cron ve betikler `import_products`'ı doğrudan çağırıp o
+#     kontrolü atlar. Üstelik 3 saat bayatlamayı bekler.
+# Bu yüzden karşılıklı dışlama İŞİN KENDİSİNE taşındı: kilit veritabanında
+# (process_locks) tutulur, yani iki ayrı uvicorn işçisi, cron ve elle çalışan
+# betik aynı kilidi görür. Kilit 5 dakikalık kiradır ve çalışan süreç 60
+# saniyede bir yeniler: süreç ölürse kilit 5 dakikada kendiliğinden açılır
+# (sonsuza kadar asılı kalmaz), ama 70 dakikalık normal tur boyunca da
+# düşmez.
+_IMPORT_LOCK_ID = "supplier_xml_import"
+_LOCK_TTL_SN = 300
+_LOCK_HEARTBEAT_SN = 60
+
+
+def _kilit_sahip_adi() -> str:
+    import os
+    import socket
+    try:
+        return f"{socket.gethostname()}:{os.getpid()}"
+    except Exception:
+        return f"?:{os.getpid()}"
+
+
+async def _kilit_al(ad: str, ttl_sn: int = _LOCK_TTL_SN) -> Optional[str]:
+    """Kilidi alır. Başkası tutuyorsa None döner (hata FIRLATMAZ).
+
+    Kira `expires_at` olarak gerçek datetime tutulur; süresi geçmiş kilit
+    atomik olarak devralınır (find_one_and_update tek işlemde).
+    """
+    from datetime import timedelta
+    sahip = _kilit_sahip_adi()
+    simdi = datetime.now(timezone.utc)
+    try:
+        await db.process_locks.update_one(
+            {"id": ad},
+            {"$setOnInsert": {"id": ad, "owner": "", "expires_at": simdi}},
+            upsert=True)
+        doc = await db.process_locks.find_one_and_update(
+            {"id": ad, "expires_at": {"$lte": simdi}},
+            {"$set": {"owner": sahip, "expires_at": simdi + timedelta(seconds=ttl_sn),
+                      "acquired_at": simdi}})
+        return sahip if doc else None
+    except Exception as e:
+        # Kilit altyapısı okunamıyorsa işi ENGELLEMİYORUZ: aktarım kritik bir
+        # günlük iştir, kilit yüzünden sessizce durmasındansa (nadir) çakışma
+        # riskini alıp çalışsın. Durum log'a yazılır.
+        logger.warning("[supplier_xml] kilit alınamadı, kilitsiz devam ediliyor: %s", e)
+        return sahip
+
+
+async def _kilit_kim(ad: str) -> str:
+    try:
+        d = await db.process_locks.find_one({"id": ad}, {"_id": 0, "owner": 1,
+                                                         "acquired_at": 1})
+        if not d:
+            return "(bilinmiyor)"
+        return f"{d.get('owner') or '?'} (başlangıç: {d.get('acquired_at')})"
+    except Exception:
+        return "(bilinmiyor)"
+
+
+async def _kilit_canlandir(ad: str, sahip: str, dur: asyncio.Event) -> None:
+    """Kirayı 60 saniyede bir yeniler; `dur` kurulunca çıkar."""
+    from datetime import timedelta
+    while not dur.is_set():
+        try:
+            await asyncio.wait_for(dur.wait(), timeout=_LOCK_HEARTBEAT_SN)
+            return
+        except asyncio.TimeoutError:
+            pass
+        except Exception:
+            return
+        try:
+            await db.process_locks.update_one(
+                {"id": ad, "owner": sahip},
+                {"$set": {"expires_at": datetime.now(timezone.utc)
+                          + timedelta(seconds=_LOCK_TTL_SN)}})
+        except Exception as e:
+            logger.warning("[supplier_xml] kilit yenilenemedi (%s): %s", ad, e)
+
+
+async def _kilit_birak(ad: str, sahip: str) -> None:
+    try:
+        await db.process_locks.update_one(
+            {"id": ad, "owner": sahip},
+            {"$set": {"owner": "", "expires_at": datetime.now(timezone.utc),
+                      "released_at": datetime.now(timezone.utc)}})
+    except Exception as e:
+        logger.warning("[supplier_xml] kilit bırakılamadı (%s): %s", ad, e)
+
+
 async def import_products(*, only_new: bool = True, limit: int = 0) -> Dict[str, Any]:
+    """Beslemedeki ürünleri sisteme aktarır — SÜREÇLER-ARASI KİLİTLİ giriş.
+
+    Kilit başkasındaysa iş ÇALIŞTIRILMAZ ve `{"skipped_locked": True}` döner;
+    bu bir hata değildir (çağıranlar log'a yazar). Asıl iş
+    `_import_products_core` içindedir.
+    """
+    sahip = await _kilit_al(_IMPORT_LOCK_ID)
+    if not sahip:
+        tutan = await _kilit_kim(_IMPORT_LOCK_ID)
+        logger.warning("[supplier_xml] aktarım ATLANDI: başka bir aktarım sürüyor — %s",
+                       tutan)
+        return {"skipped_locked": True, "lock_owner": tutan, "at": _now_iso()}
+    dur = asyncio.Event()
+    nabiz = asyncio.create_task(_kilit_canlandir(_IMPORT_LOCK_ID, sahip, dur))
+    try:
+        return await _import_products_core(only_new=only_new, limit=limit)
+    finally:
+        dur.set()
+        try:
+            await nabiz
+        except Exception:
+            pass
+        await _kilit_birak(_IMPORT_LOCK_ID, sahip)
+
+
+async def _import_products_core(*, only_new: bool = True, limit: int = 0) -> Dict[str, Any]:
     """Beslemedeki ürünleri sisteme aktarır.
 
     only_new=True  → sadece bizde olmayanları açar (günlük iş).
     only_new=False → mevcutların bilgilerini de tazeler.
+
+    DOĞRUDAN ÇAĞIRMA — kilitsizdir. Dışarıdan `import_products` kullanın.
     """
     cfg = await get_config()
     supplier = cfg.get("supplier_name") or "modayakamoz"

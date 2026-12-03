@@ -96,6 +96,13 @@ async def main() -> int:
     _dk = (datetime.now(timezone.utc) - t0).total_seconds() / 60.0
     print(f"Bitti — {_dk:.1f} dakika")
     print()
+    if res.get("skipped_locked"):
+        # Süreçler-arası kilit: başka bir aktarım (cron ya da panel) sürüyor.
+        # Hata değil — iki tur üst üste binip aynı ürünü iki kez açmasın diye.
+        print("ATLANDI: başka bir aktarım sürüyor — kilit sahibi: "
+              f"{res.get('lock_owner')}")
+        print("Beklemek yerine o tur bitince tekrar tetikleyin.")
+        return 0
     for k in ("created", "updated", "skipped", "failed", "blocked",
               "low_stock_skipped", "retired_single_size", "deactivated",
               "deleted", "total", "price_markup", "min_stock", "at"):
