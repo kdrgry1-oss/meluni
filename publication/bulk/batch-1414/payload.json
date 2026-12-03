@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1414",
+  "created_at": "2026-12-03T00:43:32.616696+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "709c98cf-eaa4-4d61-8cbc-13daa5353caa",
+      "sample": 1414,
+      "name": "Yarım Fermuarlı Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4755,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY68e97823d46b968e97823d46bc.png",
+        "https://modayakamoz.com/orj/TY68e9782530d4d68e9782530d50.png",
+        "https://modayakamoz.com/orj/TY68e9782668d6368e9782668d66.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "709c98cf-eaa4-4d61-8cbc-13daa5353caa/front.jpg",
+          "sha256": "732eafe9e829f2b4ce0450e53bfb619e531f25ea3420ae6415d614cc4b647d2d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1414,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-709c98cf-eaa4-4d61-8cbc-13daa5353caa/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-709c98cf-eaa4-4d61-8cbc-13daa5353caa/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "709c98cf-eaa4-4d61-8cbc-13daa5353caa/fashion_model.jpg",
+          "sha256": "f7afefb6b7f346c76b87f594f9dfebc6669fb0bce2711b28c5eb18fa3501ab1c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1414,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-709c98cf-eaa4-4d61-8cbc-13daa5353caa/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-709c98cf-eaa4-4d61-8cbc-13daa5353caa/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
