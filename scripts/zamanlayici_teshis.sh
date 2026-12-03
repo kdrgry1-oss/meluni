@@ -46,6 +46,19 @@ echo "### cron iş çıktıları (son 6 saat)"
   | tail -40 || echo '(eşleşen satır yok)'
 echo
 
+# HEDEFLİ ARAMA: yukarıdaki iki bölüm `tail` ile kesiliyor ve servisin AÇILIŞ
+# satırları (iş kaydı, "scheduler started", "İŞ EKLENEMEDİ") kalabalığa kurban
+# gidiyordu → "iş hiç kaydedilmemiş" gibi yanlış sonuca götürdü. Bu bölüm yalnız
+# o satırları arar, böylece kesilme olmaz.
+echo "### açılış / iş kaydı satırları (hedefli)"
+{
+  journalctl -u "$SVC" --since '-6h' --no-pager 2>/dev/null \
+    || sudo -n journalctl -u "$SVC" --since '-6h' --no-pager 2>/dev/null \
+    || echo '(journalctl okunamadı)'
+} | grep -iE 'scheduler started|iş kayıtlı|is kayitli|İŞ EKLENEMEDİ|EKLENEMEDI|Scheduler BAŞLATILAMADI|Scheduler start warning|ÇALIŞMIYOR|supplier_xml_stock|supplier_xml_import|tedarik' \
+  | tail -30 || echo '(eşleşen satır yok)'
+echo
+
 echo "### servis log kuyruğu (son 25 satır, ham)"
 {
   journalctl -u "$SVC" --no-pager -n 25 2>/dev/null \
