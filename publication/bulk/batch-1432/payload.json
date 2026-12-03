@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1432",
+  "created_at": "2026-12-03T06:57:32.659819+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8c9d4f88-7a11-4724-a903-388045fd3353",
+      "sample": 1432,
+      "name": "Uzun Kollu Kapşonlu Leopar Detaylı Cepli Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 160,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192857-1-635a5b7228.jpg",
+        "https://modayakamoz.com/orj/janes-192857-2-0c5d937fd9.jpg",
+        "https://modayakamoz.com/orj/janes-192857-3-5323428afe.jpg",
+        "https://modayakamoz.com/orj/janes-192857-7-d39d4df7a4.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "8c9d4f88-7a11-4724-a903-388045fd3353/front.jpg",
+          "sha256": "dfdeaf733ac951bca20196e86b92241e9b5cb71650dd86da0251e10b599fb1f8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1432,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/front-qa.json"
+        },
+        "back": {
+          "file": "8c9d4f88-7a11-4724-a903-388045fd3353/back.jpg",
+          "sha256": "d0d2fc8dafd2edd063a92ae95370e8add1afe02137d5fe3886ef5e800c587825",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1432,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "8c9d4f88-7a11-4724-a903-388045fd3353/fashion_model.jpg",
+          "sha256": "aff1728b43e978e77c09f808e0604bc43b7812dec51b3d8a90f10128f1ff6bd4",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1432,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "8c9d4f88-7a11-4724-a903-388045fd3353/size_chart.jpg",
+          "sha256": "de7d45a25d6092b6f4eff8c29af8edeffe6bcbdce02149e49f0028e4838716e2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1432,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9d4f88-7a11-4724-a903-388045fd3353/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
