@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1429",
+  "created_at": "2026-12-03T04:01:39.291318+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "623d6b81-88e4-4f39-bf00-641d904bdc0f",
+      "sample": 1429,
+      "name": "Uzun Kollu Balıkçı Yakalı Damla Detaylı Kuşaklı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193426-1-41c990334fd9.jpg",
+        "https://modayakamoz.com/orj/janes-193426-2-6d0dc73afea1.jpg",
+        "https://modayakamoz.com/orj/janes-193426-3-33634b0e7a39.jpg",
+        "https://modayakamoz.com/orj/janes-193426-7-6ea78b02ca27.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "623d6b81-88e4-4f39-bf00-641d904bdc0f/front.jpg",
+          "sha256": "608152729ddf9f8c32bb0070639bb1287e64f8da5f3705b5c161de5d477c1333",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1429,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/front-qa.json"
+        },
+        "back": {
+          "file": "623d6b81-88e4-4f39-bf00-641d904bdc0f/back.jpg",
+          "sha256": "59502a9b6b3da79f2a5a2a7d3277eacd4cffc73f332937b7aaa32996c8a7e19c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1429,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "623d6b81-88e4-4f39-bf00-641d904bdc0f/fashion_model.jpg",
+          "sha256": "2a54e07919b7a5ee54df4f28cc9a86788631ffac5e235434a2f562c00817c304",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1429,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "623d6b81-88e4-4f39-bf00-641d904bdc0f/size_chart.jpg",
+          "sha256": "09fafa5b5e90de21d5bfdf7b0066a6c86b5d2f9f426300aafb3952de20308506",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1429,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-623d6b81-88e4-4f39-bf00-641d904bdc0f/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
