@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1488",
+  "published_at_utc": "2026-12-03T12:49:26.870967+00:00",
+  "products": [
+    {
+      "product_id": "5b713ccd-0d46-4881-b51f-ea975ce3d094",
+      "sample": 1488,
+      "name": "Uzun Kollu Yuvarlak Yaka Mini Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-front-b21159f743e1.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-back-f85eb8c9496d.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-model-9f2a83c0d681.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
