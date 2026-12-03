@@ -1,0 +1,40 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1419",
+  "created_at": "2026-12-03T01:41:12.878708+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5934dd21-5aa1-40fb-923e-5211a4da2fe3",
+      "sample": 1419,
+      "name": "Yüksek Bel Lastikli Düğmeli Deri Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 11,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6d79e3027e65c179ac9d.jpeg",
+        "https://modayakamoz.com/orj/37853d0d76b7fbda7d60.jpeg",
+        "https://modayakamoz.com/orj/ddd973230cf14ba9a5a2.jpeg",
+        "https://modayakamoz.com/orj/43ca5daf0ea012d2ccb7.jpeg",
+        "https://modayakamoz.com/orj/cb6e0f9148bbda410ff5.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "5934dd21-5aa1-40fb-923e-5211a4da2fe3/front.jpg",
+          "sha256": "0793fbce905dbc22966aa976e3f9d9eed09dded46b202e67614281812ff85fa1",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1419,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5934dd21-5aa1-40fb-923e-5211a4da2fe3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5934dd21-5aa1-40fb-923e-5211a4da2fe3/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "5934dd21-5aa1-40fb-923e-5211a4da2fe3/fashion_model.jpg",
+          "sha256": "2d121d536706433de580c74e6e7dfe591cfac290ef6d77a201843cf6ff3cf615",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1419,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5934dd21-5aa1-40fb-923e-5211a4da2fe3/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5934dd21-5aa1-40fb-923e-5211a4da2fe3/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
