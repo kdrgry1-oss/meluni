@@ -222,6 +222,55 @@ async def main() -> int:
     except Exception as e:
         print(f"    okunamadı: {e}")
     print()
+
+    # ── 6. ÇİFT KAYIT denetimi ────────────────────────────────────────────
+    # NEDEN: elle tetiklenen aktarım ayrı bir SÜREÇ olarak koşuyor; cron turu
+    # (04:30 UTC) aynı anda fırlarsa APScheduler'ın max_instances=1 freni bunu
+    # DURDURMAZ — iki süreç aynı beslemeyi aynı anda açabilir. Aynı
+    # supplier_key'den iki ürün oluştuysa vitrinde çift görünür ve stok
+    # eşitlemesi hangisini güncelleyeceğini bilemez. Bu bölüm onu yakalar.
+    print("=" * 72)
+    print("6) Çift kayıt denetimi (aynı supplier_key'den birden fazla ürün)")
+    print("=" * 72)
+    try:
+        cift = []
+        async for g in db.products.aggregate([
+            {"$match": {"supplier_key": {"$nin": [None, ""]}}},
+            {"$group": {"_id": "$supplier_key", "n": {"$sum": 1},
+                        "adlar": {"$push": "$name"}}},
+            {"$match": {"n": {"$gt": 1}}},
+            {"$sort": {"n": -1}},
+            {"$limit": 25},
+        ]):
+            cift.append(g)
+        if not cift:
+            print("  çift kayıt YOK — her supplier_key tek ürüne bağlı.")
+        else:
+            print(f"  ÇİFT KAYIT VAR — {len(cift)} anahtar (ilk 25 gösteriliyor):")
+            for g in cift:
+                print(f"    x{g['n']}  {str(g['_id'])[:40]:<40} "
+                      f"{(g.get('adlar') or [''])[0][:40]}")
+    except Exception as e:
+        print(f"  okunamadı: {type(e).__name__}: {e}")
+    print()
+
+    # Son 12 saatte saat saat kaç ürün açıldı — iki aktarımın üst üste binip
+    # binmediğini gösterir (tek tur tek blok hâlinde görünür).
+    print("  son 12 saatte saat başına açılan ürün:")
+    try:
+        bas = (simdi - timedelta(hours=12)).isoformat()
+        sayac = {}
+        async for p in db.products.find({"created_at": {"$gte": bas}},
+                                        {"_id": 0, "created_at": 1}):
+            sayac[_kisa(p.get("created_at"), 13)] = \
+                sayac.get(_kisa(p.get("created_at"), 13), 0) + 1
+        if not sayac:
+            print("    (son 12 saatte ürün açılmadı)")
+        for saat in sorted(sayac):
+            print(f"    {saat}  {sayac[saat]:>5}")
+    except Exception as e:
+        print(f"    okunamadı: {type(e).__name__}: {e}")
+    print()
     print("TEŞHİS BİTTİ (hiçbir şey yazılmadı).")
     return 0
 
