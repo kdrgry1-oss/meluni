@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1440",
+  "created_at": "2026-12-03T07:57:17.843972+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "58695480-8e8d-4b61-b0ea-907c639c6222",
+      "sample": 1440,
+      "name": "Göğüs ve Yakası Dantel Detaylı Kayık Yaka Görünümlü Uzun Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 10,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/cc3bb30217e617aad11b.jpeg",
+        "https://modayakamoz.com/orj/1c037488707b65ad7b87.jpeg",
+        "https://modayakamoz.com/orj/929d252080e12ee5e307.jpeg",
+        "https://modayakamoz.com/orj/357a3ee3d41767467455.jpeg",
+        {
+          "id": "c49c0e39-1d15-48dd-be2a-089c670bdc16",
+          "url": "https://cdn.meluni.com.tr/ai-products/7e32798f-8ce3-45ec-a9f8-2993b3316264-olcu-oto-8ce97075.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:23:34.938368+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "58695480-8e8d-4b61-b0ea-907c639c6222/front.jpg",
+          "sha256": "be189256f6ee47d16110ac4b41ec80e9e88180a9104211462107375a6b24085c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1440,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58695480-8e8d-4b61-b0ea-907c639c6222/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58695480-8e8d-4b61-b0ea-907c639c6222/front-qa.json"
+        },
+        "back": {
+          "file": "58695480-8e8d-4b61-b0ea-907c639c6222/back.jpg",
+          "sha256": "ab76b800fb4a0a6e1f54edf291f9ab95846321e90a8255eeea908c1a0f1a8358",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1440,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58695480-8e8d-4b61-b0ea-907c639c6222/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58695480-8e8d-4b61-b0ea-907c639c6222/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "58695480-8e8d-4b61-b0ea-907c639c6222/fashion_model.jpg",
+          "sha256": "8e0d9c110bff15cce235ef608db48c97dee495dd38918ff29cf0b89fa9fd8f3e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1440,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58695480-8e8d-4b61-b0ea-907c639c6222/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58695480-8e8d-4b61-b0ea-907c639c6222/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
