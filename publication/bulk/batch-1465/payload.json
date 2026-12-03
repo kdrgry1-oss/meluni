@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1465",
+  "created_at": "2026-12-03T10:48:06.565262+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "39819b92-b7b0-4148-8e6c-5867037f1b76",
+      "sample": 1465,
+      "name": "Kapüşonlu Kanguru Cepli Jogger Üst Eşofman Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 4993,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad78c2c864036ad78c2c86405.webp",
+        "https://modayakamoz.com/orj/TY6ad78c29cfe596ad78c29cfe5a.webp",
+        "https://modayakamoz.com/orj/TY6ad78c2838f6d6ad78c2838f6f.webp",
+        "https://modayakamoz.com/orj/TY6ad78c2b53ae36ad78c2b53ae5.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "39819b92-b7b0-4148-8e6c-5867037f1b76/front.jpg",
+          "sha256": "2bf640f775e1ffec21b3abdeed8ddaeb09569f6ea5e216377ed0946fd025dee0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1465,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39819b92-b7b0-4148-8e6c-5867037f1b76/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39819b92-b7b0-4148-8e6c-5867037f1b76/front-qa.json"
+        },
+        "back": {
+          "file": "39819b92-b7b0-4148-8e6c-5867037f1b76/back.jpg",
+          "sha256": "11ebc38694dd4d409982436c77d11d4483320960e85a3a678f836f358de78829",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1465,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39819b92-b7b0-4148-8e6c-5867037f1b76/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39819b92-b7b0-4148-8e6c-5867037f1b76/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "39819b92-b7b0-4148-8e6c-5867037f1b76/fashion_model.jpg",
+          "sha256": "bae2a72d768beaafea9e06d6c795a756b107876564e7c922f6c107219466dc6c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1465,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39819b92-b7b0-4148-8e6c-5867037f1b76/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39819b92-b7b0-4148-8e6c-5867037f1b76/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
