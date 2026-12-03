@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1467",
+  "created_at": "2026-12-03T10:59:18.777244+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3c024f20-3993-446a-9db9-8263be491450",
+      "sample": 1467,
+      "name": "Su Geçirmez Softshell İçi Polar Çıkarılabilir Kapüşonlu 4 Cepli Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4994,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade2a80686876ade2a8068689.webp",
+        "https://modayakamoz.com/orj/TY6ade2a81c53b56ade2a81c53b7.webp",
+        "https://modayakamoz.com/orj/TY6ade2a830eb1c6ade2a830eb1e.webp",
+        "https://modayakamoz.com/orj/TY6ade2a849395d6ade2a849395f.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "3c024f20-3993-446a-9db9-8263be491450/front.jpg",
+          "sha256": "a81a80fa9d1433a5397b4883de11d43e6bd3030a167bd24558afc8cf0d55b049",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1467,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c024f20-3993-446a-9db9-8263be491450/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c024f20-3993-446a-9db9-8263be491450/front-qa.json"
+        },
+        "back": {
+          "file": "3c024f20-3993-446a-9db9-8263be491450/back.jpg",
+          "sha256": "9a4c1e708f0170bd48c900678d5913479fbad6e80fc54fc35d261dc003808b60",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1467,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c024f20-3993-446a-9db9-8263be491450/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c024f20-3993-446a-9db9-8263be491450/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "3c024f20-3993-446a-9db9-8263be491450/fashion_model.jpg",
+          "sha256": "3576bc337aefdcdcd46e808745b118e28cc103978ef046421fcb89e5e2884776",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1467,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c024f20-3993-446a-9db9-8263be491450/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c024f20-3993-446a-9db9-8263be491450/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
