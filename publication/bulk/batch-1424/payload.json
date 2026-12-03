@@ -1,0 +1,46 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1424",
+  "created_at": "2026-12-03T03:01:02.954831+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9b4a2efd-0d43-483d-830f-579318953eff",
+      "sample": 1424,
+      "name": "Uzun Kollu Fermuarlı Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 16,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/9a90718a53ee5ef6ba29.jpeg",
+        "https://modayakamoz.com/orj/6bff3ffdd39e69a200f8.jpeg",
+        "https://modayakamoz.com/orj/fd9120778e1bea030f7c.jpeg",
+        "https://modayakamoz.com/orj/e629c19bc165fb68fcc6.jpeg",
+        {
+          "id": "2b6e6ec7-7558-4ef5-8af9-6d1dfc14c059",
+          "url": "https://cdn.meluni.com.tr/ai-products/9b4a2efd-0d43-483d-830f-579318953eff-olcu-oto-d8f398bc.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-28T05:17:58.825368+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "9b4a2efd-0d43-483d-830f-579318953eff/front.jpg",
+          "sha256": "3bc7f00393c6093e5e5395965e8b29ec993d70ffd5f8d5ca1923c3c20e29b310",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1424,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b4a2efd-0d43-483d-830f-579318953eff/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b4a2efd-0d43-483d-830f-579318953eff/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "9b4a2efd-0d43-483d-830f-579318953eff/fashion_model.jpg",
+          "sha256": "64a860a37e25144368942b05777df71c14c708925b43a34df1a922a04e8c78c0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1424,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b4a2efd-0d43-483d-830f-579318953eff/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b4a2efd-0d43-483d-830f-579318953eff/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
