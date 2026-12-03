@@ -1,0 +1,60 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1484",
+  "created_at": "2026-12-03T12:29:45.156273+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "005e04be-2d68-4282-a744-2c2458dbcda7",
+      "sample": 1484,
+      "name": "Kısa Kollu Omuz Pencere Detay Kiloş Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 20,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/068c0ee04c52d76976b6.jpeg",
+        "https://modayakamoz.com/orj/dbb491168887b307191d.jpeg",
+        "https://modayakamoz.com/orj/c5d7aba50b987c5e50bd.jpeg",
+        "https://modayakamoz.com/orj/243184beb3dc1083b627.jpeg",
+        "https://modayakamoz.com/orj/27cadde2eefbb654e3bb.jpeg",
+        "https://modayakamoz.com/orj/25b2c389ab97ffb6c275.jpeg",
+        "https://modayakamoz.com/orj/a5311dc1631bbfafb904.jpeg",
+        "https://modayakamoz.com/orj/7de32f95762d9d03d799.jpeg",
+        "https://modayakamoz.com/orj/814f67a65041ae04598c.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "005e04be-2d68-4282-a744-2c2458dbcda7/front.jpg",
+          "sha256": "36500748f9a5f55607630bc72b0fcd7a1af99e84ab1ccc1dbd4663bf2ba04736",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1484,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/front-qa.json"
+        },
+        "back": {
+          "file": "005e04be-2d68-4282-a744-2c2458dbcda7/back.jpg",
+          "sha256": "80d8bafeb4fbbc1016353ce0b8a08766e6cd6c182bf6fd9865e0afea488097b5",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1484,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "005e04be-2d68-4282-a744-2c2458dbcda7/fashion_model.jpg",
+          "sha256": "bd499fb49d56088d2661bd73a00aea73f050ededac192919634e13bf39aa2f34",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1484,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "005e04be-2d68-4282-a744-2c2458dbcda7/size_chart.jpg",
+          "sha256": "17d4eff536daf5a75731eb40e5aee2140149ba17f007b89f6f9c2992f36ead88",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1484,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-005e04be-2d68-4282-a744-2c2458dbcda7/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
