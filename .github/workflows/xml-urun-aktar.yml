@@ -1,0 +1,124 @@
+name: XML Yeni Ürün Aktar
+
+# Beslemedeki YENİ ürünleri sisteme açar (günlük 04:30 işinin elle tetiklenmesi).
+# `uygula` kapalıyken yalnız durum basar, hiçbir şey yazılmaz.
+#
+# only_new=True varsayılan: MEVCUT ürünlere dokunulmaz. `tazele` açılırsa
+# mevcutların bilgileri de beslemeden tazelenir (görseller hariç — onlar
+# İşletme Kuralları'ndaki supplier.feed_overwrite_images'e bağlı, varsayılan
+# KAPALI).
+#
+# Deploy ile AYNI secret'ları kullanır.
+
+on:
+  workflow_dispatch:
+    inputs:
+      uygula:
+        description: "YAZ: yeni ürünleri aç (false = yalnız durum)"
+        type: boolean
+        required: false
+        default: false
+      limit:
+        description: "En fazla N besleme kaydı işle (0 = tümü)"
+        required: false
+        default: "0"
+      tazele:
+        description: "Mevcut ürünlerin bilgilerini de tazele (only_new=False)"
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: xml-urun-aktar
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  aktar:
+    name: Sunucuda yeni ürün aktarımı
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 120
+
+    steps:
+      - name: Kodu al
+        uses: actions/checkout@v4
+
+      - name: Gerekli secret'ları doğrula
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          eksik=""
+          [ -n "${SSH_HOST}" ]        || eksik="${eksik} SSH_HOST"
+          [ -n "${SSH_USER}" ]        || eksik="${eksik} SSH_USER"
+          [ -n "${SSH_PRIVATE_KEY}" ] || eksik="${eksik} SSH_PRIVATE_KEY"
+          if [ -n "${eksik}" ]; then
+            echo "::error::Eksik secret:${eksik}"
+            exit 1
+          fi
+
+      - name: SSH anahtarını hazırla
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT || '22' }}
+        run: |
+          set -euo pipefail
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          if [ -n "$SSH_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          else
+            echo "::warning::SSH_KNOWN_HOSTS tanımlı değil; host anahtarı doğrulanmadan alınıyor."
+            ssh-keyscan -p "$SSH_PORT" -H "$SSH_HOST" > ~/.ssh/known_hosts 2>/dev/null
+          fi
+          chmod 644 ~/.ssh/known_hosts
+          test -s ~/.ssh/known_hosts
+
+      - name: Aktarımı çalıştır
+        env:
+          DEPLOY_HOST: ${{ secrets.SSH_HOST }}
+          DEPLOY_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PORT: ${{ secrets.SSH_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          UYGULA: ${{ github.event.inputs.uygula }}
+          LIMIT: ${{ github.event.inputs.limit }}
+          TAZELE: ${{ github.event.inputs.tazele }}
+        run: |
+          set -euo pipefail
+          KOK="${DEPLOY_PATH:-/home/${DEPLOY_USER}/apps/meluni}"
+          PY="${KOK}/shared/venv/bin/python"
+          ARGS="--limit ${LIMIT:-0}"
+          [ "${UYGULA}" = "true" ] && ARGS="${ARGS} --uygula" || true
+          [ "${TAZELE}" = "true" ] && ARGS="${ARGS} --tazele" || true
+          echo "argümanlar: ${ARGS}"
+          # nohup YOK: çıktıyı canlı görmek istiyoruz. ServerAliveInterval ile
+          # uzun sessiz aralıklarda bağlantı düşmesin (aktarım ~45 dk).
+          ssh -i ~/.ssh/id_deploy -p "${DEPLOY_PORT}" \
+              -o StrictHostKeyChecking=yes -o BatchMode=yes \
+              -o ServerAliveInterval=30 -o ServerAliveCountMax=240 \
+              "${DEPLOY_USER}@${DEPLOY_HOST}" \
+              "cd '${KOK}/current/backend' && '${PY}' -u - ${ARGS}" \
+              < scripts/xml_urun_aktar.py | tee /tmp/aktar.txt
+
+      - name: Özeti iş sayfasına yaz
+        if: always()
+        run: |
+          {
+            echo '## XML yeni ürün aktarımı'
+            echo
+            echo '```'
+            tail -60 /tmp/aktar.txt 2>/dev/null || echo '(çıktı yok — adım başarısız)'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Anahtarı temizle
+        if: always()
+        run: rm -f ~/.ssh/id_deploy
