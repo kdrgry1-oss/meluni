@@ -123,6 +123,10 @@ export default function MarketplaceHub() {
   const [hbOp, setHbOp] = useState(null);
   const [hbOpSaving, setHbOpSaving] = useState(false);
   const [hbTesting, setHbTesting] = useState(false);
+  const [n11Orders, setN11Orders] = useState([]);
+  const [n11Selected, setN11Selected] = useState(new Set());
+  const [n11Busy, setN11Busy] = useState("");
+  const [n11Result, setN11Result] = useState(null);
 
   // İlk yükleme: pazaryeri listesi
   useEffect(() => {
@@ -201,6 +205,36 @@ export default function MarketplaceHub() {
     } finally {
       setSaving(false);
     }
+  };
+
+  const loadN11Orders = async () => {
+    setN11Busy("preview"); setN11Result(null);
+    try {
+      const token = localStorage.getItem("token");
+      const r = await axios.get(`${API}/integrations/n11/orders/preview?page=0&size=100`,
+        { headers: { Authorization: `Bearer ${token}` }, timeout: 60000 });
+      setN11Orders(r.data?.orders || []);
+      setN11Selected(new Set());
+      toast.success(`${r.data?.count || 0} N11 paketi bulundu`);
+    } catch (err) {
+      toast.error("N11 siparişleri alınamadı: " + (err.response?.data?.detail || err.message));
+    } finally { setN11Busy(""); }
+  };
+
+  const importN11Selected = async () => {
+    const chosen = n11Orders.filter((o) => n11Selected.has(String(o.orderNumber || o.orderId || o.id || "")));
+    if (!chosen.length) return;
+    setN11Busy("import");
+    try {
+      const token = localStorage.getItem("token");
+      const r = await axios.post(`${API}/integrations/n11/orders/import-selected`, { orders: chosen },
+        { headers: { Authorization: `Bearer ${token}` }, timeout: 60000 });
+      setN11Result(r.data);
+      toast.success(`N11 aktarımı tamamlandı: ${r.data?.imported || 0} yeni, ${r.data?.updated || 0} güncellendi`);
+      await loadN11Orders();
+    } catch (err) {
+      toast.error("N11 aktarımı başarısız: " + (err.response?.data?.detail || err.message));
+    } finally { setN11Busy(""); }
   };
 
   // ----- Trendyol operatif: alan güncelle / kaydet / işlem tetikle -----
@@ -418,6 +452,56 @@ export default function MarketplaceHub() {
                   </Link>
                 </div>
               </div>
+
+              {active === "n11" && (
+                <div className="bg-white border rounded-xl p-5 mb-4">
+                  <div className="flex items-center justify-between gap-3">
+                    <div>
+                      <h3 className="text-sm font-black text-gray-900">N11 Sipariş Aktarımı</h3>
+                      <p className="text-xs text-gray-500 mt-1">Siparişleri önce önizle; yalnızca seçtiklerin Meluni siparişlerine eklenir.</p>
+                    </div>
+                    <div className="flex gap-2">
+                      <button onClick={loadN11Orders} disabled={!!n11Busy || !account?.enabled}
+                        className="border rounded-lg px-3 py-2 text-xs font-semibold disabled:opacity-50"
+                        data-testid="n11-orders-preview">
+                        {n11Busy === "preview" ? "Yükleniyor..." : "N11 Siparişlerini Getir"}
+                      </button>
+                      <button onClick={importN11Selected} disabled={!!n11Busy || n11Selected.size === 0}
+                        className="bg-stone-900 text-white rounded-lg px-3 py-2 text-xs font-semibold disabled:opacity-50"
+                        data-testid="n11-orders-import">
+                        {n11Busy === "import" ? "Aktarılıyor..." : `Seçilileri Aktar (${n11Selected.size})`}
+                      </button>
+                    </div>
+                  </div>
+                  {!account?.enabled && <p className="text-xs text-amber-700 mt-3">Önce N11 hesabını etkinleştirip kaydet.</p>}
+                  {n11Result && <p className="text-xs mt-3">Son aktarım: {n11Result.imported || 0} yeni, {n11Result.updated || 0} güncellendi, {(n11Result.errors || []).length} hata.</p>}
+                  {n11Orders.length > 0 && (
+                    <div className="mt-4 max-h-80 overflow-auto border rounded-lg divide-y">
+                      <div className="flex items-center justify-between px-3 py-2 bg-gray-50 text-xs">
+                        <span>{n11Orders.length} paket listelendi</span>
+                        <button className="underline" onClick={() => setN11Selected(n11Selected.size === n11Orders.length ? new Set() : new Set(n11Orders.map(o => String(o.orderNumber || o.orderId || o.id || ""))))}>
+                          {n11Selected.size === n11Orders.length ? "Seçimi kaldır" : "Tümünü seç"}
+                        </button>
+                      </div>
+                      {n11Orders.map((o, i) => {
+                        const id = String(o.orderNumber || o.orderId || o.id || "");
+                        const lines = o.lines || o.orderItems || o.items || [];
+                        const title = lines.map(x => x.productName || x.title || x.productTitle || "Ürün").slice(0, 2).join(", ");
+                        const amount = o.totalPrice ?? o.totalAmount ?? o.grossAmount ?? "";
+                        return <label key={id || i} className="flex items-start gap-3 px-3 py-2 text-xs hover:bg-gray-50">
+                          <input type="checkbox" checked={n11Selected.has(id)} onChange={(e) => setN11Selected(prev => {
+                            const next = new Set(prev); e.target.checked ? next.add(id) : next.delete(id); return next;
+                          })} />
+                          <span className="font-mono">{id || "Numarasız"}</span>
+                          <span className="flex-1 truncate">{title}</span>
+                          <span>{amount !== "" ? `₺${amount}` : ""}</span>
+                          <span className="text-gray-500">{o.status || o.shipmentPackageStatus || ""}</span>
+                        </label>;
+                      })}
+                    </div>
+                  )}
+                </div>
+              )}
 
               {/* STOK / FİYAT GÜNCELLE — hub içinde doğrudan (Faz T2: barkod/stok kodu ile hedefli) */}
               <StockPriceUpdatePanel
