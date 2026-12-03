@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1479",
+  "created_at": "2026-12-03T12:02:59.612733+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "27e54569-d33b-425e-a48d-7a61d02fda6e",
+      "sample": 1479,
+      "name": "Yüksek Bel Cepli Lazer Detaylı Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 16,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194034-1-8f99eeccb9e5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194034-f2cc2f30410bd59a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194034-cce43f55b2eda357.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194034-9773bd03c1e20321.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "27e54569-d33b-425e-a48d-7a61d02fda6e/front.jpg",
+          "sha256": "a796f3287be0b990f4c8038797685b4b05ab9b2465d608d32dc933a9c365bd44",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1479,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27e54569-d33b-425e-a48d-7a61d02fda6e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27e54569-d33b-425e-a48d-7a61d02fda6e/front-qa.json"
+        },
+        "fashion_model": {
+          "file": "27e54569-d33b-425e-a48d-7a61d02fda6e/fashion_model.jpg",
+          "sha256": "b15769c36e6bed70375ca9e356b4475d0e62f0a239c27b65e6310c2589022e99",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1479,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27e54569-d33b-425e-a48d-7a61d02fda6e/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27e54569-d33b-425e-a48d-7a61d02fda6e/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "27e54569-d33b-425e-a48d-7a61d02fda6e/size_chart.jpg",
+          "sha256": "96172cb608c1f66b4fa11c4b3b7fa9861377afb8f0bbb04534592eea0b74d0bf",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1479,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27e54569-d33b-425e-a48d-7a61d02fda6e/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27e54569-d33b-425e-a48d-7a61d02fda6e/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
