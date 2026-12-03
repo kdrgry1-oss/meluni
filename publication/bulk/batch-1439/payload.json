@@ -1,0 +1,57 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1439",
+  "created_at": "2026-12-03T07:50:34.969417+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb",
+      "sample": 1439,
+      "name": "Omuzlardan Kurdela Askılı Çift Renkli Kiloş Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 6,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7ae363b338730ceb71b2.jpeg",
+        "https://modayakamoz.com/orj/e4327a195af3523ee49d.jpeg",
+        "https://modayakamoz.com/orj/f1802c73a9eec5b0f170.jpeg",
+        "https://modayakamoz.com/orj/e21b96916ee31775b302.jpeg",
+        "https://modayakamoz.com/orj/20ef2b1dffc080a5465d.jpeg",
+        "https://modayakamoz.com/orj/d2f0adb6f69c122a886a.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/front.jpg",
+          "sha256": "9b455cd1e52df7afa6c4928f77b88c97ae58ce0e08a1b64c48b26ba5ff937817",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1439,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/front-qa.json"
+        },
+        "back": {
+          "file": "c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/back.jpg",
+          "sha256": "115b9876a8a1a30af8742a1a508aa0139e72dc1f4a571fd078f18cc8977a030d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1439,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/fashion_model.jpg",
+          "sha256": "9ea3d95e8a6cea4adab2d29bc8833253a6d2abcd66173bb0de28e00ff8e76a84",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1439,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/size_chart.jpg",
+          "sha256": "c7fb90280816f8123581ac56f4b20866e95942938b1147aa76cfafffd3f1fb59",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1439,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c7a98f8d-ce1f-4d0b-a7e2-b1058cb5e5fb/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
