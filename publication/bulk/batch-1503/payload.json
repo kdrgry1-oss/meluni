@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1503",
+  "created_at": "2026-12-04T12:08:49.584323+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1cd2390f-6063-4327-b68f-acde71acecae",
+      "sample": 1503,
+      "name": "Uzun Kollu Balıkçı Yakalı Büzgülü Krop Şardonlu Kaşkorse Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 78,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194312-1-e93aa0c8d154.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194312-69d17e21c30fa86d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194312-bd69cb5700daebb3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194312-234b56839261fa6e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194312-f392c87fe1da2fcc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194312-a554941c6c2481bd.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1cd2390f-6063-4327-b68f-acde71acecae/front.jpg",
+          "sha256": "c24e653e5639ba2b916054373443026144ae25e0f4e93fa143278d833b478925",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1503,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cd2390f-6063-4327-b68f-acde71acecae/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cd2390f-6063-4327-b68f-acde71acecae/front-qa.json"
+        },
+        "back": {
+          "file": "1cd2390f-6063-4327-b68f-acde71acecae/back.jpg",
+          "sha256": "e7d47a08c83961f5cfe0987c86382b253a1cc47f97980d3deba14daab1608119",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1503,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cd2390f-6063-4327-b68f-acde71acecae/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cd2390f-6063-4327-b68f-acde71acecae/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "1cd2390f-6063-4327-b68f-acde71acecae/fashion_model.jpg",
+          "sha256": "b5ea1797bb6c9723d2b9fe78c2bcb5e7b0f4d979d66f2254b121f80ab10a3a7a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1503,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cd2390f-6063-4327-b68f-acde71acecae/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cd2390f-6063-4327-b68f-acde71acecae/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
