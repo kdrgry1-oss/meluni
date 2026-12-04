@@ -40,7 +40,7 @@ async def main(payload_file, assets_root, result_file):
             skipped[pid]='product_not_found';continue
         if doc.get('ai_images_publication_id')==pub:
             urls=doc.get('ai_images_published_assets') or {}
-            if set(urls)!=set(views):raise RuntimeError(f'incomplete publication marker: {pid}')
+            if not set(views).issubset(urls):raise RuntimeError(f'incomplete publication marker: {pid}')
             already[pid]=urls;continue
         if doc.get('is_active',doc.get('active')) is not True or float(doc.get('stock') or 0)<=0:
             skipped[pid]='inactive_or_out_of_stock';continue
@@ -91,6 +91,11 @@ async def main(payload_file, assets_root, result_file):
                         new=old[:prefix_count]+[urls[v] for v in VIEWS if v in urls]+old[prefix_count:]
                     else:
                         new=[urls[v] for v in ('front','back','fashion_model','fashion_model_back') if v in urls]+old
+                    obsolete=p.get('remove_original_size_chart_urls') or []
+                    if obsolete:
+                        if 'size_chart' not in urls or len(obsolete)!=len(set(obsolete)) or not all(isinstance(x,str) and x.startswith('https://') and not x.startswith('https://cdn.meluni.com.tr/ai-products/') and x in old for x in obsolete):
+                            raise RuntimeError(f'invalid original size chart removal: {pid}')
+                        new=[x for x in new if x not in obsolete]
                     if p.get('move_existing_size_chart_last'):
                         charts=[x for x in new if isinstance(x,dict) and x.get('is_size_table') is True]
                         if len(charts)!=1 or not isinstance(old[-2],dict) or old[-2]!=charts[0]:
@@ -108,6 +113,8 @@ async def main(payload_file, assets_root, result_file):
                     if doc.get('is_active') is not None:filt['is_active']=True
                     else:filt['active']=True
                     public_urls={v:urls[v] for v in VIEWS if v in urls}
+                    if obsolete and set(public_urls)=={'size_chart'}:
+                        public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     res=await db.products.update_one(filt,{'$set':{'images':new,'images_custom':True,'images_custom_at':now,'ai_images_generated_at':now,'ai_images_publication_id':pub,'ai_images_published_assets':public_urls}},session=session)
                     if res.modified_count!=1:raise RuntimeError(f'concurrent gallery change: {pid}')
                     for view in VIEWS:
@@ -119,7 +126,7 @@ async def main(payload_file, assets_root, result_file):
         pid=p['product_id']
         if pid in skipped:continue
         doc=await db.products.find_one({'id':pid},{'_id':0,'images':1,'ai_images_publication_id':1,'ai_images_published_assets':1})
-        expected=already.get(pid) or {v:staged[pid][v] for v in VIEWS if v in staged[pid]}
+        expected=already.get(pid) or ({**(eligible[pid].get('ai_images_published_assets') or {}),**{v:staged[pid][v] for v in VIEWS if v in staged[pid]}} if p.get('remove_original_size_chart_urls') and set(p['assets'])=={'size_chart'} else {v:staged[pid][v] for v in VIEWS if v in staged[pid]})
         if not doc or doc.get('ai_images_publication_id')!=pub or doc.get('ai_images_published_assets')!=expected:
             raise RuntimeError(f'post-write verification failed: {pid}')
         done.append({'product_id':pid,'sample':p['sample'],'name':p['name'],'urls':expected,'gallery_image_count':len(doc.get('images') or [])})
