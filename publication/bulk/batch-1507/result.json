@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1507",
+  "published_at_utc": "2026-12-04T12:52:28.971082+00:00",
+  "products": [
+    {
+      "product_id": "a62cf634-8ce0-4f4d-b17c-6b9a88f91074",
+      "sample": 1507,
+      "name": "Uzun Kollu Bısıklet Yaka Kemersiz Asimetrik Dantel Detaylı Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-front-bbe50f16205f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-back-554f3df48309.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-model-127266e4c34d.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-size-chart-822b79f13b96.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "ddffaa9b-7d80-4f18-9c95-a1591083bb80",
+      "sample": 1507,
+      "name": "Uzun Kollu Bısıklet Yaka Kemersiz Asimetrik Dantel Detaylı Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-front-0bcdf8dbdfcf.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-back-19b717517f71.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-model-bcaf09f3b690.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-size-chart-822b79f13b96.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
