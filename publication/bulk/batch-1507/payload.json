@@ -1,0 +1,152 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1507",
+  "created_at": "2026-12-04T12:50:19.892733+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a62cf634-8ce0-4f4d-b17c-6b9a88f91074",
+      "sample": 1507,
+      "name": "Uzun Kollu Bısıklet Yaka Kemersiz Asimetrik Dantel Detaylı Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 89,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-front-bbe50f16205f.jpg",
+        "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-back-554f3df48309.jpg",
+        "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-model-6106a8adbd0e.jpg",
+        "https://modayakamoz.com/orj/janes-193851-1-3334056be017.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193851-f14d7d8991c0b52d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193851-d18d47fd1f6d339e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193851-ab11310c58ebd439.jpg",
+        {
+          "id": "479b6a80-4a39-58b5-9856-0f20f7282d87",
+          "url": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-size-chart-822b79f13b96.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-04T12:23:35.573611+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-1504",
+      "expected_previous_ai_assets": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-front-bbe50f16205f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-back-554f3df48309.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-model-6106a8adbd0e.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-size-chart-822b79f13b96.jpg"
+      },
+      "replace_previous_ai_assets": true,
+      "replace_existing_size_chart": {
+        "id": "479b6a80-4a39-58b5-9856-0f20f7282d87",
+        "url": "https://cdn.meluni.com.tr/ai-products/a62cf634-8ce0-4f4d-b17c-6b9a88f91074-size-chart-822b79f13b96.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-04T12:23:35.573611+00:00"
+      },
+      "assets": {
+        "front": {
+          "file": "a62cf634-8ce0-4f4d-b17c-6b9a88f91074/front.jpg",
+          "sha256": "bbe50f16205fd918f06456acacdee62148cfdb8b73ace3a4a31aecef85a9c159",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/front-qa.json"
+        },
+        "back": {
+          "file": "a62cf634-8ce0-4f4d-b17c-6b9a88f91074/back.jpg",
+          "sha256": "554f3df48309d1202217dcc014c253af095d1ae6ba3d5d7005c3abfa116624c0",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "a62cf634-8ce0-4f4d-b17c-6b9a88f91074/fashion_model.jpg",
+          "sha256": "127266e4c34d0423931fc9aa97c4d4f72192ebb8a72654424d6078b875868a26",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/fashion_model-corrected-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/fashion_model-correction-qa-1507.json"
+        },
+        "size_chart": {
+          "file": "a62cf634-8ce0-4f4d-b17c-6b9a88f91074/size_chart.jpg",
+          "sha256": "822b79f13b96bad40b3b8f9f579d5ec4a3c7df7a019162c8c237ad171f431efa",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a62cf634-8ce0-4f4d-b17c-6b9a88f91074/size_chart-qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "ddffaa9b-7d80-4f18-9c95-a1591083bb80",
+      "sample": 1507,
+      "name": "Uzun Kollu Bısıklet Yaka Kemersiz Asimetrik Dantel Detaylı Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 56,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-front-0bcdf8dbdfcf.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-back-19b717517f71.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-model-16e7da363d3b.jpg",
+        "https://modayakamoz.com/orj/janes-193852-1-3d5582e172ab.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193852-954a0ba17a288259.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193852-4829c0905ee48201.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193852-ab11310c58ebd439.jpg",
+        {
+          "id": "e59f93e9-ced1-5937-8f6c-3f76b1b6bc22",
+          "url": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-size-chart-822b79f13b96.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-04T12:33:24.678614+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-1505",
+      "expected_previous_ai_assets": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-front-0bcdf8dbdfcf.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-back-19b717517f71.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-model-16e7da363d3b.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-size-chart-822b79f13b96.jpg"
+      },
+      "replace_previous_ai_assets": true,
+      "replace_existing_size_chart": {
+        "id": "e59f93e9-ced1-5937-8f6c-3f76b1b6bc22",
+        "url": "https://cdn.meluni.com.tr/ai-products/ddffaa9b-7d80-4f18-9c95-a1591083bb80-size-chart-822b79f13b96.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-04T12:33:24.678614+00:00"
+      },
+      "assets": {
+        "front": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/front.jpg",
+          "sha256": "0bcdf8dbdfcf366e415d01834da0e57e43a78d11a2f72e92e25adb90f5049fd2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/front-qa.json"
+        },
+        "back": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/back.jpg",
+          "sha256": "19b717517f71d227390299b7b59b90057876db03ce202b21af454b1b5ee6f944",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/fashion_model.jpg",
+          "sha256": "bcaf09f3b690c2bc7d321653c95143ded44825f95c837f2095aa7c40e978cfea",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/fashion_model-corrected-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/fashion_model-correction-qa-1507.json"
+        },
+        "size_chart": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/size_chart.jpg",
+          "sha256": "822b79f13b96bad40b3b8f9f579d5ec4a3c7df7a019162c8c237ad171f431efa",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1507,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}

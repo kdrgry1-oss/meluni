@@ -79,7 +79,7 @@ async def main(payload_file, assets_root, result_file):
                         requested=p.get('expected_previous_ai_assets') or {}
                         if (previous_id!=p.get('expected_previous_publication_id') or
                             canon(previous)!=canon(requested) or
-                            set(requested)!={'front','back','fashion_model'} or
+                            set(requested) not in ({'front','back','fashion_model'}, {'front','back','fashion_model','size_chart'}) or
                             len(old)<3 or old[:3]!=[requested['front'],requested['back'],requested['fashion_model']] or
                             set(v for v in VIEWS if v in urls)!=set(requested)):
                             raise RuntimeError(f'invalid previous AI gallery for replacement: {pid}')
