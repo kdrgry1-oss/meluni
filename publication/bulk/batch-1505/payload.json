@@ -1,0 +1,55 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1505",
+  "created_at": "2026-12-04T12:30:04.088701+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ddffaa9b-7d80-4f18-9c95-a1591083bb80",
+      "sample": 1505,
+      "name": "Uzun Kollu Bısıklet Yaka Kemersiz Asimetrik Dantel Detaylı Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 56,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193852-1-3d5582e172ab.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193852-954a0ba17a288259.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193852-4829c0905ee48201.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193852-ab11310c58ebd439.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/front.jpg",
+          "sha256": "0bcdf8dbdfcf366e415d01834da0e57e43a78d11a2f72e92e25adb90f5049fd2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1505,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/front-qa.json"
+        },
+        "back": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/back.jpg",
+          "sha256": "19b717517f71d227390299b7b59b90057876db03ce202b21af454b1b5ee6f944",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1505,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/fashion_model.jpg",
+          "sha256": "16e7da363d3baadbe704a27b0728cd2f9366ed57b06e25118fa50a8fe2b7e168",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1505,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/fashion_model-qa.json"
+        },
+        "size_chart": {
+          "file": "ddffaa9b-7d80-4f18-9c95-a1591083bb80/size_chart.jpg",
+          "sha256": "822b79f13b96bad40b3b8f9f579d5ec4a3c7df7a019162c8c237ad171f431efa",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1505,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddffaa9b-7d80-4f18-9c95-a1591083bb80/size_chart-qa.json"
+        }
+      }
+    }
+  ]
+}
