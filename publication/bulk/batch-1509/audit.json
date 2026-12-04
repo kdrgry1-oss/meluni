@@ -1,0 +1,302 @@
+{
+  "candidate_products": 494,
+  "included": 420,
+  "skipped": [
+    [
+      "bd51db21-ba4c-4ea7-8391-26b936f41ca1",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "a56d6acb-850e-4059-a20a-828eaef3070e",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "8213c566-2060-41dc-85a9-bbad6a4d1ce9",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "1542e446-a46a-423b-a3bc-c8ab92128e4a",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "3567bef5-4f7e-463d-a944-9e27be7f3efb",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "ddc4122c-a386-4595-b6c0-7a0f93802601",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "69957145-3107-41ea-9008-f0fa74b46859",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "a0e2c174-7ad5-4c41-adc9-b79e2102e96c",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "8466c006-4765-428b-aa43-3710d2fecdf2",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "e9747340-3af3-49a8-8147-e962b376f9bf",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "2fbd5e26-ab60-400e-a3c5-656b23885b73",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "fae331f3-a424-42de-9ea0-8d076cafd3e1",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "3de0c15b-5863-4ed1-aa5f-ac1fe69fbc0c",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "0df45b47-f62a-4e3d-8428-8c489d9a0aee",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "fa034082-a4ae-458c-9f65-9fad0640aabe",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "d16e681d-c6e7-4595-bf05-89141d66cbe4",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "7bf3010f-98d3-497f-8c9f-cb76f232db0a",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "c40c6339-cfd7-4c9c-b65f-455199c89cd4",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "0b7165a5-9b20-4edf-a149-a40e097faa18",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "0616afa4-8ff1-4dfc-8201-6072963f0b43",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "bcbae7bc-c0bd-4de9-9259-e4c4366fc900",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "0bf3ca63-adc8-4438-a8d1-48dcb1284a4e",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "838c2254-644f-45bf-8a92-56050ff42db1",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "5aeacb24-07d4-4e41-a170-33dbca77d950",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "12eca518-a91c-408e-9a14-aa6c8d846ce0",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "e07e48a1-4ace-4e50-8215-66ac863c98aa",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "edc8815c-c25d-4f60-b990-617ed602c081",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "8a71cabd-58c7-4b0b-8859-fcffab6f49ee",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "b5ea98e0-9325-4dd3-8a17-edad7a72e876",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "01c8a34b-5c94-4827-814e-e457c2539c28",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "0eedffef-060d-47e7-9f66-bc05bfed9f33",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "dc316599-0491-418d-ad3a-1d8e3f4122b8",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "799f3b34-b7c2-4f5e-8239-d1d7eee5d1e0",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "bf1c347b-0de8-4af7-a728-09472d625c5f",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "fc7a1a36-6702-4921-ac7f-3972bf737b01",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "3b8340fd-8a75-4e23-8ec1-0831861278b7",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "a23689e3-caec-4a88-ad96-3ecd087b3879",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "c1a6e464-f55b-4957-8a75-8b27d4b830ea",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "07f1be85-8ede-4ea3-9729-5cfd49371618",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "d4341cbd-edf2-4c93-835e-adf11944db04",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "ccd40906-6b8f-4769-b81d-83ba3c7f5aae",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "9feeb692-5da2-40d0-8e55-a64dec31812c",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "4c143594-9320-416e-8822-41b5fb24cb6d",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "d4a0b4fa-e25c-4f2c-873e-b3975d1de1f3",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "0cae3119-8346-4a09-a19d-3f27e39c72b7",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "7ca73967-9188-4157-aaa4-98ed803bc6d5",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "ddf25b55-2119-4c80-b0bc-9e4cf9e06853",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "bfe9bdf6-85a8-4b57-a670-5c7590bcb12c",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "6df3fd78-759b-4330-94d5-50fcdfa83a7f",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "b5d1755a-7ea5-4889-92ca-6829e7165a53",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "369c3e14-20c5-40d3-9ca7-01c2e24c84b6",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "b81b8937-e879-4cac-a704-3d4a9e28f26b",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "a5c5f5c1-0b51-4bba-a155-af6bf209375f",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "1d88ab7a-3276-43c1-bc5c-7c1032083824",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "d1d12e04-bd01-42df-9917-2a432b2f5823",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "a5ed13e1-c1b4-42bf-9bd0-a3ab56d71dd6",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "607c78a5-7e21-447f-96ff-86c5554ca710",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "28f40414-a841-4767-8200-2d690a03e583",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "ac23e5f6-1381-46f6-8d87-1f2689b12f9f",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "07ce5df2-74cb-4b68-87e8-b06961da6ecd",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "4d5f58c5-8e41-43a4-97e2-4467b65e5822",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "09729537-e44f-48d0-a980-6120d485530c",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "10f089f2-78e3-4567-aa2c-d802a0c320b6",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "5d3fbb42-ff23-4cff-bc0c-20ed3eafed81",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "92159349-60d0-40e9-806a-229b55acfaaa",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "f3df1480-98e5-414b-b44c-492ce37452df",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "ab82634f-f055-4bcb-992b-fa704590f673",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "9a2aa797-bc48-4feb-838c-46a8ed4b93fe",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "b3722f1b-1a99-415b-9e07-ddbf09883526",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "8ea19394-9a63-4640-9e8a-7f18c5c51c16",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "fceff613-4d2d-416f-b24e-810790ede617",
+      "inactive_or_out_of_stock"
+    ],
+    [
+      "434018be-c0ed-45a6-bd12-99b517f1c009",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "ac233dc6-151b-4d8a-9d29-ebafce378e3a",
+      "fetch_error:HTTP Error 404: Not Found"
+    ],
+    [
+      "a81a551b-b02b-4eb5-9497-b8154165bdb2",
+      "fetch_error:HTTP Error 404: Not Found"
+    ]
+  ]
+}

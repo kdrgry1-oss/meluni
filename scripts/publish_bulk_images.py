@@ -21,8 +21,46 @@ def digest(path):
 def canon(v):
     return json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':'),default=str)
 
+async def cleanup_old_size_charts(payload, result_file):
+    pub=payload.get('publication_id','')
+    products=payload.get('products') or []
+    if not pub.startswith('meluni-images-20261110-v3-') or payload.get('publish_authorized_by_user') is not True or not 1<=len(products)<=600 or len({p.get('product_id') for p in products})!=len(products):
+        raise RuntimeError('unexpected chart cleanup scope')
+    now=datetime.now(timezone.utc).isoformat();done=[];skipped=[]
+    for p in products:
+        pid=p['product_id'];expected=p.get('expected_images') or [];obsolete=p.get('remove_urls') or []
+        if not obsolete or len(obsolete)!=len(set(obsolete)) or not all(isinstance(x,str) and x.startswith('https://') and not x.startswith('https://cdn.meluni.com.tr/ai-products/') and x in expected for x in obsolete):
+            raise RuntimeError(f'invalid obsolete chart list: {pid}')
+        if not any(isinstance(x,dict) and x.get('is_size_table') is True and x.get('url')==p.get('expected_new_chart_url') for x in expected):
+            raise RuntimeError(f'approved replacement chart missing: {pid}')
+        doc=await db.products.find_one({'id':pid},{'_id':0,'id':1,'is_active':1,'active':1,'stock':1,'images':1,'ai_images_published_assets':1})
+        if not doc or doc.get('is_active',doc.get('active')) is not True or float(doc.get('stock') or 0)<=0:
+            skipped.append({'product_id':pid,'reason':'inactive_or_out_of_stock'});continue
+        old=doc.get('images') or []
+        if canon(old)!=canon(expected):
+            skipped.append({'product_id':pid,'reason':'gallery_changed'});continue
+        new=[x for x in old if x not in obsolete]
+        if len(new)!=len(old)-len(obsolete):
+            raise RuntimeError(f'obsolete chart count mismatch: {pid}')
+        filt={'id':pid,'images':old,'stock':{'$gt':0}}
+        if doc.get('is_active') is not None:filt['is_active']=True
+        else:filt['active']=True
+        res=await db.products.update_one(filt,{'$set':{'images':new,'images_custom':True,'images_custom_at':now}})
+        if res.modified_count!=1:
+            skipped.append({'product_id':pid,'reason':'concurrent_gallery_change'});continue
+        check=await db.products.find_one({'id':pid},{'_id':0,'images':1,'images_custom':1,'ai_images_published_assets':1})
+        if not check or canon(check.get('images'))!=canon(new) or check.get('images_custom') is not True or canon(check.get('ai_images_published_assets'))!=canon(doc.get('ai_images_published_assets')):
+            raise RuntimeError(f'post-cleanup verification failed: {pid}')
+        done.append({'product_id':pid,'removed_urls':obsolete,'gallery_image_count':len(new)})
+    result={'status':'old_size_charts_removed_and_verified' if not skipped else 'old_size_charts_removed_partial_and_verified','publication_id':pub,'verified_at_utc':now,'products':done,'skipped':skipped}
+    result_file.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps({'status':result['status'],'cleaned':len(done),'skipped':len(skipped)}))
+
 async def main(payload_file, assets_root, result_file):
     payload=json.loads(payload_file.read_text())
+    if payload.get('mode')=='cleanup_old_size_charts':
+        await cleanup_old_size_charts(payload,result_file)
+        return
     pub=payload.get('publication_id','')
     products=payload.get('products') or []
     if not pub.startswith('meluni-images-20261110-v3-') or not 1<=len(products)<=40 or len({p.get('product_id') for p in products})!=len(products) or payload.get('publish_authorized_by_user') is not True:
