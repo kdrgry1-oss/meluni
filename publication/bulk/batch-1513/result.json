@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1513",
+  "published_at_utc": "2026-12-04T14:10:20.722369+00:00",
+  "products": [
+    {
+      "product_id": "1586df9d-badc-4d3a-aa20-9ba98feefb70",
+      "sample": 1513,
+      "name": "Uzun Kollu ve Fermuarlı Inci Detaylı Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1586df9d-badc-4d3a-aa20-9ba98feefb70-front-bddc3ebbecf8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/1586df9d-badc-4d3a-aa20-9ba98feefb70-back-56196eb4f983.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/1586df9d-badc-4d3a-aa20-9ba98feefb70-model-c84eeedc6b65.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/1586df9d-badc-4d3a-aa20-9ba98feefb70-size-chart-f2a3db02edff.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "ede00eed-51c5-43a2-82ce-3da8bdf0f8fc",
+      "sample": 1513,
+      "name": "Uzun Kollu Yakalı Kemersiz Krep Uzun Gömlek Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-front-60002e383374.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-back-4486465d526c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-model-94e695bae0c7.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-size-chart-2c8503001ac1.jpg"
+      },
+      "gallery_image_count": 11
+    }
+  ],
+  "skipped": []
+}
