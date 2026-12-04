@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1501",
+  "created_at": "2026-12-04T11:44:22.216178+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0cf5e53e-eb50-44e7-8adb-4c512de5c7cd",
+      "sample": 1501,
+      "name": "Fitilli Kadife Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4984,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ae8b680d21b16ae8b680d21b3.webp",
+        "https://modayakamoz.com/orj/TY6ae8b682d9fb66ae8b682d9fb8.webp",
+        "https://modayakamoz.com/orj/TY6ae8b6851993d6ae8b6851993f.webp",
+        "https://modayakamoz.com/orj/TY6ae8b687727216ae8b68772724.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/front.jpg",
+          "sha256": "89071634aeb3308dca63bf9022d053f1877f74756c7992bcfcb2989d42ab5ee8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1501,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/front-qa.json"
+        },
+        "back": {
+          "file": "0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/back.jpg",
+          "sha256": "8df8c828d7ed85e3db0c955314bc18b33d1cc3edfa5aae03386c966d99e87e36",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1501,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/back-qa.json"
+        },
+        "fashion_model": {
+          "file": "0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/fashion_model.jpg",
+          "sha256": "828d22af43a3131e68cde63f63075fcf320dba48148790ab6951f611362c5511",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1501,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/fashion_model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cf5e53e-eb50-44e7-8adb-4c512de5c7cd/fashion_model-qa.json"
+        }
+      }
+    }
+  ]
+}
