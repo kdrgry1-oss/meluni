@@ -414,3 +414,6 @@ async def backfill_broken_ticimax_orders(
 ):
     # [ticimax-off 2026-06-22] Ticimax SOAP entegrasyonu kapatildi; bu uc devre disi.
     return {"success": False, "message": "Ticimax backfill kapatildi (entegrasyon sonlandirildi)."}
+
+from .integrations_n11 import router as _n11_router
+router.include_router(_n11_router)
