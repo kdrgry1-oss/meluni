@@ -88,7 +88,15 @@ async def main() -> int:
     print("=" * 72)
     print("2) Son aktarım ve son stok senkronu")
     print("=" * 72)
-    for alan in ("last_import", "last_stock_sync", "import_status", "stock_status"):
+    # HANGİ ALAN NEYİ GÖSTERİR — karıştırmak yanlış teşhise yol açıyor:
+    #   last_import / last_stock_sync : cron VE betik turları buraya yazar →
+    #       işin gerçekten koşup koşmadığının ÖLÇÜTÜ bunlar.
+    #   import_status / stock_status  : YALNIZ panelden (HTTP ucundan)
+    #       başlatılan iş buraya yazar. Panelden hiç başlatılmadıysa aylarca
+    #       eski kalır ve bu bir ARIZA DEĞİLDİR. "İş koşmuyor" uyarısı bu iki
+    #       alan için basılmaz.
+    _CRON_ALANLARI = ("last_import", "last_stock_sync")
+    for alan in _CRON_ALANLARI + ("import_status", "stock_status"):
         v = ham.get(alan)
         if not v:
             print(f"  {alan:<16}: (kayıt yok)")
@@ -100,8 +108,9 @@ async def main() -> int:
                                        "deactivated", "total", "phase", "running",
                                        "absent_products_zeroed", "not_in_catalog")
                      if k in v}
-            print(f"  {alan:<16}: {_kisa(_at)}  {_ozet}")
-            if _at:
+            _etiket = "" if alan in _CRON_ALANLARI else "  (yalnız panelden başlatılan iş)"
+            print(f"  {alan:<16}: {_kisa(_at)}  {_ozet}{_etiket}")
+            if _at and alan in _CRON_ALANLARI:
                 try:
                     _d = datetime.fromisoformat(str(_at))
                     if _d.tzinfo is None:
