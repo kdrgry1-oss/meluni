@@ -1683,8 +1683,22 @@ jobs:
           REMOTE="$SSH_USER@$SSH_HOST"
           ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE" "mkdir -p /tmp/meluni-catalog-cleanup-audit"
           scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes scripts/audit_catalog_cleanup.py "$REMOTE:/tmp/meluni-catalog-cleanup-audit/audit.py"
-          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE" "cd '$APP_ROOT/current' && '$APP_ROOT/shared/venv/bin/python' /tmp/meluni-catalog-cleanup-audit/audit.py"
-          scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE:$APP_ROOT/current/catalog-cleanup-audit.json" catalog-cleanup-audit.json
+          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE" bash -s -- "$APP_ROOT" <<'REMOTE_SCRIPT'
+          set -euo pipefail
+          root="$1"
+          cd "$root/current/backend"
+          "$root/shared/venv/bin/python" - "$root" <<'PY'
+          import os, pathlib, subprocess, sys
+          root=sys.argv[1]
+          pid=subprocess.check_output(['systemctl','show','meluni','--property=MainPID','--value'],text=True).strip()
+          raw=pathlib.Path(f'/proc/{pid}/environ').read_bytes()
+          env={k.decode():v.decode() for k,v in (part.split(b'=',1) for part in raw.split(b'\0') if b'=' in part)}
+          if not env.get('MONGO_URL') or not env.get('DB_NAME'):
+              raise SystemExit('Running application database settings unavailable')
+          os.execve(sys.executable,[sys.executable,'/tmp/meluni-catalog-cleanup-audit/audit.py','/tmp/meluni-catalog-cleanup-audit/catalog-cleanup-audit.json'],env)
+          PY
+          REMOTE_SCRIPT
+          scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE:/tmp/meluni-catalog-cleanup-audit/catalog-cleanup-audit.json" catalog-cleanup-audit.json
       - uses: actions/upload-artifact@v4
         with:
           name: catalog-cleanup-audit

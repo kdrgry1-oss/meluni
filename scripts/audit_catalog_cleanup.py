@@ -6,7 +6,7 @@ import os
 import sys
 from collections import Counter
 
-sys.path.insert(0, os.path.join(os.getcwd(), "backend"))
+sys.path.insert(0, os.getcwd())
 from routes.deps import db, client  # noqa: E402
 
 
@@ -27,7 +27,7 @@ async def main():
         "gender_values": dict(Counter(str(p.get("gender")) for p in products)),
         "sample_products": products[:8],
     }
-    with open("catalog-cleanup-audit.json", "w") as f:
+    with open(sys.argv[1], "w") as f:
         json.dump(report, f, ensure_ascii=False, indent=2, default=str)
     print(json.dumps({k: report[k] for k in ("category_count", "product_count", "gender_values")}))
     client.close()
