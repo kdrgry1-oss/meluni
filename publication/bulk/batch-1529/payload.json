@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1529",
+  "created_at": "2026-12-10T09:33:06.707201+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5",
+      "sample": 6434,
+      "name": "Uzun Kollu Kruvaze Yakalı Pileli Midi Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 50,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192741-1-c81d0bb82e.jpg",
+        "https://modayakamoz.com/orj/janes-192741-2-b58aa850ac.jpg",
+        "https://modayakamoz.com/orj/janes-192741-3-513625e0ad.jpg",
+        "https://modayakamoz.com/orj/janes-192741-8-479faad8ea.jpg",
+        "https://modayakamoz.com/orj/janes-extra-192741-fa75f51bfa169435.jpg",
+        "https://modayakamoz.com/orj/janes-extra-192741-700f06cada99874e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-192741-c5d79cc625286183.jpg",
+        "https://modayakamoz.com/orj/janes-extra-192741-0c6895a252753bf3.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-192741-0c6895a252753bf3.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/front.jpg",
+          "sha256": "733da43a092554deabb90213c11ab9589ea651012743bece0815f251b82c1eb8",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6434,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/qa.json"
+        },
+        "back": {
+          "file": "554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/back.jpg",
+          "sha256": "c3a782e0c3dade16e8a3f9e08607f4d52bb7e1a471cc62013a33ff37f028cb85",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6434,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/qa.json"
+        },
+        "fashion_model": {
+          "file": "554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/fashion_model.jpg",
+          "sha256": "35ee819c9f24f6eb5fdf5d74bee67509eefb47af6c420a44a750830e35b2a4d2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6434,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/qa.json"
+        },
+        "size_chart": {
+          "file": "554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/size_chart.jpg",
+          "sha256": "9ac78fddd88311544d9dc2807589c915fdf34f73f2b7b412845b7b5ab84e1ddf",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6434,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-554f7bd9-7f6c-4b4f-b82e-a9f866a71cc5/qa.json"
+        }
+      }
+    }
+  ]
+}
