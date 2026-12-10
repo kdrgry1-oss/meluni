@@ -56,10 +56,50 @@ async def cleanup_old_size_charts(payload, result_file):
     result_file.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({'status':result['status'],'cleaned':len(done),'skipped':len(skipped)}))
 
+async def retract_qa_failed_models(payload, result_file):
+    pub=payload.get('publication_id','')
+    products=payload.get('products') or []
+    if not pub.startswith('meluni-images-20261110-v3-') or payload.get('publish_authorized_by_user') is not True or not 1<=len(products)<=40 or len({p.get('product_id') for p in products})!=len(products):
+        raise RuntimeError('unexpected QA retraction scope')
+    prepared=[]
+    for p in products:
+        pid=p['product_id'];old=p['expected_images'];url=p['remove_model_url']
+        if not p.get('reason') or not isinstance(old,list) or old.count(url)!=1 or not url.startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-model-') or not isinstance(old[2],str) or old[2]!=url:
+            raise RuntimeError(f'invalid QA model retraction: {pid}')
+        doc=await db.products.find_one({'id':pid},{'_id':0,'id':1,'name':1,'is_active':1,'active':1,'stock':1,'images':1,'images_custom':1,'ai_images_publication_id':1,'ai_images_published_assets':1})
+        if not doc or doc.get('is_active',doc.get('active')) is not True or float(doc.get('stock') or 0)<=0 or doc.get('images_custom') is not True or canon(doc.get('name'))!=canon(p['name']) or canon(doc.get('images'))!=canon(old) or (doc.get('ai_images_published_assets') or {}).get('fashion_model')!=url:
+            raise RuntimeError(f'live gallery or protection changed: {pid}')
+        assets=dict(doc['ai_images_published_assets']);assets.pop('fashion_model')
+        prepared.append((p,doc,[x for x in old if x!=url],assets))
+    now=datetime.now(timezone.utc).isoformat()
+    async with await client.start_session() as session:
+        async with session.start_transaction():
+            for p,doc,new,assets in prepared:
+                pid=p['product_id'];old=p['expected_images'];previous=doc.get('ai_images_publication_id')
+                marker=pub+'-qa-retract-model-'+pid[:8]
+                filt={'id':pid,'images':old,'images_custom':True,'ai_images_publication_id':previous,'stock':{'$gt':0}}
+                if doc.get('is_active') is not None:filt['is_active']=True
+                else:filt['active']=True
+                result=await db.products.update_one(filt,{'$set':{'images':new,'images_custom':True,'images_custom_at':now,'ai_images_publication_id':marker,'ai_images_published_assets':assets,'ai_images_qa_retracted':{'view':'fashion_model','url':p['remove_model_url'],'reason':p['reason'],'at':now,'previous_publication_id':previous}}},session=session)
+                if result.modified_count!=1:raise RuntimeError(f'concurrent gallery change: {pid}')
+    done=[]
+    for p,doc,new,assets in prepared:
+        pid=p['product_id'];check=await db.products.find_one({'id':pid},{'_id':0,'images':1,'images_custom':1,'ai_images_publication_id':1,'ai_images_published_assets':1})
+        marker=pub+'-qa-retract-model-'+pid[:8]
+        if not check or canon(check.get('images'))!=canon(new) or check.get('images_custom') is not True or check.get('ai_images_publication_id')!=marker or canon(check.get('ai_images_published_assets'))!=canon(assets):
+            raise RuntimeError(f'post-retraction verification failed: {pid}')
+        done.append({'product_id':pid,'removed_model_url':p['remove_model_url'],'remaining_gallery_count':len(new)})
+    result={'status':'qa_failed_models_retracted_and_verified','publication_id':pub,'verified_at_utc':now,'products':done}
+    result_file.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps({'status':result['status'],'products':len(done)}))
+
 async def main(payload_file, assets_root, result_file):
     payload=json.loads(payload_file.read_text())
     if payload.get('mode')=='cleanup_old_size_charts':
         await cleanup_old_size_charts(payload,result_file)
+        return
+    if payload.get('mode')=='retract_qa_failed_models':
+        await retract_qa_failed_models(payload,result_file)
         return
     pub=payload.get('publication_id','')
     products=payload.get('products') or []

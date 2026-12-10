@@ -1,0 +1,60 @@
+{
+  "schema_version": 3,
+  "mode": "retract_qa_failed_models",
+  "publication_id": "meluni-images-20261110-v3-1519",
+  "created_at": "2026-12-10T08:15:09.780264+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ede00eed-51c5-43a2-82ce-3da8bdf0f8fc",
+      "name": "Uzun Kollu Yakalı Kemersiz Krep Uzun Gömlek Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 100,
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-front-60002e383374.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-back-4486465d526c.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-model-94e695bae0c7.jpg",
+        "https://modayakamoz.com/orj/janes-193799-1-271949418b5b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193799-4fc03d136a13e5e2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193799-647fab8a5eef7ada.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193799-ee7215f3fed93a07.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193799-fd8e2badcc87484b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193799-0bb1048b03e542a0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193799-69b8da28168bf118.jpg",
+        {
+          "id": "53c750e7-0b24-5d81-945e-d01044672d2d",
+          "url": "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-size-chart-2c8503001ac1.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-04T14:10:20.722369+00:00"
+        }
+      ],
+      "remove_model_url": "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-model-94e695bae0c7.jpg",
+      "reason": "Model headroom below 8–10% target"
+    },
+    {
+      "product_id": "bd7a9daf-3491-48c2-8f42-8635183dc6ed",
+      "name": "Uzun Kollu Yakalı Kemersiz Krep Uzun Gömlek Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 101,
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/bd7a9daf-3491-48c2-8f42-8635183dc6ed-front-f28e59a92647.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bd7a9daf-3491-48c2-8f42-8635183dc6ed-back-d6098aeac8b6.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bd7a9daf-3491-48c2-8f42-8635183dc6ed-model-73c0e3026d6c.jpg",
+        "https://modayakamoz.com/orj/janes-193798-1-2c925efeca8a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193798-8c7d46114f2d1c81.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193798-83177b8c0670dc7d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193798-f6ec12d50fb1916f.jpg",
+        {
+          "id": "ea6688f3-258a-5b81-aae5-f6de7e4fcb7a",
+          "url": "https://cdn.meluni.com.tr/ai-products/bd7a9daf-3491-48c2-8f42-8635183dc6ed-size-chart-2c8503001ac1.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-04T14:22:21.173760+00:00"
+        }
+      ],
+      "remove_model_url": "https://cdn.meluni.com.tr/ai-products/bd7a9daf-3491-48c2-8f42-8635183dc6ed-model-73c0e3026d6c.jpg",
+      "reason": "Model lower legs cut by frame"
+    }
+  ]
+}
