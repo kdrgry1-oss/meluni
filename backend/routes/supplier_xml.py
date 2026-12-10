@@ -41,6 +41,28 @@ router = APIRouter(prefix="/supplier-xml", tags=["supplier-xml"])
 
 SETTINGS_ID = "supplier_xml"
 
+# Yeni XML kayıtları için mağaza kapsamı. Silinmiş eski kayıtları ayrıca
+# supplier_blocklist korur; bu kural stok turunda mevcut ürünleri değiştirmez.
+_REJECTED_SIZE_NAMES = {"STD", "STANDART", "STANDARD", "TEK BEDEN", "TEKBEDEN",
+                        "ONE SIZE", "ONESIZE", "TEK"}
+
+
+def new_product_rejection_reason(rec: Dict[str, Any]) -> Optional[str]:
+    """Kadın, en az üç farklı ve standart olmayan beden dışını reddet."""
+    gender = str(rec.get("gender") or "").strip().casefold()
+    name = str(rec.get("name") or "")
+    category = str(rec.get("category") or "").strip().casefold()
+    if gender in {"erkek", "unisex"} or re.search(r"\b(erkek|unisex)\b", name, re.I) or category.startswith(("erkek", "unisex")):
+        return "erkek_veya_unisex"
+    sizes = {" ".join(str(v.get("size") or "").upper().split())
+             for v in rec.get("variants") or [] if isinstance(v, dict)}
+    sizes.discard("")
+    if sizes & _REJECTED_SIZE_NAMES:
+        return "standart_beden"
+    if len(sizes) < 3:
+        return "uc_bedenden_az"
+    return None
+
 
 class _SkipProduct(Exception):
     """Ürün iş kuralı gereği aktarılmaz (hata değil, kasıtlı atlama)."""
@@ -1315,7 +1337,7 @@ async def _import_products_core(*, only_new: bool = True, limit: int = 0) -> Dic
     if limit:
         records = records[:limit]
 
-    created = updated = skipped = failed = blocked = 0
+    created = updated = skipped = failed = blocked = policy_filtered = 0
 
     # KARA LİSTE — yönetimin vitrinden sildiği ürünler. Bu anahtarlar bir daha
     # ASLA aktarılmaz; aksi hâlde silinen ürün bir sonraki beslemede geri gelir
@@ -1341,6 +1363,10 @@ async def _import_products_core(*, only_new: bool = True, limit: int = 0) -> Dic
                 {"supplier_key": key},
                 {"_id": 0, "id": 1, "name": 1, "supplier": 1, "supplier_key": 1,
                  "manual_deactivated": 1, "images_custom": 1})
+
+            if not existing and new_product_rejection_reason(rec):
+                policy_filtered += 1
+                continue
 
             doc = await _build_product_doc(rec, supplier, markup, min_stock,
                                            tek_beden_esik, kdv_dahil)
@@ -1434,6 +1460,7 @@ async def _import_products_core(*, only_new: bool = True, limit: int = 0) -> Dic
     result = {"created": created, "updated": updated, "skipped": skipped,
               "failed": failed, "total": len(records),
               "price_markup": markup, "min_stock": min_stock, "blocked": blocked,
+              "policy_filtered": policy_filtered,
               "low_stock_skipped": low_stock, "deactivated": deactivated,
               "deleted": deleted,
               "single_size_max_stock": tek_beden_esik, "retired_single_size": retired,
