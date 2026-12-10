@@ -26,6 +26,14 @@ async def main():
         "product_count": len(products),
         "gender_values": dict(Counter(str(p.get("gender")) for p in products)),
         "sample_products": products[:8],
+        "products": [
+            {**{k: p.get(k) for k in ("id", "name", "gender", "category_id",
+                 "category_ids", "category_name", "is_active", "stock",
+                 "supplier_key", "images", "ai_images_published_assets")},
+             "variant_sizes": [{"size": v.get("size"), "stock": v.get("stock")}
+                               for v in p.get("variants") or [] if isinstance(v, dict)]}
+            for p in products
+        ],
     }
     with open(sys.argv[1], "w") as f:
         json.dump(report, f, ensure_ascii=False, indent=2, default=str)
