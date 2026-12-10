@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1536",
+  "published_at_utc": "2026-12-10T11:27:25.998731+00:00",
+  "products": [
+    {
+      "product_id": "11fab328-fb52-4bc6-9ccc-1ee2d2c6096b",
+      "sample": 6473,
+      "name": "Yüksek Bel Basenden Oturmalı Kiloş Deri Midi Etek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/11fab328-fb52-4bc6-9ccc-1ee2d2c6096b-front-8831434051d8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/11fab328-fb52-4bc6-9ccc-1ee2d2c6096b-back-3512fcdf2354.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/11fab328-fb52-4bc6-9ccc-1ee2d2c6096b-model-1fbba1863fef.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/11fab328-fb52-4bc6-9ccc-1ee2d2c6096b-size-chart-65e3713f8f47.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "122a3683-c1ad-485b-b371-3551f2814c2c",
+      "sample": 6474,
+      "name": "Yüksek Bel Basenden Oturmalı Kiloş Deri Midi Etek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/122a3683-c1ad-485b-b371-3551f2814c2c-front-50926c38fb93.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/122a3683-c1ad-485b-b371-3551f2814c2c-back-1dcb71846c9f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/122a3683-c1ad-485b-b371-3551f2814c2c-model-1d2e0a189b1a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/122a3683-c1ad-485b-b371-3551f2814c2c-size-chart-65e3713f8f47.jpg"
+      },
+      "gallery_image_count": 11
+    }
+  ],
+  "skipped": []
+}
