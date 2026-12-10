@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1526",
+  "published_at_utc": "2026-12-10T09:04:27.683022+00:00",
+  "products": [
+    {
+      "product_id": "8f63015c-4ac8-4155-8301-b51535f495dc",
+      "sample": 6215,
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8f63015c-4ac8-4155-8301-b51535f495dc-front-3b1ef4ed2777.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8f63015c-4ac8-4155-8301-b51535f495dc-back-0b453b9bfadc.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/8f63015c-4ac8-4155-8301-b51535f495dc-model-02eea5bc5ecc.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8f63015c-4ac8-4155-8301-b51535f495dc-size-chart-cfd142063aa0.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "782854be-f327-40c4-a67d-00d62aefc50f",
+      "sample": 6219,
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/782854be-f327-40c4-a67d-00d62aefc50f-front-b651c7164d43.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/782854be-f327-40c4-a67d-00d62aefc50f-back-de68e1f523b4.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/782854be-f327-40c4-a67d-00d62aefc50f-model-c2f91fa77786.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/782854be-f327-40c4-a67d-00d62aefc50f-size-chart-cfd142063aa0.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
