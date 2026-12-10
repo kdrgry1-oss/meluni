@@ -1,0 +1,17 @@
+{
+  "status": "qa_failed_models_retracted_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1519",
+  "verified_at_utc": "2026-12-10T08:17:54.482831+00:00",
+  "products": [
+    {
+      "product_id": "ede00eed-51c5-43a2-82ce-3da8bdf0f8fc",
+      "removed_model_url": "https://cdn.meluni.com.tr/ai-products/ede00eed-51c5-43a2-82ce-3da8bdf0f8fc-model-94e695bae0c7.jpg",
+      "remaining_gallery_count": 10
+    },
+    {
+      "product_id": "bd7a9daf-3491-48c2-8f42-8635183dc6ed",
+      "removed_model_url": "https://cdn.meluni.com.tr/ai-products/bd7a9daf-3491-48c2-8f42-8635183dc6ed-model-73c0e3026d6c.jpg",
+      "remaining_gallery_count": 7
+    }
+  ]
+}
