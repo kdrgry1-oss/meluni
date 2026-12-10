@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1527",
+  "published_at_utc": "2026-12-10T09:21:16.179915+00:00",
+  "products": [
+    {
+      "product_id": "75ef867d-bb2f-428c-9b6b-f2d37adf33db",
+      "sample": 6427,
+      "name": "Truvakar Kollu Yuvarlak Yakalı Damla Detaylı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/75ef867d-bb2f-428c-9b6b-f2d37adf33db-front-c94633e63999.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/75ef867d-bb2f-428c-9b6b-f2d37adf33db-back-703b2932f50b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/75ef867d-bb2f-428c-9b6b-f2d37adf33db-model-dc8283977e29.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/75ef867d-bb2f-428c-9b6b-f2d37adf33db-size-chart-c84d0617a195.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "88dc8365-1583-48f1-982f-33254ca8f74c",
+      "sample": 6428,
+      "name": "Truvakar Kollu Yuvarlak Yakalı Damla Detaylı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/88dc8365-1583-48f1-982f-33254ca8f74c-front-6587bc9e6c8b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/88dc8365-1583-48f1-982f-33254ca8f74c-back-be760f9ea4b8.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/88dc8365-1583-48f1-982f-33254ca8f74c-model-6366f2e7428c.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/88dc8365-1583-48f1-982f-33254ca8f74c-size-chart-c84d0617a195.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
