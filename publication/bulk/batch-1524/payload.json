@@ -1,0 +1,60 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1524",
+  "created_at": "2026-12-10T08:55:46.052837+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "98c61737-5374-49da-bac2-709b14659287",
+      "sample": 6416,
+      "name": "Uzun Kollu Tek Omuzu Açık Tokalı Leopar Desenli Modal Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 124,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/3ebdb2169241d3c2c7ff.jpeg",
+        "https://modayakamoz.com/orj/056b8cb43f255d98010e.jpeg",
+        "https://modayakamoz.com/orj/3057dd7bcd2ac4e484f8.jpeg",
+        "https://modayakamoz.com/orj/cee9184af8d60d64b46d.jpeg",
+        "https://modayakamoz.com/orj/5f2df7f79f65defe45c2.jpeg",
+        "https://modayakamoz.com/orj/981d9444ec15f055599c.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/981d9444ec15f055599c.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "98c61737-5374-49da-bac2-709b14659287/front.jpg",
+          "sha256": "42b326bfedd74b0a6978f4e53cb9c67ad91559facf12b2fe2ed71ee65c152930",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6416,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/qa.json"
+        },
+        "back": {
+          "file": "98c61737-5374-49da-bac2-709b14659287/back.jpg",
+          "sha256": "eb5b9b7b819ba63918c1cde0a34635b1ff66c2d8a759f05ebe7b0c14d6afba93",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6416,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/qa.json"
+        },
+        "fashion_model": {
+          "file": "98c61737-5374-49da-bac2-709b14659287/fashion_model.jpg",
+          "sha256": "0f9965767e31353b7b071dc523aecd63220f7d37f11c37e2904b7f121290033a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6416,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/qa.json"
+        },
+        "size_chart": {
+          "file": "98c61737-5374-49da-bac2-709b14659287/size_chart.jpg",
+          "sha256": "e0a3262aea751aef81f3b23002ea01e168ae9485f68ce4600fbdbc7390d33bcb",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6416,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98c61737-5374-49da-bac2-709b14659287/qa.json"
+        }
+      }
+    }
+  ]
+}
