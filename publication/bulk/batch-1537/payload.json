@@ -1,0 +1,1320 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1537",
+  "created_at": "2026-12-10T13:35:52.064143+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "026d45cc-8af1-4a39-b5e3-eef6f57be6d1",
+      "name": "Yüksek Bel Yandan Ara Biyeli Detaylı Viskon Iki Iplik Eşofman Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 96,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192661-1-2ca0d8f2f4.jpg",
+        "https://modayakamoz.com/orj/janes-192661-2-b700dfe69c.jpg",
+        "https://modayakamoz.com/orj/janes-192661-7-edd5cc77ae.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "026d45cc-8af1-4a39-b5e3-eef6f57be6d1/front.jpg",
+          "sha256": "6d0859837a26723d0d150afdbcc04516c9c6a31657a14e41f1eb8b6b736a0058",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-026d45cc-8af1-4a39-b5e3-eef6f57be6d1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-026d45cc-8af1-4a39-b5e3-eef6f57be6d1/qa.json"
+        },
+        "size_chart": {
+          "file": "026d45cc-8af1-4a39-b5e3-eef6f57be6d1/size_chart.jpg",
+          "sha256": "ddbb178a88a0149fa1a927977f37cee6255d7de110c691bd1646274337d132b1",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-026d45cc-8af1-4a39-b5e3-eef6f57be6d1/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-026d45cc-8af1-4a39-b5e3-eef6f57be6d1/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192661-7-edd5cc77ae.jpg"
+      ]
+    },
+    {
+      "product_id": "0f8aa46c-0658-4b1a-a284-4ccf9e03c376",
+      "name": "Tesettür Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Kapitone Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c39f7d8ac86b0c39f7d8aca.webp",
+        "https://modayakamoz.com/orj/TY6b0c39f940d4d6b0c39f940d50.webp",
+        "https://modayakamoz.com/orj/TY6b0c39fa806c16b0c39fa806c4.webp",
+        "https://modayakamoz.com/orj/TY6b0c39fc1de0d6b0c39fc1de0f.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e4b4fb76b0d87e4b4fbb.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "0f8aa46c-0658-4b1a-a284-4ccf9e03c376/front.jpg",
+          "sha256": "a33236d6a1871f2be652f097725531b098df0df93977752eb7820eebf0206d60",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f8aa46c-0658-4b1a-a284-4ccf9e03c376/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f8aa46c-0658-4b1a-a284-4ccf9e03c376/qa.json"
+        },
+        "fashion_model": {
+          "file": "0f8aa46c-0658-4b1a-a284-4ccf9e03c376/fashion_model.jpg",
+          "sha256": "def99bb71508b3da108bc032cb8286fb824e25f7672dca01b095fb45cf6ff6a0",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f8aa46c-0658-4b1a-a284-4ccf9e03c376/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f8aa46c-0658-4b1a-a284-4ccf9e03c376/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "10273880-6fde-42ca-ba98-95a860813a0e",
+      "name": "Uzun Kollu V Yakalı Düğme Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 66,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192524-1-24544445d0.jpg",
+        "https://modayakamoz.com/orj/janes-192524-2-da63e4a380.jpg",
+        "https://modayakamoz.com/orj/janes-192524-3-66cf50a78d.jpg",
+        "https://modayakamoz.com/orj/janes-192524-7-7ac72720bc.jpg",
+        "https://modayakamoz.com/orj/janes-192524-8-af4b7329e1.jpg"
+      ],
+      "assets": {
+        "back": {
+          "file": "10273880-6fde-42ca-ba98-95a860813a0e/back.jpg",
+          "sha256": "be37a00fbdc4c39d8cc21b607051a69410f88fcd5efebd7d8dd4552819b8a98b",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10273880-6fde-42ca-ba98-95a860813a0e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10273880-6fde-42ca-ba98-95a860813a0e/qa.json"
+        },
+        "size_chart": {
+          "file": "10273880-6fde-42ca-ba98-95a860813a0e/size_chart.jpg",
+          "sha256": "b3e3e32684d4cd9b8a32a2e55957bd70eede1fbe1d864b0302f1c84c2731a36e",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10273880-6fde-42ca-ba98-95a860813a0e/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10273880-6fde-42ca-ba98-95a860813a0e/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192524-8-af4b7329e1.jpg"
+      ]
+    },
+    {
+      "product_id": "1b699e80-f4b7-4879-b7cf-3bc7dfd10a99",
+      "name": "Kapüşonlu Fermuarlı İki Cepli İçi Şardonlu Uzun Sweatshirt Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 4996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0d6844625296b0d68446252a.webp",
+        "https://modayakamoz.com/orj/TY6b0d68475b5e86b0d68475b5ea.webp",
+        "https://modayakamoz.com/orj/TY6b0d68490ed246b0d68490ed26.webp",
+        "https://modayakamoz.com/orj/TY6b0d684a7c40e6b0d684a7c410.webp",
+        "https://modayakamoz.com/orj/TY6b0d87dac9dfc6b0d87dac9dfe.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "1b699e80-f4b7-4879-b7cf-3bc7dfd10a99/front.jpg",
+          "sha256": "5428298b765cdc1e8944f6240759a0c9035d3604340ca7cb80f733e574cb5b9b",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b699e80-f4b7-4879-b7cf-3bc7dfd10a99/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b699e80-f4b7-4879-b7cf-3bc7dfd10a99/qa.json"
+        },
+        "size_chart": {
+          "file": "1b699e80-f4b7-4879-b7cf-3bc7dfd10a99/size_chart.jpg",
+          "sha256": "564e313fc33fc1915e3ba6632e507a8534f2672f446445b1312d7d2fc40b1713",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b699e80-f4b7-4879-b7cf-3bc7dfd10a99/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b699e80-f4b7-4879-b7cf-3bc7dfd10a99/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d684a7c40e6b0d684a7c410.webp"
+      ]
+    },
+    {
+      "product_id": "1c883b79-66d3-462c-8457-801d6889216f",
+      "name": "Uzun Kollu V Yakalı Desenli Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 56,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194917-1-69875363b7d0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194917-4b24a096b3c08ffc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194917-1a044446ee183d03.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194917-59251b47aee5c6ec.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194917-2e2fe2a66c612d68.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194917-3e127a3806191e4d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1c883b79-66d3-462c-8457-801d6889216f/front.jpg",
+          "sha256": "758d160393d5e488713f76a1d698c21f2024197b8e854da6358dc505af39641c",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c883b79-66d3-462c-8457-801d6889216f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c883b79-66d3-462c-8457-801d6889216f/qa.json"
+        },
+        "back": {
+          "file": "1c883b79-66d3-462c-8457-801d6889216f/back.jpg",
+          "sha256": "9064008511f1bbbb4a81a64821b728532321b329b6ced477adab846abf1e48b3",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c883b79-66d3-462c-8457-801d6889216f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c883b79-66d3-462c-8457-801d6889216f/qa.json"
+        },
+        "size_chart": {
+          "file": "1c883b79-66d3-462c-8457-801d6889216f/size_chart.jpg",
+          "sha256": "a2b25706d243a21c2cb32277f22bad78c056ba81f509b1aeeb27d1d906877562",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c883b79-66d3-462c-8457-801d6889216f/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c883b79-66d3-462c-8457-801d6889216f/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194917-3e127a3806191e4d.jpg"
+      ]
+    },
+    {
+      "product_id": "2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef",
+      "name": "Uzun Kollu Yakalı Bağcıklı ve Düğmeli Ithal Kase Kısa Ceket Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 81,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194789-1-c6e9b3864d65.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-a8483cdae5eb12b0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-b91476f92b0b400f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-6fec30bac689a9a6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-4a90744cca0c5d6f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-9f1d3b101c613915.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-49bac74c90b14780.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-e4caec5decc430a5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194789-e91729991b3cd7ed.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/front.jpg",
+          "sha256": "60dda938015ce697b3060af6339863b39beaeb604f2eadfd3ad09e0fd6b50c67",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/qa.json"
+        },
+        "fashion_model": {
+          "file": "2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/fashion_model.jpg",
+          "sha256": "1a9d70867b97b16ed428ac69f13ba9f53091ccab4f33b0a45e404b6952658911",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/qa.json"
+        },
+        "size_chart": {
+          "file": "2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/size_chart.jpg",
+          "sha256": "cddf33f2d20ea33450f0cdeadd8675cfc6f4736fc354c7345a9d6a7a74a269da",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cd96dcf-c38e-4e4b-b9b4-7338aab8cfef/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194789-e91729991b3cd7ed.jpg"
+      ]
+    },
+    {
+      "product_id": "32b4f7f0-7823-46ee-8aa8-0d3d27ab95b2",
+      "name": "Uzun Kollu Tek Omuzdan Açık Askılı Tüllü Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 253,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194359-1-7f6c600172c0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194359-4ad098b3eed6024a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194359-cbaa7ef820b10c4b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194359-029e424c7cb51ead.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194359-63648e18960b0575.jpg"
+      ],
+      "assets": {
+        "back": {
+          "file": "32b4f7f0-7823-46ee-8aa8-0d3d27ab95b2/back.jpg",
+          "sha256": "1f98f0939ef7b1e4b1b2d9adf917d40d53f9ef7ac57cd0ce899bf04d6e52172b",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-32b4f7f0-7823-46ee-8aa8-0d3d27ab95b2/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-32b4f7f0-7823-46ee-8aa8-0d3d27ab95b2/qa.json"
+        },
+        "size_chart": {
+          "file": "32b4f7f0-7823-46ee-8aa8-0d3d27ab95b2/size_chart.jpg",
+          "sha256": "ddcc7ef0bd43411cd0af43e3de5c09ceb6d248ab17cc2d2ba94a3a832fa6ad65",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-32b4f7f0-7823-46ee-8aa8-0d3d27ab95b2/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-32b4f7f0-7823-46ee-8aa8-0d3d27ab95b2/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194359-63648e18960b0575.jpg"
+      ]
+    },
+    {
+      "product_id": "3763b550-f9ad-4c0f-9e92-d59b853416a1",
+      "name": "Uzun Kollu Yakalı Düğmeli Şifon Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 175,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194729-1-c11499470b04.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194729-519dd420bbc9b93e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194729-a4c599654a3aa960.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194729-aac2f88fce6203f9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194729-416aabe44e1ceaa2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "3763b550-f9ad-4c0f-9e92-d59b853416a1/front.jpg",
+          "sha256": "2e377accc6f02230e4b9cf8ec947a280a6d14dc2cc717e3633dddeb525e98dc5",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3763b550-f9ad-4c0f-9e92-d59b853416a1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3763b550-f9ad-4c0f-9e92-d59b853416a1/qa.json"
+        },
+        "back": {
+          "file": "3763b550-f9ad-4c0f-9e92-d59b853416a1/back.jpg",
+          "sha256": "b968ae3beebd149acd08f1f8e557c96a18aecdd2e345eb825ebc37ec7297f009",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3763b550-f9ad-4c0f-9e92-d59b853416a1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3763b550-f9ad-4c0f-9e92-d59b853416a1/qa.json"
+        },
+        "fashion_model": {
+          "file": "3763b550-f9ad-4c0f-9e92-d59b853416a1/fashion_model.jpg",
+          "sha256": "4a82a486f60c3543bb9e08374a34f91d00d19dbff8d209bb8546f6336361ddcd",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3763b550-f9ad-4c0f-9e92-d59b853416a1/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3763b550-f9ad-4c0f-9e92-d59b853416a1/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "38aac495-b719-4192-a3b6-70e4a5aec6d9",
+      "name": "Askılı Yuvarlak Yakalı Şardonlu Kaşkorse Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 105,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194556-1-573a11818303.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194556-2dc48850fadf3939.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194556-3f8bd6102c39dd14.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194556-94121e6cdbd5f08a.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "38aac495-b719-4192-a3b6-70e4a5aec6d9/size_chart.jpg",
+          "sha256": "2ccf4af94cdee654f2468e73b0761e391d6d09151f866a3c1bd420058a1e274a",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38aac495-b719-4192-a3b6-70e4a5aec6d9/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38aac495-b719-4192-a3b6-70e4a5aec6d9/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194556-94121e6cdbd5f08a.jpg"
+      ]
+    },
+    {
+      "product_id": "3ecee63f-6ac0-4050-bc17-f01c96b87c1a",
+      "name": "Kapüşonlu Fermuarlı İki Cepli İçi Şardonlu Uzun Sweatshirt Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 4994,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0d683d503d06b0d683d503d2.webp",
+        "https://modayakamoz.com/orj/TY6b0d683ec62cd6b0d683ec62d0.webp",
+        "https://modayakamoz.com/orj/TY6b0d68402156f6b0d684021571.webp",
+        "https://modayakamoz.com/orj/TY6b0d6841cd3816b0d6841cd384.webp",
+        "https://modayakamoz.com/orj/TY6b0d87dbc18316b0d87dbc1833.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "3ecee63f-6ac0-4050-bc17-f01c96b87c1a/front.jpg",
+          "sha256": "09dafc1cb610f18c9d8d77963078471b3b47a66f0afdd298345a8bdca7c36d3d",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ecee63f-6ac0-4050-bc17-f01c96b87c1a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ecee63f-6ac0-4050-bc17-f01c96b87c1a/qa.json"
+        },
+        "back": {
+          "file": "3ecee63f-6ac0-4050-bc17-f01c96b87c1a/back.jpg",
+          "sha256": "1b6ce65123c76e8a1eab12df11b3907ebba248996460ff1f5b90a748fd113341",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ecee63f-6ac0-4050-bc17-f01c96b87c1a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ecee63f-6ac0-4050-bc17-f01c96b87c1a/qa.json"
+        },
+        "size_chart": {
+          "file": "3ecee63f-6ac0-4050-bc17-f01c96b87c1a/size_chart.jpg",
+          "sha256": "564e313fc33fc1915e3ba6632e507a8534f2672f446445b1312d7d2fc40b1713",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ecee63f-6ac0-4050-bc17-f01c96b87c1a/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3ecee63f-6ac0-4050-bc17-f01c96b87c1a/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d6841cd3816b0d6841cd384.webp"
+      ]
+    },
+    {
+      "product_id": "45068de9-f4fd-49e6-8417-b3cfc30f1312",
+      "name": "Uzun Kollu Bağcıklı Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 79,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193839-1-387c21049a40.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193839-a9e87e4528277d5a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193839-9a87eb8b9b300fa9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193839-479776ae4a4cba12.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193839-650bb7181026010d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193839-ece89858f7fbc797.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "45068de9-f4fd-49e6-8417-b3cfc30f1312/size_chart.jpg",
+          "sha256": "bb8c7866b4d2238b5d17fb43fe8b41fcda31819519eec0ac5ad1741ba0e3e93d",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45068de9-f4fd-49e6-8417-b3cfc30f1312/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45068de9-f4fd-49e6-8417-b3cfc30f1312/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193839-ece89858f7fbc797.jpg"
+      ]
+    },
+    {
+      "product_id": "471c4c3e-d7e9-4512-a6f1-f82a79f628b8",
+      "name": "Tesettür Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Kapitone Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c39ef45a396b0c39ef45a3c.webp",
+        "https://modayakamoz.com/orj/TY6b0c39f0c979c6b0c39f0c979e.webp",
+        "https://modayakamoz.com/orj/TY6b0c39f23a89f6b0c39f23a8a1.webp",
+        "https://modayakamoz.com/orj/TY6b0c39f4958836b0c39f495884.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e5870ed6b0d87e5870f0.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "471c4c3e-d7e9-4512-a6f1-f82a79f628b8/front.jpg",
+          "sha256": "06b0b250270cc36ff98598dcac23e06298eb4f47f49e87139c6d5c5a332845b9",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471c4c3e-d7e9-4512-a6f1-f82a79f628b8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471c4c3e-d7e9-4512-a6f1-f82a79f628b8/qa.json"
+        },
+        "fashion_model": {
+          "file": "471c4c3e-d7e9-4512-a6f1-f82a79f628b8/fashion_model.jpg",
+          "sha256": "d208fb3e3e900c1bca00d53484969c4e52c3142656540bd84ebe44884f06e2b5",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471c4c3e-d7e9-4512-a6f1-f82a79f628b8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471c4c3e-d7e9-4512-a6f1-f82a79f628b8/qa.json"
+        },
+        "size_chart": {
+          "file": "471c4c3e-d7e9-4512-a6f1-f82a79f628b8/size_chart.jpg",
+          "sha256": "1d8f488cc8c0056792ace7ae2c8e74aa65b009acc8e868ae4e5b8b7950a395a9",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471c4c3e-d7e9-4512-a6f1-f82a79f628b8/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471c4c3e-d7e9-4512-a6f1-f82a79f628b8/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d87e5870ed6b0d87e5870f0.webp"
+      ]
+    },
+    {
+      "product_id": "4c1adae6-258b-47f8-83c9-a4de33ac4eda",
+      "name": "Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Uzun Kapitone Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c39da401b96b0c39da401bb.webp",
+        "https://modayakamoz.com/orj/TY6b0c39db749456b0c39db74947.webp",
+        "https://modayakamoz.com/orj/TY6b0c39dcda5796b0c39dcda57c.webp",
+        "https://modayakamoz.com/orj/TY6b0c39de587886b0c39de5878a.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e81026d6b0d87e810270.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "4c1adae6-258b-47f8-83c9-a4de33ac4eda/front.jpg",
+          "sha256": "9d055adcd39712f143d46563e9018cde50838b8f1b17db52225742afb5b06728",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c1adae6-258b-47f8-83c9-a4de33ac4eda/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c1adae6-258b-47f8-83c9-a4de33ac4eda/qa.json"
+        },
+        "fashion_model": {
+          "file": "4c1adae6-258b-47f8-83c9-a4de33ac4eda/fashion_model.jpg",
+          "sha256": "24fafd55f931f256dcc1b4f7167c38acd1a79de1ca280ff6591d93762c1b16b8",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c1adae6-258b-47f8-83c9-a4de33ac4eda/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4c1adae6-258b-47f8-83c9-a4de33ac4eda/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "4f488b99-3da4-458c-a782-7d342350fd4b",
+      "name": "Uzun Kollu Bağcıklı Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 149,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193838-1-4e3e47086f53.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193838-8ed551feabd1bed9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193838-1227e77100a2e5e9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193838-90460f4146b6e68d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193838-ece89858f7fbc797.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4f488b99-3da4-458c-a782-7d342350fd4b/front.jpg",
+          "sha256": "076ec1eb8dda64e4f6cfc76dc07187d1dee35760544f82ef3c0344949114506c",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f488b99-3da4-458c-a782-7d342350fd4b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f488b99-3da4-458c-a782-7d342350fd4b/qa.json"
+        },
+        "fashion_model": {
+          "file": "4f488b99-3da4-458c-a782-7d342350fd4b/fashion_model.jpg",
+          "sha256": "2a326f216fb1350981022b96336ec91ab9dea56abb08c4a04dfc811350dbd192",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f488b99-3da4-458c-a782-7d342350fd4b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f488b99-3da4-458c-a782-7d342350fd4b/qa.json"
+        },
+        "size_chart": {
+          "file": "4f488b99-3da4-458c-a782-7d342350fd4b/size_chart.jpg",
+          "sha256": "bb8c7866b4d2238b5d17fb43fe8b41fcda31819519eec0ac5ad1741ba0e3e93d",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f488b99-3da4-458c-a782-7d342350fd4b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f488b99-3da4-458c-a782-7d342350fd4b/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193838-ece89858f7fbc797.jpg"
+      ]
+    },
+    {
+      "product_id": "53a12271-d5aa-47e0-9808-ca05ec05409f",
+      "name": "Truvakar Kollu Yuvarlak Yakalı Damla Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 62,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192536-1-3bab5aa36e.jpg",
+        "https://modayakamoz.com/orj/janes-192536-2-3f72745520.jpg",
+        "https://modayakamoz.com/orj/janes-192536-3-9c9a5f5457.jpg",
+        "https://modayakamoz.com/orj/janes-192536-4-1873edf016.jpg",
+        "https://modayakamoz.com/orj/janes-192536-7-8095d0680c.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "53a12271-d5aa-47e0-9808-ca05ec05409f/front.jpg",
+          "sha256": "21302f72df31575ac5c2f441b9122cf07c86bdcbb1910b77491efa09e4d6a61f",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-53a12271-d5aa-47e0-9808-ca05ec05409f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-53a12271-d5aa-47e0-9808-ca05ec05409f/qa.json"
+        },
+        "back": {
+          "file": "53a12271-d5aa-47e0-9808-ca05ec05409f/back.jpg",
+          "sha256": "55341084f236bd118a9c64ffc57558041585cc6c929bb2c33a992f3968cc1f4a",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-53a12271-d5aa-47e0-9808-ca05ec05409f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-53a12271-d5aa-47e0-9808-ca05ec05409f/qa.json"
+        },
+        "size_chart": {
+          "file": "53a12271-d5aa-47e0-9808-ca05ec05409f/size_chart.jpg",
+          "sha256": "c84d0617a195a2a99659d74855ec1338351448d71cb4f98858d90cc30d06be74",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-53a12271-d5aa-47e0-9808-ca05ec05409f/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-53a12271-d5aa-47e0-9808-ca05ec05409f/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192536-7-8095d0680c.jpg"
+      ]
+    },
+    {
+      "product_id": "546532ad-9cec-48ec-a01c-6e9b883add09",
+      "name": "Kapüşonlu Fermuarlı İki Cepli İçi Şardonlu Uzun Sweatshirt Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 545,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0d6834bdf096b0d6834bdf0a.webp",
+        "https://modayakamoz.com/orj/TY6b0d6836317306b0d683631732.webp",
+        "https://modayakamoz.com/orj/TY6b0d68382c12a6b0d68382c12d.webp",
+        "https://modayakamoz.com/orj/TY6b0d683a045f46b0d683a045f6.webp",
+        "https://modayakamoz.com/orj/TY6b0d87dcb61566b0d87dcb6159.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "546532ad-9cec-48ec-a01c-6e9b883add09/front.jpg",
+          "sha256": "945fded156a220e5329b2d14714c29d1936d1d3b21a9f35f89a30f35dfec10bc",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-546532ad-9cec-48ec-a01c-6e9b883add09/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-546532ad-9cec-48ec-a01c-6e9b883add09/qa.json"
+        },
+        "size_chart": {
+          "file": "546532ad-9cec-48ec-a01c-6e9b883add09/size_chart.jpg",
+          "sha256": "564e313fc33fc1915e3ba6632e507a8534f2672f446445b1312d7d2fc40b1713",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-546532ad-9cec-48ec-a01c-6e9b883add09/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-546532ad-9cec-48ec-a01c-6e9b883add09/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d683a045f46b0d683a045f6.webp"
+      ]
+    },
+    {
+      "product_id": "54ef90b9-0e7d-4243-9b2b-c845d521c43e",
+      "name": "Uzun Kollu Bisiklet Yakalı Kadife Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 101,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194636-1-d583848a516f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194636-03e5cee5758d02e9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194636-5548ec59bc55995f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194636-9f3aa62d57c454d9.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "54ef90b9-0e7d-4243-9b2b-c845d521c43e/size_chart.jpg",
+          "sha256": "652c42e469e9c743907caf04efadd00fe2f22e399c4c3d6d2bbf799179cf0af8",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-54ef90b9-0e7d-4243-9b2b-c845d521c43e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-54ef90b9-0e7d-4243-9b2b-c845d521c43e/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194636-9f3aa62d57c454d9.jpg"
+      ]
+    },
+    {
+      "product_id": "5e03baba-a3df-4ec3-8ac9-909abd422859",
+      "name": "Uzun Kollu V Yakalı Düğme Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 172,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192526-1-3eaf8cf7e1.jpg",
+        "https://modayakamoz.com/orj/janes-192526-2-1bf6c9fdcb.jpg",
+        "https://modayakamoz.com/orj/janes-192526-3-6925150b30.jpg",
+        "https://modayakamoz.com/orj/janes-192526-4-5ed1a7dfa7.jpg",
+        "https://modayakamoz.com/orj/janes-192526-5-e9427263f8.jpg",
+        "https://modayakamoz.com/orj/janes-192526-8-ea40dda13a.jpg"
+      ],
+      "assets": {
+        "back": {
+          "file": "5e03baba-a3df-4ec3-8ac9-909abd422859/back.jpg",
+          "sha256": "fa8309fbb7fa994ec2289f1c3788bfa2769aea432a1b1d40b589ad6c780174c3",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e03baba-a3df-4ec3-8ac9-909abd422859/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e03baba-a3df-4ec3-8ac9-909abd422859/qa.json"
+        },
+        "size_chart": {
+          "file": "5e03baba-a3df-4ec3-8ac9-909abd422859/size_chart.jpg",
+          "sha256": "b3e3e32684d4cd9b8a32a2e55957bd70eede1fbe1d864b0302f1c84c2731a36e",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e03baba-a3df-4ec3-8ac9-909abd422859/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e03baba-a3df-4ec3-8ac9-909abd422859/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192526-8-ea40dda13a.jpg"
+      ]
+    },
+    {
+      "product_id": "5ff99fcb-c1b5-412b-abf0-c615803578d8",
+      "name": "Uzun Kollu V Lazer Kesim Dalga Detaylı Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 241,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194558-1-d8cd38b59a86.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-0196e117e5a1c313.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-7e8ab044d897389e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-26f0bd267221562c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-aad0ae3b8030956f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-4a36eacf0aedbe47.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-8d5cc3bf815191af.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-72f63fd4685aece3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194558-2f88b521a5c2b6cf.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "5ff99fcb-c1b5-412b-abf0-c615803578d8/front.jpg",
+          "sha256": "d2e000225bcf8d1838e5eec91d72056033b5fc44e787ea8cd2327c3b68462ba8",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5ff99fcb-c1b5-412b-abf0-c615803578d8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5ff99fcb-c1b5-412b-abf0-c615803578d8/qa.json"
+        },
+        "fashion_model": {
+          "file": "5ff99fcb-c1b5-412b-abf0-c615803578d8/fashion_model.jpg",
+          "sha256": "cf63fe2ede722ae1441dc90da95dad8bbfcc725d495f86f2ccc5fefd4d600a51",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5ff99fcb-c1b5-412b-abf0-c615803578d8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5ff99fcb-c1b5-412b-abf0-c615803578d8/qa.json"
+        },
+        "size_chart": {
+          "file": "5ff99fcb-c1b5-412b-abf0-c615803578d8/size_chart.jpg",
+          "sha256": "d11bdbe69eb778a5087377d717a917e6eddca13c2486901947c53a9937bc6acc",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5ff99fcb-c1b5-412b-abf0-c615803578d8/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5ff99fcb-c1b5-412b-abf0-c615803578d8/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194558-2f88b521a5c2b6cf.jpg"
+      ]
+    },
+    {
+      "product_id": "6ac95e14-0ef3-4ee4-975d-226139d791e3",
+      "name": "Kapüşonlu Fermuarlı İki Cepli İçi Şardonlu Uzun Sweatshirt Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 4996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0d6854b80cd6b0d6854b80cf.webp",
+        "https://modayakamoz.com/orj/TY6b0d68567af986b0d68567af9a.webp",
+        "https://modayakamoz.com/orj/TY6b0d6858748676b0d685874869.webp",
+        "https://modayakamoz.com/orj/TY6b0d685a8827f6b0d685a88282.webp",
+        "https://modayakamoz.com/orj/TY6b0d87d8e6b2c6b0d87d8e6b30.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "6ac95e14-0ef3-4ee4-975d-226139d791e3/front.jpg",
+          "sha256": "c35eb59ecfb634622dd4be6183eb59cbe36464411af6e22d50cb8cd213a0e854",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ac95e14-0ef3-4ee4-975d-226139d791e3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ac95e14-0ef3-4ee4-975d-226139d791e3/qa.json"
+        },
+        "fashion_model": {
+          "file": "6ac95e14-0ef3-4ee4-975d-226139d791e3/fashion_model.jpg",
+          "sha256": "49e9eb72a44c5c919693c766b4ba5a43b680d880250432f2ca50557fa7450838",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ac95e14-0ef3-4ee4-975d-226139d791e3/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ac95e14-0ef3-4ee4-975d-226139d791e3/qa.json"
+        },
+        "size_chart": {
+          "file": "6ac95e14-0ef3-4ee4-975d-226139d791e3/size_chart.jpg",
+          "sha256": "564e313fc33fc1915e3ba6632e507a8534f2672f446445b1312d7d2fc40b1713",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ac95e14-0ef3-4ee4-975d-226139d791e3/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ac95e14-0ef3-4ee4-975d-226139d791e3/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d685a8827f6b0d685a88282.webp"
+      ]
+    },
+    {
+      "product_id": "7d514978-72ee-4e08-94c6-44a5fbaf8ca5",
+      "name": "Tesettür Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Kapitone Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c47f6bd5b06b0c47f6bd5b2.webp",
+        "https://modayakamoz.com/orj/TY6b0c47f8101416b0c47f810142.webp",
+        "https://modayakamoz.com/orj/TY6b0c47f9623eb6b0c47f9623ec.webp",
+        "https://modayakamoz.com/orj/TY6b0c47fa992cc6b0c47fa992ce.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e0240656b0d87e024068.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "7d514978-72ee-4e08-94c6-44a5fbaf8ca5/front.jpg",
+          "sha256": "b9272a1e8339ddab8007619cee7d421a1fc0b5a99fa2b8bfdaad45324ab15327",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d514978-72ee-4e08-94c6-44a5fbaf8ca5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d514978-72ee-4e08-94c6-44a5fbaf8ca5/qa.json"
+        },
+        "back": {
+          "file": "7d514978-72ee-4e08-94c6-44a5fbaf8ca5/back.jpg",
+          "sha256": "2b7fcfc80dc0cb90b1e3d7671e7283b101670e35ad9b2437897c5bce8632b206",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d514978-72ee-4e08-94c6-44a5fbaf8ca5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d514978-72ee-4e08-94c6-44a5fbaf8ca5/qa.json"
+        },
+        "fashion_model": {
+          "file": "7d514978-72ee-4e08-94c6-44a5fbaf8ca5/fashion_model.jpg",
+          "sha256": "40dc7e87e4e66e744f10f3b294853f8bbbd4529ecfd4d563c526b03e0056299b",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d514978-72ee-4e08-94c6-44a5fbaf8ca5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d514978-72ee-4e08-94c6-44a5fbaf8ca5/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "806eb287-0d82-4c63-9865-8c8d1d5ba6f8",
+      "name": "Uzun Kollu Balıkcı Yakalı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 13,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192840-1-9447846397.jpg",
+        "https://modayakamoz.com/orj/janes-192840-2-06a7a124db.jpg",
+        "https://modayakamoz.com/orj/janes-192840-3-edfe2126d1.jpg",
+        "https://modayakamoz.com/orj/janes-192840-4-26ba01a0a3.jpg",
+        "https://modayakamoz.com/orj/janes-192840-7-b0f70df9e6.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "806eb287-0d82-4c63-9865-8c8d1d5ba6f8/size_chart.jpg",
+          "sha256": "6da5a3f5cdcc4866171bfdaac500c14cc1c8519bb614e5007774e840d6bb7192",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-806eb287-0d82-4c63-9865-8c8d1d5ba6f8/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-806eb287-0d82-4c63-9865-8c8d1d5ba6f8/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192840-7-b0f70df9e6.jpg"
+      ]
+    },
+    {
+      "product_id": "8ce30544-287d-4ec8-bf27-790cc67593b0",
+      "name": "Askılı Yuvarlak Yakalı Şardonlu Kaşkorse Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194555-1-b59caf1dfb56.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194555-66cba75fe3963707.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194555-5610bb0a00a3282d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194555-473dc3824eb23807.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194555-94121e6cdbd5f08a.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "8ce30544-287d-4ec8-bf27-790cc67593b0/size_chart.jpg",
+          "sha256": "cb61f1fdde2f23d8c1376ae52743d926d012eaac2f7e6d9bf4051efd6478ff2d",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ce30544-287d-4ec8-bf27-790cc67593b0/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8ce30544-287d-4ec8-bf27-790cc67593b0/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194555-94121e6cdbd5f08a.jpg"
+      ]
+    },
+    {
+      "product_id": "8d296e62-1c41-49e6-80c4-6ba30693ef89",
+      "name": "Yüksek Bel Cepli Paçaya Doğru Hafif Geniş Deri Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 147,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192920-1-94898b62a2.jpg",
+        "https://modayakamoz.com/orj/janes-192920-2-f86648a9ba.jpg",
+        "https://modayakamoz.com/orj/janes-192920-3-d5e8771a11.jpg",
+        "https://modayakamoz.com/orj/janes-192920-4-597813aadb.jpg",
+        "https://modayakamoz.com/orj/janes-192920-8-d493ff0d85.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "8d296e62-1c41-49e6-80c4-6ba30693ef89/front.jpg",
+          "sha256": "0a5741329bfe1cecb2e2412305c96afda352956b283f006af4b6139516fcbdcf",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8d296e62-1c41-49e6-80c4-6ba30693ef89/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8d296e62-1c41-49e6-80c4-6ba30693ef89/qa.json"
+        },
+        "size_chart": {
+          "file": "8d296e62-1c41-49e6-80c4-6ba30693ef89/size_chart.jpg",
+          "sha256": "d1047cd9bf20de986d82a4bfaefb121d9ea85c2d475536ba0da754a28fa00fb3",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8d296e62-1c41-49e6-80c4-6ba30693ef89/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8d296e62-1c41-49e6-80c4-6ba30693ef89/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192920-8-d493ff0d85.jpg"
+      ]
+    },
+    {
+      "product_id": "969d6f56-6d7e-4f51-bae2-82192bb69cdb",
+      "name": "Uzun Kollu Fermuarlı Taşlı Krinkıl Tül Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 107,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193881-1-6084490e2f4c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193881-6084490e2f4c1e50.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193881-e989c9ba93f8c1c7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193881-450b7d062c066634.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193881-e959bb7c25c8629b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193881-9f852a6d5a48d88d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193881-b8141aa71839b5f1.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "969d6f56-6d7e-4f51-bae2-82192bb69cdb/front.jpg",
+          "sha256": "e0e5ff1b2383e6b20c0dab1781ba6daf655e1b0050c50718419734bc039e0092",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969d6f56-6d7e-4f51-bae2-82192bb69cdb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969d6f56-6d7e-4f51-bae2-82192bb69cdb/qa.json"
+        },
+        "fashion_model": {
+          "file": "969d6f56-6d7e-4f51-bae2-82192bb69cdb/fashion_model.jpg",
+          "sha256": "e6bd286be66c8cbcfeebf1ca235f6461932f78e7e4edc1fdef6533703b79d362",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969d6f56-6d7e-4f51-bae2-82192bb69cdb/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969d6f56-6d7e-4f51-bae2-82192bb69cdb/qa.json"
+        },
+        "size_chart": {
+          "file": "969d6f56-6d7e-4f51-bae2-82192bb69cdb/size_chart.jpg",
+          "sha256": "3971977df7b9e1469dd8d5458bbb9618e42ec3f5a9ecff99b6c94649851e7429",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969d6f56-6d7e-4f51-bae2-82192bb69cdb/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969d6f56-6d7e-4f51-bae2-82192bb69cdb/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193881-9f852a6d5a48d88d.jpg"
+      ]
+    },
+    {
+      "product_id": "969e8600-6db4-4367-9afd-e8dd171bb14d",
+      "name": "Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Uzun Kapitone Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c47e6306626b0c47e630664.webp",
+        "https://modayakamoz.com/orj/TY6b0c47e70f8486b0c47e70f84a.webp",
+        "https://modayakamoz.com/orj/TY6b0c47e8049c66b0c47e8049c9.webp",
+        "https://modayakamoz.com/orj/TY6b0c47e9335d16b0c47e9335d3.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e31d5476b0d87e31d54b.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "969e8600-6db4-4367-9afd-e8dd171bb14d/front.jpg",
+          "sha256": "cb99eaec7c4073aa2e65b7bc2b7ce87bb1b15499dee2a32d6023f4a816da01db",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969e8600-6db4-4367-9afd-e8dd171bb14d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969e8600-6db4-4367-9afd-e8dd171bb14d/qa.json"
+        },
+        "size_chart": {
+          "file": "969e8600-6db4-4367-9afd-e8dd171bb14d/size_chart.jpg",
+          "sha256": "96849a95582b3bacb482a96bc3e6126d2d34069957796fc488dd67e938fa8a60",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969e8600-6db4-4367-9afd-e8dd171bb14d/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-969e8600-6db4-4367-9afd-e8dd171bb14d/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d87e31d5476b0d87e31d54b.webp"
+      ]
+    },
+    {
+      "product_id": "b7c76adb-71d1-46a3-830c-9cc3bb8b183c",
+      "name": "Uzun Kollu V Yakalı Kolları Puantıiye Tül Detaylı Kaşkorse Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 194,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194323-1-b21809f39312.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194323-98488f46cb366c62.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194323-351af7057e20cc08.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194323-ba4b392951f0bf94.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194323-f6f1e43ee7308c3b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194323-97101c8f99636b41.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194323-778f8b37a8a9235d.jpg"
+      ],
+      "assets": {
+        "back": {
+          "file": "b7c76adb-71d1-46a3-830c-9cc3bb8b183c/back.jpg",
+          "sha256": "4fd3fb965252861844fdbd33e52f0f8fc480a86364680c75290f523e4a6a6891",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7c76adb-71d1-46a3-830c-9cc3bb8b183c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7c76adb-71d1-46a3-830c-9cc3bb8b183c/qa.json"
+        },
+        "size_chart": {
+          "file": "b7c76adb-71d1-46a3-830c-9cc3bb8b183c/size_chart.jpg",
+          "sha256": "616d28bfa9a5531cc044736fbb4de060a0a95b9fada4cda977be15f79a022633",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7c76adb-71d1-46a3-830c-9cc3bb8b183c/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7c76adb-71d1-46a3-830c-9cc3bb8b183c/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194323-778f8b37a8a9235d.jpg"
+      ]
+    },
+    {
+      "product_id": "bb795f0c-4d80-4de2-9e05-d1aa7f4b66cb",
+      "name": "Uzun Kollu Balıkcı Yakalı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 110,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192610-1-f56fc54f98.jpg",
+        "https://modayakamoz.com/orj/janes-192610-2-c784681a70.jpg",
+        "https://modayakamoz.com/orj/janes-192610-3-d1e33af374.jpg",
+        "https://modayakamoz.com/orj/janes-192610-7-36fad025f8.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "bb795f0c-4d80-4de2-9e05-d1aa7f4b66cb/size_chart.jpg",
+          "sha256": "6da5a3f5cdcc4866171bfdaac500c14cc1c8519bb614e5007774e840d6bb7192",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb795f0c-4d80-4de2-9e05-d1aa7f4b66cb/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb795f0c-4d80-4de2-9e05-d1aa7f4b66cb/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192610-7-36fad025f8.jpg"
+      ]
+    },
+    {
+      "product_id": "bff1ba06-c614-4357-b0b0-19f91f9a8ea8",
+      "name": "Uzun Kollu Tek Omuzdan Açık Aksesuar Detaylı Salaş Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 65,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192811-1-1aaf0d56fb.jpg",
+        "https://modayakamoz.com/orj/janes-192811-2-cedbafeb78.jpg",
+        "https://modayakamoz.com/orj/janes-192811-3-001498799c.jpg",
+        "https://modayakamoz.com/orj/janes-192811-7-e597a4bfd4.jpg"
+      ],
+      "assets": {
+        "back": {
+          "file": "bff1ba06-c614-4357-b0b0-19f91f9a8ea8/back.jpg",
+          "sha256": "121ff81fd87024b3cf559de03eaa602f5074cda0fae91d643f8bcc7265bbaf81",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bff1ba06-c614-4357-b0b0-19f91f9a8ea8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bff1ba06-c614-4357-b0b0-19f91f9a8ea8/qa.json"
+        },
+        "size_chart": {
+          "file": "bff1ba06-c614-4357-b0b0-19f91f9a8ea8/size_chart.jpg",
+          "sha256": "08483cb88a654ddf7b2826fcbb3b5fc1e9f2db1969c35298ca48466dbea7dff8",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bff1ba06-c614-4357-b0b0-19f91f9a8ea8/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bff1ba06-c614-4357-b0b0-19f91f9a8ea8/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192811-7-e597a4bfd4.jpg"
+      ]
+    },
+    {
+      "product_id": "c5909c98-01de-4979-b692-43bb4de8bd14",
+      "name": "Uzun Kollu Tek Omuzdan Açık Aksesuar Detaylı Salaş Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 73,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192528-1-45e7974403.jpg",
+        "https://modayakamoz.com/orj/janes-192528-2-15774e7c00.jpg",
+        "https://modayakamoz.com/orj/janes-192528-3-750517aea5.jpg",
+        "https://modayakamoz.com/orj/janes-192528-5-76cf091ed9.jpg",
+        "https://modayakamoz.com/orj/janes-192528-7-5b30e08db7.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "c5909c98-01de-4979-b692-43bb4de8bd14/front.jpg",
+          "sha256": "9e1325ac199b0ca7734415df0fca26f1f468ff2c1a645dc3de81d2240b8916ca",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5909c98-01de-4979-b692-43bb4de8bd14/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5909c98-01de-4979-b692-43bb4de8bd14/qa.json"
+        },
+        "back": {
+          "file": "c5909c98-01de-4979-b692-43bb4de8bd14/back.jpg",
+          "sha256": "6ba72660ed65fd37bab377daf8c35b810ef5df171668241e7820e4caca871baa",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5909c98-01de-4979-b692-43bb4de8bd14/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5909c98-01de-4979-b692-43bb4de8bd14/qa.json"
+        },
+        "size_chart": {
+          "file": "c5909c98-01de-4979-b692-43bb4de8bd14/size_chart.jpg",
+          "sha256": "08483cb88a654ddf7b2826fcbb3b5fc1e9f2db1969c35298ca48466dbea7dff8",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5909c98-01de-4979-b692-43bb4de8bd14/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5909c98-01de-4979-b692-43bb4de8bd14/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192528-7-5b30e08db7.jpg"
+      ]
+    },
+    {
+      "product_id": "c684f5c0-41fd-4333-9bad-d41ece84e0d0",
+      "name": "Tesettür Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Kapitone Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c39e827eff6b0c39e827f01.webp",
+        "https://modayakamoz.com/orj/TY6b0c39e97a75d6b0c39e97a75f.webp",
+        "https://modayakamoz.com/orj/TY6b0c39ead0a696b0c39ead0a6b.webp",
+        "https://modayakamoz.com/orj/TY6b0c39ec592626b0c39ec59264.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e648cf96b0d87e648cfd.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "c684f5c0-41fd-4333-9bad-d41ece84e0d0/front.jpg",
+          "sha256": "6f23ca66a3fc7b0ef47e360966099e75db9d86d85063949c06f0f0ea06c33dca",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c684f5c0-41fd-4333-9bad-d41ece84e0d0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c684f5c0-41fd-4333-9bad-d41ece84e0d0/qa.json"
+        },
+        "fashion_model": {
+          "file": "c684f5c0-41fd-4333-9bad-d41ece84e0d0/fashion_model.jpg",
+          "sha256": "f835b61627b43456819d028c0bac37dbc4dc6a05fa1e8809a8ed2893c1cdc360",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c684f5c0-41fd-4333-9bad-d41ece84e0d0/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c684f5c0-41fd-4333-9bad-d41ece84e0d0/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "cc4939db-a34a-47f7-9a30-797c9422a80e",
+      "name": "Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Uzun Kapitone Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c47e0e82266b0c47e0e8228.webp",
+        "https://modayakamoz.com/orj/TY6b0c47e1e8f116b0c47e1e8f14.webp",
+        "https://modayakamoz.com/orj/TY6b0c47e2bc6b06b0c47e2bc6b2.webp",
+        "https://modayakamoz.com/orj/TY6b0c47e3a4dce6b0c47e3a4dd0.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e3d70426b0d87e3d7044.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "cc4939db-a34a-47f7-9a30-797c9422a80e/front.jpg",
+          "sha256": "a7d9756f7949d51acb406f1f955b24b43529289e6a6f61a3a51724a535d45459",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cc4939db-a34a-47f7-9a30-797c9422a80e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cc4939db-a34a-47f7-9a30-797c9422a80e/qa.json"
+        },
+        "fashion_model": {
+          "file": "cc4939db-a34a-47f7-9a30-797c9422a80e/fashion_model.jpg",
+          "sha256": "409ba17da3084a02739be454bc26187dc18f86ca50aece47602a88d8ef5f0cab",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cc4939db-a34a-47f7-9a30-797c9422a80e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cc4939db-a34a-47f7-9a30-797c9422a80e/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5",
+      "name": "Uzun Kollu Yakalı Düğmeli Şifon Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 55,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194731-1-7cc6b60f1ede.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194731-2016d2ddaa5df3c9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194731-305132bb530ec0fb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194731-8e0898a53067b888.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194731-416aabe44e1ceaa2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/front.jpg",
+          "sha256": "fcc271cc3e670dcbb6f00f6f103e5d3a3fa7acde1254cacd93f8b862f383c175",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/qa.json"
+        },
+        "back": {
+          "file": "ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/back.jpg",
+          "sha256": "1aa939e62b199caf45dd028ce2b7736e24361481410b0e72c285367b1345c4c6",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/qa.json"
+        },
+        "fashion_model": {
+          "file": "ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/fashion_model.jpg",
+          "sha256": "fe7855b7debdd30bb4b236cdf438699364da9c20d5ffe764156f5a6309eae39f",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce9a15a6-db30-4ad7-bd6f-79e9c16e6ae5/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "cfb9fc07-31fc-46ae-9489-b74607add5fc",
+      "name": "Uzun Kollu Tek Omuzdan Açık Aksesuar Detaylı Salaş Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 139,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192948-1-3da483161b.jpg",
+        "https://modayakamoz.com/orj/janes-192948-2-d7b41380be.jpg",
+        "https://modayakamoz.com/orj/janes-192948-3-1f90c962a5.jpg",
+        "https://modayakamoz.com/orj/janes-192948-7-b6147f15c7.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "cfb9fc07-31fc-46ae-9489-b74607add5fc/front.jpg",
+          "sha256": "4d42e4be8b782b38a6ffbee58501c855ed4a47f3b9755baa69c9e35317a1f665",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cfb9fc07-31fc-46ae-9489-b74607add5fc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cfb9fc07-31fc-46ae-9489-b74607add5fc/qa.json"
+        },
+        "back": {
+          "file": "cfb9fc07-31fc-46ae-9489-b74607add5fc/back.jpg",
+          "sha256": "716e3c5fe8d2a2a2122036402a48f221b4645171ed529163a3b53c32df3161ca",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cfb9fc07-31fc-46ae-9489-b74607add5fc/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cfb9fc07-31fc-46ae-9489-b74607add5fc/qa.json"
+        },
+        "size_chart": {
+          "file": "cfb9fc07-31fc-46ae-9489-b74607add5fc/size_chart.jpg",
+          "sha256": "08483cb88a654ddf7b2826fcbb3b5fc1e9f2db1969c35298ca48466dbea7dff8",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cfb9fc07-31fc-46ae-9489-b74607add5fc/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cfb9fc07-31fc-46ae-9489-b74607add5fc/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192948-7-b6147f15c7.jpg"
+      ]
+    },
+    {
+      "product_id": "d318b285-72e8-43f7-886e-4b0f8b79d410",
+      "name": "Uzun Kollu Yakalı Düğmeli Şifon Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 61,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194730-1-c4f121a91c0f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194730-5bf23aa5111b005d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194730-7139eeea10b8032d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194730-243423dd8b693f41.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194730-5ea5508dc1288710.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194730-416aabe44e1ceaa2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "d318b285-72e8-43f7-886e-4b0f8b79d410/front.jpg",
+          "sha256": "38e7cfccd60a174da46b0c23ff78d91fe65cab3afa97a92ca2e534d05a423ca9",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d318b285-72e8-43f7-886e-4b0f8b79d410/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d318b285-72e8-43f7-886e-4b0f8b79d410/qa.json"
+        },
+        "back": {
+          "file": "d318b285-72e8-43f7-886e-4b0f8b79d410/back.jpg",
+          "sha256": "0fecf727511071a896e66ef3a002e5e73c9b6d2faa350105e5f66086a55a81db",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d318b285-72e8-43f7-886e-4b0f8b79d410/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d318b285-72e8-43f7-886e-4b0f8b79d410/qa.json"
+        },
+        "fashion_model": {
+          "file": "d318b285-72e8-43f7-886e-4b0f8b79d410/fashion_model.jpg",
+          "sha256": "9af793ca34fcb7c260148a64451c89e2665f36ea41bf6f8dd39603a84bf0a9ca",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d318b285-72e8-43f7-886e-4b0f8b79d410/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d318b285-72e8-43f7-886e-4b0f8b79d410/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "d4f2a47b-bed7-471d-82cc-b55bb009b785",
+      "name": "Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Uzun Kapitone Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c39e1545166b0c39e154518.webp",
+        "https://modayakamoz.com/orj/TY6b0c39e291ad46b0c39e291ad6.webp",
+        "https://modayakamoz.com/orj/TY6b0c39e43406a6b0c39e43406d.webp",
+        "https://modayakamoz.com/orj/TY6b0c39e5665376b0c39e56653a.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e7266ce6b0d87e7266d3.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "d4f2a47b-bed7-471d-82cc-b55bb009b785/front.jpg",
+          "sha256": "24a9735a27f60935062b0dca621e8bcc838df5e4a8f5887338a8a63c8a3e0e8b",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d4f2a47b-bed7-471d-82cc-b55bb009b785/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d4f2a47b-bed7-471d-82cc-b55bb009b785/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "d644b584-b071-4f84-97c6-cba037e531e7",
+      "name": "Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5961,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b045ee4ac05f6b045ee4ac061.webp",
+        "https://modayakamoz.com/orj/TY6b045ee65544d6b045ee655456.webp",
+        "https://modayakamoz.com/orj/TY6b045ee7b27ca6b045ee7b27cd.webp",
+        "https://modayakamoz.com/orj/TY6b045ee92bd686b045ee92bd6b.webp",
+        "https://modayakamoz.com/orj/TY6b0d89733bca66b0d89733bca9.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "d644b584-b071-4f84-97c6-cba037e531e7/front.jpg",
+          "sha256": "0c9ea78a5bf2ff5d489739c3c88d1d09aea3b316e852ff80beccf0f2ea5dce52",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d644b584-b071-4f84-97c6-cba037e531e7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d644b584-b071-4f84-97c6-cba037e531e7/qa.json"
+        },
+        "fashion_model": {
+          "file": "d644b584-b071-4f84-97c6-cba037e531e7/fashion_model.jpg",
+          "sha256": "387c130eae028de03844b0ee5f6596e92816b9af6ca264f00a6d841dd7ce0b74",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d644b584-b071-4f84-97c6-cba037e531e7/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d644b584-b071-4f84-97c6-cba037e531e7/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "db8d986d-08c8-49c7-af1a-97021ed14c3a",
+      "name": "Kapüşonlu Fermuarlı İki Cepli İçi Şardonlu Uzun Sweatshirt Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 5545,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0d682cdc7c86b0d682cdc7c9.webp",
+        "https://modayakamoz.com/orj/TY6b0d682e8f9666b0d682e8f969.webp",
+        "https://modayakamoz.com/orj/TY6b0d68305a6f46b0d68305a6f6.webp",
+        "https://modayakamoz.com/orj/TY6b0d68319836b6b0d68319836e.webp",
+        "https://modayakamoz.com/orj/TY6b0d87dda87ec6b0d87dda87ee.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "db8d986d-08c8-49c7-af1a-97021ed14c3a/front.jpg",
+          "sha256": "dd88482f6168bb9ca4d77631cb3d2d55f05412716f784030c963918d0e4ef01d",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db8d986d-08c8-49c7-af1a-97021ed14c3a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db8d986d-08c8-49c7-af1a-97021ed14c3a/qa.json"
+        },
+        "size_chart": {
+          "file": "db8d986d-08c8-49c7-af1a-97021ed14c3a/size_chart.jpg",
+          "sha256": "564e313fc33fc1915e3ba6632e507a8534f2672f446445b1312d7d2fc40b1713",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db8d986d-08c8-49c7-af1a-97021ed14c3a/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db8d986d-08c8-49c7-af1a-97021ed14c3a/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d68319836b6b0d68319836e.webp"
+      ]
+    },
+    {
+      "product_id": "dba23d1e-630d-44ba-9309-6c49449f301d",
+      "name": "Yüksek Bel İspanyol Paçalı Dalgıç Tayt Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/38b7c953cfa8697818a3.jpeg",
+        "https://modayakamoz.com/orj/bb73ddcc54b87d16fe8e.jpeg",
+        "https://modayakamoz.com/orj/2f909bebffc0ab97e819.jpeg",
+        "https://modayakamoz.com/orj/9048b963e3b5c567a289.jpeg",
+        "https://modayakamoz.com/orj/786ac08e6cac895cdb04.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "dba23d1e-630d-44ba-9309-6c49449f301d/front.jpg",
+          "sha256": "550509e00a36e015aab85b55dca32a6f89a20b08a5a62b1985708d8ab3e48ff3",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dba23d1e-630d-44ba-9309-6c49449f301d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dba23d1e-630d-44ba-9309-6c49449f301d/qa.json"
+        },
+        "fashion_model": {
+          "file": "dba23d1e-630d-44ba-9309-6c49449f301d/fashion_model.jpg",
+          "sha256": "2e68f323f78dfd27c6dd3c476ee52970764669febd9011e8d12e604ff11f750c",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dba23d1e-630d-44ba-9309-6c49449f301d/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dba23d1e-630d-44ba-9309-6c49449f301d/qa.json"
+        },
+        "size_chart": {
+          "file": "dba23d1e-630d-44ba-9309-6c49449f301d/size_chart.jpg",
+          "sha256": "e2e27594a795e4746d7c31c54cefc527389b92e763df568f623327ea2d5592cf",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dba23d1e-630d-44ba-9309-6c49449f301d/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dba23d1e-630d-44ba-9309-6c49449f301d/qa.json"
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/786ac08e6cac895cdb04.jpeg"
+      ]
+    },
+    {
+      "product_id": "e47fe7e8-bfa5-4fd2-a67d-1b5116588399",
+      "name": "Kapüşonlu Zincir Detaylı Fermuarlı İki Cepli Uzun Kapitone Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c47eb49c186b0c47eb49c1a.webp",
+        "https://modayakamoz.com/orj/TY6b0c47ec168646b0c47ec16865.webp",
+        "https://modayakamoz.com/orj/TY6b0c47ece6d566b0c47ece6d59.webp",
+        "https://modayakamoz.com/orj/TY6b0c47edc3b3e6b0c47edc3b40.webp",
+        "https://modayakamoz.com/orj/TY6b0d87e1eab9a6b0d87e1eab9d.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "e47fe7e8-bfa5-4fd2-a67d-1b5116588399/front.jpg",
+          "sha256": "0fa53302770843a211346543eaf8516d402975d323ee71c0877c20d18509b8e5",
+          "qa_status": "visual_source_fidelity_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e47fe7e8-bfa5-4fd2-a67d-1b5116588399/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e47fe7e8-bfa5-4fd2-a67d-1b5116588399/qa.json"
+        }
+      }
+    }
+  ]
+}
