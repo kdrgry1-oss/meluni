@@ -1,0 +1,60 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1515",
+  "created_at": "2026-12-10T07:33:15.444797+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b8156f27-911d-4925-9cc9-9d1c88824158",
+      "sample": 1515,
+      "name": "Uzun Kollu Yakalı Düğmeli Ithal Kaşe Astarlı Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 18,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194769-1-bb9ed07af757.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194769-635f907429e93fcb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194769-b205b828fe03d6de.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194769-7725d16ae2f2b705.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194769-ec7e1ebf6f2bf021.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194769-0174a439845a985c.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194769-0174a439845a985c.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b8156f27-911d-4925-9cc9-9d1c88824158/front.jpg",
+          "sha256": "84995f8513a413579341833caed8fd0cffbc94a274b0bcbe9bb394c82c7aa802",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1515,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/qa.json"
+        },
+        "back": {
+          "file": "b8156f27-911d-4925-9cc9-9d1c88824158/back.jpg",
+          "sha256": "11359b1489ae5faa2d93310f3e34ce0fbb7ad19095871eaabf2c250a5bb0800d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1515,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/qa.json"
+        },
+        "fashion_model": {
+          "file": "b8156f27-911d-4925-9cc9-9d1c88824158/fashion_model.jpg",
+          "sha256": "f441cfa95c13ff969aeb08f6976db756c04ccf0fcb7fc5a42579fa57a8e77dd7",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1515,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/qa.json"
+        },
+        "size_chart": {
+          "file": "b8156f27-911d-4925-9cc9-9d1c88824158/size_chart.jpg",
+          "sha256": "b949950e4c42aee61301ad27c802e0f2f3b926bdeaf8e918bdb70b7915a16969",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 1515,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8156f27-911d-4925-9cc9-9d1c88824158/qa.json"
+        }
+      }
+    }
+  ]
+}
