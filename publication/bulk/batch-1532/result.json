@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1532",
+  "published_at_utc": "2026-12-10T10:45:52.202441+00:00",
+  "products": [
+    {
+      "product_id": "c2e1f89c-8c88-45fe-a559-b0db4a6f14ae",
+      "sample": 6456,
+      "name": "Uzun Kollu Bisiklet Yakalı Bluz ve Şardonlu Dalgıç Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c2e1f89c-8c88-45fe-a559-b0db4a6f14ae-front-088fef1c3dc0.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c2e1f89c-8c88-45fe-a559-b0db4a6f14ae-back-5b1e480c2dbd.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c2e1f89c-8c88-45fe-a559-b0db4a6f14ae-model-00b89c4c8e88.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c2e1f89c-8c88-45fe-a559-b0db4a6f14ae-size-chart-3d46e4e316cb.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "d72ddfc8-2722-4876-a1e9-9b760b8fddd6",
+      "sample": 6457,
+      "name": "Uzun Kollu Bisiklet Yakalı Bluz ve Şardonlu Dalgıç Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d72ddfc8-2722-4876-a1e9-9b760b8fddd6-front-10ccf6fbc759.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/d72ddfc8-2722-4876-a1e9-9b760b8fddd6-back-1cb57474a59b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d72ddfc8-2722-4876-a1e9-9b760b8fddd6-model-e32a2e40d0f4.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/d72ddfc8-2722-4876-a1e9-9b760b8fddd6-size-chart-3d46e4e316cb.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
