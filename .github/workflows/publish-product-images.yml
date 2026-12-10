@@ -11,6 +11,7 @@ on:
           - publish
           - remove-empty-mongo-url
           - inspect-catalog
+          - cleanup-catalog
           - restore-mongo-url
           - publish-bulk
           - retract-qa-front
@@ -1703,6 +1704,58 @@ jobs:
         with:
           name: catalog-cleanup-audit
           path: catalog-cleanup-audit.json
+  cleanup_catalog:
+    if: inputs.task == 'cleanup-catalog' && github.ref == 'refs/heads/codex/meluni-publish-images-20261110'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/apply_catalog_cleanup.py
+            publication/catalog-cleanup-20261210.json
+      - name: Delete selected products and deactivate male categories
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          SSH_PORT: ${{ secrets.SSH_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$HOME/.ssh"
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$HOME/.ssh/id_meluni_cleanup"
+          if [ -n "$SSH_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$SSH_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          else
+            ssh-keyscan -p "$SSH_PORT" -H "$SSH_HOST" > "$HOME/.ssh/known_hosts" 2>/dev/null
+          fi
+          APP_ROOT="${DEPLOY_PATH:-/home/${SSH_USER}/apps/meluni}"
+          REMOTE="$SSH_USER@$SSH_HOST"
+          STAGE="$APP_ROOT/shared/tmp/catalog-cleanup-$GITHUB_RUN_ID"
+          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_cleanup" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE" "mkdir -p '$STAGE' '$APP_ROOT/shared/backups'"
+          scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_cleanup" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes scripts/apply_catalog_cleanup.py publication/catalog-cleanup-20261210.json "$REMOTE:$STAGE/"
+          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_cleanup" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE" bash -s -- "$APP_ROOT" "$STAGE" <<'REMOTE_SCRIPT'
+          set -euo pipefail
+          root="$1"; stage="$2"
+          cd "$root/current/backend"
+          "$root/shared/venv/bin/python" - "$root" "$stage" <<'PY'
+          import os, pathlib, subprocess, sys
+          root,stage=sys.argv[1:]
+          pid=subprocess.check_output(['systemctl','show','meluni','--property=MainPID','--value'],text=True).strip()
+          raw=pathlib.Path(f'/proc/{pid}/environ').read_bytes()
+          env={k.decode():v.decode() for k,v in (part.split(b'=',1) for part in raw.split(b'\0') if b'=' in part)}
+          if not env.get('MONGO_URL') or not env.get('DB_NAME'):
+              raise SystemExit('Running application database settings unavailable')
+          os.execve(sys.executable,[sys.executable,f'{stage}/apply_catalog_cleanup.py',f'{stage}/catalog-cleanup-20261210.json',f'{stage}/result.json',f'{root}/shared/backups'],env)
+          PY
+          REMOTE_SCRIPT
+          scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_cleanup" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE:$STAGE/result.json" catalog-cleanup-result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-cleanup-result
+          path: catalog-cleanup-result.json
   remove_empty_mongo_url:
     if: inputs.task == 'remove-empty-mongo-url' && github.ref == 'refs/heads/codex/meluni-publish-images-20261110'
     runs-on: ubuntu-latest
