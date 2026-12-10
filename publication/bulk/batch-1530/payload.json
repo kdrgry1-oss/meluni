@@ -1,0 +1,59 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1530",
+  "created_at": "2026-12-10T10:28:40.359554+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8156cc00-6864-4358-af42-e000d6311a2e",
+      "sample": 6452,
+      "name": "Kapüşonlu Fermuarlı İki Cepli İçi Şardonlu Uzun Sweatshirt Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 4947,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0c4ee9408386b0c4ee94083a.webp",
+        "https://modayakamoz.com/orj/TY6b0c4eead0cde6b0c4eead0ce1.webp",
+        "https://modayakamoz.com/orj/TY6b0c4eec8d2fb6b0c4eec8d302.webp",
+        "https://modayakamoz.com/orj/TY6b0c4eee324bd6b0c4eee324c1.webp",
+        "https://modayakamoz.com/orj/TY6b0d87de864b96b0d87de864be.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d87de864b96b0d87de864be.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "8156cc00-6864-4358-af42-e000d6311a2e/front.jpg",
+          "sha256": "a1c2b94fbf66c2e3f9738153867be2144f0aa4a63728cacc48888b585e6dce11",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6452,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/qa.json"
+        },
+        "back": {
+          "file": "8156cc00-6864-4358-af42-e000d6311a2e/back.jpg",
+          "sha256": "a4a8c12ca920ccf7c6149449853cb5e45dcfa27e9f23ca709605097082daec1b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6452,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/qa.json"
+        },
+        "fashion_model": {
+          "file": "8156cc00-6864-4358-af42-e000d6311a2e/fashion_model.jpg",
+          "sha256": "ae751b9f1f3cdec6a8000b9f2e6d0c5c97ee72536206c340d848e780878f6356",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6452,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/qa.json"
+        },
+        "size_chart": {
+          "file": "8156cc00-6864-4358-af42-e000d6311a2e/size_chart.jpg",
+          "sha256": "564e313fc33fc1915e3ba6632e507a8534f2672f446445b1312d7d2fc40b1713",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6452,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8156cc00-6864-4358-af42-e000d6311a2e/qa.json"
+        }
+      }
+    }
+  ]
+}
