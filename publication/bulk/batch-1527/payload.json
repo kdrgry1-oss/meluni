@@ -1,0 +1,110 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1527",
+  "created_at": "2026-12-10T09:18:36.116072+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "75ef867d-bb2f-428c-9b6b-f2d37adf33db",
+      "sample": 6427,
+      "name": "Truvakar Kollu Yuvarlak Yakalı Damla Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 186,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192537-1-beed9e7c97.jpg",
+        "https://modayakamoz.com/orj/janes-192537-2-be81e07e07.jpg",
+        "https://modayakamoz.com/orj/janes-192537-3-7ad5e66280.jpg",
+        "https://modayakamoz.com/orj/janes-192537-4-0e409a20f0.jpg",
+        "https://modayakamoz.com/orj/janes-192537-8-822226f1bb.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192537-8-822226f1bb.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "75ef867d-bb2f-428c-9b6b-f2d37adf33db/front.jpg",
+          "sha256": "c94633e63999b68aecf1ce268cccaa4ebf0873c116101557ef55bfeedab7a49c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6427,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/qa.json"
+        },
+        "back": {
+          "file": "75ef867d-bb2f-428c-9b6b-f2d37adf33db/back.jpg",
+          "sha256": "703b2932f50b66720e1f312576413e7f17f167ede991661afd318d7a451c6eee",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6427,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/qa.json"
+        },
+        "fashion_model": {
+          "file": "75ef867d-bb2f-428c-9b6b-f2d37adf33db/fashion_model.jpg",
+          "sha256": "dc8283977e29aee4893cb6c5603e8565d413f2eae3d0ae177ccb889e08c4b941",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6427,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/qa.json"
+        },
+        "size_chart": {
+          "file": "75ef867d-bb2f-428c-9b6b-f2d37adf33db/size_chart.jpg",
+          "sha256": "c84d0617a195a2a99659d74855ec1338351448d71cb4f98858d90cc30d06be74",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6427,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75ef867d-bb2f-428c-9b6b-f2d37adf33db/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "88dc8365-1583-48f1-982f-33254ca8f74c",
+      "sample": 6428,
+      "name": "Truvakar Kollu Yuvarlak Yakalı Damla Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192949-1-a35849a6a7.jpg",
+        "https://modayakamoz.com/orj/janes-192949-2-6af81498b0.jpg",
+        "https://modayakamoz.com/orj/janes-192949-3-f029379546.jpg",
+        "https://modayakamoz.com/orj/janes-192949-4-1c0e991a14.jpg",
+        "https://modayakamoz.com/orj/janes-192949-7-39266d295e.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192949-7-39266d295e.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "88dc8365-1583-48f1-982f-33254ca8f74c/front.jpg",
+          "sha256": "6587bc9e6c8b76b53188607a74c8e7c99fa3d26c1245c1bcf1851073eaf7f838",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6428,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/qa.json"
+        },
+        "back": {
+          "file": "88dc8365-1583-48f1-982f-33254ca8f74c/back.jpg",
+          "sha256": "be760f9ea4b8f557b6ec4d62b706ec63be37ff17a119dc6f58c6b96cbdb7736a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6428,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/qa.json"
+        },
+        "fashion_model": {
+          "file": "88dc8365-1583-48f1-982f-33254ca8f74c/fashion_model.jpg",
+          "sha256": "6366f2e7428cc3051e26376833ca3123bdcc92b671b22361716fff3fc6511f26",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6428,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/qa.json"
+        },
+        "size_chart": {
+          "file": "88dc8365-1583-48f1-982f-33254ca8f74c/size_chart.jpg",
+          "sha256": "c84d0617a195a2a99659d74855ec1338351448d71cb4f98858d90cc30d06be74",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6428,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88dc8365-1583-48f1-982f-33254ca8f74c/qa.json"
+        }
+      }
+    }
+  ]
+}
