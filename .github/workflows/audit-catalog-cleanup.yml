@@ -1,0 +1,36 @@
+name: Audit Meluni catalog cleanup
+on:
+  workflow_dispatch:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read live catalog without mutations
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          SSH_PORT: ${{ secrets.SSH_PORT || '22' }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$HOME/.ssh"
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$HOME/.ssh/id_meluni_audit"
+          if [ -n "$SSH_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$SSH_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          else
+            ssh-keyscan -p "$SSH_PORT" -H "$SSH_HOST" > "$HOME/.ssh/known_hosts" 2>/dev/null
+          fi
+          APP_ROOT="${DEPLOY_PATH:-/home/${SSH_USER}/apps/meluni}"
+          REMOTE="$SSH_USER@$SSH_HOST"
+          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE" "mkdir -p /tmp/meluni-catalog-cleanup-audit"
+          scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes scripts/audit_catalog_cleanup.py "$REMOTE:/tmp/meluni-catalog-cleanup-audit/audit.py"
+          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE" "cd '$APP_ROOT/current' && '$APP_ROOT/shared/venv/bin/python' /tmp/meluni-catalog-cleanup-audit/audit.py"
+          scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_audit" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$REMOTE:$APP_ROOT/current/catalog-cleanup-audit.json" catalog-cleanup-audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-cleanup-audit
+          path: catalog-cleanup-audit.json
