@@ -55,7 +55,7 @@ async def main():
         if expanded == male:
             break
         male = expanded
-    if len(male) != 16:
+    if len(male) != 30:
         raise SystemExit(f"Unexpected male category count: {len(male)}")
     backup_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
