@@ -1,0 +1,114 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1536",
+  "created_at": "2026-12-10T11:25:09.347557+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "11fab328-fb52-4bc6-9ccc-1ee2d2c6096b",
+      "sample": 6473,
+      "name": "Yüksek Bel Basenden Oturmalı Kiloş Deri Midi Etek",
+      "active_at_poll": true,
+      "stock_at_poll": 91,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193865-1-0891cd3df147.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193865-c9e096d981c39826.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193865-71d050c13e37d5dc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193865-b61ba56eee67806b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193865-b5a2fc6296f63ad7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193865-adf404c588b2f0f7.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193865-adf404c588b2f0f7.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/front.jpg",
+          "sha256": "8831434051d84c93ef4c3e43c573e68cb09387a5c27f65dedad2ddb16cae9903",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6473,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/qa.json"
+        },
+        "back": {
+          "file": "11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/back.jpg",
+          "sha256": "3512fcdf23548a48999ef3a20fd3d39ed4c518f30126356ae2724ee15905b58d",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6473,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/qa.json"
+        },
+        "fashion_model": {
+          "file": "11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/fashion_model.jpg",
+          "sha256": "1fbba1863fef297bd93dad1a9035f33f9d69882b2ab7e6c3b21b674ab63f5da2",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6473,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/qa.json"
+        },
+        "size_chart": {
+          "file": "11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/size_chart.jpg",
+          "sha256": "65e3713f8f479d0eebc56d673e122d4c2ed4defdca1da3cd7dfccda18aa09d4e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6473,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11fab328-fb52-4bc6-9ccc-1ee2d2c6096b/qa.json"
+        }
+      }
+    },
+    {
+      "product_id": "122a3683-c1ad-485b-b371-3551f2814c2c",
+      "sample": 6474,
+      "name": "Yüksek Bel Basenden Oturmalı Kiloş Deri Midi Etek",
+      "active_at_poll": true,
+      "stock_at_poll": 7,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193864-1-10ac89996685.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193864-ab0958178e80e2da.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193864-8bcdf68ccba98856.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193864-ad8b101d8ba8ac9d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193864-dc7b8a8d8a3bda87.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193864-56bdb21e6ba6d9e9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193864-b5a2fc6296f63ad7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193864-1b6964120f39c599.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193864-1b6964120f39c599.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "122a3683-c1ad-485b-b371-3551f2814c2c/front.jpg",
+          "sha256": "50926c38fb93b7f173b0939f847bb40fa138c94e17bd296a9a81900a7348cd41",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6474,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/qa.json"
+        },
+        "back": {
+          "file": "122a3683-c1ad-485b-b371-3551f2814c2c/back.jpg",
+          "sha256": "1dcb71846c9f0fdceac1ac805ef8505988d57129e9b1b10a8f5b3ee21dfbf19c",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6474,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/qa.json"
+        },
+        "fashion_model": {
+          "file": "122a3683-c1ad-485b-b371-3551f2814c2c/fashion_model.jpg",
+          "sha256": "1d2e0a189b1a7c36fbed2aa0e9a5e4e4f0161bfcb295dc4908f662d1d4879145",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6474,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/qa.json"
+        },
+        "size_chart": {
+          "file": "122a3683-c1ad-485b-b371-3551f2814c2c/size_chart.jpg",
+          "sha256": "65e3713f8f479d0eebc56d673e122d4c2ed4defdca1da3cd7dfccda18aa09d4e",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6474,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-122a3683-c1ad-485b-b371-3551f2814c2c/qa.json"
+        }
+      }
+    }
+  ]
+}
