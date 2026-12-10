@@ -1,0 +1,60 @@
+{
+  "schema_version": 3,
+  "publication_id": "meluni-images-20261110-v3-1521",
+  "created_at": "2026-12-10T08:35:03.048260+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "98dce866-80fc-438e-b446-c03848758483",
+      "sample": 6149,
+      "name": "Yüksekbel Dantelli Paçaya Doğru Geniş Modal Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 121,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194049-1-a6c858dc11b2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194049-b2a036a68222d51a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194049-e085d017104ce038.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194049-6d5b84ef34168984.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194049-c25513b560c2f3da.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194049-eeb0d28a62e35225.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194049-eeb0d28a62e35225.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "98dce866-80fc-438e-b446-c03848758483/front.jpg",
+          "sha256": "a8d27fbfc43fffd986615a7f36fbfb0e28cd5864fe95402deaa2af26e1272832",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6149,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/qa.json"
+        },
+        "back": {
+          "file": "98dce866-80fc-438e-b446-c03848758483/back.jpg",
+          "sha256": "ccb3ab241bb411ba643000ff81a4731cfab4488f8a375d1a74be19648fcbf01b",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6149,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/qa.json"
+        },
+        "fashion_model": {
+          "file": "98dce866-80fc-438e-b446-c03848758483/fashion_model.jpg",
+          "sha256": "20732183340407bf6343c00d0f6f0ce038dccd0d77a752b029fcb3f8e432674a",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6149,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/qa.json"
+        },
+        "size_chart": {
+          "file": "98dce866-80fc-438e-b446-c03848758483/size_chart.jpg",
+          "sha256": "6d1c8f798e679fabc3665f2a5e5d6576d8d12f68678585bb792b8e6f37adeefc",
+          "qa_status": "visual_source_fidelity_pass",
+          "sample": 6149,
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-98dce866-80fc-438e-b446-c03848758483/qa.json"
+        }
+      }
+    }
+  ]
+}
