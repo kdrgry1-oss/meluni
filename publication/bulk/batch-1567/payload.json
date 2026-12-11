@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1567",
+  "created_at": "2026-12-11T17:01:25.133258+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0cc9d13b-8fd7-4410-b525-4c2f9092b127",
+      "name": "Düz Biskilet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4438,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6687c16cd73896687c16cd738a.webp",
+        "https://modayakamoz.com/orj/TY6687c15eb79bf6687c15eb79c1.webp",
+        "https://modayakamoz.com/orj/TY6687c16628bcb6687c16628bcd.webp",
+        "https://modayakamoz.com/orj/TY6687c16a5cb686687c16a5cb6a.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "0cc9d13b-8fd7-4410-b525-4c2f9092b127/front.jpg",
+          "sha256": "a71e10fcdc28dbedb7b32459ce47ab000f36b6b9c7ad58c31f32e202d8a1f664",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cc9d13b-8fd7-4410-b525-4c2f9092b127/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cc9d13b-8fd7-4410-b525-4c2f9092b127/qa.json",
+          "sample": 1567
+        },
+        "back": {
+          "file": "0cc9d13b-8fd7-4410-b525-4c2f9092b127/back.jpg",
+          "sha256": "764fe89e9dc55f91db30ff1df399ed1d36c84aee269a0bf3708d88c2d11ced2c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cc9d13b-8fd7-4410-b525-4c2f9092b127/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cc9d13b-8fd7-4410-b525-4c2f9092b127/qa.json",
+          "sample": 1567
+        },
+        "fashion_model": {
+          "file": "0cc9d13b-8fd7-4410-b525-4c2f9092b127/model.jpg",
+          "sha256": "a80312221694015019bd5611617d81728ecc93f308eb16e6abf3c7afa28ebd3c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cc9d13b-8fd7-4410-b525-4c2f9092b127/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cc9d13b-8fd7-4410-b525-4c2f9092b127/qa.json",
+          "sample": 1567
+        }
+      },
+      "sample": 1567
+    }
+  ]
+}
