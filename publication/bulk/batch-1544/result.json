@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1544",
+  "published_at_utc": "2026-12-11T14:08:51.321785+00:00",
+  "products": [
+    {
+      "product_id": "d3274869-7487-4eb8-bfe9-f238aeec8026",
+      "sample": 1544,
+      "name": "Uzun Kollu Tek Omuz Askı Detay Salaş Dalgıç Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d3274869-7487-4eb8-bfe9-f238aeec8026-front-905733eff84d.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/d3274869-7487-4eb8-bfe9-f238aeec8026-back-d029ed0ef293.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/d3274869-7487-4eb8-bfe9-f238aeec8026-size-chart-0458556dd49e.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "62dba518-d891-436a-869a-f7c53da38653",
+      "sample": 1544,
+      "name": "Uzun Kollu Kruvaze Yakalı Kemersiz Uzun Janjan Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/62dba518-d891-436a-869a-f7c53da38653-size-chart-0787b75639f3.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "a0aa9961-82e3-49b1-a25d-cf9622f25057",
+      "sample": 1544,
+      "name": "Uzun Kollu Yakası Açık Toka Detaylı Viskon Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/a0aa9961-82e3-49b1-a25d-cf9622f25057-size-chart-5a02db9007c4.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
