@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1566",
+  "published_at_utc": "2026-12-11T16:57:59.253816+00:00",
+  "products": [
+    {
+      "product_id": "0fab5b1f-8b72-4c24-a79e-252ddad04a27",
+      "sample": 1566,
+      "name": "Düz Bisiklet Yaka Sweat",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0fab5b1f-8b72-4c24-a79e-252ddad04a27-front-2a757beb0bf4.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/0fab5b1f-8b72-4c24-a79e-252ddad04a27-back-f719874a4269.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0fab5b1f-8b72-4c24-a79e-252ddad04a27-model-b8a2f5a40b97.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
