@@ -1,0 +1,43 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1548",
+  "published_at_utc": "2026-12-11T14:34:25.802546+00:00",
+  "products": [
+    {
+      "product_id": "8ae6fce1-14ea-416c-9396-a3b18876ae08",
+      "sample": 1548,
+      "name": "Uzun Kollu Bisiklet Yakalı Modal Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8ae6fce1-14ea-416c-9396-a3b18876ae08-front-17cd4a4674c9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8ae6fce1-14ea-416c-9396-a3b18876ae08-back-f6da3ad61c81.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/8ae6fce1-14ea-416c-9396-a3b18876ae08-model-06e4018f80ad.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8ae6fce1-14ea-416c-9396-a3b18876ae08-size-chart-1a8b54468c15.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "704f0094-09f2-4c7c-a5c7-a1c98816b5fd",
+      "sample": 1548,
+      "name": "Uzun Kollu Bisiklet Yakalı Kiloş Kısa Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/704f0094-09f2-4c7c-a5c7-a1c98816b5fd-front-94e267e71f0d.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/704f0094-09f2-4c7c-a5c7-a1c98816b5fd-back-aba6203ef771.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/704f0094-09f2-4c7c-a5c7-a1c98816b5fd-size-chart-34debc135b8a.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "e5b965da-cadc-440e-9887-33dbaea24e0d",
+      "sample": 1548,
+      "name": "Uzun Kollu Kapşonlu Cepli Şardonlu Deri Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e5b965da-cadc-440e-9887-33dbaea24e0d-front-5c83d85746a0.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e5b965da-cadc-440e-9887-33dbaea24e0d-back-6c70fd42e802.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e5b965da-cadc-440e-9887-33dbaea24e0d-model-1b9b771e13e3.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e5b965da-cadc-440e-9887-33dbaea24e0d-size-chart-78028754616c.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
