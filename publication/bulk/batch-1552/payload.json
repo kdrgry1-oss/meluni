@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1552",
+  "created_at": "2026-12-11T14:58:58.378522+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5dbf894d-e20b-43da-98c8-794cf2af0e55",
+      "name": "Uzun Kollu V Yakalı Kısa Kaşkorse Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 157,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193221-1-c5925840c855.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193221-212540712f76f63c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193221-dc99da0eacb26bea.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193221-30d1e76b6c081186.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "5dbf894d-e20b-43da-98c8-794cf2af0e55/front.jpg",
+          "sha256": "818d82079f575504d311b1af2728819d775bee3062ff747e4fa9c75cef0ade0d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/qa.json",
+          "sample": 1552
+        },
+        "back": {
+          "file": "5dbf894d-e20b-43da-98c8-794cf2af0e55/back.jpg",
+          "sha256": "d055236eb0ac2c78e668886c7b86cd671f28f64ad15ca3c7f4cb07b91b8e3415",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/qa.json",
+          "sample": 1552
+        },
+        "fashion_model": {
+          "file": "5dbf894d-e20b-43da-98c8-794cf2af0e55/fashion_model.jpg",
+          "sha256": "50a074017deb8a132cc9746aee5111b753257e47a4d367b749aef30761988810",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/qa.json",
+          "sample": 1552
+        },
+        "size_chart": {
+          "file": "5dbf894d-e20b-43da-98c8-794cf2af0e55/size_chart.jpg",
+          "sha256": "8c5d37935377afcc989e1259fb0282c45dae1ffef799c4deb890d4b7746b668f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dbf894d-e20b-43da-98c8-794cf2af0e55/qa.json",
+          "sample": 1552
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193221-30d1e76b6c081186.jpg"
+      ],
+      "sample": 1552
+    },
+    {
+      "product_id": "51331e80-1e6c-487e-988f-05e356093ffd",
+      "name": "Uzun Kollu Bisiklet Yaka Yırtmaçlı Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 36,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193956-1-122ef8770bf0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193956-e5e95785bf9a7cd0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193956-98c56f2213f06e8f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193956-452d204ad9c180bd.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "51331e80-1e6c-487e-988f-05e356093ffd/front.jpg",
+          "sha256": "d180a287a9a71f6b9490ec2fb1e9b99f894b993dab609bc283111bcc45c59474",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/qa.json",
+          "sample": 1552
+        },
+        "back": {
+          "file": "51331e80-1e6c-487e-988f-05e356093ffd/back.jpg",
+          "sha256": "51e7c90940957be95d93c6dab9e8434458cdf17d127f66245ddd05e6dfd2218a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/qa.json",
+          "sample": 1552
+        },
+        "fashion_model": {
+          "file": "51331e80-1e6c-487e-988f-05e356093ffd/fashion_model.jpg",
+          "sha256": "dc520d3e83a05dcc596b38abaddb97ce107afdc96ec9df2447ac2c524ad67819",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/qa.json",
+          "sample": 1552
+        },
+        "size_chart": {
+          "file": "51331e80-1e6c-487e-988f-05e356093ffd/size_chart.jpg",
+          "sha256": "8c15078b6bd936975c8c8adc46e88a3ca35807f38efaf9bffc864f1f0991f7f2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51331e80-1e6c-487e-988f-05e356093ffd/qa.json",
+          "sample": 1552
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193956-452d204ad9c180bd.jpg"
+      ],
+      "sample": 1552
+    }
+  ]
+}
