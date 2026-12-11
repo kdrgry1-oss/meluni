@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1545",
+  "created_at": "2026-12-11T14:12:42.126137+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9fcc2b94-9b65-4d45-af93-1f69aa953f78",
+      "name": "Uzun Kollu V Yakalı Kısa Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 93,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194046-1-6f1ca8bd0fa3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194046-0a4829997cc6d7f4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194046-7f35798d1a5255ef.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194046-d7039bcd15c9c77c.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9fcc2b94-9b65-4d45-af93-1f69aa953f78/front.jpg",
+          "sha256": "b5855ce3bac3bc4f186b25e920fbbf14355db8e17873f234f990def8fd76b797",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/qa.json",
+          "sample": 1545
+        },
+        "back": {
+          "file": "9fcc2b94-9b65-4d45-af93-1f69aa953f78/back.jpg",
+          "sha256": "149c660397406f427f7714ce089ec98a470cdb6f2e3eb7a2e25041ab2b27c057",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/qa.json",
+          "sample": 1545
+        },
+        "fashion_model": {
+          "file": "9fcc2b94-9b65-4d45-af93-1f69aa953f78/fashion_model.jpg",
+          "sha256": "b5e95796864278f62f69023f24d213a1a69516e660601eb66bc42cbb9d385ca9",
+          "qa_status": "passed_after_one_correction",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/qa.json",
+          "sample": 1545
+        },
+        "size_chart": {
+          "file": "9fcc2b94-9b65-4d45-af93-1f69aa953f78/size_chart.jpg",
+          "sha256": "aa6046d53c05099db3133ba96f491430b45cd9dfd321474759255f04d69d99a7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fcc2b94-9b65-4d45-af93-1f69aa953f78/qa.json",
+          "sample": 1545
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194046-d7039bcd15c9c77c.jpg"
+      ],
+      "sample": 1545
+    },
+    {
+      "product_id": "0939a1a2-6ad9-4464-8086-a8dba1e5da72",
+      "name": "Uzun Kollu Bisiklet Yakalı Triko Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194982-1-c6a18ab8232f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194982-78aabf23a47ff197.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194982-691270111bdab5a8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194982-2be92591f9ccb841.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194982-656a5ed6767bfffd.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "0939a1a2-6ad9-4464-8086-a8dba1e5da72/front.jpg",
+          "sha256": "019740fddefcbddb3d301efeab176af011892ac491fdbbeb762b2d94fc1ecf84",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0939a1a2-6ad9-4464-8086-a8dba1e5da72/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0939a1a2-6ad9-4464-8086-a8dba1e5da72/qa.json",
+          "sample": 1545
+        },
+        "size_chart": {
+          "file": "0939a1a2-6ad9-4464-8086-a8dba1e5da72/size_chart.jpg",
+          "sha256": "6b9d7224b32974fb1053bb9a0e040b3863223f486537c9b544e9758532e85ac8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0939a1a2-6ad9-4464-8086-a8dba1e5da72/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0939a1a2-6ad9-4464-8086-a8dba1e5da72/qa.json",
+          "sample": 1545
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194982-656a5ed6767bfffd.jpg"
+      ],
+      "sample": 1545
+    },
+    {
+      "product_id": "361e38e7-1042-4f00-87f6-2ea1c3a947da",
+      "name": "Bel Dar Kesim Cep Detaylı Deri Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 194,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194121-1-4118a7c9fa88.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194121-08bfd8568141ce38.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194121-e6fd4a94d23b094f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194121-941f62e15f97c7ab.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194121-d7a3ae42910306fe.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194121-3af02fff9be8b11a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "361e38e7-1042-4f00-87f6-2ea1c3a947da/front.jpg",
+          "sha256": "f0986904f75c925361de35eea15dd046e46c796a1d50356bef35e8d5055b1447",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-361e38e7-1042-4f00-87f6-2ea1c3a947da/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-361e38e7-1042-4f00-87f6-2ea1c3a947da/qa.json",
+          "sample": 1545
+        },
+        "fashion_model": {
+          "file": "361e38e7-1042-4f00-87f6-2ea1c3a947da/fashion_model.jpg",
+          "sha256": "1684d9aef35a351fda3d220ca9b0bba0147b98d0784e712ffbca5e8741a0245e",
+          "qa_status": "passed_after_one_correction",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-361e38e7-1042-4f00-87f6-2ea1c3a947da/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-361e38e7-1042-4f00-87f6-2ea1c3a947da/qa.json",
+          "sample": 1545
+        },
+        "size_chart": {
+          "file": "361e38e7-1042-4f00-87f6-2ea1c3a947da/size_chart.jpg",
+          "sha256": "4d05118ac105fd5c303109d1bb0436a51f28951b737edfd654bd2fc33c51b1e2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-361e38e7-1042-4f00-87f6-2ea1c3a947da/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-361e38e7-1042-4f00-87f6-2ea1c3a947da/qa.json",
+          "sample": 1545
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194121-3af02fff9be8b11a.jpg"
+      ],
+      "sample": 1545
+    }
+  ]
+}
