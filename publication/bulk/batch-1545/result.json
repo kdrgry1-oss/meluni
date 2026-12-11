@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1545",
+  "published_at_utc": "2026-12-11T14:15:04.665981+00:00",
+  "products": [
+    {
+      "product_id": "9fcc2b94-9b65-4d45-af93-1f69aa953f78",
+      "sample": 1545,
+      "name": "Uzun Kollu V Yakalı Kısa Modal Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9fcc2b94-9b65-4d45-af93-1f69aa953f78-front-b5855ce3bac3.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/9fcc2b94-9b65-4d45-af93-1f69aa953f78-back-149c66039740.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/9fcc2b94-9b65-4d45-af93-1f69aa953f78-model-b5e957968642.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/9fcc2b94-9b65-4d45-af93-1f69aa953f78-size-chart-aa6046d53c05.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "0939a1a2-6ad9-4464-8086-a8dba1e5da72",
+      "sample": 1545,
+      "name": "Uzun Kollu Bisiklet Yakalı Triko Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0939a1a2-6ad9-4464-8086-a8dba1e5da72-front-019740fddefc.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/0939a1a2-6ad9-4464-8086-a8dba1e5da72-size-chart-6b9d7224b329.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "361e38e7-1042-4f00-87f6-2ea1c3a947da",
+      "sample": 1545,
+      "name": "Bel Dar Kesim Cep Detaylı Deri Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/361e38e7-1042-4f00-87f6-2ea1c3a947da-front-f0986904f75c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/361e38e7-1042-4f00-87f6-2ea1c3a947da-model-1684d9aef35a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/361e38e7-1042-4f00-87f6-2ea1c3a947da-size-chart-4d05118ac105.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
