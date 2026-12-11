@@ -188,9 +188,26 @@ async def main(payload_file, assets_root, result_file):
                         new=[urls[v] for v in ('front','back','fashion_model','fashion_model_back') if v in urls]+old
                     obsolete=p.get('remove_original_size_chart_urls') or []
                     if obsolete:
-                        if 'size_chart' not in urls or len(obsolete)!=len(set(obsolete)) or not all(isinstance(x,str) and x.startswith('https://') and not x.startswith('https://cdn.meluni.com.tr/ai-products/') and x in old for x in obsolete):
+                        previous_urls=set((doc.get('ai_images_published_assets') or {}).values())
+                        def allowed_obsolete(x):
+                            if not isinstance(x,str):return False
+                            legacy_ai=(p.get('remove_verified_legacy_ai_chart_urls') is True and
+                                       x.startswith('https://cdn.meluni.com.tr/ai-products/') and
+                                       '-olcu-oto-' in x and x not in previous_urls and
+                                       p.get('replace_existing_size_chart') is not None)
+                            return x.startswith('https://') and x in old and (not x.startswith('https://cdn.meluni.com.tr/ai-products/') or legacy_ai)
+                        if 'size_chart' not in urls or len(obsolete)!=len(set(obsolete)) or not all(allowed_obsolete(x) for x in obsolete):
                             raise RuntimeError(f'invalid original size chart removal: {pid}')
                         new=[x for x in new if x not in obsolete]
+                    legacy_records=p.get('remove_verified_legacy_size_chart_records') or []
+                    if legacy_records:
+                        previous_urls=set((doc.get('ai_images_published_assets') or {}).values())
+                        if (p.get('replace_existing_size_chart') is None or len(legacy_records)!=len({canon(x) for x in legacy_records}) or
+                            not all(isinstance(x,dict) and x.get('is_size_table') is True and
+                                    '-olcu-oto-' in str(x.get('url','')) and x.get('url') not in previous_urls and
+                                    x in old for x in legacy_records)):
+                            raise RuntimeError(f'invalid legacy size chart records: {pid}')
+                        new=[x for x in new if x not in legacy_records]
                     if p.get('move_existing_size_chart_last'):
                         charts=[x for x in new if isinstance(x,dict) and x.get('is_size_table') is True]
                         if len(charts)!=1 or not isinstance(old[-2],dict) or old[-2]!=charts[0]:

@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1554",
+  "created_at": "2026-12-11T15:29:32.124369+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b12a7814-843c-4ae5-bbdd-314393eaaa20",
+      "name": "Omzu Açık Madonna Yaka V Çentik Detaylı Uzun Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 54,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-front-81397a22811b.jpg",
+        "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-back-f6583973f284.jpg",
+        "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-model-7fda4b625b22.jpg",
+        "https://modayakamoz.com/orj/6444b832f40b124be065.jpeg",
+        "https://modayakamoz.com/orj/8c160c529e2fe2be5f52.jpeg",
+        "https://modayakamoz.com/orj/c21f61f6d81bed1e351b.jpeg",
+        {
+          "id": "184541d3-844c-4f3d-aa3d-fb405f6d92a9",
+          "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-olcu-oto-68bb70fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:15.191081+00:00"
+        },
+        {
+          "id": "2a12a1fb-b23a-5a27-985b-5ca45819cbd4",
+          "url": "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-size-chart-174325e532aa.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-16T19:04:36.981430+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-327",
+      "expected_previous_ai_assets": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-front-81397a22811b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-back-f6583973f284.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-model-7fda4b625b22.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-size-chart-174325e532aa.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "2a12a1fb-b23a-5a27-985b-5ca45819cbd4",
+        "url": "https://cdn.meluni.com.tr/ai-products/b12a7814-843c-4ae5-bbdd-314393eaaa20-size-chart-174325e532aa.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-16T19:04:36.981430+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "b12a7814-843c-4ae5-bbdd-314393eaaa20/size_chart.jpg",
+          "sha256": "7875d07cb38417bff571af84973cb4a69544be5eed9be1ca07f0196bba07072c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b12a7814/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b12a7814/size-chart-tr-qa-20261211.json",
+          "sample": 1554
+        }
+      },
+      "sample": 1554,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "184541d3-844c-4f3d-aa3d-fb405f6d92a9",
+          "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-olcu-oto-68bb70fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:15.191081+00:00"
+        }
+      ]
+    },
+    {
+      "product_id": "8645c515-07a6-476a-8cb8-fe0c1eb733b6",
+      "name": "Omzu Açık Madonna Yaka V Çentik Detaylı Uzun Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 136,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-front-46978ed83e6a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-back-c27ccd6cb93e.jpg",
+        "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-model-ce40fbb13765.jpg",
+        "https://modayakamoz.com/orj/ff303f53ba102c5de5f9.jpeg",
+        "https://modayakamoz.com/orj/10d0e6f11da7178a5ca2.jpeg",
+        "https://modayakamoz.com/orj/81898b81790f85c015c6.jpeg",
+        "https://modayakamoz.com/orj/37ac524505c026eaa256.jpeg",
+        "https://modayakamoz.com/orj/dfd4366e30242a5be03e.jpeg",
+        {
+          "id": "263083ca-aca8-4388-8074-9fd06bf878c1",
+          "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-olcu-oto-68bb70fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:15.007778+00:00"
+        },
+        {
+          "id": "57d39c64-dee6-5a99-aa54-ea18cde06ee0",
+          "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-size-chart-174325e532aa.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-16T18:54:56.896837+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-325",
+      "expected_previous_ai_assets": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-front-46978ed83e6a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-back-c27ccd6cb93e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-model-ce40fbb13765.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-size-chart-174325e532aa.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "57d39c64-dee6-5a99-aa54-ea18cde06ee0",
+        "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-size-chart-174325e532aa.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-16T18:54:56.896837+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "8645c515-07a6-476a-8cb8-fe0c1eb733b6/size_chart.jpg",
+          "sha256": "7875d07cb38417bff571af84973cb4a69544be5eed9be1ca07f0196bba07072c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8645c515/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8645c515/size-chart-tr-qa-20261211.json",
+          "sample": 1554
+        }
+      },
+      "sample": 1554,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "263083ca-aca8-4388-8074-9fd06bf878c1",
+          "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-olcu-oto-68bb70fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:15.007778+00:00"
+        }
+      ]
+    },
+    {
+      "product_id": "ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6",
+      "name": "Omzu Açık Madonna Yaka V Çentik Detaylı Uzun Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 58,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-front-9b852fd887c8.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-back-6c7b4b54d490.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-model-00420f01f4c0.jpg",
+        "https://modayakamoz.com/orj/7d35fedd4c5160099a3b.jpeg",
+        "https://modayakamoz.com/orj/c945f7924b52640cad90.jpeg",
+        "https://modayakamoz.com/orj/5524e95b68795f347963.jpeg",
+        {
+          "id": "a710d64f-6f62-449c-bc12-5c681c3eb416",
+          "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-olcu-oto-68bb70fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:15.148332+00:00"
+        },
+        {
+          "id": "5edf9d25-d19a-5a62-baf7-6218bbba90bf",
+          "url": "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-size-chart-174325e532aa.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-16T18:59:54.137140+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-326",
+      "expected_previous_ai_assets": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-front-9b852fd887c8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-back-6c7b4b54d490.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-model-00420f01f4c0.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-size-chart-174325e532aa.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "5edf9d25-d19a-5a62-baf7-6218bbba90bf",
+        "url": "https://cdn.meluni.com.tr/ai-products/ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6-size-chart-174325e532aa.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-16T18:59:54.137140+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "ae0e363f-4f1f-4fb8-ba59-3f82c9c6cfb6/size_chart.jpg",
+          "sha256": "7875d07cb38417bff571af84973cb4a69544be5eed9be1ca07f0196bba07072c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ae0e363f/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ae0e363f/size-chart-tr-qa-20261211.json",
+          "sample": 1554
+        }
+      },
+      "sample": 1554,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "a710d64f-6f62-449c-bc12-5c681c3eb416",
+          "url": "https://cdn.meluni.com.tr/ai-products/8645c515-07a6-476a-8cb8-fe0c1eb733b6-olcu-oto-68bb70fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:15.148332+00:00"
+        }
+      ]
+    },
+    {
+      "product_id": "c25fe671-ddfa-45b9-b928-373953fcb1eb",
+      "name": "Uzun Kollu V Yakalı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 57,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/c25fe671-ddfa-45b9-b928-373953fcb1eb-front-f71b70ce6c61.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c25fe671-ddfa-45b9-b928-373953fcb1eb-back-6c1ae20321d8.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c25fe671-ddfa-45b9-b928-373953fcb1eb-model-aa1b54e1b4b6.jpg",
+        "https://modayakamoz.com/orj/janes-193766-1-7f852c38bf8d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193766-4e30020e2aa04126.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193766-d8d3b6d12476828e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193766-c63064a818b5d7f4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193766-f463f1f76f164c31.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193766-432b1b45a63e5690.jpg",
+        {
+          "id": "09c46552-150b-5535-b2aa-e37bcfd66be8",
+          "url": "https://cdn.meluni.com.tr/ai-products/c25fe671-ddfa-45b9-b928-373953fcb1eb-size-chart-5a5c3e3a76e7.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T06:06:04.772309+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-596",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c25fe671-ddfa-45b9-b928-373953fcb1eb-size-chart-5a5c3e3a76e7.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "09c46552-150b-5535-b2aa-e37bcfd66be8",
+        "url": "https://cdn.meluni.com.tr/ai-products/c25fe671-ddfa-45b9-b928-373953fcb1eb-size-chart-5a5c3e3a76e7.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T06:06:04.772309+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "c25fe671-ddfa-45b9-b928-373953fcb1eb/size_chart.jpg",
+          "sha256": "4ca29549384ca57e3b8a6e10e485b1d000e9bbd8730656b1e3ed0bb0a7e0f99a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c25fe671/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c25fe671/size-chart-tr-qa-20261211.json",
+          "sample": 1554
+        }
+      },
+      "sample": 1554
+    },
+    {
+      "product_id": "9b907fca-0060-4a7a-924d-374df78e1795",
+      "name": "Uzun Kollu Kruvaze Yakalı Pileli Belden Kemerli Kısa Şifon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 110,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/9b907fca-0060-4a7a-924d-374df78e1795-front-38b8b7a667d7.jpg",
+        "https://cdn.meluni.com.tr/ai-products/9b907fca-0060-4a7a-924d-374df78e1795-back-f936777cb8d1.jpg",
+        "https://cdn.meluni.com.tr/ai-products/9b907fca-0060-4a7a-924d-374df78e1795-model-217aa13d685f.jpg",
+        "https://modayakamoz.com/orj/janes-194080-1-9649c93a1aaf.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194080-421d40d64aee721d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194080-221083fd8217a43c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194080-5b3b527e738bd93e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194080-b4075cab55d478c6.jpg",
+        {
+          "id": "8cf189bd-c871-5127-8a6e-cca587bb07a8",
+          "url": "https://cdn.meluni.com.tr/ai-products/9b907fca-0060-4a7a-924d-374df78e1795-size-chart-e08d5ab55ccb.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T03:35:14.999101+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-567",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/9b907fca-0060-4a7a-924d-374df78e1795-size-chart-e08d5ab55ccb.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "8cf189bd-c871-5127-8a6e-cca587bb07a8",
+        "url": "https://cdn.meluni.com.tr/ai-products/9b907fca-0060-4a7a-924d-374df78e1795-size-chart-e08d5ab55ccb.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T03:35:14.999101+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "9b907fca-0060-4a7a-924d-374df78e1795/size_chart.jpg",
+          "sha256": "3a40eab180baa0fd2ba34bfa88f6a4361b12f1dc138e9bb477e00c542e8c81a1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b907fca/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b907fca/size-chart-tr-qa-20261211.json",
+          "sample": 1554
+        }
+      },
+      "sample": 1554
+    },
+    {
+      "product_id": "6b7d1201-09b1-4105-ad45-63890a0640f3",
+      "name": "Uzun Kollu Yarasa Bisiklet Yakalı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 156,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194053-1-e69875730375.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194053-c899ec90652194de.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194053-7c10cb77106badfc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194053-4d7a9f1c33ed5057.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194053-a35fa073499e44af.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "6b7d1201-09b1-4105-ad45-63890a0640f3/front.jpg",
+          "sha256": "28f6a832b593da4e7283791a03628a72272e19292504eede0b33e41b7fc2d900",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b7d1201-09b1-4105-ad45-63890a0640f3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b7d1201-09b1-4105-ad45-63890a0640f3/qa.json",
+          "sample": 1554
+        },
+        "back": {
+          "file": "6b7d1201-09b1-4105-ad45-63890a0640f3/back.jpg",
+          "sha256": "0e4524e974b49434bac450c76fed41f1df02dc654dda911c9d88e6392ca36ab4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b7d1201-09b1-4105-ad45-63890a0640f3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b7d1201-09b1-4105-ad45-63890a0640f3/qa.json",
+          "sample": 1554
+        },
+        "size_chart": {
+          "file": "6b7d1201-09b1-4105-ad45-63890a0640f3/size_chart.jpg",
+          "sha256": "c11e74edf03dc50c4aba9903493e9b13ea69802ef199351b5c640449d06680ba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b7d1201-09b1-4105-ad45-63890a0640f3/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b7d1201-09b1-4105-ad45-63890a0640f3/qa.json",
+          "sample": 1554
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194053-a35fa073499e44af.jpg"
+      ],
+      "sample": 1554
+    }
+  ]
+}

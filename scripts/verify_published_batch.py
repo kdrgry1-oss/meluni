@@ -34,6 +34,7 @@ def verify_product(product):
         removed = product.get('remove_original_size_chart_urls') or []
         if product.get('replace_existing_size_chart'):
             removed = removed + [product['replace_existing_size_chart']['url']]
+        removed = removed + [x['url'] for x in product.get('remove_verified_legacy_size_chart_records') or []]
         api_ok = (status == 200 and doc.get('is_active') is True and
                   float(doc.get('stock') or 0) > 0 and
                   all(url in gallery for url in expected.values()) and
