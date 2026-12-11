@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1567",
+  "published_at_utc": "2026-12-11T17:03:21.219756+00:00",
+  "products": [
+    {
+      "product_id": "0cc9d13b-8fd7-4410-b525-4c2f9092b127",
+      "sample": 1567,
+      "name": "Düz Biskilet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0cc9d13b-8fd7-4410-b525-4c2f9092b127-front-a71e10fcdc28.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/0cc9d13b-8fd7-4410-b525-4c2f9092b127-back-764fe89e9dc5.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0cc9d13b-8fd7-4410-b525-4c2f9092b127-model-a80312221694.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
