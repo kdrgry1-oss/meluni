@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1561",
+  "created_at": "2026-12-11T16:26:17.585755+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1223ff63-1219-4125-8a2e-bb863cfd29cc",
+      "name": "Uzun Kollu V Yakalı Düğmeli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 184,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194445-1-41ea4fdadb03.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194445-361d49dee54af467.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194445-d596cbbf545828ce.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194445-58899a2eb158ed1e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194445-87a99a0d9cb62559.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194445-1ee7bbb2c99d670d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194445-1ee7bbb2c99d670d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1223ff63-1219-4125-8a2e-bb863cfd29cc/front.jpg",
+          "sha256": "a1cda3ab10b9a2ad907afb2fca83f2e9ac16110a61627579ac25f1e55f6c07a4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/qa.json",
+          "sample": 1561
+        },
+        "back": {
+          "file": "1223ff63-1219-4125-8a2e-bb863cfd29cc/back.jpg",
+          "sha256": "fca7f5aa41bdbd9add6ba2abe9091583ca5e41655c6c7ad7142141b2c0b1bdaf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/qa.json",
+          "sample": 1561
+        },
+        "fashion_model": {
+          "file": "1223ff63-1219-4125-8a2e-bb863cfd29cc/model.jpg",
+          "sha256": "5ecea0ea1d515303ea9184681c296ddef2a61331f3b4c78a355821b66e990cce",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/qa.json",
+          "sample": 1561
+        },
+        "size_chart": {
+          "file": "1223ff63-1219-4125-8a2e-bb863cfd29cc/size-chart.jpg",
+          "sha256": "d34acfc7ff79a97ae5f6d6bf84d41394554d64c9b995096d2d7af13785919277",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1223ff63-1219-4125-8a2e-bb863cfd29cc/qa.json",
+          "sample": 1561
+        }
+      },
+      "sample": 1561
+    }
+  ]
+}
