@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1543",
+  "published_at_utc": "2026-12-11T14:04:24.978982+00:00",
+  "products": [
+    {
+      "product_id": "dd8ec691-145b-4614-a39e-585a360db404",
+      "sample": 1543,
+      "name": "Uzun Kollu Bisiklet Yaka Kolları Tüllü Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/dd8ec691-145b-4614-a39e-585a360db404-front-819fc82114b7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/dd8ec691-145b-4614-a39e-585a360db404-back-20652f022d3f.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/dd8ec691-145b-4614-a39e-585a360db404-size-chart-48cacae4049e.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "887b41e4-183c-4b70-806c-b65dea60b9ad",
+      "sample": 1543,
+      "name": "Uzun Kollu Düğmeli Kapitone Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/887b41e4-183c-4b70-806c-b65dea60b9ad-front-48ad7073176b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/887b41e4-183c-4b70-806c-b65dea60b9ad-back-86f6e5f5bd6b.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/887b41e4-183c-4b70-806c-b65dea60b9ad-size-chart-3100a3259b8c.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
