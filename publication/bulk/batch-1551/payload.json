@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1551",
+  "created_at": "2026-12-11T14:48:02.220224+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "db6cf307-5411-400f-9f06-5bc103b9ad5c",
+      "name": "Uzun Kollu V Yakalı Dantelli Waffle Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 131,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/213e6e7b26bf84bc8324.jpeg",
+        "https://modayakamoz.com/orj/d8a6cf7cb704c5ae0633.jpeg",
+        "https://modayakamoz.com/orj/04b2fb424037e9aba1ac.jpeg",
+        "https://modayakamoz.com/orj/3e39a9871930f9624874.jpeg",
+        "https://modayakamoz.com/orj/3395107956a9d9be9930.jpeg",
+        "https://modayakamoz.com/orj/ea4df8ce743dc0424213.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "db6cf307-5411-400f-9f06-5bc103b9ad5c/front.jpg",
+          "sha256": "a8aec0736af902be2da7b266e425c21841f9481298953b07e35a971c6f5104d4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/qa.json",
+          "sample": 1551
+        },
+        "back": {
+          "file": "db6cf307-5411-400f-9f06-5bc103b9ad5c/back.jpg",
+          "sha256": "e7a9c7e755fddfcdaf82211e43b3c3fc320dad9c3ab3cd79d56a287c18ca7a3a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/qa.json",
+          "sample": 1551
+        },
+        "fashion_model": {
+          "file": "db6cf307-5411-400f-9f06-5bc103b9ad5c/fashion_model.jpg",
+          "sha256": "b63174f346bd7211d1d24d603daec1681026c5d177db64e0a944d6ad10e62107",
+          "qa_status": "passed_after_one_correction",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/qa.json",
+          "sample": 1551
+        },
+        "size_chart": {
+          "file": "db6cf307-5411-400f-9f06-5bc103b9ad5c/size_chart.jpg",
+          "sha256": "c5cf1e878ed9501a7acd7f0fb95efd6c0df4ea58bfb3e82c262cfad235207551",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db6cf307-5411-400f-9f06-5bc103b9ad5c/qa.json",
+          "sample": 1551
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/ea4df8ce743dc0424213.jpeg"
+      ],
+      "sample": 1551
+    }
+  ]
+}
