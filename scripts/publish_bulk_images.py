@@ -40,8 +40,11 @@ async def cleanup_old_size_charts(payload, result_file):
         old=doc.get('images') or []
         if urls_only:
             current_urls=[x if isinstance(x,str) else x.get('url') if isinstance(x,dict) else None for x in old]
-            charts=[x for x in old if isinstance(x,dict) and x.get('is_size_table') is True and x.get('url')==p.get('expected_new_chart_url')]
-            matches=canon(current_urls)==canon(expected) and len(charts)==1
+            if p.get('expected_new_chart_is_plain_url') is True:
+                chart_count=sum(x==p.get('expected_new_chart_url') for x in old if isinstance(x,str))
+            else:
+                chart_count=sum(isinstance(x,dict) and x.get('is_size_table') is True and x.get('url')==p.get('expected_new_chart_url') for x in old)
+            matches=canon(current_urls)==canon(expected) and chart_count==1
         else:
             matches=canon(old)==canon(expected)
         if not matches:
