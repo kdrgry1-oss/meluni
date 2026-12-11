@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1547",
+  "created_at": "2026-12-11T14:23:18.243667+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e3683c43-f9a6-4294-91a8-b8ea1310a23c",
+      "name": "Uzun Kollu Asimetrik Yakalı Düğmeli Kiloş Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 95,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193970-1-c7a5de2a2114.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193970-bb1497d2952d68b7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193970-6116024dc310317e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193970-7909e7539782b2d1.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e3683c43-f9a6-4294-91a8-b8ea1310a23c/front.jpg",
+          "sha256": "0d76bc34885a6da2c47be34339829597a2330e7d9f3cba1bd6e4731a1c5e3bee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3683c43-f9a6-4294-91a8-b8ea1310a23c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3683c43-f9a6-4294-91a8-b8ea1310a23c/qa.json",
+          "sample": 1547
+        },
+        "back": {
+          "file": "e3683c43-f9a6-4294-91a8-b8ea1310a23c/back.jpg",
+          "sha256": "72ea3e0b721a8aab763fba25f107cdf70426649fbb2ea24e312f60ca4667ca7c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3683c43-f9a6-4294-91a8-b8ea1310a23c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3683c43-f9a6-4294-91a8-b8ea1310a23c/qa.json",
+          "sample": 1547
+        },
+        "size_chart": {
+          "file": "e3683c43-f9a6-4294-91a8-b8ea1310a23c/size_chart.jpg",
+          "sha256": "fe8c55de6a62bc000384772e65123da8b1a56b32a8493fa7820a7d6c566519bf",
+          "qa_status": "passed_after_one_correction",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3683c43-f9a6-4294-91a8-b8ea1310a23c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3683c43-f9a6-4294-91a8-b8ea1310a23c/qa.json",
+          "sample": 1547
+        }
+      },
+      "sample": 1547,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193970-7909e7539782b2d1.jpg"
+      ]
+    },
+    {
+      "product_id": "ba82a151-6106-4ae1-9f07-01a4a29f05ff",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b02d54bbb8c86b02d54bbb8cb.webp",
+        "https://modayakamoz.com/orj/TY6b02d54d3dc516b02d54d3dc53.webp",
+        "https://modayakamoz.com/orj/TY6b02d54e8180d6b02d54e8180f.webp",
+        "https://modayakamoz.com/orj/TY6b02d55070e596b02d55070e5e.webp",
+        "https://modayakamoz.com/orj/TY6b0d897e0b7346b0d897e0b738.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "ba82a151-6106-4ae1-9f07-01a4a29f05ff/front.jpg",
+          "sha256": "f6aa36931d2361caf5657799a5f81b715a052d92b3be27ebc62759234c8105a8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba82a151-6106-4ae1-9f07-01a4a29f05ff/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba82a151-6106-4ae1-9f07-01a4a29f05ff/qa.json",
+          "sample": 1547
+        },
+        "back": {
+          "file": "ba82a151-6106-4ae1-9f07-01a4a29f05ff/back.jpg",
+          "sha256": "7af13aeeb6072c0a42427aaed71f27d6bdb85ac1e1566b90402be3d5763cdd06",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba82a151-6106-4ae1-9f07-01a4a29f05ff/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba82a151-6106-4ae1-9f07-01a4a29f05ff/qa.json",
+          "sample": 1547
+        }
+      },
+      "sample": 1547
+    },
+    {
+      "product_id": "a1c04eb6-bfef-4c4f-8e67-a997581ab2d5",
+      "name": "Uzun Kollu Kruvaze Yakalı Belde Toka ve Düğme Detaylı Akrilik Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 179,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193867-1-13e0a6a2eb94.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193867-3547c4a975ed5eb6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193867-ecf798713ce42d68.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193867-aca9dd0c880d3729.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193867-943918d3252b62cd.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a1c04eb6-bfef-4c4f-8e67-a997581ab2d5/front.jpg",
+          "sha256": "ce4a585092a82f7b87f3d1ca2c4de0659e6ea9f438c057dc3c12b94095519f51",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1c04eb6-bfef-4c4f-8e67-a997581ab2d5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1c04eb6-bfef-4c4f-8e67-a997581ab2d5/qa.json",
+          "sample": 1547
+        },
+        "back": {
+          "file": "a1c04eb6-bfef-4c4f-8e67-a997581ab2d5/back.jpg",
+          "sha256": "5be2db920b3304bb7f22099d89dd869afeb6dc0e299ce7c239f916843bba981a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1c04eb6-bfef-4c4f-8e67-a997581ab2d5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1c04eb6-bfef-4c4f-8e67-a997581ab2d5/qa.json",
+          "sample": 1547
+        }
+      },
+      "sample": 1547
+    }
+  ]
+}
