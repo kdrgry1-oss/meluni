@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1566",
+  "created_at": "2026-12-11T16:56:10.285582+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0fab5b1f-8b72-4c24-a79e-252ddad04a27",
+      "name": "Düz Bisiklet Yaka Sweat",
+      "active_at_poll": true,
+      "stock_at_poll": 1218,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY65d4ae434252165d4ae4342523.webp",
+        "https://modayakamoz.com/orj/TY65d4ae44d991f65d4ae44d9922.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "0fab5b1f-8b72-4c24-a79e-252ddad04a27/front.jpg",
+          "sha256": "2a757beb0bf480aefd4c1b52372030178ec70d9309dde322e99ea9409c6b35af",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0fab5b1f-8b72-4c24-a79e-252ddad04a27/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0fab5b1f-8b72-4c24-a79e-252ddad04a27/qa.json",
+          "sample": 1566
+        },
+        "back": {
+          "file": "0fab5b1f-8b72-4c24-a79e-252ddad04a27/back.jpg",
+          "sha256": "f719874a4269aa1d197afa0e29ce70f22a31cd90b841a426cc94450f4e88c4c5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0fab5b1f-8b72-4c24-a79e-252ddad04a27/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0fab5b1f-8b72-4c24-a79e-252ddad04a27/qa.json",
+          "sample": 1566
+        },
+        "fashion_model": {
+          "file": "0fab5b1f-8b72-4c24-a79e-252ddad04a27/model.jpg",
+          "sha256": "b8a2f5a40b972dfe5c203cad4939988a83a04b1b535229031876668002d94f2a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0fab5b1f-8b72-4c24-a79e-252ddad04a27/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0fab5b1f-8b72-4c24-a79e-252ddad04a27/qa.json",
+          "sample": 1566
+        }
+      },
+      "sample": 1566
+    }
+  ]
+}
