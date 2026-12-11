@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1542",
+  "created_at": "2026-12-11T13:58:04.353984+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9c45c503-2763-4531-a684-b2acba9db917",
+      "name": "Uzun Kollu Hakim V Yakalı Kiloş Kısa Sofya Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 12,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193832-1-e48a7c7068d0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193832-96f3fade74ccea28.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193832-5c188c11613a50c1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193832-921a041d6e401b7f.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9c45c503-2763-4531-a684-b2acba9db917/front.jpg",
+          "sha256": "ca6fa13c80dbad093ba287664880040fb14fa230a3bfaf35b3ed10c818090686",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/qa.json",
+          "sample": 1542
+        },
+        "back": {
+          "file": "9c45c503-2763-4531-a684-b2acba9db917/back.jpg",
+          "sha256": "d7367a4e94a959b3d13d1d689bcff1ba90601eb16ab110afd97764dc18d06396",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/qa.json",
+          "sample": 1542
+        },
+        "fashion_model": {
+          "file": "9c45c503-2763-4531-a684-b2acba9db917/fashion_model.jpg",
+          "sha256": "2735667efddf79ae6ab4dcc0cb94d37489f9437638b9d4a940f9f1b74cd1e149",
+          "qa_status": "passed_after_one_correction",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/qa.json",
+          "sample": 1542
+        },
+        "size_chart": {
+          "file": "9c45c503-2763-4531-a684-b2acba9db917/size_chart.jpg",
+          "sha256": "f47866dca71270bb38d7492719ad3800ad98b2775ed4012b801983df65829676",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c45c503-2763-4531-a684-b2acba9db917/qa.json",
+          "sample": 1542
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193832-921a041d6e401b7f.jpg"
+      ],
+      "sample": 1542
+    }
+  ]
+}
