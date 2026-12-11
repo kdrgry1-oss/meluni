@@ -1,0 +1,39 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1547",
+  "published_at_utc": "2026-12-11T14:25:13.543335+00:00",
+  "products": [
+    {
+      "product_id": "e3683c43-f9a6-4294-91a8-b8ea1310a23c",
+      "sample": 1547,
+      "name": "Uzun Kollu Asimetrik Yakalı Düğmeli Kiloş Midi Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e3683c43-f9a6-4294-91a8-b8ea1310a23c-front-0d76bc34885a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e3683c43-f9a6-4294-91a8-b8ea1310a23c-back-72ea3e0b721a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e3683c43-f9a6-4294-91a8-b8ea1310a23c-size-chart-fe8c55de6a62.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "ba82a151-6106-4ae1-9f07-01a4a29f05ff",
+      "sample": 1547,
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ba82a151-6106-4ae1-9f07-01a4a29f05ff-front-f6aa36931d23.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ba82a151-6106-4ae1-9f07-01a4a29f05ff-back-7af13aeeb607.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "a1c04eb6-bfef-4c4f-8e67-a997581ab2d5",
+      "sample": 1547,
+      "name": "Uzun Kollu Kruvaze Yakalı Belde Toka ve Düğme Detaylı Akrilik Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a1c04eb6-bfef-4c4f-8e67-a997581ab2d5-front-ce4a585092a8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/a1c04eb6-bfef-4c4f-8e67-a997581ab2d5-back-5be2db920b33.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
