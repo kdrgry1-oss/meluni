@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1565",
+  "created_at": "2026-12-11T16:51:11.993748+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "469b8d01-754e-4261-a272-7a56346dbf84",
+      "name": "Düz Biskilet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4440,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6687c199a245e6687c199a2460.webp",
+        "https://modayakamoz.com/orj/TY6687c19d8b6ea6687c19d8b6ec.webp",
+        "https://modayakamoz.com/orj/TY6687c1a1d95cd6687c1a1d95cf.webp",
+        "https://modayakamoz.com/orj/TY6687c1a88f5136687c1a88f516.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "469b8d01-754e-4261-a272-7a56346dbf84/front.jpg",
+          "sha256": "b619b2329bf9d8a32fa7452ccc0cc53481b7eb2353872e93a6ace9bb0e29a082",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-469b8d01-754e-4261-a272-7a56346dbf84/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-469b8d01-754e-4261-a272-7a56346dbf84/qa.json",
+          "sample": 1565
+        },
+        "back": {
+          "file": "469b8d01-754e-4261-a272-7a56346dbf84/back.jpg",
+          "sha256": "cae02e7b743ee780d8ea5952a9bf83813ba41f368e09a7f36b5d2829667607b1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-469b8d01-754e-4261-a272-7a56346dbf84/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-469b8d01-754e-4261-a272-7a56346dbf84/qa.json",
+          "sample": 1565
+        }
+      },
+      "sample": 1565
+    }
+  ]
+}
