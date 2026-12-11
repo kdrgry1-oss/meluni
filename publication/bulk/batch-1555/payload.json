@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1555",
+  "created_at": "2026-12-11T15:36:37.135338+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "eedc417b-7570-4332-9b09-09042c29f390",
+      "name": "Uzun Kollu Kalp Yakalı Yırtmaçlı Uzun Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 261,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194292-1-bc1363247f83.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194292-84ab261364b64011.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194292-db906d89537ffa3a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194292-c13a581d4b24cdfd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194292-d5b9cc977e8ad915.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "eedc417b-7570-4332-9b09-09042c29f390/front.jpg",
+          "sha256": "a031fe2d6fb2f10a9fadda03dc6f924b4a9d0f18de4984308228753509f98aeb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/qa.json",
+          "sample": 1555
+        },
+        "back": {
+          "file": "eedc417b-7570-4332-9b09-09042c29f390/back.jpg",
+          "sha256": "d769d9ea231ad0c07719113a44fa57a4d2bb41b6e1262ec21781dcf1a36e9ba5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/qa.json",
+          "sample": 1555
+        },
+        "fashion_model": {
+          "file": "eedc417b-7570-4332-9b09-09042c29f390/fashion_model.jpg",
+          "sha256": "0dcf91e288e3452e50c5dbd6cfc4cb72c1baea3ffe39467bc764f266c2caf305",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/qa.json",
+          "sample": 1555
+        },
+        "size_chart": {
+          "file": "eedc417b-7570-4332-9b09-09042c29f390/size_chart.jpg",
+          "sha256": "34c77da5286e1a0134600fd4a0752632bfcae7d6831cd98447943710627d53b5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eedc417b-7570-4332-9b09-09042c29f390/qa.json",
+          "sample": 1555
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194292-d5b9cc977e8ad915.jpg"
+      ],
+      "sample": 1555
+    }
+  ]
+}
