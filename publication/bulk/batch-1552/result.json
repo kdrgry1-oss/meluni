@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1552",
+  "published_at_utc": "2026-12-11T15:01:58.204298+00:00",
+  "products": [
+    {
+      "product_id": "5dbf894d-e20b-43da-98c8-794cf2af0e55",
+      "sample": 1552,
+      "name": "Uzun Kollu V Yakalı Kısa Kaşkorse Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5dbf894d-e20b-43da-98c8-794cf2af0e55-front-818d82079f57.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5dbf894d-e20b-43da-98c8-794cf2af0e55-back-d055236eb0ac.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/5dbf894d-e20b-43da-98c8-794cf2af0e55-model-50a074017deb.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/5dbf894d-e20b-43da-98c8-794cf2af0e55-size-chart-8c5d37935377.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "51331e80-1e6c-487e-988f-05e356093ffd",
+      "sample": 1552,
+      "name": "Uzun Kollu Bisiklet Yaka Yırtmaçlı Uzun Viskon Iki Iplik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/51331e80-1e6c-487e-988f-05e356093ffd-front-d180a287a9a7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/51331e80-1e6c-487e-988f-05e356093ffd-back-51e7c9094095.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/51331e80-1e6c-487e-988f-05e356093ffd-model-dc520d3e83a0.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/51331e80-1e6c-487e-988f-05e356093ffd-size-chart-8c15078b6bd9.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
