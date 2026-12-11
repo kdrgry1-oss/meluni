@@ -1,0 +1,12 @@
+{
+  "status": "old_size_charts_removed_partial_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1549",
+  "verified_at_utc": "2026-12-11T14:41:47.071160+00:00",
+  "products": [],
+  "skipped": [
+    {
+      "product_id": "3a7df43e-33b4-4721-9fe2-e67e27358741",
+      "reason": "gallery_changed"
+    }
+  ]
+}
