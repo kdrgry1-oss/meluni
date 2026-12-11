@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1558",
+  "created_at": "2026-12-11T15:56:03.236528+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "28e27380-358f-4b1f-ae26-7da34acfd3ce",
+      "name": "Uzun Kollu Balıkçı Yakalı Yırtmaçlı Kaşkorse Maxi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 74,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192983-1-a481da96f7.jpg",
+        "https://modayakamoz.com/orj/janes-192983-2-9220394830.jpg",
+        "https://modayakamoz.com/orj/janes-192983-3-66e034e3cc.jpg",
+        "https://modayakamoz.com/orj/janes-192983-4-2f826ecab8.jpg",
+        "https://modayakamoz.com/orj/janes-192983-8-75c6405e44.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "28e27380-358f-4b1f-ae26-7da34acfd3ce/front.jpg",
+          "sha256": "026e6e910a027620d727739f8a509061677591d46d5433b478d8e78ad4934108",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28e27380-358f-4b1f-ae26-7da34acfd3ce/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28e27380-358f-4b1f-ae26-7da34acfd3ce/qa.json",
+          "sample": 1558
+        },
+        "back": {
+          "file": "28e27380-358f-4b1f-ae26-7da34acfd3ce/back.jpg",
+          "sha256": "c6277cdec7049ce01b200b436aecbf3cdcbd0039eac069f2ae0ecc8af1a1a63a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28e27380-358f-4b1f-ae26-7da34acfd3ce/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28e27380-358f-4b1f-ae26-7da34acfd3ce/qa.json",
+          "sample": 1558
+        },
+        "size-chart": {
+          "file": "28e27380-358f-4b1f-ae26-7da34acfd3ce/size-chart.jpg",
+          "sha256": "190d772f58062d3c97898501788e33ac9b8201cfdf0fbb4f55263d1d5bed15fe",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28e27380-358f-4b1f-ae26-7da34acfd3ce/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28e27380-358f-4b1f-ae26-7da34acfd3ce/qa.json",
+          "sample": 1558
+        }
+      },
+      "sample": 1558,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192983-8-75c6405e44.jpg"
+      ]
+    }
+  ]
+}
