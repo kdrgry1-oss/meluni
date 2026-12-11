@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1556",
+  "created_at": "2026-12-11T15:40:56.702735+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "032acc13-0e71-4df1-8f80-ba9b54db97bc",
+      "name": "Uzun Kollu Fermuarlı Leopar Desenli Midi Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 52,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192760-1-4bc1297734.jpg",
+        "https://modayakamoz.com/orj/janes-192760-2-96ebe59c7c.jpg",
+        "https://modayakamoz.com/orj/janes-192760-3-a828cfd63a.jpg",
+        "https://modayakamoz.com/orj/janes-192760-4-b0230d2dee.jpg",
+        "https://modayakamoz.com/orj/janes-192760-7-277738f0c5.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "032acc13-0e71-4df1-8f80-ba9b54db97bc/front.jpg",
+          "sha256": "a77eb6f9e5994ac410de23339366c4eb092ac4a2ec0f88f133c1dcede857556b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-032acc13-0e71-4df1-8f80-ba9b54db97bc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-032acc13-0e71-4df1-8f80-ba9b54db97bc/qa.json",
+          "sample": 1556
+        },
+        "back": {
+          "file": "032acc13-0e71-4df1-8f80-ba9b54db97bc/back.jpg",
+          "sha256": "5d8b1a8ba0833ca779f9c6dc66a95b2d4c25a8f77378e6be19220d007130515c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-032acc13-0e71-4df1-8f80-ba9b54db97bc/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-032acc13-0e71-4df1-8f80-ba9b54db97bc/qa.json",
+          "sample": 1556
+        },
+        "size_chart": {
+          "file": "032acc13-0e71-4df1-8f80-ba9b54db97bc/size_chart.jpg",
+          "sha256": "f96c6cecf5c232f987412df96c32043d28361f78eb45b5b27c03523310146afb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-032acc13-0e71-4df1-8f80-ba9b54db97bc/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-032acc13-0e71-4df1-8f80-ba9b54db97bc/qa.json",
+          "sample": 1556
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192760-7-277738f0c5.jpg"
+      ],
+      "sample": 1556
+    },
+    {
+      "product_id": "ab03f9b2-6ee8-4d85-8b1d-f64a0453202b",
+      "name": "Uzun Kollu Yan Şerit Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 97,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195097-1-68ef7d58a1c8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195097-b3777aaadea50dca.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195097-e9dbc0e750b7b7a4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195097-238c0f772f4168fe.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/front.jpg",
+          "sha256": "ff23581314723d0e8e86a880e77e2c01e255fc840eea6c69a8b8b6d59ee06ced",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/qa.json",
+          "sample": 1556
+        },
+        "back": {
+          "file": "ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/back.jpg",
+          "sha256": "972c48316c97de54f3d6817c9697d48df07b035153e89eac4ec9c947b7ef2918",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/qa.json",
+          "sample": 1556
+        },
+        "fashion_model": {
+          "file": "ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/fashion_model.jpg",
+          "sha256": "9685b75248224f716b8da6ea66652099d1f3f92280c8f5520df44930fbbced6e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/qa.json",
+          "sample": 1556
+        },
+        "size_chart": {
+          "file": "ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/size_chart.jpg",
+          "sha256": "09a83f499b1eadb00b53d0e83c5e9ecb290e5d23ac403fa7de225095ce94584f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ab03f9b2-6ee8-4d85-8b1d-f64a0453202b/qa.json",
+          "sample": 1556
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195097-238c0f772f4168fe.jpg"
+      ],
+      "sample": 1556
+    }
+  ]
+}
