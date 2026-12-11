@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1543",
+  "created_at": "2026-12-11T14:02:21.437994+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "dd8ec691-145b-4614-a39e-585a360db404",
+      "name": "Uzun Kollu Bisiklet Yaka Kolları Tüllü Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 122,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193998-1-8ef17cb7ca7a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193998-76b7d4f19f0c7e20.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193998-393bd2c4c5490f2f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193998-84750cb414c64085.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193998-a0d62170a95578b9.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "dd8ec691-145b-4614-a39e-585a360db404/front.jpg",
+          "sha256": "819fc82114b7f73256882b677e461b84413e386ff03135b964b1499280ee8dec",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dd8ec691-145b-4614-a39e-585a360db404/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dd8ec691-145b-4614-a39e-585a360db404/qa.json",
+          "sample": 1543
+        },
+        "back": {
+          "file": "dd8ec691-145b-4614-a39e-585a360db404/back.jpg",
+          "sha256": "20652f022d3ff192f03e959d06f5ae4085a551a686912ac1305ada2bd188bf68",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dd8ec691-145b-4614-a39e-585a360db404/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dd8ec691-145b-4614-a39e-585a360db404/qa.json",
+          "sample": 1543
+        },
+        "size_chart": {
+          "file": "dd8ec691-145b-4614-a39e-585a360db404/size_chart.jpg",
+          "sha256": "48cacae4049e0b083dbb097e6242031239edb705a5ce8ca0f640c0f9196c6312",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dd8ec691-145b-4614-a39e-585a360db404/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dd8ec691-145b-4614-a39e-585a360db404/qa.json",
+          "sample": 1543
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193998-a0d62170a95578b9.jpg"
+      ],
+      "sample": 1543
+    },
+    {
+      "product_id": "887b41e4-183c-4b70-806c-b65dea60b9ad",
+      "name": "Uzun Kollu Düğmeli Kapitone Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194934-1-8b0f04b9f766.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194934-c8e6ee5fe4ed8f39.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194934-55e813214ebe20ad.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194934-72b691a128f1c6c8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194934-4ad951b00f86d6f7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194934-89aaa968da18c6a9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194934-fc013ca56d0f0969.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "887b41e4-183c-4b70-806c-b65dea60b9ad/front.jpg",
+          "sha256": "48ad7073176bf986898d2e60aa4d713bb64e403fe831d52b5447f846257fa843",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-887b41e4-183c-4b70-806c-b65dea60b9ad/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-887b41e4-183c-4b70-806c-b65dea60b9ad/qa.json",
+          "sample": 1543
+        },
+        "back": {
+          "file": "887b41e4-183c-4b70-806c-b65dea60b9ad/back.jpg",
+          "sha256": "86f6e5f5bd6b7c8fad2f6056698adb0b2304dc23d137cb290a8e40e659fdab45",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-887b41e4-183c-4b70-806c-b65dea60b9ad/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-887b41e4-183c-4b70-806c-b65dea60b9ad/qa.json",
+          "sample": 1543
+        },
+        "size_chart": {
+          "file": "887b41e4-183c-4b70-806c-b65dea60b9ad/size_chart.jpg",
+          "sha256": "3100a3259b8c65036042b0ea26642e1e0bf1b0f51cc61d5f1e0769e53e7aa67e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-887b41e4-183c-4b70-806c-b65dea60b9ad/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-887b41e4-183c-4b70-806c-b65dea60b9ad/qa.json",
+          "sample": 1543
+        }
+      },
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194934-fc013ca56d0f0969.jpg"
+      ],
+      "sample": 1543
+    }
+  ]
+}
