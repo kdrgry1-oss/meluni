@@ -31,13 +31,20 @@ async def cleanup_old_size_charts(payload, result_file):
         pid=p['product_id'];expected=p.get('expected_images') or [];obsolete=p.get('remove_urls') or []
         if not obsolete or len(obsolete)!=len(set(obsolete)) or not all(isinstance(x,str) and x.startswith('https://') and not x.startswith('https://cdn.meluni.com.tr/ai-products/') and x in expected for x in obsolete):
             raise RuntimeError(f'invalid obsolete chart list: {pid}')
-        if not any(isinstance(x,dict) and x.get('is_size_table') is True and x.get('url')==p.get('expected_new_chart_url') for x in expected):
+        urls_only=p.get('expected_image_urls_only') is True
+        if not urls_only and not any(isinstance(x,dict) and x.get('is_size_table') is True and x.get('url')==p.get('expected_new_chart_url') for x in expected):
             raise RuntimeError(f'approved replacement chart missing: {pid}')
         doc=await db.products.find_one({'id':pid},{'_id':0,'id':1,'is_active':1,'active':1,'stock':1,'images':1,'ai_images_published_assets':1})
         if not doc or doc.get('is_active',doc.get('active')) is not True or float(doc.get('stock') or 0)<=0:
             skipped.append({'product_id':pid,'reason':'inactive_or_out_of_stock'});continue
         old=doc.get('images') or []
-        if canon(old)!=canon(expected):
+        if urls_only:
+            current_urls=[x if isinstance(x,str) else x.get('url') if isinstance(x,dict) else None for x in old]
+            charts=[x for x in old if isinstance(x,dict) and x.get('is_size_table') is True and x.get('url')==p.get('expected_new_chart_url')]
+            matches=canon(current_urls)==canon(expected) and len(charts)==1
+        else:
+            matches=canon(old)==canon(expected)
+        if not matches:
             skipped.append({'product_id':pid,'reason':'gallery_changed'});continue
         new=[x for x in old if x not in obsolete]
         if len(new)!=len(old)-len(obsolete):

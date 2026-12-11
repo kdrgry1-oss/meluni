@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1549",
+  "mode": "cleanup_old_size_charts",
+  "created_at": "2026-12-11T14:37:15.261056+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3a7df43e-33b4-4721-9fe2-e67e27358741",
+      "expected_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/3a7df43e-33b4-4721-9fe2-e67e27358741/fd69288c8ea924c2.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/3a7df43e-33b4-4721-9fe2-e67e27358741/b340251b50cbef3b.jpg",
+        "https://modayakamoz.com/orj/898320cc02d6ac78820f.jpeg",
+        "https://modayakamoz.com/orj/5da867512f82182db000.jpeg",
+        "https://modayakamoz.com/orj/6b0d324cba6bed190ebd.jpeg",
+        "https://modayakamoz.com/orj/796f49a343fdee37f7f4.jpeg",
+        "https://modayakamoz.com/orj/924f369c7e230449fe20.jpeg",
+        "https://modayakamoz.com/orj/9df0db0991b4e57d5b61.jpeg",
+        "https://modayakamoz.com/orj/d339afad73a9a9ae835c.jpeg",
+        "https://modayakamoz.com/orj/83782e3607f98960b248.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/3a7df43e-33b4-4721-9fe2-e67e27358741/fc54dc2e46cf5688.jpg"
+      ],
+      "expected_image_urls_only": true,
+      "remove_urls": [
+        "https://modayakamoz.com/orj/83782e3607f98960b248.jpeg"
+      ],
+      "expected_new_chart_url": "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/3a7df43e-33b4-4721-9fe2-e67e27358741/fc54dc2e46cf5688.jpg"
+    }
+  ]
+}
