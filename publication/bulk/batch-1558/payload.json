@@ -33,7 +33,7 @@
           "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-28e27380-358f-4b1f-ae26-7da34acfd3ce/qa.json",
           "sample": 1558
         },
-        "size-chart": {
+        "size_chart": {
           "file": "28e27380-358f-4b1f-ae26-7da34acfd3ce/size-chart.jpg",
           "sha256": "190d772f58062d3c97898501788e33ac9b8201cfdf0fbb4f55263d1d5bed15fe",
           "qa_status": "passed",
