@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1557",
+  "created_at": "2026-12-11T15:48:18.746892+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "57a8051f-c707-42da-8920-1793ab2a0fdc",
+      "name": "Uzun Kollu Kısa Şardonlu Deri Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 121,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194004-1-357165f695db.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194004-3fa9ef93b510114d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194004-1c566fa07aaef6ba.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194004-357165f695dbc1aa.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194004-f86d923d34f153ae.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194004-4649cfeb70eb67b0.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "57a8051f-c707-42da-8920-1793ab2a0fdc/front.jpg",
+          "sha256": "71965130822b08d11011fe326fbdb9902e39ec8efea57639887907e1f69f5139",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57a8051f-c707-42da-8920-1793ab2a0fdc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57a8051f-c707-42da-8920-1793ab2a0fdc/qa.json",
+          "sample": 1557
+        },
+        "back": {
+          "file": "57a8051f-c707-42da-8920-1793ab2a0fdc/back.jpg",
+          "sha256": "0552b6033067e2db497221d08b72a0da82aa8caf3dae4efd6bb4256eafe49002",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57a8051f-c707-42da-8920-1793ab2a0fdc/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57a8051f-c707-42da-8920-1793ab2a0fdc/qa.json",
+          "sample": 1557
+        }
+      },
+      "sample": 1557
+    }
+  ]
+}
