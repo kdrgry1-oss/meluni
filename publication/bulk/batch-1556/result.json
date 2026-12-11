@@ -1,0 +1,31 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1556",
+  "published_at_utc": "2026-12-11T15:43:43.853586+00:00",
+  "products": [
+    {
+      "product_id": "032acc13-0e71-4df1-8f80-ba9b54db97bc",
+      "sample": 1556,
+      "name": "Uzun Kollu Fermuarlı Leopar Desenli Midi Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/032acc13-0e71-4df1-8f80-ba9b54db97bc-front-a77eb6f9e599.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/032acc13-0e71-4df1-8f80-ba9b54db97bc-back-5d8b1a8ba083.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/032acc13-0e71-4df1-8f80-ba9b54db97bc-size-chart-f96c6cecf5c2.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "ab03f9b2-6ee8-4d85-8b1d-f64a0453202b",
+      "sample": 1556,
+      "name": "Uzun Kollu Yan Şerit Detaylı Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ab03f9b2-6ee8-4d85-8b1d-f64a0453202b-front-ff2358131472.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ab03f9b2-6ee8-4d85-8b1d-f64a0453202b-back-972c48316c97.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ab03f9b2-6ee8-4d85-8b1d-f64a0453202b-model-9685b7524822.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ab03f9b2-6ee8-4d85-8b1d-f64a0453202b-size-chart-09a83f499b1e.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
