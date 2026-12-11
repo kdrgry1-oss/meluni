@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1553",
+  "created_at": "2026-12-11T15:21:27.456605+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "05b1613a-cb1b-4956-b9d4-9ead0213651c",
+      "name": "Uzun Kollu V Yarasa Bağcıklı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 76,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/05b1613a-cb1b-4956-b9d4-9ead0213651c-front-0c13a3f4b252.jpg",
+        "https://cdn.meluni.com.tr/ai-products/05b1613a-cb1b-4956-b9d4-9ead0213651c-back-6c1b37f7442b.jpg",
+        "https://cdn.meluni.com.tr/ai-products/05b1613a-cb1b-4956-b9d4-9ead0213651c-model-94a2153f76ad.jpg",
+        "https://modayakamoz.com/orj/janes-193815-1-bab5bb580af2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193815-c3e546898af20c82.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193815-26084b7404c4a517.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193815-b13796802ef2c120.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193815-f9d156dadfb14b62.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193815-497c16429cb5bcb5.jpg",
+        {
+          "id": "ff750640-df2c-5adf-a9c4-52a4228177b2",
+          "url": "https://cdn.meluni.com.tr/ai-products/05b1613a-cb1b-4956-b9d4-9ead0213651c-size-chart-359ec14c8ae3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T06:11:20.287436+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-597",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/05b1613a-cb1b-4956-b9d4-9ead0213651c-size-chart-359ec14c8ae3.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "ff750640-df2c-5adf-a9c4-52a4228177b2",
+        "url": "https://cdn.meluni.com.tr/ai-products/05b1613a-cb1b-4956-b9d4-9ead0213651c-size-chart-359ec14c8ae3.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T06:11:20.287436+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "05b1613a-cb1b-4956-b9d4-9ead0213651c/size_chart.jpg",
+          "sha256": "da016ecd7ee01a07f8e3a548361317eebf7ac0d00ddd504ef1c9d4c03e161e1f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05b1613a/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05b1613a/size-chart-tr-v1-qa.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "11dcbef6-dbec-4fea-98bc-8c67372ed76d",
+      "name": "Uzun Kollu Taş Yaka Detaylı Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 102,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/11dcbef6-dbec-4fea-98bc-8c67372ed76d-front-02ea501bf23a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/11dcbef6-dbec-4fea-98bc-8c67372ed76d-back-fc288737f291.jpg",
+        "https://cdn.meluni.com.tr/ai-products/11dcbef6-dbec-4fea-98bc-8c67372ed76d-model-49056843c777.jpg",
+        "https://modayakamoz.com/orj/janes-193462-1-1d51eaabdf77.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193462-6c570ea1e5e656db.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193462-984a3b33f93c44cc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193462-df81867417b18cce.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193462-2e541004ec46caa5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193462-8411529825ca8da8.jpg",
+        {
+          "id": "a6be91f6-3c46-51d3-8962-60f72f01f681",
+          "url": "https://cdn.meluni.com.tr/ai-products/11dcbef6-dbec-4fea-98bc-8c67372ed76d-size-chart-7edde02f5ad9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T04:20:17.077334+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-576",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/11dcbef6-dbec-4fea-98bc-8c67372ed76d-size-chart-7edde02f5ad9.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "a6be91f6-3c46-51d3-8962-60f72f01f681",
+        "url": "https://cdn.meluni.com.tr/ai-products/11dcbef6-dbec-4fea-98bc-8c67372ed76d-size-chart-7edde02f5ad9.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T04:20:17.077334+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "11dcbef6-dbec-4fea-98bc-8c67372ed76d/size_chart.jpg",
+          "sha256": "7c6619351479b9ca33713761dfd7716806a230fd1517bbcbc2e2c18b7bc07282",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11dcbef6/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-11dcbef6/size-chart-tr-v1-qa.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "3a1628f4-7d52-4cf4-a17c-abeea6ed3d69",
+      "name": "Uzun Kollu Kruvaze Yakalı Pileli Belden Kemerli Kısa Şifon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 148,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/3a1628f4-7d52-4cf4-a17c-abeea6ed3d69-front-b4f513b83a28.jpg",
+        "https://cdn.meluni.com.tr/ai-products/3a1628f4-7d52-4cf4-a17c-abeea6ed3d69-back-2eca05402aeb.jpg",
+        "https://cdn.meluni.com.tr/ai-products/3a1628f4-7d52-4cf4-a17c-abeea6ed3d69-model-18776dec901e.jpg",
+        "https://modayakamoz.com/orj/janes-194082-1-0311307fbc37.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194082-6ed7b762efd355d6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194082-f969be76078817d9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194082-9a7a7492eb881fd6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194082-b4075cab55d478c6.jpg",
+        {
+          "id": "f2e185ef-4f59-5552-9b32-74c546481393",
+          "url": "https://cdn.meluni.com.tr/ai-products/3a1628f4-7d52-4cf4-a17c-abeea6ed3d69-size-chart-e08d5ab55ccb.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T03:44:18.073955+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-569",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3a1628f4-7d52-4cf4-a17c-abeea6ed3d69-size-chart-e08d5ab55ccb.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "f2e185ef-4f59-5552-9b32-74c546481393",
+        "url": "https://cdn.meluni.com.tr/ai-products/3a1628f4-7d52-4cf4-a17c-abeea6ed3d69-size-chart-e08d5ab55ccb.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T03:44:18.073955+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "3a1628f4-7d52-4cf4-a17c-abeea6ed3d69/size_chart.jpg",
+          "sha256": "088532e840af66ac1f1f047ccd1438823e6d14af6bfb77e9810ea83b9ceee42d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3a1628f4/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3a1628f4/size-chart-tr-v1-qa.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "6abcafb0-f28c-4481-bb7c-7f46a48bc143",
+      "name": "Uzun Kollu V Yakalı Kısa Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 28,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/6abcafb0-f28c-4481-bb7c-7f46a48bc143-front-3749ef494da6.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6abcafb0-f28c-4481-bb7c-7f46a48bc143-back-155cfb959390.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6abcafb0-f28c-4481-bb7c-7f46a48bc143-model-2ac92023bee3.jpg",
+        "https://modayakamoz.com/orj/janes-193669-1-d02a086aa1b9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193669-5dbae190a2fff745.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193669-cbf86f6d78d7bbec.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193669-a76b9a53c3fe67b4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193669-30c4620cae01e92a.jpg",
+        {
+          "id": "e227ceed-4898-5c7d-90bc-f997ed1c9f9f",
+          "url": "https://cdn.meluni.com.tr/ai-products/6abcafb0-f28c-4481-bb7c-7f46a48bc143-size-chart-6a304fbcac2d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T05:30:32.036837+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-589",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/6abcafb0-f28c-4481-bb7c-7f46a48bc143-size-chart-6a304fbcac2d.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "e227ceed-4898-5c7d-90bc-f997ed1c9f9f",
+        "url": "https://cdn.meluni.com.tr/ai-products/6abcafb0-f28c-4481-bb7c-7f46a48bc143-size-chart-6a304fbcac2d.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T05:30:32.036837+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "6abcafb0-f28c-4481-bb7c-7f46a48bc143/size_chart.jpg",
+          "sha256": "6ea99978e5b885986165e43b88510d5d0599bb81c87025a4abf9ec396fe4a18a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6abcafb0/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6abcafb0/size-chart-tr-v1-qa.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "d746d237-876c-4ad7-a2ba-9b08cd635c9a",
+      "name": "Uzun Kollu V Yakalı Kaşkorse Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 85,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/d746d237-876c-4ad7-a2ba-9b08cd635c9a-front-a1ea02dcaace.jpg",
+        "https://cdn.meluni.com.tr/ai-products/d746d237-876c-4ad7-a2ba-9b08cd635c9a-back-1967f660ef55.jpg",
+        "https://cdn.meluni.com.tr/ai-products/d746d237-876c-4ad7-a2ba-9b08cd635c9a-model-08296a4af9e0.jpg",
+        "https://modayakamoz.com/orj/990a695186f3c68a4f3c.jpeg",
+        "https://modayakamoz.com/orj/27e892d4fed424abd241.jpeg",
+        "https://modayakamoz.com/orj/ab3cc15f4ebd98f22b35.jpeg",
+        "https://modayakamoz.com/orj/c72f00bc4c2646d99bd9.jpeg",
+        "https://modayakamoz.com/orj/c351f1a998a1324dc189.jpeg",
+        "https://modayakamoz.com/orj/f11a3555d2e2ea9c9e86.jpeg",
+        {
+          "id": "e9cf5d8d-4318-505d-95e5-dbcc80c9090b",
+          "url": "https://cdn.meluni.com.tr/ai-products/d746d237-876c-4ad7-a2ba-9b08cd635c9a-size-chart-e3087d362451.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T05:09:54.567396+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-585",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/d746d237-876c-4ad7-a2ba-9b08cd635c9a-size-chart-e3087d362451.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "e9cf5d8d-4318-505d-95e5-dbcc80c9090b",
+        "url": "https://cdn.meluni.com.tr/ai-products/d746d237-876c-4ad7-a2ba-9b08cd635c9a-size-chart-e3087d362451.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T05:09:54.567396+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "d746d237-876c-4ad7-a2ba-9b08cd635c9a/size_chart.jpg",
+          "sha256": "50b864857206073550868d08ac05fd204b0bc1cefd57e757a3dfc171107cf7e7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d746d237/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d746d237/size-chart-tr-qa-20261211.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "8252f205-0843-4f07-8cac-35e3384f6c94",
+      "name": "Uzun Kollu Kruvaze Yakalı Büzgülü Taşlı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 131,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/8252f205-0843-4f07-8cac-35e3384f6c94-front-c42ff541cf1d.jpg",
+        "https://cdn.meluni.com.tr/ai-products/8252f205-0843-4f07-8cac-35e3384f6c94-back-ce2431aca80f.jpg",
+        "https://cdn.meluni.com.tr/ai-products/8252f205-0843-4f07-8cac-35e3384f6c94-model-b0acadab120b.jpg",
+        "https://modayakamoz.com/orj/janes-193809-1-956a34e5ccbf.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193809-92655c0db400c4cc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193809-126d57ec295088f4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193809-69f49cc64f05d385.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193809-a71ae35ae9f74b40.jpg",
+        {
+          "id": "853abfbc-d391-55d9-8854-d4d857e4ef84",
+          "url": "https://cdn.meluni.com.tr/ai-products/8252f205-0843-4f07-8cac-35e3384f6c94-size-chart-c798094c617c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T03:24:43.411103+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-565",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8252f205-0843-4f07-8cac-35e3384f6c94-size-chart-c798094c617c.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "853abfbc-d391-55d9-8854-d4d857e4ef84",
+        "url": "https://cdn.meluni.com.tr/ai-products/8252f205-0843-4f07-8cac-35e3384f6c94-size-chart-c798094c617c.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T03:24:43.411103+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "8252f205-0843-4f07-8cac-35e3384f6c94/size_chart.jpg",
+          "sha256": "a8ed91bdf0ef5f91f5c3dc9d4febde93b23ffdf73a8a83a57ea3ddb82b2bec6a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8252f205/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8252f205/size-chart-tr-qa-20261211.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "bd17849b-512e-4b91-8ca7-48345eca000e",
+      "name": "Uzun Kollu V Yakalı Kaşkorse Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 48,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/bd17849b-512e-4b91-8ca7-48345eca000e-front-1b7259413004.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bd17849b-512e-4b91-8ca7-48345eca000e-back-25f9c69d3d01.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bd17849b-512e-4b91-8ca7-48345eca000e-model-b07392555ab7.jpg",
+        "https://modayakamoz.com/orj/3434eb6d57841a2e9c03.jpeg",
+        "https://modayakamoz.com/orj/c2274a855b7b5ec70ea7.jpeg",
+        "https://modayakamoz.com/orj/35a9d7da37cddd548775.jpeg",
+        "https://modayakamoz.com/orj/a31b93315bea51aca98f.jpeg",
+        "https://modayakamoz.com/orj/f1830ec040122ce89b00.jpeg",
+        {
+          "id": "189ad724-2ee7-575c-947d-fe669b0ec8da",
+          "url": "https://cdn.meluni.com.tr/ai-products/bd17849b-512e-4b91-8ca7-48345eca000e-size-chart-e3087d362451.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T05:05:09.702686+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-584",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/bd17849b-512e-4b91-8ca7-48345eca000e-size-chart-e3087d362451.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "189ad724-2ee7-575c-947d-fe669b0ec8da",
+        "url": "https://cdn.meluni.com.tr/ai-products/bd17849b-512e-4b91-8ca7-48345eca000e-size-chart-e3087d362451.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T05:05:09.702686+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "bd17849b-512e-4b91-8ca7-48345eca000e/size_chart.jpg",
+          "sha256": "50b864857206073550868d08ac05fd204b0bc1cefd57e757a3dfc171107cf7e7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bd17849b/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bd17849b/size-chart-tr-qa-20261211.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "afb75c48-ba7d-4fd6-90a5-ff987d4d8950",
+      "name": "Uzun Kollu Kruvaze Yakalı Yandan Tokalı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 63,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/afb75c48-ba7d-4fd6-90a5-ff987d4d8950-front-2f06b9721564.jpg",
+        "https://cdn.meluni.com.tr/ai-products/afb75c48-ba7d-4fd6-90a5-ff987d4d8950-back-5432626f38d3.jpg",
+        "https://cdn.meluni.com.tr/ai-products/afb75c48-ba7d-4fd6-90a5-ff987d4d8950-model-80b172a493c1.jpg",
+        "https://modayakamoz.com/orj/janes-193735-1-eddbb30f7fd4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193735-a45ef0c003731970.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193735-79ebbb0f59ea3018.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193735-09f34f5f2296381d.jpg",
+        {
+          "id": "455f5e7d-8b30-5ab5-a89b-e2301dc6aeac",
+          "url": "https://cdn.meluni.com.tr/ai-products/afb75c48-ba7d-4fd6-90a5-ff987d4d8950-size-chart-c398cb834553.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T03:54:16.065355+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-571",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/afb75c48-ba7d-4fd6-90a5-ff987d4d8950-size-chart-c398cb834553.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "455f5e7d-8b30-5ab5-a89b-e2301dc6aeac",
+        "url": "https://cdn.meluni.com.tr/ai-products/afb75c48-ba7d-4fd6-90a5-ff987d4d8950-size-chart-c398cb834553.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T03:54:16.065355+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "afb75c48-ba7d-4fd6-90a5-ff987d4d8950/size_chart.jpg",
+          "sha256": "e0deb54c750acc835eed98c78c14333ed34d47da70a23948ea7ee272d075e2ec",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-afb75c48/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-afb75c48/size-chart-tr-qa-20261211.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "467fb72c-01d3-41df-9b5f-a17b93183a57",
+      "name": "Uzun Kollu Kruvaze Yakalı Büzgülü Taşlı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 155,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/467fb72c-01d3-41df-9b5f-a17b93183a57-front-3623acf98829.jpg",
+        "https://cdn.meluni.com.tr/ai-products/467fb72c-01d3-41df-9b5f-a17b93183a57-back-19e1faa02fba.jpg",
+        "https://cdn.meluni.com.tr/ai-products/467fb72c-01d3-41df-9b5f-a17b93183a57-model-d9325f97c627.jpg",
+        "https://modayakamoz.com/orj/janes-193810-1-32b7561bff4b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193810-c3be38399a9e2f32.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193810-3c388e55d36c8b53.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193810-b6b0e82574f4419a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193810-a71ae35ae9f74b40.jpg",
+        {
+          "id": "d26e40df-d8ba-59bb-9273-a08b1b2d343e",
+          "url": "https://cdn.meluni.com.tr/ai-products/467fb72c-01d3-41df-9b5f-a17b93183a57-size-chart-c798094c617c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T03:29:15.834532+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-566",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/467fb72c-01d3-41df-9b5f-a17b93183a57-size-chart-c798094c617c.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "d26e40df-d8ba-59bb-9273-a08b1b2d343e",
+        "url": "https://cdn.meluni.com.tr/ai-products/467fb72c-01d3-41df-9b5f-a17b93183a57-size-chart-c798094c617c.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T03:29:15.834532+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "467fb72c-01d3-41df-9b5f-a17b93183a57/size_chart.jpg",
+          "sha256": "107214aa9b1f2993f38967a0fae1e0464a171d9916269ebb00cbb6d80d22b615",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-467fb72c/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-467fb72c/size-chart-tr-v1-qa.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    },
+    {
+      "product_id": "c19bf1ee-2d4a-4171-8897-1782d43109ee",
+      "name": "Uzun Kollu V Yarasa Bağcıklı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 93,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/c19bf1ee-2d4a-4171-8897-1782d43109ee-front-4da838a4c5fa.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c19bf1ee-2d4a-4171-8897-1782d43109ee-back-ae199a65f6f1.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c19bf1ee-2d4a-4171-8897-1782d43109ee-model-3c02516088be.jpg",
+        "https://modayakamoz.com/orj/janes-193817-1-97c261c2f5d7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193817-ca8971bbea723d7d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193817-faf0b233a6a779f7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193817-497c16429cb5bcb5.jpg",
+        {
+          "id": "07fa9c3d-3f13-5b74-ba30-dc730244c7e6",
+          "url": "https://cdn.meluni.com.tr/ai-products/c19bf1ee-2d4a-4171-8897-1782d43109ee-size-chart-359ec14c8ae3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T06:14:02.614657+00:00"
+        }
+      ],
+      "expected_previous_publication_id": "meluni-images-20261110-v3-598",
+      "expected_previous_ai_assets": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c19bf1ee-2d4a-4171-8897-1782d43109ee-size-chart-359ec14c8ae3.jpg"
+      },
+      "replace_existing_size_chart": {
+        "id": "07fa9c3d-3f13-5b74-ba30-dc730244c7e6",
+        "url": "https://cdn.meluni.com.tr/ai-products/c19bf1ee-2d4a-4171-8897-1782d43109ee-size-chart-359ec14c8ae3.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T06:14:02.614657+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "c19bf1ee-2d4a-4171-8897-1782d43109ee/size_chart.jpg",
+          "sha256": "0c654da43e25edc60d67aaafb658444473abab529711be92fce394846092e610",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c19bf1ee/size-chart-tr-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c19bf1ee/size-chart-tr-qa-20261211.json",
+          "sample": 1553
+        }
+      },
+      "sample": 1553
+    }
+  ]
+}
