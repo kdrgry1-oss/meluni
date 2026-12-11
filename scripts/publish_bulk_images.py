@@ -45,7 +45,7 @@ async def cleanup_old_size_charts(payload, result_file):
         else:
             matches=canon(old)==canon(expected)
         if not matches:
-            skipped.append({'product_id':pid,'reason':'gallery_changed'});continue
+            skipped.append({'product_id':pid,'reason':'gallery_changed','actual_image_urls':[x if isinstance(x,str) else x.get('url') if isinstance(x,dict) else None for x in old],'size_chart_urls':[x.get('url') for x in old if isinstance(x,dict) and x.get('is_size_table') is True]});continue
         new=[x for x in old if x not in obsolete]
         if len(new)!=len(old)-len(obsolete):
             raise RuntimeError(f'obsolete chart count mismatch: {pid}')
