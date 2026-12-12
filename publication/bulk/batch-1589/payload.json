@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1589",
+  "created_at": "2026-12-12T02:50:57.552043+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "10ad7fdc-7ce8-44fc-a5db-4ae346c5855a",
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5982,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/10ad7fdc-7ce8-44fc-a5db-4ae346c5855a-front-269baf942d8a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/10ad7fdc-7ce8-44fc-a5db-4ae346c5855a-model-0b36ea0f8ec5.jpg",
+        "https://modayakamoz.com/orj/TY6b00396eea6076b00396eea609.webp",
+        "https://modayakamoz.com/orj/TY6b00396fe44e26b00396fe44e5.webp",
+        "https://modayakamoz.com/orj/TY6b003970e0c646b003970e0c66.webp",
+        "https://modayakamoz.com/orj/TY6b003972008ad6b003972008af.webp",
+        "https://modayakamoz.com/orj/TY6b0d8f86e023d6b0d8f86e0242.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d8f86e023d6b0d8f86e0242.webp"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "10ad7fdc-7ce8-44fc-a5db-4ae346c5855a/size-chart.jpg",
+          "sha256": "cfd142063aa02cdab848fe494384ca377bf0eabc8111642b06be1510eaa2cf80",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10ad7fdc-7ce8-44fc-a5db-4ae346c5855a/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10ad7fdc-7ce8-44fc-a5db-4ae346c5855a/qa.json",
+          "sample": 1589
+        }
+      },
+      "sample": 1589
+    },
+    {
+      "product_id": "50de9daa-ce16-4b6c-abea-3b9a31acda2c",
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5986,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/50de9daa-ce16-4b6c-abea-3b9a31acda2c-front-aece5f22c4ea.jpg",
+        "https://cdn.meluni.com.tr/ai-products/50de9daa-ce16-4b6c-abea-3b9a31acda2c-model-7b60560661a0.jpg",
+        "https://modayakamoz.com/orj/TY6b003963893be6b003963893c0.webp",
+        "https://modayakamoz.com/orj/TY6b003964ae63e6b003964ae640.webp",
+        "https://modayakamoz.com/orj/TY6b003965a732a6b003965a732c.webp",
+        "https://modayakamoz.com/orj/TY6b003966cc32c6b003966cc32e.webp",
+        "https://modayakamoz.com/orj/TY6b0d8f87ed0056b0d8f87ed009.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d8f87ed0056b0d8f87ed009.webp"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "50de9daa-ce16-4b6c-abea-3b9a31acda2c/size-chart.jpg",
+          "sha256": "cfd142063aa02cdab848fe494384ca377bf0eabc8111642b06be1510eaa2cf80",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50de9daa-ce16-4b6c-abea-3b9a31acda2c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50de9daa-ce16-4b6c-abea-3b9a31acda2c/qa.json",
+          "sample": 1589
+        }
+      },
+      "sample": 1589
+    },
+    {
+      "product_id": "d2714c03-9903-4f2a-911f-c3b602975164",
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5977,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/d2714c03-9903-4f2a-911f-c3b602975164-front-3e670dac0bc8.jpg",
+        "https://cdn.meluni.com.tr/ai-products/d2714c03-9903-4f2a-911f-c3b602975164-model-d728c2064966.jpg",
+        "https://modayakamoz.com/orj/TY6b00397444a246b00397444a26.webp",
+        "https://modayakamoz.com/orj/TY6b00397553c7f6b00397553c81.webp",
+        "https://modayakamoz.com/orj/TY6b003976647c26b003976647c4.webp",
+        "https://modayakamoz.com/orj/TY6b00397779f826b00397779f84.webp",
+        "https://modayakamoz.com/orj/TY6b0d8f85ca3976b0d8f85ca39b.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d8f85ca3976b0d8f85ca39b.webp"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "d2714c03-9903-4f2a-911f-c3b602975164/size-chart.jpg",
+          "sha256": "cfd142063aa02cdab848fe494384ca377bf0eabc8111642b06be1510eaa2cf80",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d2714c03-9903-4f2a-911f-c3b602975164/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d2714c03-9903-4f2a-911f-c3b602975164/qa.json",
+          "sample": 1589
+        }
+      },
+      "sample": 1589
+    },
+    {
+      "product_id": "a5bb51fb-715e-4198-84f4-08391a0fe325",
+      "name": "Uzun Kollu Kapşonlu Bağcıklı Şardonlu Dalgıç Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 107,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192292-1-339d5cb65a.jpg",
+        "https://modayakamoz.com/orj/janes-192292-2-e6fc3953ee.jpg",
+        "https://modayakamoz.com/orj/janes-192292-3-530f2718c3.jpg",
+        "https://modayakamoz.com/orj/janes-192292-4-8053bade27.jpg",
+        "https://modayakamoz.com/orj/janes-192292-7-bb8a759720.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192292-7-bb8a759720.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "a5bb51fb-715e-4198-84f4-08391a0fe325/size-chart.jpg",
+          "sha256": "a439cb2ad1282487c7529a87ceb2a2d03843d1f1874220e7bf67622492eb1a39",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5bb51fb-715e-4198-84f4-08391a0fe325/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5bb51fb-715e-4198-84f4-08391a0fe325/qa.json",
+          "sample": 1589
+        }
+      },
+      "sample": 1589
+    }
+  ]
+}
