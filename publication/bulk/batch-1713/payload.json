@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1713",
+  "created_at": "2026-12-12T18:56:07.992347+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e8a11da5-717a-42cc-9b07-2e306060a6fe",
+      "name": "Uzun Kollu Yuvarlak Yakalı Modal Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 82,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194191-1-8cb349563b5a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194191-5dcc7aa814ee7523.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194191-78ebbb982a44e061.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194191-188695a45900d116.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194191-f4cbfe9ee3804d40.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194191-f4cbfe9ee3804d40.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e8a11da5-717a-42cc-9b07-2e306060a6fe/front.jpg",
+          "sha256": "32505b67821ca11f178c36a0062aa3069c51140fa52ceea944a84d1b751c9435",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e8a11da5-717a-42cc-9b07-2e306060a6fe/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e8a11da5-717a-42cc-9b07-2e306060a6fe/qa.json",
+          "sample": 1713
+        },
+        "fashion_model": {
+          "file": "e8a11da5-717a-42cc-9b07-2e306060a6fe/model.jpg",
+          "sha256": "723addb196dc87fedcf168edb23fcaa8298aa6bf46d700967af276d6b9818df7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e8a11da5-717a-42cc-9b07-2e306060a6fe/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e8a11da5-717a-42cc-9b07-2e306060a6fe/qa.json",
+          "sample": 1713
+        },
+        "size_chart": {
+          "file": "e8a11da5-717a-42cc-9b07-2e306060a6fe/size-chart.jpg",
+          "sha256": "ad2e518cbd24628a34bfb5d9481cec1647c2b22fbca552c3b563f179b042527b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e8a11da5-717a-42cc-9b07-2e306060a6fe/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e8a11da5-717a-42cc-9b07-2e306060a6fe/qa.json",
+          "sample": 1713
+        }
+      },
+      "sample": 1713
+    }
+  ]
+}
