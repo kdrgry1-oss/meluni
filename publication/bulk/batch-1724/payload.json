@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1724",
+  "created_at": "2026-12-12T20:41:07.996190+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c3db6fe0-c65a-4d10-8470-21a238ca3035",
+      "name": "Askılı V Yaka Kuş Gözü Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 54,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/3c5c7c0b0b32e0837f26.jpeg",
+        "https://modayakamoz.com/orj/211208d4fd39dd90fbda.jpeg",
+        "https://modayakamoz.com/orj/d23df8112a3d00d4e165.jpeg",
+        "https://modayakamoz.com/orj/43d0c84cec30914f58b3.jpeg",
+        {
+          "id": "4e5d56fa-f60f-4e6e-be1a-2da352d696a6",
+          "url": "https://cdn.meluni.com.tr/ai-products/14652dfa-8ebf-4f70-9c92-269eb8a679f3-olcu-oto-f3c8eec9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:24:27.731447+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "4e5d56fa-f60f-4e6e-be1a-2da352d696a6",
+          "url": "https://cdn.meluni.com.tr/ai-products/14652dfa-8ebf-4f70-9c92-269eb8a679f3-olcu-oto-f3c8eec9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:24:27.731447+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "assets": {
+        "size_chart": {
+          "file": "c3db6fe0-c65a-4d10-8470-21a238ca3035/size-chart.jpg",
+          "sha256": "e2a285b55d460d0bbb71320ee82cf211abb7e3bc0ba30a917b3539fd511dcd29",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c3db6fe0-c65a-4d10-8470-21a238ca3035/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c3db6fe0-c65a-4d10-8470-21a238ca3035/qa.json",
+          "sample": 1724
+        }
+      },
+      "sample": 1724
+    }
+  ]
+}
