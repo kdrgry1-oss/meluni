@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1717",
+  "published_at_utc": "2026-12-12T19:37:52.526752+00:00",
+  "products": [
+    {
+      "product_id": "4a24885f-d796-4717-975f-116b4c26f6a0",
+      "sample": 1717,
+      "name": "Tek Omuzdan Açık Uzun Kollu Baskılı Modal Bluz ve Pantolon Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4a24885f-d796-4717-975f-116b4c26f6a0-front-cc211f684534.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4a24885f-d796-4717-975f-116b4c26f6a0-model-71a3b887f96e.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "7d35fdd1-b9c7-4bff-8a86-070d330f9d92",
+      "sample": 1717,
+      "name": "Tek Omuzdan Açık Uzun Kollu Baskılı Modal Bluz ve Pantolon Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7d35fdd1-b9c7-4bff-8a86-070d330f9d92-front-61eeb18c1b20.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7d35fdd1-b9c7-4bff-8a86-070d330f9d92-model-133df8b5e1b1.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
