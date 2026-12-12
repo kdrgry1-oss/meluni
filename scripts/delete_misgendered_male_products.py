@@ -21,7 +21,7 @@ async def main():
     backup_dir = Path(sys.argv[3])
     rows = payload['products']
     ids = [row['id'] for row in rows]
-    if payload.get('schema_version') != 1 or len(ids) != 11 or len(set(ids)) != 4:
+    if payload.get('schema_version') != 1 or len(ids) != 11 or len(set(ids)) != 11:
         raise SystemExit('Expected exactly eleven distinct reviewed products')
     docs = await db.products.find({'id': {'$in': ids}}).to_list(length=None)
     found = {doc['id']: doc for doc in docs}
