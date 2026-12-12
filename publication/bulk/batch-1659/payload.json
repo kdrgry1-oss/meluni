@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1659",
+  "created_at": "2026-12-12T11:53:53.263535+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "16828b4a-6926-489f-8f03-486b74a477ea",
+      "name": "Uzun Kollu Bisiklet Yakalı Şerit Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 54,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/cbc8659e5c44e2c582ed05b0e93822d3.jpg",
+        "https://modayakamoz.com/orj/e0dfb81b04ce96084581aa3ce8822ad4.jpg",
+        "https://modayakamoz.com/orj/a94d0980f7125a8ce24d880878e90b26.jpg",
+        "https://modayakamoz.com/orj/c37506b689ad3d9fffc2ee56c13526ef.jpg",
+        "https://modayakamoz.com/orj/58c057cb7711d3b81d60d54a8750511b.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "16828b4a-6926-489f-8f03-486b74a477ea/front.jpg",
+          "sha256": "fa4efec9db57e40652e3963f51bdf9c99ec8087e6e7b603bfb94e127e5d86040",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16828b4a-6926-489f-8f03-486b74a477ea/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16828b4a-6926-489f-8f03-486b74a477ea/qa.json",
+          "sample": 1659
+        },
+        "back": {
+          "file": "16828b4a-6926-489f-8f03-486b74a477ea/back.jpg",
+          "sha256": "78f1cc628a88bee5a84f4876cb3f9f4a612a6fd8b845371b89e022ac19d500c1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16828b4a-6926-489f-8f03-486b74a477ea/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16828b4a-6926-489f-8f03-486b74a477ea/qa.json",
+          "sample": 1659
+        },
+        "fashion_model": {
+          "file": "16828b4a-6926-489f-8f03-486b74a477ea/model.jpg",
+          "sha256": "c4374b1abe08aa489fbd1f1b7817ff41e7942508370f5c3af32eb845e76b9a43",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16828b4a-6926-489f-8f03-486b74a477ea/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16828b4a-6926-489f-8f03-486b74a477ea/qa.json",
+          "sample": 1659
+        }
+      },
+      "sample": 1659
+    }
+  ]
+}
