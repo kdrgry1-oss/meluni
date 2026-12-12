@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1741",
+  "created_at": "2026-12-12T23:21:14.077106+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "05018798-588c-4deb-8a5a-cfc45da8974e",
+      "name": "Uzun Kollu Viskon Iki Iplik Bluz Pantolon ve Çatlak Deri Üçlü Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 46,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193510-1-c58cb809fa9a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193510-f7eb497a4c328875.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193510-7d4df5845c5b0eb5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193510-cd9fc4e8f658863a.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193510-cd9fc4e8f658863a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "05018798-588c-4deb-8a5a-cfc45da8974e/front.jpg",
+          "sha256": "b9baa338f50a7449215593bcce4dff10ab60370070e240658f07666c7351637c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05018798-588c-4deb-8a5a-cfc45da8974e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05018798-588c-4deb-8a5a-cfc45da8974e/qa.json",
+          "sample": 1741
+        },
+        "back": {
+          "file": "05018798-588c-4deb-8a5a-cfc45da8974e/back.jpg",
+          "sha256": "d915a0f64ca76c7e711a2bf699e4c8a55555c31886bf6f4d29bf4bb2708881e5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05018798-588c-4deb-8a5a-cfc45da8974e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05018798-588c-4deb-8a5a-cfc45da8974e/qa.json",
+          "sample": 1741
+        },
+        "size_chart": {
+          "file": "05018798-588c-4deb-8a5a-cfc45da8974e/size-chart.jpg",
+          "sha256": "05483986d34bcf9fedb255b041fdc201669f7085f8b85b820113af137a2d64db",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05018798-588c-4deb-8a5a-cfc45da8974e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05018798-588c-4deb-8a5a-cfc45da8974e/qa.json",
+          "sample": 1741
+        }
+      },
+      "sample": 1741
+    }
+  ]
+}
