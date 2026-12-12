@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1588",
+  "created_at": "2026-12-12T02:44:58.693251+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8147b0f9-aa6c-490f-bdac-3a3496c7dccd",
+      "name": "Uzun Kollu Asimetrik Yaka Detaylı Düğmeli Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 177,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192942-1-5db68d2d14.jpg",
+        "https://modayakamoz.com/orj/janes-192942-2-6bf71b9bdc.jpg",
+        "https://modayakamoz.com/orj/janes-192942-3-2bbcf7b8f2.jpg",
+        "https://modayakamoz.com/orj/janes-192942-4-16d42a5d6e.jpg",
+        "https://modayakamoz.com/orj/janes-192942-7-7e963ec34d.jpg",
+        "https://modayakamoz.com/orj/janes-192942-8-487f9cd72f.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192942-8-487f9cd72f.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "8147b0f9-aa6c-490f-bdac-3a3496c7dccd/front.jpg",
+          "sha256": "737bd7977cfad9348d3f4504d35d8c0fca0b98736f3969f5ad54ad9d22d763c5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8147b0f9-aa6c-490f-bdac-3a3496c7dccd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8147b0f9-aa6c-490f-bdac-3a3496c7dccd/qa.json",
+          "sample": 1588
+        },
+        "back": {
+          "file": "8147b0f9-aa6c-490f-bdac-3a3496c7dccd/back.jpg",
+          "sha256": "ff2e44b0dc193d92faa4f622a5795d4d9be86f747a862d46f86af8be7c91387a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8147b0f9-aa6c-490f-bdac-3a3496c7dccd/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8147b0f9-aa6c-490f-bdac-3a3496c7dccd/qa.json",
+          "sample": 1588
+        },
+        "size_chart": {
+          "file": "8147b0f9-aa6c-490f-bdac-3a3496c7dccd/size-chart.jpg",
+          "sha256": "63b67a920387cbeaba0d727d93c2901c9784d1c78728830bf6fbbd6728b3516d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8147b0f9-aa6c-490f-bdac-3a3496c7dccd/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8147b0f9-aa6c-490f-bdac-3a3496c7dccd/qa.json",
+          "sample": 1588
+        }
+      },
+      "sample": 1588
+    }
+  ]
+}
