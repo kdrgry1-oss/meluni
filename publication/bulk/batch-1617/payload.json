@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1617",
+  "created_at": "2026-12-12T05:41:54.502057+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7b75a31c-681f-480c-864e-e3275575609d",
+      "name": "Uzun Kollu ve Dantel Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 286,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194079-1-c1b7cbb2e66d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194079-20c9ef0915d72182.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194079-a8d64ac1747918e0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194079-0450915eebd2da30.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194079-0450915eebd2da30.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "7b75a31c-681f-480c-864e-e3275575609d/size-chart.jpg",
+          "sha256": "7cd347625bdf5fcae99275a697f172c999a12f6f27fa31a5eb5019b178bff30c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7b75a31c-681f-480c-864e-e3275575609d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7b75a31c-681f-480c-864e-e3275575609d/qa.json",
+          "sample": 1617
+        }
+      },
+      "sample": 1617
+    }
+  ]
+}
