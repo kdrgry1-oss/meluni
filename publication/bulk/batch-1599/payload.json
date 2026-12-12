@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1599",
+  "created_at": "2026-12-12T03:41:59.305118+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f",
+      "name": "Uzun Kollu Balıkçı Yakalı Dantelli Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 299,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194578-1-b64f9482f3ba.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194578-788f1ac8afee321c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194578-5e7dfa758a9b23ca.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194578-eff50ae2c0348cf7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194578-c9147be1c28bb414.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194578-dd3549c1db18efa1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194578-a90717f280906477.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194578-668ea5b4eefaea47.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194578-668ea5b4eefaea47.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/front.jpg",
+          "sha256": "c341962f8e4141f1372151f0b3786903f68da89e954a4bd890478e2c7600401c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/qa.json",
+          "sample": 1599
+        },
+        "back": {
+          "file": "2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/back.jpg",
+          "sha256": "5305fad0dd88cf4af55137246bba67aee197540cdcfcf8ed5d2c06b6c9541bdb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/qa.json",
+          "sample": 1599
+        },
+        "size_chart": {
+          "file": "2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/size-chart.jpg",
+          "sha256": "e7ff43a263ad5c12a01ff6190c6d82b6934ffd854df21ed2431fad2e1f532182",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2c17e76d-ff37-4e66-9f8b-6c5370a9ce3f/qa.json",
+          "sample": 1599
+        }
+      },
+      "sample": 1599
+    }
+  ]
+}
