@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1577",
+  "created_at": "2026-12-12T01:14:25.075660+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "245ff549-7e94-415c-986e-b65caf77702c",
+      "name": "Uzun Kollu Bisiklet Yakalı Şerit Desenli Triko Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 40,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195230-1-dc6972dfea6a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195230-8a4119241bba597b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195230-d12920d700d34a6f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195230-d695bedb70a32198.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195230-d77e425524d64c5a.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195230-d77e425524d64c5a.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "245ff549-7e94-415c-986e-b65caf77702c/size-chart.jpg",
+          "sha256": "0d749c2c7918d46c7664a985e9309afbdf16ce64bb4f5b8c0eb070d1af9fa182",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-245ff549-7e94-415c-986e-b65caf77702c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-245ff549-7e94-415c-986e-b65caf77702c/qa.json",
+          "sample": 1577
+        }
+      },
+      "sample": 1577
+    }
+  ]
+}
