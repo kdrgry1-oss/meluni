@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1622",
+  "created_at": "2026-12-12T06:28:05.624868+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e6796877-4419-4320-bc52-cb1a8308f268",
+      "name": "Uzun Kollu Kare Yakalı Kısa Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193740-1-2e57b80926c1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193740-0ba5fbc562916425.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193740-262a982ccb4f91d3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193740-ab52ae0920e545f2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193740-3ba8af68ba9c918a.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193740-3ba8af68ba9c918a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e6796877-4419-4320-bc52-cb1a8308f268/front.jpg",
+          "sha256": "600b06aac63eee270fdf25aec679089983ce0f6a399fd238887854868c49ab79",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6796877-4419-4320-bc52-cb1a8308f268/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6796877-4419-4320-bc52-cb1a8308f268/qa.json",
+          "sample": 1622
+        },
+        "fashion_model": {
+          "file": "e6796877-4419-4320-bc52-cb1a8308f268/model.jpg",
+          "sha256": "cfc12b083417beccea67e47f09b8e42a59d1f1ba422a7403e5c1b639a6d51e48",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6796877-4419-4320-bc52-cb1a8308f268/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6796877-4419-4320-bc52-cb1a8308f268/qa.json",
+          "sample": 1622
+        },
+        "size_chart": {
+          "file": "e6796877-4419-4320-bc52-cb1a8308f268/size-chart.jpg",
+          "sha256": "2aee9a54a4e852bddbdf0ef54a5ccb6d6c846249c74a9e5fe758be4fefe2560a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6796877-4419-4320-bc52-cb1a8308f268/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6796877-4419-4320-bc52-cb1a8308f268/qa.json",
+          "sample": 1622
+        }
+      },
+      "sample": 1622
+    }
+  ]
+}
