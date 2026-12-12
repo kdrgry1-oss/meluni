@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1718",
+  "created_at": "2026-12-12T19:50:39.291465+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26",
+      "name": "Anneler Günü Hediye Anne Temalı Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29a207617af6a29a207617b2.webp",
+        "https://modayakamoz.com/orj/TY6a29a20916ff36a29a20916ff4.webp",
+        "https://modayakamoz.com/orj/TY6a29a20ba6a856a29a20ba6a88.webp",
+        "https://modayakamoz.com/orj/TY6a29a20e006666a29a20e00669.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/front.jpg",
+          "sha256": "488f8edb887f3e15bcaecaf7e964e7aac1ab8c1a3f65d7ce4fefa96ea82d4812",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/qa.json",
+          "sample": 1718
+        },
+        "back": {
+          "file": "31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/back.jpg",
+          "sha256": "00a5a13f46939f3ada4f5f0f269779b6cfd05d18ace7b2a98210645e1e9ba43e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/qa.json",
+          "sample": 1718
+        },
+        "fashion_model": {
+          "file": "31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/model.jpg",
+          "sha256": "e054b79c5aa4d50c4257a82095789f13bd2920e2a89bae47875d3e4dd7721b0f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31cd443f-a5e5-4b9a-9f96-ef7c04b2fa26/qa.json",
+          "sample": 1718
+        }
+      },
+      "sample": 1718
+    }
+  ]
+}
