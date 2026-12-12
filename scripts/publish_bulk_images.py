@@ -196,7 +196,15 @@ async def main(payload_file, assets_root, result_file):
                                        '-olcu-oto-' in x and x not in previous_urls and
                                        p.get('replace_existing_size_chart') is not None)
                             return x.startswith('https://') and x in old and (not x.startswith('https://cdn.meluni.com.tr/ai-products/') or legacy_ai)
-                        if 'size_chart' not in urls or len(obsolete)!=len(set(obsolete)) or not all(allowed_obsolete(x) for x in obsolete):
+                        conflicting_chart_without_replacement=(
+                            p.get('remove_verified_conflicting_source_chart_without_replacement') is True and
+                            'size_chart' not in urls and
+                            {v for v in VIEWS if v in urls}=={'front','back','fashion_model'} and
+                            isinstance(p.get('source_chart_conflict_reason'),str) and
+                            bool(p['source_chart_conflict_reason'].strip()) and
+                            all(isinstance(x,str) and x.startswith('https://modayakamoz.com/orj/') for x in obsolete))
+                        if (('size_chart' not in urls and not conflicting_chart_without_replacement) or
+                            len(obsolete)!=len(set(obsolete)) or not all(allowed_obsolete(x) for x in obsolete)):
                             raise RuntimeError(f'invalid original size chart removal: {pid}')
                         new=[x for x in new if x not in obsolete]
                     legacy_records=p.get('remove_verified_legacy_size_chart_records') or []

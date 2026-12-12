@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1730",
+  "created_at": "2026-12-12T21:37:43.751332+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "761d48e0-5a48-441a-bec0-d717a8c4181e",
+      "name": "Askılı Yuvarlak Yakalı Beli Kusaklı Leopar Desenli Kısa Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 175,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f096ff3826d3ef2bea36.jpeg",
+        "https://modayakamoz.com/orj/1e3215ebda5983d993b4.jpeg",
+        "https://modayakamoz.com/orj/cbfe70e95589904668b7.jpeg",
+        "https://modayakamoz.com/orj/34bef3a6b3750c2259c9.jpeg",
+        {
+          "id": "531f992b-0f6d-4856-b3b9-b55ada44afc5",
+          "url": "https://cdn.meluni.com.tr/ai-products/37c9e8b9-145a-4823-9756-0154935accec-olcu-oto-32f4aa77.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-11T05:20:57.342872+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/34bef3a6b3750c2259c9.jpeg"
+      ],
+      "remove_verified_conflicting_source_chart_without_replacement": true,
+      "source_chart_conflict_reason": "Source 04 is a LINEN two-piece top/bottom chart with anomalous 2XL-3XL bottom waist 544, unrelated to this Suprem dress. Source 05 is an auto-generated chart whose URL names a different product; no matching authoritative dress measurements. No chart generated.",
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "531f992b-0f6d-4856-b3b9-b55ada44afc5",
+          "url": "https://cdn.meluni.com.tr/ai-products/37c9e8b9-145a-4823-9756-0154935accec-olcu-oto-32f4aa77.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-11T05:20:57.342872+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "assets": {
+        "front": {
+          "file": "761d48e0-5a48-441a-bec0-d717a8c4181e/front.jpg",
+          "sha256": "6d650cff59e81a536cdffe00db86d0a5fd12d6fe7f11c42c41049f153007117c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-761d48e0-5a48-441a-bec0-d717a8c4181e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-761d48e0-5a48-441a-bec0-d717a8c4181e/qa.json",
+          "sample": 1730
+        },
+        "back": {
+          "file": "761d48e0-5a48-441a-bec0-d717a8c4181e/back.jpg",
+          "sha256": "0f1197316978b5efb7dacdf36e706ff5713d4bb6b939d5e417782b033c96ba01",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-761d48e0-5a48-441a-bec0-d717a8c4181e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-761d48e0-5a48-441a-bec0-d717a8c4181e/qa.json",
+          "sample": 1730
+        },
+        "fashion_model": {
+          "file": "761d48e0-5a48-441a-bec0-d717a8c4181e/model.jpg",
+          "sha256": "11bebbd81abf1851518f94f6209f2fdb9d9302dda089a466536ec4b2263b789e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-761d48e0-5a48-441a-bec0-d717a8c4181e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-761d48e0-5a48-441a-bec0-d717a8c4181e/qa.json",
+          "sample": 1730
+        }
+      },
+      "sample": 1730
+    }
+  ]
+}
