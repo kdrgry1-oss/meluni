@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1717",
+  "created_at": "2026-12-12T19:35:52.978899+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4a24885f-d796-4717-975f-116b4c26f6a0",
+      "name": "Tek Omuzdan Açık Uzun Kollu Baskılı Modal Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 26,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194206-1-18c2ac7fb0bc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194206-4f7bee379a0c3ac8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194206-9b8ba435ac11b4fd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194206-0c487a2e4b53c24f.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4a24885f-d796-4717-975f-116b4c26f6a0/front.jpg",
+          "sha256": "cc211f684534b7a7c811829c8dbf0df8b5777cb0c29dfc0bb95e137f528e77de",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a24885f-d796-4717-975f-116b4c26f6a0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a24885f-d796-4717-975f-116b4c26f6a0/qa.json",
+          "sample": 1717
+        },
+        "fashion_model": {
+          "file": "4a24885f-d796-4717-975f-116b4c26f6a0/model.jpg",
+          "sha256": "71a3b887f96e191e8008ef005eab80033eca375284761fe7743fa073703b2c7d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a24885f-d796-4717-975f-116b4c26f6a0/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a24885f-d796-4717-975f-116b4c26f6a0/qa.json",
+          "sample": 1717
+        }
+      },
+      "sample": 1717
+    },
+    {
+      "product_id": "7d35fdd1-b9c7-4bff-8a86-070d330f9d92",
+      "name": "Tek Omuzdan Açık Uzun Kollu Baskılı Modal Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 154,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194205-1-5364e611fdfb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194205-a993c5c3d5c98d3f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194205-a9de48a253d3eb30.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194205-fdbe8b5bbc672001.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194205-d745c787d440c707.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194205-7f87f032907ccf09.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194205-6d5ec6d0cd2ec9e5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194205-fd38a8c69b818f96.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "7d35fdd1-b9c7-4bff-8a86-070d330f9d92/front.jpg",
+          "sha256": "61eeb18c1b204dbf2b9ef5d096108841ae9c544caf4104b2db93b3991eb0b1a5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d35fdd1-b9c7-4bff-8a86-070d330f9d92/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d35fdd1-b9c7-4bff-8a86-070d330f9d92/qa.json",
+          "sample": 1717
+        },
+        "fashion_model": {
+          "file": "7d35fdd1-b9c7-4bff-8a86-070d330f9d92/model.jpg",
+          "sha256": "133df8b5e1b1a22c4eaf5207193a62b7afb90f6ae76501b6e8b1a889b0f79ad8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d35fdd1-b9c7-4bff-8a86-070d330f9d92/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d35fdd1-b9c7-4bff-8a86-070d330f9d92/qa.json",
+          "sample": 1717
+        }
+      },
+      "sample": 1717
+    }
+  ]
+}
