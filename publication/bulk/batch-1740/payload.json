@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1740",
+  "created_at": "2026-12-12T23:11:12.419214+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "cf92c89e-4011-4093-8e71-1591e720d7ef",
+      "name": "Uzun Kollu V Yakalı Çiçek Desenli Midi Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 54,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193398-1-f366699e0fd5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193398-6762acd77922ad44.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193398-a7df820849cea51e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193398-050cadde8d3a8f09.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193398-050cadde8d3a8f09.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "cf92c89e-4011-4093-8e71-1591e720d7ef/front.jpg",
+          "sha256": "7e60bf9bb505ee71c62a50f83722faa6661e8669ad63060b35411a14d10709e1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf92c89e-4011-4093-8e71-1591e720d7ef/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf92c89e-4011-4093-8e71-1591e720d7ef/qa.json",
+          "sample": 1740
+        },
+        "back": {
+          "file": "cf92c89e-4011-4093-8e71-1591e720d7ef/back.jpg",
+          "sha256": "0df6e72c6bd21b9b528235ae04506d96cbb1b1a2cc4fb2c4e4a30cd00b0b7512",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf92c89e-4011-4093-8e71-1591e720d7ef/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf92c89e-4011-4093-8e71-1591e720d7ef/qa.json",
+          "sample": 1740
+        },
+        "size_chart": {
+          "file": "cf92c89e-4011-4093-8e71-1591e720d7ef/size-chart.jpg",
+          "sha256": "909f4d7af183245c6f9dc3301e578dca1ca35409441dfed4d601ca7ac306cc34",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf92c89e-4011-4093-8e71-1591e720d7ef/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf92c89e-4011-4093-8e71-1591e720d7ef/qa.json",
+          "sample": 1740
+        }
+      },
+      "sample": 1740
+    }
+  ]
+}
