@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1579",
+  "created_at": "2026-12-12T01:32:13.489202+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8",
+      "name": "Uzun Kollu Kapşonlu Bağcıklı File Detaylı Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 68,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193773-1-1bd71cc07039.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193773-b25bdb055455f36d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193773-8b2eb962fa6ecbbc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193773-082099b3346bdefb.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193773-082099b3346bdefb.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/front.jpg",
+          "sha256": "93a7aafc03b09a78dafbef3154b8d50f9829d3d71c875a5d74c61a8324e04b2c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/qa.json",
+          "sample": 1579
+        },
+        "back": {
+          "file": "fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/back.jpg",
+          "sha256": "93e83a80d166cdc94b638997f3d65719cfdde9eeeef9701709a21335d32ccbba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/qa.json",
+          "sample": 1579
+        },
+        "size_chart": {
+          "file": "fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/size-chart.jpg",
+          "sha256": "329ed817a6fdbac43b826102800eafacec3a659e9b0977b266b8965ceb35f546",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb2fa223-43e0-42a9-b5ff-0c6c5b9f49c8/qa.json",
+          "sample": 1579
+        }
+      },
+      "sample": 1579
+    }
+  ]
+}
