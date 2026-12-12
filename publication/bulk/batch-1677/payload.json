@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1677",
+  "created_at": "2026-12-12T14:29:26.149013+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e377cdaa-41e2-4195-bd33-749592b5f4c0",
+      "name": "Uzun Kollu Yakalı Düğmeli Welsoft Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 129,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/4ecaec7c36969a9d3131.jpeg",
+        "https://modayakamoz.com/orj/9b3e06b70f0d5981d632.jpeg",
+        "https://modayakamoz.com/orj/a8618d5bb0cc1be140d1.jpeg",
+        "https://modayakamoz.com/orj/janes-extra-176744-98a89d428e091b3b.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-176744-98a89d428e091b3b.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e377cdaa-41e2-4195-bd33-749592b5f4c0/front.jpg",
+          "sha256": "da454be712faccb84409f64d2a499e6f7a9af92b7c847e3ae26175966a3cdcd5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e377cdaa-41e2-4195-bd33-749592b5f4c0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e377cdaa-41e2-4195-bd33-749592b5f4c0/qa.json",
+          "sample": 1677
+        },
+        "size_chart": {
+          "file": "e377cdaa-41e2-4195-bd33-749592b5f4c0/size-chart.jpg",
+          "sha256": "1dadb13efc04de0b0e19f7c766cad5db9f77c81080ad4825793b165d5110fbb7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e377cdaa-41e2-4195-bd33-749592b5f4c0/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e377cdaa-41e2-4195-bd33-749592b5f4c0/qa.json",
+          "sample": 1677
+        }
+      },
+      "sample": 1677
+    }
+  ]
+}
