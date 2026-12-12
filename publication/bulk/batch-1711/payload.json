@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1711",
+  "created_at": "2026-12-12T18:46:13.712343+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "88b27a24-8424-421b-8553-65565ce3dd61",
+      "name": "Uzun Kollu Fermuarlı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 144,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194507-1-3e1393c6bab9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194507-ae31ac7ac0e82d1a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194507-d40d3b9375e59bcb.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "88b27a24-8424-421b-8553-65565ce3dd61/front.jpg",
+          "sha256": "6ed4963e9ead63297163979a0f420abc3b2aee4675c59c8f8d5cf6e3062410a1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88b27a24-8424-421b-8553-65565ce3dd61/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88b27a24-8424-421b-8553-65565ce3dd61/qa.json",
+          "sample": 1711
+        },
+        "back": {
+          "file": "88b27a24-8424-421b-8553-65565ce3dd61/back.jpg",
+          "sha256": "dafd39d09af0f698392d3dce856d19462499ccd46f577d5d17f2ad646f324290",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88b27a24-8424-421b-8553-65565ce3dd61/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88b27a24-8424-421b-8553-65565ce3dd61/qa.json",
+          "sample": 1711
+        },
+        "fashion_model": {
+          "file": "88b27a24-8424-421b-8553-65565ce3dd61/model.jpg",
+          "sha256": "dfe48adbe33b7108ddd96e9195bc661758aa3b50b321ffd7e4ad0e453e6f0857",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88b27a24-8424-421b-8553-65565ce3dd61/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-88b27a24-8424-421b-8553-65565ce3dd61/qa.json",
+          "sample": 1711
+        }
+      },
+      "sample": 1711
+    }
+  ]
+}
