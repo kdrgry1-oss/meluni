@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1615",
+  "created_at": "2026-12-12T05:26:59.797722+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "00878944-4c1b-452f-8f83-3072bd1b597b",
+      "name": "Yüksek Bel Hafif Paçaya Doğru Geniş Deri Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 50,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-extra-194880-11ba5ad0aefc58ee.jpg",
+        "https://modayakamoz.com/orj/janes-194880-1-93cec96970e6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194880-d76c7afa732e1b79.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194880-8a342ec2aa03d503.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194880-750ab57eb065b960.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194880-750ab57eb065b960.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "00878944-4c1b-452f-8f83-3072bd1b597b/front.jpg",
+          "sha256": "752f7e72108ac0faea303e7f1e9e31099b1f2d8b29d6ec5e6ec4d772ac6ec2e6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/qa.json",
+          "sample": 1615
+        },
+        "back": {
+          "file": "00878944-4c1b-452f-8f83-3072bd1b597b/back.jpg",
+          "sha256": "8d88f64b27741d4c0b5822793399b60fb8e0148fb7d96231226de935cacbd766",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/qa.json",
+          "sample": 1615
+        },
+        "fashion_model": {
+          "file": "00878944-4c1b-452f-8f83-3072bd1b597b/model.jpg",
+          "sha256": "e3b97517cb84e8406c59c77f4fea6431b17b561d4153d26c9da7fe193bc03bbc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/qa.json",
+          "sample": 1615
+        },
+        "size_chart": {
+          "file": "00878944-4c1b-452f-8f83-3072bd1b597b/size-chart.jpg",
+          "sha256": "4a35a83463e4e829fa8956321d986a680b20992cde6cb83c63774016f6c06d6b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-00878944-4c1b-452f-8f83-3072bd1b597b/qa.json",
+          "sample": 1615
+        }
+      },
+      "sample": 1615
+    }
+  ]
+}
