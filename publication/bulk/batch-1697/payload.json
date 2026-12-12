@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1697",
+  "created_at": "2026-12-12T17:15:20.985022+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "59f456d2-2b0d-4438-919b-aff87d253519",
+      "name": "Uzun Kollu Yuvarlak Yakalı Bağcıklı Kısa Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 171,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194384-1-b47dcfc31eb5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194384-bba7be247e5ed617.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194384-5becd1010f5da596.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194384-3348ccd23fe2bf20.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194384-6f71efac4b86df77.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194384-6f71efac4b86df77.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "59f456d2-2b0d-4438-919b-aff87d253519/front.jpg",
+          "sha256": "2884e0522a13d7f215809f62e7f46004b64ded156a3108cd4ea6c1d274b585a1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-59f456d2-2b0d-4438-919b-aff87d253519/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-59f456d2-2b0d-4438-919b-aff87d253519/qa.json",
+          "sample": 1697
+        },
+        "back": {
+          "file": "59f456d2-2b0d-4438-919b-aff87d253519/back.jpg",
+          "sha256": "9231e92da04110a14318dbcb07cbcc9c8dc2062b61b199d59971df8f32ffd899",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-59f456d2-2b0d-4438-919b-aff87d253519/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-59f456d2-2b0d-4438-919b-aff87d253519/qa.json",
+          "sample": 1697
+        },
+        "size_chart": {
+          "file": "59f456d2-2b0d-4438-919b-aff87d253519/size-chart.jpg",
+          "sha256": "517d7b218612f2d19696c2ba5ec841269da3ad3ff34668d28199a40d25f87193",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-59f456d2-2b0d-4438-919b-aff87d253519/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-59f456d2-2b0d-4438-919b-aff87d253519/qa.json",
+          "sample": 1697
+        }
+      },
+      "sample": 1697
+    }
+  ]
+}
