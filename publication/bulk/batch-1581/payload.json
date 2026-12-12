@@ -25,13 +25,6 @@
           "created_at": "2026-09-23T05:20:35.189480+00:00"
         }
       ],
-      "replace_existing_size_chart": {
-        "id": "4878112a-03d8-4082-9bd5-0033e30010c9",
-        "url": "https://cdn.meluni.com.tr/ai-products/85bc935d-25de-45ea-8771-08f9c5d5c979-olcu-oto-35512ab6.jpg",
-        "is_size_table": true,
-        "alt": "Ölçü Tablosu",
-        "created_at": "2026-09-23T05:20:35.189480+00:00"
-      },
       "assets": {
         "front": {
           "file": "9d684bc2-de12-41c3-bdb7-f0c69336eaaa/front.jpg",
@@ -58,7 +51,17 @@
           "sample": 1581
         }
       },
-      "sample": 1581
+      "sample": 1581,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "4878112a-03d8-4082-9bd5-0033e30010c9",
+          "url": "https://cdn.meluni.com.tr/ai-products/85bc935d-25de-45ea-8771-08f9c5d5c979-olcu-oto-35512ab6.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-23T05:20:35.189480+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
     }
   ]
 }

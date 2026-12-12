@@ -202,7 +202,11 @@ async def main(payload_file, assets_root, result_file):
                     legacy_records=p.get('remove_verified_legacy_size_chart_records') or []
                     if legacy_records:
                         previous_urls=set((doc.get('ai_images_published_assets') or {}).values())
-                        if (p.get('replace_existing_size_chart') is None or len(legacy_records)!=len({canon(x) for x in legacy_records}) or
+                        allow_new_legacy=(p.get('allow_verified_legacy_auto_chart_without_existing_ai_asset') is True and
+                                          p.get('replace_existing_size_chart') is None and
+                                          not (doc.get('ai_images_published_assets') or {}).get('size_chart'))
+                        if ((p.get('replace_existing_size_chart') is None and not allow_new_legacy) or
+                            len(legacy_records)!=len({canon(x) for x in legacy_records}) or
                             not all(isinstance(x,dict) and x.get('is_size_table') is True and
                                     '-olcu-oto-' in str(x.get('url','')) and x.get('url') not in previous_urls and
                                     x in old for x in legacy_records)):
