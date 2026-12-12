@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1632",
+  "created_at": "2026-12-12T08:02:52.118566+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1f1a0e89-519b-47df-ab0c-bd2010453132",
+      "name": "Uzun Kollu Yakalı Fermuarlı Asimetrik Detaylı Deri Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 78,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194904-1-3fb8991d467a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-0c9168b4de1b9a1f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-85d7462d7bbeaf5c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-7d5b7173d92038fd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-2a75ae43d2d9966b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-e2c3bcb60095ae99.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-4c883ad2b812a3b2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-323e39af4702ae6d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-6dc4c0fe300a44a7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194904-c6422a331907af65.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194904-4c883ad2b812a3b2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1f1a0e89-519b-47df-ab0c-bd2010453132/front.jpg",
+          "sha256": "789bdadf0af536b66eaac4557c83528afcebf35889df43365b2aab61e636fcf1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/qa.json",
+          "sample": 1632
+        },
+        "back": {
+          "file": "1f1a0e89-519b-47df-ab0c-bd2010453132/back.jpg",
+          "sha256": "4a60845c7d5435302d082496e7ce6225173bb579edb009d80504db8b9486c473",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/qa.json",
+          "sample": 1632
+        },
+        "fashion_model": {
+          "file": "1f1a0e89-519b-47df-ab0c-bd2010453132/model.jpg",
+          "sha256": "43759f45c98bbaadaafea7ccc698142828a46e03db018b867039741989bb5f21",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/qa.json",
+          "sample": 1632
+        },
+        "size_chart": {
+          "file": "1f1a0e89-519b-47df-ab0c-bd2010453132/size-chart.jpg",
+          "sha256": "d6fa97f0d21d527eed4bdfba06fc0349e328db009e6e1efa620ab1e64053b76d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f1a0e89-519b-47df-ab0c-bd2010453132/qa.json",
+          "sample": 1632
+        }
+      },
+      "sample": 1632
+    }
+  ]
+}
