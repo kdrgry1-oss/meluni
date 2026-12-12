@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1658",
+  "created_at": "2026-12-12T11:44:36.392617+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bf6313dd-e49e-445c-b3be-0188278ace68",
+      "name": "Uzun Kollu Bisiklet Yakalı Şerit Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 62,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/383b3733c3ea334380bb25715916b031.jpg",
+        "https://modayakamoz.com/orj/7e6a11feb1e0fdf997db1e432b5a65c4.jpg",
+        "https://modayakamoz.com/orj/4f23eada161bbe656ee469d093182197.jpg",
+        "https://modayakamoz.com/orj/1401ed4d3fe79310d2031529f20b1e10.jpg",
+        "https://modayakamoz.com/orj/199c3feb98acd3757bc515c34714e91e.jpg",
+        "https://modayakamoz.com/orj/712a06b89a6e47ac803b63c9d77e5a09.jpg",
+        "https://modayakamoz.com/orj/20c59f6cadf0091e58e338f03c26b667.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "bf6313dd-e49e-445c-b3be-0188278ace68/front.jpg",
+          "sha256": "69b8bb8b2097f9fdedbf71dc4b688ed5982fa98556449afe2f92935d2592acf5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf6313dd-e49e-445c-b3be-0188278ace68/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf6313dd-e49e-445c-b3be-0188278ace68/qa.json",
+          "sample": 1658
+        },
+        "fashion_model": {
+          "file": "bf6313dd-e49e-445c-b3be-0188278ace68/model.jpg",
+          "sha256": "95dc485f8e22b79d6f898a47e31f38b87d0a29687b9764361508b07d37672c74",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf6313dd-e49e-445c-b3be-0188278ace68/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf6313dd-e49e-445c-b3be-0188278ace68/qa.json",
+          "sample": 1658
+        }
+      },
+      "sample": 1658
+    }
+  ]
+}
