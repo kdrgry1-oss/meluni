@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1648",
+  "created_at": "2026-12-12T10:24:16.717570+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "45ac8c34-8200-45f8-a831-38d9b62e46cb",
+      "name": "Truvakar Kollu V Yakalı Bağlamalı Desenli Şardonlu Mikro Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 152,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193641-1-0017bd6bbfa1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193641-80166c5939951748.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193641-0017bd6bbfa1c3f5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193641-1b6eda366989358b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193641-d6814dfc90bb84af.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193641-9a9f3df811fffb2d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193641-6350fd224d59d2a4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193641-77091aaf4763c8f2.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193641-77091aaf4763c8f2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "45ac8c34-8200-45f8-a831-38d9b62e46cb/front.jpg",
+          "sha256": "b7679e573740cd290d97af2e1aaabc39d017cb4ba8a75fe4b7c8f259cf828b28",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45ac8c34-8200-45f8-a831-38d9b62e46cb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45ac8c34-8200-45f8-a831-38d9b62e46cb/qa.json",
+          "sample": 1648
+        },
+        "back": {
+          "file": "45ac8c34-8200-45f8-a831-38d9b62e46cb/back.jpg",
+          "sha256": "c56fbc76cfc4b41f373a082202835dc116b88c559b4ae8c6d1fdf907cc8d6267",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45ac8c34-8200-45f8-a831-38d9b62e46cb/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45ac8c34-8200-45f8-a831-38d9b62e46cb/qa.json",
+          "sample": 1648
+        },
+        "size_chart": {
+          "file": "45ac8c34-8200-45f8-a831-38d9b62e46cb/size-chart.jpg",
+          "sha256": "4efecc2e34de5326bf14e60077fb5abda6d7e5f758834610af92aa947e087152",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45ac8c34-8200-45f8-a831-38d9b62e46cb/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45ac8c34-8200-45f8-a831-38d9b62e46cb/qa.json",
+          "sample": 1648
+        }
+      },
+      "sample": 1648
+    }
+  ]
+}
