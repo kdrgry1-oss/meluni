@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1651",
+  "created_at": "2026-12-12T10:48:58.744172+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7f052875-8364-48b9-93a0-5e74521f9372",
+      "name": "Truvakar Kollu Yakadan Fular Detaylı Yırtmaçlı Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 119,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192976-1-0aebd194d0.jpg",
+        "https://modayakamoz.com/orj/janes-192976-2-926a4e879d.jpg",
+        "https://modayakamoz.com/orj/janes-192976-3-25a6acb94b.jpg",
+        "https://modayakamoz.com/orj/janes-192976-4-db770cf59d.jpg",
+        "https://modayakamoz.com/orj/janes-192976-8-f91b073061.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192976-8-f91b073061.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "7f052875-8364-48b9-93a0-5e74521f9372/front.jpg",
+          "sha256": "ceea8e26689873a537dd2360df4c78a068ebd64fd3b7ae1d153d4a59542d5b67",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f052875-8364-48b9-93a0-5e74521f9372/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f052875-8364-48b9-93a0-5e74521f9372/qa.json",
+          "sample": 1651
+        },
+        "back": {
+          "file": "7f052875-8364-48b9-93a0-5e74521f9372/back.jpg",
+          "sha256": "52b30a2496737ddf20d1dde0247f9856aa43db5544f05f062a00749a67d8f035",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f052875-8364-48b9-93a0-5e74521f9372/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f052875-8364-48b9-93a0-5e74521f9372/qa.json",
+          "sample": 1651
+        },
+        "size_chart": {
+          "file": "7f052875-8364-48b9-93a0-5e74521f9372/size-chart.jpg",
+          "sha256": "3b9697fea1b844b8e3b6239731b334e54f207364ba43e10e02371a7c8369f63b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f052875-8364-48b9-93a0-5e74521f9372/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f052875-8364-48b9-93a0-5e74521f9372/qa.json",
+          "sample": 1651
+        }
+      },
+      "sample": 1651
+    }
+  ]
+}
