@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1678",
+  "created_at": "2026-12-12T14:34:25.522962+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "47eec706-99ef-4002-b647-71e980311b99",
+      "name": "Yüksek Bel Tül Detaylı Çapraz Dalgıç Tayt",
+      "active_at_poll": true,
+      "stock_at_poll": 146,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194298-1-132fed45a74c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194298-f7e05b55f5ac5d94.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194298-5a94468da5175dea.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194298-3a3e0fa1ca71963d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194298-0eb2cd69ca4b48a7.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194298-0eb2cd69ca4b48a7.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "47eec706-99ef-4002-b647-71e980311b99/front.jpg",
+          "sha256": "e82040c1c3bb599ef78bd7edcd101b16f4fa454aa7a304bc08ad9d95baa32f53",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/qa.json",
+          "sample": 1678
+        },
+        "back": {
+          "file": "47eec706-99ef-4002-b647-71e980311b99/back.jpg",
+          "sha256": "b66fd02d3b48c4d4d7888781b61b82fdcc5ff9107c4adad4f44ccb8ceeac13e1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/qa.json",
+          "sample": 1678
+        },
+        "fashion_model": {
+          "file": "47eec706-99ef-4002-b647-71e980311b99/model.jpg",
+          "sha256": "863937c8e09968673e37d4126f63cc87f044d391f9a993f80f6c526a928cd8f6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/qa.json",
+          "sample": 1678
+        },
+        "size_chart": {
+          "file": "47eec706-99ef-4002-b647-71e980311b99/size-chart.jpg",
+          "sha256": "773cb8c6a6e154f23572f068e2b450d8f710f798180cf3e694f29b33a3a9f568",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47eec706-99ef-4002-b647-71e980311b99/qa.json",
+          "sample": 1678
+        }
+      },
+      "sample": 1678
+    }
+  ]
+}
