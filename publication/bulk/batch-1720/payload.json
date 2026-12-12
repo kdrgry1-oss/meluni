@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1720",
+  "created_at": "2026-12-12T20:16:03.633620+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c21f8c55-df28-46d0-86f1-7f4bd0bc6812",
+      "name": "Askılı Kruvaze Yakalı Kemersiz Çizgili Dalgıç Midi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/0a83ea780b94015ca4bc.jpeg",
+        "https://modayakamoz.com/orj/9fba89e9762527a17127.jpeg",
+        "https://modayakamoz.com/orj/100cb196e09b46f71002.jpeg",
+        {
+          "id": "bc77c731-852d-47e8-b905-cbd66a463be5",
+          "url": "https://cdn.meluni.com.tr/ai-products/c21f8c55-df28-46d0-86f1-7f4bd0bc6812-olcu-oto-3f8a0ba7.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:24:19.135921+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "bc77c731-852d-47e8-b905-cbd66a463be5",
+          "url": "https://cdn.meluni.com.tr/ai-products/c21f8c55-df28-46d0-86f1-7f4bd0bc6812-olcu-oto-3f8a0ba7.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:24:19.135921+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "assets": {
+        "front": {
+          "file": "c21f8c55-df28-46d0-86f1-7f4bd0bc6812/front.jpg",
+          "sha256": "c91199e6a7136181ec669ab21113fe812c23f2cf92c5695c89921c5967130fd5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/qa.json",
+          "sample": 1720
+        },
+        "back": {
+          "file": "c21f8c55-df28-46d0-86f1-7f4bd0bc6812/back.jpg",
+          "sha256": "989f2e2fa08b1bb20d95a41c8bfebbbfa4aa328bca324d50edd4a5cf8af4fdb2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/qa.json",
+          "sample": 1720
+        },
+        "fashion_model": {
+          "file": "c21f8c55-df28-46d0-86f1-7f4bd0bc6812/model.jpg",
+          "sha256": "26b5da4bea0aba9fb61c77df60c9a5587689fad902cd1f0578dbc35be52773d4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/qa.json",
+          "sample": 1720
+        },
+        "size_chart": {
+          "file": "c21f8c55-df28-46d0-86f1-7f4bd0bc6812/size-chart.jpg",
+          "sha256": "18f8111088c4f7dea6b144e5d8719702161817866eacf514b1ef7363bcfe640d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c21f8c55-df28-46d0-86f1-7f4bd0bc6812/qa.json",
+          "sample": 1720
+        }
+      },
+      "sample": 1720
+    }
+  ]
+}
