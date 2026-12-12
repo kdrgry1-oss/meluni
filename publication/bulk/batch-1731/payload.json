@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1731",
+  "created_at": "2026-12-12T21:46:05.190911+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bed0ffcd-9c0d-4344-ac90-77a7960e830d",
+      "name": "Uzun Kollu V Dantel Yakalı Düğmeli Kısa Kadife Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 75,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-front-e4457c4058d2.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-back-f83ba136140a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-model-18821bde9b84.jpg",
+        "https://modayakamoz.com/orj/janes-193612-1-66ecce227de1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193612-67f48d39d69a6e68.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193612-c1dc16e4c34721a6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193612-341d264faf3c933a.jpg",
+        {
+          "id": "a3178b5d-4fff-51e2-bcc8-15b2162e319c",
+          "url": "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-size-chart-c4a89f87c2fa.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-17T03:40:49.184273+00:00"
+        }
+      ],
+      "replace_existing_size_chart": {
+        "id": "a3178b5d-4fff-51e2-bcc8-15b2162e319c",
+        "url": "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-size-chart-c4a89f87c2fa.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-17T03:40:49.184273+00:00"
+      },
+      "expected_previous_ai_assets": {
+        "front": "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-front-e4457c4058d2.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-back-f83ba136140a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-model-18821bde9b84.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/bed0ffcd-9c0d-4344-ac90-77a7960e830d-size-chart-c4a89f87c2fa.jpg"
+      },
+      "expected_previous_publication_id": "meluni-images-20261110-v3-399",
+      "assets": {
+        "size_chart": {
+          "file": "bed0ffcd-9c0d-4344-ac90-77a7960e830d/size-chart.jpg",
+          "sha256": "38fcfd80a8ebbbdee73ab1341a412b398a128e7c7d4a4404609d34ff8c40ec52",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed0ffcd-9c0d-4344-ac90-77a7960e830d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed0ffcd-9c0d-4344-ac90-77a7960e830d/qa.json",
+          "sample": 1731
+        }
+      },
+      "sample": 1731
+    }
+  ]
+}
