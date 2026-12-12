@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1745",
+  "published_at_utc": "2026-12-12T23:59:20.718292+00:00",
+  "products": [
+    {
+      "product_id": "596f1327-b3f4-45a8-b1b1-fa61d483b14d",
+      "sample": 1745,
+      "name": "Uzun Kollu Balıkçı Yaka Midi Modal (kemersiz) Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/596f1327-b3f4-45a8-b1b1-fa61d483b14d-front-c58a73595314.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/596f1327-b3f4-45a8-b1b1-fa61d483b14d-model-88ecaf964637.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/596f1327-b3f4-45a8-b1b1-fa61d483b14d-size-chart-248c4b941483.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "97f5feee-8a59-4c2e-8cca-1a2ea961cbf1",
+      "sample": 1745,
+      "name": "Uzun Kollu Bisiklet Yakalı Mini Kadife Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/97f5feee-8a59-4c2e-8cca-1a2ea961cbf1-front-2b3626ad707a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/97f5feee-8a59-4c2e-8cca-1a2ea961cbf1-model-9324e44f0f20.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/97f5feee-8a59-4c2e-8cca-1a2ea961cbf1-size-chart-3f3aafdf7ef2.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
