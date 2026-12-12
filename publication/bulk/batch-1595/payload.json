@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1595",
+  "created_at": "2026-12-12T03:19:44.305811+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e6c47050-2955-41ef-bc6c-dc06302a86ef",
+      "name": "Uzun Kollu Bisiklet Yakalı Modal Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 50,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194061-1-8e7d3bfcabee.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194061-6563e3beed7ad935.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194061-e5e0e650dbbd8c71.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194061-920dd5dd72501bc8.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194061-920dd5dd72501bc8.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e6c47050-2955-41ef-bc6c-dc06302a86ef/front.jpg",
+          "sha256": "6b6db79679b619366b2d944e13b3c6ab1ffa0a3c2ffec24fa0a81e33f55610bc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6c47050-2955-41ef-bc6c-dc06302a86ef/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6c47050-2955-41ef-bc6c-dc06302a86ef/qa.json",
+          "sample": 1595
+        },
+        "back": {
+          "file": "e6c47050-2955-41ef-bc6c-dc06302a86ef/back.jpg",
+          "sha256": "4726a9476cefab4eaffe9afa612cb13d8f116adb1565e0e90db3b9a7ada0a73b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6c47050-2955-41ef-bc6c-dc06302a86ef/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6c47050-2955-41ef-bc6c-dc06302a86ef/qa.json",
+          "sample": 1595
+        },
+        "size_chart": {
+          "file": "e6c47050-2955-41ef-bc6c-dc06302a86ef/size-chart.jpg",
+          "sha256": "711d69e1d6c68b8d48b8f82240aa61d26a895866bb9bfa9cf7d01f0475932776",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6c47050-2955-41ef-bc6c-dc06302a86ef/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6c47050-2955-41ef-bc6c-dc06302a86ef/qa.json",
+          "sample": 1595
+        }
+      },
+      "sample": 1595
+    }
+  ]
+}
