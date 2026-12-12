@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1624",
+  "published_at_utc": "2026-12-12T06:44:23.493971+00:00",
+  "products": [
+    {
+      "product_id": "bd7a9daf-3491-48c2-8f42-8635183dc6ed",
+      "sample": 1624,
+      "name": "Uzun Kollu Yakalı Kemersiz Krep Uzun Gömlek Bluz",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/bd7a9daf-3491-48c2-8f42-8635183dc6ed-model-55060874607c.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "448ab709-754e-4b1f-9db9-7c2fef7bfb0a",
+      "sample": 1624,
+      "name": "Uzun Kollu Yakalı Önden Düğmelidetaylı Kısa Trikoton Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/448ab709-754e-4b1f-9db9-7c2fef7bfb0a-front-369885ea4da3.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/448ab709-754e-4b1f-9db9-7c2fef7bfb0a-back-faed73ef0752.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/448ab709-754e-4b1f-9db9-7c2fef7bfb0a-model-c1557bddeecf.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/448ab709-754e-4b1f-9db9-7c2fef7bfb0a-size-chart-015c3013e4ce.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
