@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1590",
+  "created_at": "2026-12-12T02:58:39.925833+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fbe04f7c-d351-440c-8eef-a7bd12c3750f",
+      "name": "Polar Dik Yaka Yarım Fermuarlı Uzun Kollu Oversize Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6af9e10804fb76af9e10804fb9.webp",
+        "https://modayakamoz.com/orj/TY6af9e108ef8b96af9e108ef8bb.webp",
+        "https://modayakamoz.com/orj/TY6af9e10a3c6c36af9e10a3c6c5.webp",
+        "https://modayakamoz.com/orj/TY6af9e10b7beb76af9e10b7beb9.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "fbe04f7c-d351-440c-8eef-a7bd12c3750f/front.jpg",
+          "sha256": "e8608c62b9312d96b38ca3ec3a0eb07b8fba7144d5df1479ebf238f5946ffa27",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbe04f7c-d351-440c-8eef-a7bd12c3750f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbe04f7c-d351-440c-8eef-a7bd12c3750f/qa.json",
+          "sample": 1590
+        },
+        "back": {
+          "file": "fbe04f7c-d351-440c-8eef-a7bd12c3750f/back.jpg",
+          "sha256": "8dde714f7f25c8a66e81d425edd695675157867250b220b9b87987ea0f3eb7ba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbe04f7c-d351-440c-8eef-a7bd12c3750f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbe04f7c-d351-440c-8eef-a7bd12c3750f/qa.json",
+          "sample": 1590
+        },
+        "fashion_model": {
+          "file": "fbe04f7c-d351-440c-8eef-a7bd12c3750f/model.jpg",
+          "sha256": "77c6dc03d1c4a2195f312193554fd1662c0a3c9d930179ca44b972bab59b371d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbe04f7c-d351-440c-8eef-a7bd12c3750f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbe04f7c-d351-440c-8eef-a7bd12c3750f/qa.json",
+          "sample": 1590
+        }
+      },
+      "sample": 1590
+    },
+    {
+      "product_id": "d265af17-a48e-4fd0-832f-e01c3d2a6f59",
+      "name": "Polar Dik Yaka Yarım Fermuarlı Uzun Kollu Oversize Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6af9e10e32fc86af9e10e32fc9.webp",
+        "https://modayakamoz.com/orj/TY6af9e10f4e6156af9e10f4e617.webp",
+        "https://modayakamoz.com/orj/TY6af9e11146ce26af9e11146ce4.webp",
+        "https://modayakamoz.com/orj/TY6af9e112ef4bc6af9e112ef4be.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d265af17-a48e-4fd0-832f-e01c3d2a6f59/front.jpg",
+          "sha256": "fa495e50f6a707a53879d62eba691df8091d3bd214fe0276341084cc3ba07456",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d265af17-a48e-4fd0-832f-e01c3d2a6f59/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d265af17-a48e-4fd0-832f-e01c3d2a6f59/qa.json",
+          "sample": 1590
+        },
+        "back": {
+          "file": "d265af17-a48e-4fd0-832f-e01c3d2a6f59/back.jpg",
+          "sha256": "9e709497d67e798e4d2225917c7d90770085690569e848d06415cd05c76e21a1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d265af17-a48e-4fd0-832f-e01c3d2a6f59/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d265af17-a48e-4fd0-832f-e01c3d2a6f59/qa.json",
+          "sample": 1590
+        },
+        "fashion_model": {
+          "file": "d265af17-a48e-4fd0-832f-e01c3d2a6f59/model.jpg",
+          "sha256": "008085f87405c3d725ae9195f23272b8a445541d84c9365f43b057f62d49d066",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d265af17-a48e-4fd0-832f-e01c3d2a6f59/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d265af17-a48e-4fd0-832f-e01c3d2a6f59/qa.json",
+          "sample": 1590
+        }
+      },
+      "sample": 1590
+    },
+    {
+      "product_id": "14c67ff1-690d-4164-aaca-bd62e908a3e4",
+      "name": "Uzun Kollu Yuvarlak Yakalı Fermuarlı Süet Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 105,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194223-1-3d1af7b6031b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194223-5ade8499a6ac1c0c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194223-532cfce3a82335fd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194223-d3dc3638054c8aa8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194223-fd6f6af96e245d6a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194223-3cf7eb6fa8030069.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194223-bf39d20e0b34eb11.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194223-bf39d20e0b34eb11.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "14c67ff1-690d-4164-aaca-bd62e908a3e4/front.jpg",
+          "sha256": "8dcdffbb58677193838ab10934a7d32b8be9ef6533a252ce22c1c8d8d5db9b4e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14c67ff1-690d-4164-aaca-bd62e908a3e4/front-master-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14c67ff1-690d-4164-aaca-bd62e908a3e4/qa.json",
+          "sample": 1590
+        },
+        "back": {
+          "file": "14c67ff1-690d-4164-aaca-bd62e908a3e4/back.jpg",
+          "sha256": "17dec9c9fe42c39c23d8874ea9ef31f772f18d1a28abcef22108c4b1f3f333b2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14c67ff1-690d-4164-aaca-bd62e908a3e4/back-master-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14c67ff1-690d-4164-aaca-bd62e908a3e4/qa.json",
+          "sample": 1590
+        },
+        "size_chart": {
+          "file": "14c67ff1-690d-4164-aaca-bd62e908a3e4/size-chart.jpg",
+          "sha256": "40a70228dde997b108a906264e25d6bd13f4f2a3326359a906c71e9a6578e332",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14c67ff1-690d-4164-aaca-bd62e908a3e4/size-chart-master-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14c67ff1-690d-4164-aaca-bd62e908a3e4/qa.json",
+          "sample": 1590
+        }
+      },
+      "sample": 1590
+    },
+    {
+      "product_id": "635f0d21-0825-495e-80da-c26b006fea0f",
+      "name": "Uzun Kollu V Yakalı Uzun Viskon Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194543-1-633c852ac945.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194543-cf9ff7164fa31071.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194543-3e882ef9e8bce871.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194543-12bb41556f4f3104.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194543-12bb41556f4f3104.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "635f0d21-0825-495e-80da-c26b006fea0f/front.jpg",
+          "sha256": "2fb7e87637de7dca67dc582672441cf4929d2b6acc93fc36a4f50a81cb4b035c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-635f0d21-0825-495e-80da-c26b006fea0f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-635f0d21-0825-495e-80da-c26b006fea0f/qa.json",
+          "sample": 1590
+        },
+        "back": {
+          "file": "635f0d21-0825-495e-80da-c26b006fea0f/back.jpg",
+          "sha256": "c66efc381fa95a2d061ca2c5865756411f90e3db830232918d73f75c123be6a8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-635f0d21-0825-495e-80da-c26b006fea0f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-635f0d21-0825-495e-80da-c26b006fea0f/qa.json",
+          "sample": 1590
+        },
+        "size_chart": {
+          "file": "635f0d21-0825-495e-80da-c26b006fea0f/size-chart.jpg",
+          "sha256": "1dea76c88ab5e3d7f43deb3149e4adb8043fbd4cdb05a61211f51f3f8ee4c367",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-635f0d21-0825-495e-80da-c26b006fea0f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-635f0d21-0825-495e-80da-c26b006fea0f/qa.json",
+          "sample": 1590
+        }
+      },
+      "sample": 1590
+    },
+    {
+      "product_id": "0c1fa4be-0d54-4ae1-8b44-7316db17ac18",
+      "name": "Tek Omuzdan Açık Kol Uçları Volanlı Büzgü Detaylı Kısa Sandy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 139,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/0c1fa4be-0d54-4ae1-8b44-7316db17ac18-front-15c2dda6c0a6.jpg",
+        "https://modayakamoz.com/orj/janes-193905-1-23c2f896ef00.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193905-1d05d4c21e71ccff.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193905-c8781644190eb043.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193905-887e5cd1d62b4781.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193905-e0d8fd86a499d02c.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193905-e0d8fd86a499d02c.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "0c1fa4be-0d54-4ae1-8b44-7316db17ac18/size-chart.jpg",
+          "sha256": "5e25e505b288230a74ef7bd7e5919360443996424527bcdb6fb24dbae2762b1d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0c1fa4be-0d54-4ae1-8b44-7316db17ac18/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0c1fa4be-0d54-4ae1-8b44-7316db17ac18/qa.json",
+          "sample": 1590
+        }
+      },
+      "sample": 1590
+    }
+  ]
+}
