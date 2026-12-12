@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1637",
+  "created_at": "2026-12-12T08:57:54.382759+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a6fbca99-32b4-4b4b-bd55-b972653e7706",
+      "name": "Uzun Kollu Dik Yakalı Düğmeli Krep Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 132,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194835-1-16613a24616f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194835-c8fc9d0ab55adb6a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194835-bfbe4e8ba7c864ae.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194835-84057702d33bf658.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194835-9776b624f3d503d2.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194835-9776b624f3d503d2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a6fbca99-32b4-4b4b-bd55-b972653e7706/front.jpg",
+          "sha256": "4cdd513326c8dc9644fae12088e19498ce9823525dabd3481474a19e514f7a79",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6fbca99-32b4-4b4b-bd55-b972653e7706/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6fbca99-32b4-4b4b-bd55-b972653e7706/qa.json",
+          "sample": 1637
+        },
+        "fashion_model": {
+          "file": "a6fbca99-32b4-4b4b-bd55-b972653e7706/model.jpg",
+          "sha256": "7965baeb623523fbf994d408b66ec40f989f8624fc3c04888a79db7b87a8262a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6fbca99-32b4-4b4b-bd55-b972653e7706/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6fbca99-32b4-4b4b-bd55-b972653e7706/qa.json",
+          "sample": 1637
+        },
+        "size_chart": {
+          "file": "a6fbca99-32b4-4b4b-bd55-b972653e7706/size-chart.jpg",
+          "sha256": "790e7b988880410c8512c114a81180ab88efc06748d062d54b4b0cae9696e888",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6fbca99-32b4-4b4b-bd55-b972653e7706/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6fbca99-32b4-4b4b-bd55-b972653e7706/qa.json",
+          "sample": 1637
+        }
+      },
+      "sample": 1637
+    }
+  ]
+}
