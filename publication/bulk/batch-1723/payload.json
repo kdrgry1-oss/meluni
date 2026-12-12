@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1723",
+  "created_at": "2026-12-12T20:35:36.486168+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "14652dfa-8ebf-4f70-9c92-269eb8a679f3",
+      "name": "Askılı V Yaka Kuş Gözü Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 132,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/0685939b6a8776ad0d17.jpeg",
+        "https://modayakamoz.com/orj/410de878fdbb37fc3c5b.jpeg",
+        "https://modayakamoz.com/orj/917a25a373cf43018373.jpeg",
+        {
+          "id": "07b6ec9e-86fe-4dca-bef9-f8a15fcd7066",
+          "url": "https://cdn.meluni.com.tr/ai-products/14652dfa-8ebf-4f70-9c92-269eb8a679f3-olcu-oto-f3c8eec9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:24:27.457033+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "07b6ec9e-86fe-4dca-bef9-f8a15fcd7066",
+          "url": "https://cdn.meluni.com.tr/ai-products/14652dfa-8ebf-4f70-9c92-269eb8a679f3-olcu-oto-f3c8eec9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:24:27.457033+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "assets": {
+        "fashion_model": {
+          "file": "14652dfa-8ebf-4f70-9c92-269eb8a679f3/model.jpg",
+          "sha256": "c2b6e3743c63212e0b057afccd25d90b7502c7bd9f1bdd55acb8ccc2064e3515",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14652dfa-8ebf-4f70-9c92-269eb8a679f3/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14652dfa-8ebf-4f70-9c92-269eb8a679f3/qa.json",
+          "sample": 1723
+        },
+        "size_chart": {
+          "file": "14652dfa-8ebf-4f70-9c92-269eb8a679f3/size-chart.jpg",
+          "sha256": "961cd4b8d48411f33ff4e7f6a2940ab49e668efc3002fe93ca4264276d98386c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14652dfa-8ebf-4f70-9c92-269eb8a679f3/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-14652dfa-8ebf-4f70-9c92-269eb8a679f3/qa.json",
+          "sample": 1723
+        }
+      },
+      "sample": 1723
+    }
+  ]
+}
