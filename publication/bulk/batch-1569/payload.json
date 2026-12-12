@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1569",
+  "created_at": "2026-12-12T00:18:53.699441+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "74f69e12-793e-48a2-ab1f-9e90ab160fc2",
+      "name": "Dantel Detaylı V Yaka Arkası Kaşmir Dokulu Uzun Kollu Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69d3f0996ff8f69d3f0996ff90.webp",
+        "https://modayakamoz.com/orj/TY69d3f09c2ef5069d3f09c2ef53.webp",
+        "https://modayakamoz.com/orj/TY69d3f09e2faba69d3f09e2fabd.webp",
+        "https://modayakamoz.com/orj/TY69d3f0a043c9c69d3f0a043c9f.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "74f69e12-793e-48a2-ab1f-9e90ab160fc2/front.jpg",
+          "sha256": "0bc87c14ece6d4d889d745d36ef9865685436bb5661b1da522e95c59269c38d7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-74f69e12-793e-48a2-ab1f-9e90ab160fc2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-74f69e12-793e-48a2-ab1f-9e90ab160fc2/qa.json",
+          "sample": 1569
+        },
+        "back": {
+          "file": "74f69e12-793e-48a2-ab1f-9e90ab160fc2/back.jpg",
+          "sha256": "0f23b58d48e2ae3398093a8fc25650511af4394c48ee9300ea2fc30762a820e8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-74f69e12-793e-48a2-ab1f-9e90ab160fc2/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-74f69e12-793e-48a2-ab1f-9e90ab160fc2/qa.json",
+          "sample": 1569
+        },
+        "fashion_model": {
+          "file": "74f69e12-793e-48a2-ab1f-9e90ab160fc2/model.jpg",
+          "sha256": "e3123419e91f561d0ed1242aa0ad19167a3af04ef098bea23dd7159b1e680476",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-74f69e12-793e-48a2-ab1f-9e90ab160fc2/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-74f69e12-793e-48a2-ab1f-9e90ab160fc2/qa.json",
+          "sample": 1569
+        }
+      },
+      "sample": 1569
+    }
+  ]
+}
