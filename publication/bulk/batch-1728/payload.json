@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1728",
+  "created_at": "2026-12-12T21:15:36.071540+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8c9778c8-efe8-484a-b85b-7dfe194848b8",
+      "name": "Askılı V Yakalı Sandy Bluz ve Desenli Short Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 27,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/8c9778c8-efe8-484a-b85b-7dfe194848b8/8c9778c8-efe8-484a-b85b-7dfe194848b8-hd0-816021d2.jpg",
+        "https://cdn.meluni.com.tr/products/8c9778c8-efe8-484a-b85b-7dfe194848b8/8c9778c8-efe8-484a-b85b-7dfe194848b8-hd1-7e583e6f.jpg",
+        {
+          "id": "4e398c51-e412-4e85-9f2e-8259025ba418",
+          "url": "https://cdn.meluni.com.tr/ai-products/726d0086-d11b-492b-8dd4-23116500c3a0-olcu-oto-ada0ccfb.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:18.134898+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "4e398c51-e412-4e85-9f2e-8259025ba418",
+          "url": "https://cdn.meluni.com.tr/ai-products/726d0086-d11b-492b-8dd4-23116500c3a0-olcu-oto-ada0ccfb.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:18.134898+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "assets": {
+        "front": {
+          "file": "8c9778c8-efe8-484a-b85b-7dfe194848b8/front.jpg",
+          "sha256": "87fe0b02be139dd6badc44ac04dc7a3e20129d70419eecd1632ccd8196ef3753",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/qa.json",
+          "sample": 1728
+        },
+        "back": {
+          "file": "8c9778c8-efe8-484a-b85b-7dfe194848b8/back.jpg",
+          "sha256": "ca952d39357bccc3ef5de3590ee4f287c2e7ced533bc6acf929213e1e7ba860a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/qa.json",
+          "sample": 1728
+        },
+        "fashion_model": {
+          "file": "8c9778c8-efe8-484a-b85b-7dfe194848b8/model.jpg",
+          "sha256": "cdaa17df3a7634e3b90fcb2bb108abf5b80015e46f6f203f1af73c20c1142e56",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/qa.json",
+          "sample": 1728
+        },
+        "size_chart": {
+          "file": "8c9778c8-efe8-484a-b85b-7dfe194848b8/size-chart.jpg",
+          "sha256": "2f04579a7bb3af9d8178dbfd367c4f070dc2513b8b6aa6343f73f81f7002c631",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c9778c8-efe8-484a-b85b-7dfe194848b8/qa.json",
+          "sample": 1728
+        }
+      },
+      "sample": 1728
+    }
+  ]
+}
