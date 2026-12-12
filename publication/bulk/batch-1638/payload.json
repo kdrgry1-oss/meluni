@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1638",
+  "created_at": "2026-12-12T09:07:55.788115+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9e628612-30a6-4403-8ca9-95a89e49b24f",
+      "name": "Uzun Kollu Kruvaze Yakalı Eteği Asimetrik Detaylı Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 92,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193672-1-d370ef3c29c1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193672-8873987ec951dfd6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193672-31a5e61270b3a5ea.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193672-47ddbd5df2a5bc35.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193672-47ddbd5df2a5bc35.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9e628612-30a6-4403-8ca9-95a89e49b24f/front.jpg",
+          "sha256": "502bda621d6371508438ff115b45fda314d41f50692e81815c8afa0dbcf65c8a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e628612-30a6-4403-8ca9-95a89e49b24f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e628612-30a6-4403-8ca9-95a89e49b24f/qa.json",
+          "sample": 1638
+        },
+        "back": {
+          "file": "9e628612-30a6-4403-8ca9-95a89e49b24f/back.jpg",
+          "sha256": "e6b082f852dd43a6d89f2276317635996b56d95fb4f87c5ab6d839feb3be0702",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e628612-30a6-4403-8ca9-95a89e49b24f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e628612-30a6-4403-8ca9-95a89e49b24f/qa.json",
+          "sample": 1638
+        },
+        "size_chart": {
+          "file": "9e628612-30a6-4403-8ca9-95a89e49b24f/size-chart.jpg",
+          "sha256": "fa0560c22e68864eeafc134548c8dd0f266677bd14b15f09789e9446b8ce2f04",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e628612-30a6-4403-8ca9-95a89e49b24f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e628612-30a6-4403-8ca9-95a89e49b24f/qa.json",
+          "sample": 1638
+        }
+      },
+      "sample": 1638
+    }
+  ]
+}
