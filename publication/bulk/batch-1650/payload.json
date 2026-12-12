@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1650",
+  "created_at": "2026-12-12T10:39:20.145352+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0cae91c2-b301-44ca-8cdf-1b68e3c9911e",
+      "name": "Truvakar Kollu V Yakalı Bağlamalı Desenli Şardonlu Mikro Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 52,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193643-1-eb1aed1e0b56.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193643-d774f956eb9d1547.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193643-eb1aed1e0b5626a8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193643-73abd9876d9fa311.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193643-c6411e3407453cd8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193643-77091aaf4763c8f2.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193643-77091aaf4763c8f2.jpg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "0cae91c2-b301-44ca-8cdf-1b68e3c9911e/model.jpg",
+          "sha256": "9329615fe9aab2e49c68684877cc94aa45a837c8545d427962f671dd04098532",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cae91c2-b301-44ca-8cdf-1b68e3c9911e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cae91c2-b301-44ca-8cdf-1b68e3c9911e/qa.json",
+          "sample": 1650
+        },
+        "size_chart": {
+          "file": "0cae91c2-b301-44ca-8cdf-1b68e3c9911e/size-chart.jpg",
+          "sha256": "4efecc2e34de5326bf14e60077fb5abda6d7e5f758834610af92aa947e087152",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cae91c2-b301-44ca-8cdf-1b68e3c9911e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cae91c2-b301-44ca-8cdf-1b68e3c9911e/qa.json",
+          "sample": 1650
+        }
+      },
+      "sample": 1650
+    }
+  ]
+}
