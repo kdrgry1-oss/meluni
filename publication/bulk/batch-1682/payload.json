@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1682",
+  "created_at": "2026-12-12T15:14:08.060287+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "57aafa57-3cc5-4fe2-9bfc-a086b3d323d2",
+      "name": "Uzun Kollu Beli Büzgülü Derin Yırtmaç Detaylı Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 113,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193149-1-8d2d0f1cdb6d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193149-f67b656b4438a431.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193149-bc73b17ec2bfcb62.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193149-af7b6afbe3bd3c1f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193149-26897ea0d14bef4e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193149-cfa56f73c40d7a5e.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193149-cfa56f73c40d7a5e.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/front.jpg",
+          "sha256": "1718e0f2052cb5e3c59aefce36823826309924b8dbef40440b38b0222bc83221",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/qa.json",
+          "sample": 1682
+        },
+        "back": {
+          "file": "57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/back.jpg",
+          "sha256": "46a0874ea788c3733be3f3d628f69b7379a552d4f4e38fc64cc27a1a20c22025",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/qa.json",
+          "sample": 1682
+        },
+        "size_chart": {
+          "file": "57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/size-chart.jpg",
+          "sha256": "4bcc7fe77c0b72f2330e0c96a2517c10b7537aa4b593ea16b141fd413c8291a4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-57aafa57-3cc5-4fe2-9bfc-a086b3d323d2/qa.json",
+          "sample": 1682
+        }
+      },
+      "sample": 1682
+    }
+  ]
+}
