@@ -199,7 +199,7 @@ async def main(payload_file, assets_root, result_file):
                         conflicting_chart_without_replacement=(
                             p.get('remove_verified_conflicting_source_chart_without_replacement') is True and
                             'size_chart' not in urls and
-                            {v for v in VIEWS if v in urls}=={'front','back','fashion_model'} and
+                            {v for v in VIEWS if v in urls} in ({'front','back','fashion_model'},{'front','fashion_model'}) and
                             isinstance(p.get('source_chart_conflict_reason'),str) and
                             bool(p['source_chart_conflict_reason'].strip()) and
                             all(isinstance(x,str) and x.startswith('https://modayakamoz.com/orj/') for x in obsolete))
