@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1733",
+  "created_at": "2026-12-12T22:01:09.403409+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b943c1a7-6ac9-4e97-bf25-2d98c5e1e1cd",
+      "name": "Uzun Kollu Yakalı Düğmeli Beli Metal Kemerli Dokuma Maksi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 57,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8e1edf1d521125e8f0cb.jpeg",
+        "https://modayakamoz.com/orj/5e55ccb67ca1a70f86cc.jpeg",
+        "https://modayakamoz.com/orj/8211dad1cb7896587307.jpeg",
+        "https://modayakamoz.com/orj/e8250fbed3eb35c697b3.jpeg",
+        "https://modayakamoz.com/orj/d78e48535275fdd4cb7b.jpeg",
+        "https://modayakamoz.com/orj/aa48aaa72cc800f0c4d4.jpeg",
+        "https://modayakamoz.com/orj/9aadc7f9cde145baed7e.jpeg",
+        "https://modayakamoz.com/orj/83c174c06cbd8d3fbe26.jpeg",
+        "https://modayakamoz.com/orj/e9117fb4b46dd8c4e740.jpeg",
+        "https://modayakamoz.com/orj/be7a8fe207b34c618f91.jpeg",
+        "https://modayakamoz.com/orj/bcf3e1d1fd19b41ea0d9.jpeg",
+        "https://modayakamoz.com/orj/93c3d4e288e02ced3f15.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/9aadc7f9cde145baed7e.jpeg"
+      ],
+      "remove_verified_conflicting_source_chart_without_replacement": true,
+      "source_chart_conflict_reason": "Canlı varyant bedenleri S, M, L; kaynak turuncu tablo bedenleri S-M, L-XL, 2XL-3XL. Ayrı kanıtla bu grupların mevcut varyantlarla eşleştiği doğrulanamadı. Tablo sayıları kaynakla aynı olsa da bu ürün için beden eşlemesi güvenilir değil; yayımlanmayacak.",
+      "assets": {
+        "front": {
+          "file": "b943c1a7-6ac9-4e97-bf25-2d98c5e1e1cd/front.jpg",
+          "sha256": "b1f0a26776e36679081cd0261856ddf333fc7e2091ba50f3d8ea7ed851602cc5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b943c1a7-6ac9-4e97-bf25-2d98c5e1e1cd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b943c1a7-6ac9-4e97-bf25-2d98c5e1e1cd/qa.json",
+          "sample": 1733
+        },
+        "fashion_model": {
+          "file": "b943c1a7-6ac9-4e97-bf25-2d98c5e1e1cd/model.jpg",
+          "sha256": "86cbd0848ccb46ce65c6ffca4b936f9209c08d9aa75fac4dc392e8e0dc1c9c11",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b943c1a7-6ac9-4e97-bf25-2d98c5e1e1cd/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b943c1a7-6ac9-4e97-bf25-2d98c5e1e1cd/qa.json",
+          "sample": 1733
+        }
+      },
+      "sample": 1733
+    }
+  ]
+}
