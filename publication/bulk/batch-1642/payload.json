@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1642",
+  "created_at": "2026-12-12T09:48:46.029498+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f424f46d-833f-48dc-bd9f-f60abb7501b7",
+      "name": "Uzun Kollu Tek Omuzdan Açık Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 107,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193603-1-46fd2435e5a5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193603-4badaaca67e9889b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193603-46fd2435e5a5529e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193603-8efd8f40dcc6dc44.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193603-d6c273b9386f365a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193603-1a24f36b205959c2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193603-754e16c0c717099d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193603-1a24f36b205959c2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193603-754e16c0c717099d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "f424f46d-833f-48dc-bd9f-f60abb7501b7/front.jpg",
+          "sha256": "6790d14a396e4cadf7cc9be7da0fba420821f635cfa0fac51268f4df3f28f965",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f424f46d-833f-48dc-bd9f-f60abb7501b7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f424f46d-833f-48dc-bd9f-f60abb7501b7/qa.json",
+          "sample": 1642
+        },
+        "size_chart": {
+          "file": "f424f46d-833f-48dc-bd9f-f60abb7501b7/size-chart.jpg",
+          "sha256": "f25eeb933c4eb741a3588135e3566aeb046ce3b04e15474f4b590cc2e4b6349a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f424f46d-833f-48dc-bd9f-f60abb7501b7/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f424f46d-833f-48dc-bd9f-f60abb7501b7/qa.json",
+          "sample": 1642
+        }
+      },
+      "sample": 1642
+    }
+  ]
+}
