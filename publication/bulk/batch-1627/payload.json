@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1627",
+  "created_at": "2026-12-12T07:12:49.500720+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fbf2925b-940c-455f-bd2d-3aba830f4440",
+      "name": "Uzun Kollu V Yakalı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 161,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193841-1-d0d0b0c0d486.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193841-403addca1bb843e3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193841-7e0a1824e22c5500.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193841-add404a12db88cdc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193841-bc2d8cf7a1b9a2be.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193841-add404a12db88cdc.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "fbf2925b-940c-455f-bd2d-3aba830f4440/size-chart.jpg",
+          "sha256": "6829ef3b1bab750985c0ff0ccc5bce323ef06d6f08c43ca6fff7ff6ac95d0f70",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbf2925b-940c-455f-bd2d-3aba830f4440/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbf2925b-940c-455f-bd2d-3aba830f4440/qa.json",
+          "sample": 1627
+        }
+      },
+      "sample": 1627
+    }
+  ]
+}
