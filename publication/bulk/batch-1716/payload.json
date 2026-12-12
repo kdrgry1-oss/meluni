@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1716",
+  "created_at": "2026-12-12T19:27:17.803490+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "cf685827-bd20-4aa1-a09d-37eba8b8ade5",
+      "name": "Omuzlardan Açık Uzun Kollu V Yakalı Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 166,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193468-1-2412929820eb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193468-3595a0be794cd779.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193468-99da6aa589f482c5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193468-06dd0c1fdf251c29.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193468-4841675b126808b9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193468-0c7be2be685a6970.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193468-0ce79064de5c6f04.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193468-0ce79064de5c6f04.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "cf685827-bd20-4aa1-a09d-37eba8b8ade5/front.jpg",
+          "sha256": "3d5df594771449162458aadae052a621166befd0aa787c9737569eed801dae7d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf685827-bd20-4aa1-a09d-37eba8b8ade5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf685827-bd20-4aa1-a09d-37eba8b8ade5/qa.json",
+          "sample": 1716
+        },
+        "fashion_model": {
+          "file": "cf685827-bd20-4aa1-a09d-37eba8b8ade5/model.jpg",
+          "sha256": "5d828d725373e03f6b566f982a20a1568f266efac8b6656a50ab9e0f40dde9b4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf685827-bd20-4aa1-a09d-37eba8b8ade5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf685827-bd20-4aa1-a09d-37eba8b8ade5/qa.json",
+          "sample": 1716
+        },
+        "size_chart": {
+          "file": "cf685827-bd20-4aa1-a09d-37eba8b8ade5/size-chart.jpg",
+          "sha256": "e019429340cb844277ac3d685d2baa91a24d2cd9d5a69d3d2b14b4b8dc823dd8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf685827-bd20-4aa1-a09d-37eba8b8ade5/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf685827-bd20-4aa1-a09d-37eba8b8ade5/qa.json",
+          "sample": 1716
+        }
+      },
+      "sample": 1716
+    }
+  ]
+}
