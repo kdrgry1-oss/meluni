@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "id": "a1a585c0-157b-4982-b253-096c8cac37d8",
+      "name": "Keten Bel Lastikli Şort",
+      "description_prefix": "<p>Erkek Keten Kumaş Cepli Rahat Kesim Bel Lastikli Şort - Gri</p>"
+    },
+    {
+      "id": "476d51b2-25b2-4f75-b07d-fe0e53ab77e5",
+      "name": "Keten Bel Lastikli Şort",
+      "description_prefix": "<p>Erkek Keten Kumaş Cepli Rahat Kesim Bel Lastikli Şort - Lacivert</p>"
+    },
+    {
+      "id": "e7650249-1213-437f-b85c-07ba1b617eec",
+      "name": "Keten Bel Lastikli Şort",
+      "description_prefix": "<p>Erkek Keten Kumaş Cepli Rahat Kesim Bel Lastikli Şort - Beyaz</p>"
+    },
+    {
+      "id": "a56c930e-e6e2-4af1-8118-c3b2a7c652a1",
+      "name": "Keten Bel Lastikli Şort",
+      "description_prefix": "<p>Erkek Keten Kumaş Cepli Rahat Kesim Bel Lastikli Şort - Mint Yeşili</p>"
+    }
+  ]
+}
