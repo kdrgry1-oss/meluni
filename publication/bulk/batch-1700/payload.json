@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1700",
+  "created_at": "2026-12-12T17:36:51.056853+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "151a1054-edcb-443d-9c4b-7a4dca65010c",
+      "name": "Su İtici Saten Astarlı Fermuarlı Cepli Regular Fit Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 1100,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aee12604c8e06aee12604c8e2.webp",
+        "https://modayakamoz.com/orj/TY6aee1261934226aee126193424.webp",
+        "https://modayakamoz.com/orj/TY6aee12633f2be6aee12633f2c0.webp",
+        "https://modayakamoz.com/orj/TY6aee12651290e6aee126512910.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "151a1054-edcb-443d-9c4b-7a4dca65010c/front.jpg",
+          "sha256": "7dc68821bd5a86da3b3ec7d91a414b6eeafe19c01dc103c36091e8db1fd377d5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-151a1054-edcb-443d-9c4b-7a4dca65010c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-151a1054-edcb-443d-9c4b-7a4dca65010c/qa.json",
+          "sample": 1700
+        },
+        "back": {
+          "file": "151a1054-edcb-443d-9c4b-7a4dca65010c/back.jpg",
+          "sha256": "4e8eabe625cd5d45770f43b11714ddf55c30c758a0efe05ca9a52425f1320dbd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-151a1054-edcb-443d-9c4b-7a4dca65010c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-151a1054-edcb-443d-9c4b-7a4dca65010c/qa.json",
+          "sample": 1700
+        },
+        "fashion_model": {
+          "file": "151a1054-edcb-443d-9c4b-7a4dca65010c/model.jpg",
+          "sha256": "69ad0a9a9ba014f0ca95fbaef3092efba6a6b6668e291dbbbd0d5fef28cd7c62",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-151a1054-edcb-443d-9c4b-7a4dca65010c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-151a1054-edcb-443d-9c4b-7a4dca65010c/qa.json",
+          "sample": 1700
+        }
+      },
+      "sample": 1700
+    }
+  ]
+}
