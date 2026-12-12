@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1667",
+  "created_at": "2026-12-12T12:59:26.770196+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "18f3cbee-5c1b-4d8f-85bc-b511a0fec99a",
+      "name": "Uzun Kollu Yakalı Düğmeli Asimetrık Detaylı Uzun Aerobin Gömlek Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 39,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193514-1-cfc335f3a36b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193514-2a1534c7888f7ef1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193514-ba2ca78bc4fa8d3e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193514-481dbd52a59c4387.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193514-8c50e30405230a29.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193514-481dbd52a59c4387.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/front.jpg",
+          "sha256": "958f8407c1ae5e749336cec8e1538a5b9b2e2dcfa40c1cc90b19e8a797cdbdca",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/qa.json",
+          "sample": 1667
+        },
+        "fashion_model": {
+          "file": "18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/model.jpg",
+          "sha256": "e79d1cfeb4ad814d91907ff3e9c783f1ed7e09fd2aa1cdc374824aa0c1f6b939",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/qa.json",
+          "sample": 1667
+        },
+        "size_chart": {
+          "file": "18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/size-chart.jpg",
+          "sha256": "76f3c068760323588ec3af69c3fabf53716aa94bf849a1a921bd4453d2feb429",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-18f3cbee-5c1b-4d8f-85bc-b511a0fec99a/qa.json",
+          "sample": 1667
+        }
+      },
+      "sample": 1667
+    }
+  ]
+}
