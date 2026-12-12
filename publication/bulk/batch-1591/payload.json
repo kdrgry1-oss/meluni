@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1591",
+  "created_at": "2026-12-12T03:03:36.054050+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4f0000f8-df1d-480b-b0b5-363ede14fce9",
+      "name": "Uzun Kollu Balıkçı Yakalı Göğüsü Drape Detaylı Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 67,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193918-1-9c44a9a58646.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193918-78ec320f2c354e8f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193918-692629c2127893a2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193918-a5482faa3e9a0f1f.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193918-a5482faa3e9a0f1f.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "4f0000f8-df1d-480b-b0b5-363ede14fce9/size-chart.jpg",
+          "sha256": "83379883d4450c4cedeefb99e229853795a730fad3a7049cf34655cc2b88dc38",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f0000f8-df1d-480b-b0b5-363ede14fce9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f0000f8-df1d-480b-b0b5-363ede14fce9/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "2699e6a3-bf9c-4ef9-9309-163af3cd337d",
+      "name": "Uzun Kollu Bisiklet Yakalı Dantelli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 65,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192922-1-d33c69e26f.jpg",
+        "https://modayakamoz.com/orj/janes-192922-2-563f7aae16.jpg",
+        "https://modayakamoz.com/orj/janes-192922-3-6954b96867.jpg",
+        "https://modayakamoz.com/orj/janes-192922-4-19d716dc3a.jpg",
+        "https://modayakamoz.com/orj/janes-192922-8-00bf8eaedc.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192922-8-00bf8eaedc.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "2699e6a3-bf9c-4ef9-9309-163af3cd337d/size-chart.jpg",
+          "sha256": "47d60e5db126424b98eb366402e84566806aae406896583ab28bf32a248c4523",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2699e6a3-bf9c-4ef9-9309-163af3cd337d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2699e6a3-bf9c-4ef9-9309-163af3cd337d/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "7ba9678c-49ce-483d-b1f5-14858122ddf2",
+      "name": "Uzun Kollu Kruvaze Yakalı Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 71,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194290-1-10ffd2dc6762.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194290-ae3a4a0f276de9aa.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194290-e206273eca23b7b8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194290-60124896d718cce1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194290-94b994882486642a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194290-0c8f487df0086779.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194290-0c8f487df0086779.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "7ba9678c-49ce-483d-b1f5-14858122ddf2/size-chart.jpg",
+          "sha256": "727d139ae1fb3e6f1b23e9e45da557b83a90c2f7820473e1f0fcf1e581f56c69",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ba9678c-49ce-483d-b1f5-14858122ddf2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ba9678c-49ce-483d-b1f5-14858122ddf2/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "f0929cf3-7e88-4f2d-8ed3-288f0606eb00",
+      "name": "Uzun Kollu Balıkçı Yakalı Göğüsü Drape Detaylı Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 56,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193919-1-84cafdd1f951.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193919-ad439b0482fde751.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193919-497334af970bba64.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193919-a5482faa3e9a0f1f.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193919-a5482faa3e9a0f1f.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "f0929cf3-7e88-4f2d-8ed3-288f0606eb00/size-chart.jpg",
+          "sha256": "83379883d4450c4cedeefb99e229853795a730fad3a7049cf34655cc2b88dc38",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0929cf3-7e88-4f2d-8ed3-288f0606eb00/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f0929cf3-7e88-4f2d-8ed3-288f0606eb00/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "b82106ca-6b4a-43cb-b34a-bd77884b7068",
+      "name": "Uzun Kollu Bisiklet Yakalı Dantelli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 161,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192635-1-b741f7c27c.jpg",
+        "https://modayakamoz.com/orj/janes-192635-2-6e68bf1f95.jpg",
+        "https://modayakamoz.com/orj/janes-192635-3-869750fad0.jpg",
+        "https://modayakamoz.com/orj/janes-192635-4-2e4d31106f.jpg",
+        "https://modayakamoz.com/orj/janes-192635-8-f0b0f08b96.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192635-8-f0b0f08b96.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "b82106ca-6b4a-43cb-b34a-bd77884b7068/size-chart.jpg",
+          "sha256": "47d60e5db126424b98eb366402e84566806aae406896583ab28bf32a248c4523",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b82106ca-6b4a-43cb-b34a-bd77884b7068/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b82106ca-6b4a-43cb-b34a-bd77884b7068/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "52dec8ae-debf-427b-8274-3ada04d3c3a1",
+      "name": "Yuvarlak Yakalı Dantelli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 74,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194424-1-4224012e444b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194424-1e1cfe6dc2830ef0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194424-52759cc25f4f8e7f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194424-ce22bc0c0e654fca.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194424-8868a511f1da8a35.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194424-9acbaf2c70e49141.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194424-f2ff7e6556287b98.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194424-f2ff7e6556287b98.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "52dec8ae-debf-427b-8274-3ada04d3c3a1/size-chart.jpg",
+          "sha256": "6ef5c9d85d0bd2078c31f6a8e4e5cc42829cede54f7c6b18d6c7746bf9dfbf52",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-52dec8ae-debf-427b-8274-3ada04d3c3a1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-52dec8ae-debf-427b-8274-3ada04d3c3a1/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "b79088f1-ccc7-488e-85cd-4dcbd4ecf372",
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Şeritli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 38,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193923-1-6c50154c6291.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-4ca7e3caf78d0455.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-3f991c5db747622a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-bb3a900348721b38.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-e246a2a0695d8f1d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-ed05c924d4536a3b.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193923-ed05c924d4536a3b.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "b79088f1-ccc7-488e-85cd-4dcbd4ecf372/size-chart.jpg",
+          "sha256": "f200736edc77d35ea80b3abe1f7a11d0d97bf8348d09e120ea0b3cedbb7e02bc",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "d814e6a8-ee7a-4269-a2cb-71ce01981757",
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Şeritli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 44,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193922-1-3b073be64680.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193922-6d88d0fcd5900a4f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193922-4afccd2306f47a19.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193922-bb3a900348721b38.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193922-bb3a900348721b38.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "d814e6a8-ee7a-4269-a2cb-71ce01981757/size-chart.jpg",
+          "sha256": "f200736edc77d35ea80b3abe1f7a11d0d97bf8348d09e120ea0b3cedbb7e02bc",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "4209b733-12ca-47ec-afee-9fbc5d3ece25",
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Şeritli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 155,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193921-1-6766b107afb4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193921-4ca7e3caf78d0455.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193921-3f991c5db747622a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193921-bb3a900348721b38.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193921-bb3a900348721b38.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "4209b733-12ca-47ec-afee-9fbc5d3ece25/size-chart.jpg",
+          "sha256": "f200736edc77d35ea80b3abe1f7a11d0d97bf8348d09e120ea0b3cedbb7e02bc",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4209b733-12ca-47ec-afee-9fbc5d3ece25/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4209b733-12ca-47ec-afee-9fbc5d3ece25/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "f140c5ca-f920-4728-bf3e-96f2be6256e9",
+      "name": "Uzun Kollu Bisiklet Yakalı Dantelli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 83,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192850-1-01d9942e57.jpg",
+        "https://modayakamoz.com/orj/janes-192850-2-ad500a4ad1.jpg",
+        "https://modayakamoz.com/orj/janes-192850-3-76d08c1bf1.jpg",
+        "https://modayakamoz.com/orj/janes-192850-4-c08e9cb4f8.jpg",
+        "https://modayakamoz.com/orj/janes-192850-8-8558c1cbc0.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192850-8-8558c1cbc0.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "f140c5ca-f920-4728-bf3e-96f2be6256e9/size-chart.jpg",
+          "sha256": "47d60e5db126424b98eb366402e84566806aae406896583ab28bf32a248c4523",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f140c5ca-f920-4728-bf3e-96f2be6256e9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f140c5ca-f920-4728-bf3e-96f2be6256e9/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "377c41d9-a9d4-42b4-9d89-714d35282839",
+      "name": "Uzun Kollu, Kolları Tül Detaylı Fermuarlı Modal Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 152,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194272-1-2e64574b37c4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194272-b0f47a7e24518a3e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194272-0844832b4ffc015e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194272-827f2aebf929ba7e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194272-927f9d9b71ba4391.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194272-97949f07e429f111.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194272-97949f07e429f111.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "377c41d9-a9d4-42b4-9d89-714d35282839/size-chart.jpg",
+          "sha256": "b54d9163cc7a5569cf798223703d7267cc09bba79b9aa8193979bdf940c57b4d",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-377c41d9-a9d4-42b4-9d89-714d35282839/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-377c41d9-a9d4-42b4-9d89-714d35282839/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    },
+    {
+      "product_id": "7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a",
+      "name": "Uzun Kollu Yuvarlak Yakalı Tül Detaylı Krep Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 55,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192977-1-d7ee029806.jpg",
+        "https://modayakamoz.com/orj/janes-192977-2-71b1575a79.jpg",
+        "https://modayakamoz.com/orj/janes-192977-3-9543e84485.jpg",
+        "https://modayakamoz.com/orj/janes-192977-7-5a321d1af1.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192977-7-5a321d1af1.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/front.jpg",
+          "sha256": "eb7bf31599c4aa1996fc9e7d27a2fe63f7ed0658a56d8ef70a17880b21baae90",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/qa.json",
+          "sample": 1591
+        },
+        "back": {
+          "file": "7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/back.jpg",
+          "sha256": "b850103bc2bdc7b37c3691165d26c178b83ba116e0dfdedebd55b857e9b22816",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/qa.json",
+          "sample": 1591
+        },
+        "fashion_model": {
+          "file": "7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/model.jpg",
+          "sha256": "6be5576cfac5a17e67f5f465382e618ffa12de65ce15d1d3edafc7a3d36a147d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/qa.json",
+          "sample": 1591
+        },
+        "size_chart": {
+          "file": "7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/size-chart.jpg",
+          "sha256": "499be192e501297080b872812b2450465bf4c1ae70b653cbb6cf7c910169f06d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a791dc0-d7cf-43d5-b7fc-e5ff6bbc149a/qa.json",
+          "sample": 1591
+        }
+      },
+      "sample": 1591
+    }
+  ]
+}
