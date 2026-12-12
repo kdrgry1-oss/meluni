@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1592",
+  "created_at": "2026-12-12T03:06:47.605020+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4f83cdfa-fa16-46a6-9103-919d99e9cb8c",
+      "name": "Uzun Kollu Yuvarlak Yakalı Tül Detaylı Krep Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192412-1-1e38c9fea8.jpg",
+        "https://modayakamoz.com/orj/janes-192412-2-d21fe742e1.jpg",
+        "https://modayakamoz.com/orj/janes-192412-3-03823b6306.jpg",
+        "https://modayakamoz.com/orj/janes-192412-6-822bea5a2d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192412-6-822bea5a2d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4f83cdfa-fa16-46a6-9103-919d99e9cb8c/front.jpg",
+          "sha256": "c47530bfb409f480d77ce910e4bc52a6db49abb8f1791e567e0fd663568a28e1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f83cdfa-fa16-46a6-9103-919d99e9cb8c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f83cdfa-fa16-46a6-9103-919d99e9cb8c/qa.json",
+          "sample": 1592
+        },
+        "back": {
+          "file": "4f83cdfa-fa16-46a6-9103-919d99e9cb8c/back.jpg",
+          "sha256": "9f5848d3a554f8791bf5c646428aea4b5d2d2bdfee55d08e707fe570286c9e9e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f83cdfa-fa16-46a6-9103-919d99e9cb8c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f83cdfa-fa16-46a6-9103-919d99e9cb8c/qa.json",
+          "sample": 1592
+        },
+        "size_chart": {
+          "file": "4f83cdfa-fa16-46a6-9103-919d99e9cb8c/size-chart.jpg",
+          "sha256": "499be192e501297080b872812b2450465bf4c1ae70b653cbb6cf7c910169f06d",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f83cdfa-fa16-46a6-9103-919d99e9cb8c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f83cdfa-fa16-46a6-9103-919d99e9cb8c/qa.json",
+          "sample": 1592
+        }
+      },
+      "sample": 1592
+    }
+  ]
+}
