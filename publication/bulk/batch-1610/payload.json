@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1610",
+  "created_at": "2026-12-12T04:41:28.984387+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6",
+      "name": "Uzun Kollu Düğmeli Kapitone Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 26,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194935-1-0613c9195235.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-c1a7673f47a8d8a8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-3236b40336f0a0ae.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-a40aa777a9e120ea.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-baf055425b465db8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-3347226adc16354a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-3086a4e5cc3fbf90.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-fc013ca56d0f0969.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194935-84aa714ac6dfad01.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194935-fc013ca56d0f0969.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/front.jpg",
+          "sha256": "91e9af54ad901489c5e65593310061891d67bbc7473a4997b93cac45dc8c093c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/qa.json",
+          "sample": 1610
+        },
+        "back": {
+          "file": "fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/back.jpg",
+          "sha256": "60e28b0ad4ce1cc194fd1399b4226e2aaefd8c774ee6a5c2b9e34748f3aaf93e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/qa.json",
+          "sample": 1610
+        },
+        "size_chart": {
+          "file": "fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/size-chart.jpg",
+          "sha256": "b603533e28be19faeeb95767db863891a4c33efc5f1268a4e55095d4edc16510",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd4afe6b-0f6d-40d7-9ed8-13e3aa3a52c6/qa.json",
+          "sample": 1610
+        }
+      },
+      "sample": 1610
+    }
+  ]
+}
