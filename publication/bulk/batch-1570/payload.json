@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1570",
+  "created_at": "2026-12-12T00:28:28.442376+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "67586254-9831-4d99-8ef9-0a132a7e7d3f",
+      "name": "Uzun Kollu Yuvarlak Derin Yakalı Düğmeli Waffle Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 135,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195018-1-007f13886902.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195018-f2e07113bfa1adec.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195018-82b94b0a6ef06f5e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195018-765229dc1d2cb4b9.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195018-765229dc1d2cb4b9.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "67586254-9831-4d99-8ef9-0a132a7e7d3f/front.jpg",
+          "sha256": "f3af99d971de1ff8a043b5af59e5adcfe9dbeb895cbd7acb9e4fac6098321b48",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67586254-9831-4d99-8ef9-0a132a7e7d3f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67586254-9831-4d99-8ef9-0a132a7e7d3f/qa.json",
+          "sample": 1570
+        },
+        "back": {
+          "file": "67586254-9831-4d99-8ef9-0a132a7e7d3f/back.jpg",
+          "sha256": "0102c022f3487f90eefa83bcd5483cae3632ddc01a5eb6fc68b40c768b3530b0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67586254-9831-4d99-8ef9-0a132a7e7d3f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67586254-9831-4d99-8ef9-0a132a7e7d3f/qa.json",
+          "sample": 1570
+        },
+        "size_chart": {
+          "file": "67586254-9831-4d99-8ef9-0a132a7e7d3f/size-chart.jpg",
+          "sha256": "4d3425699b6729f88c5fdaef3697cd3f79b24fb090b1267dcf941a5a3834db7b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67586254-9831-4d99-8ef9-0a132a7e7d3f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67586254-9831-4d99-8ef9-0a132a7e7d3f/qa.json",
+          "sample": 1570
+        }
+      },
+      "sample": 1570
+    }
+  ]
+}
