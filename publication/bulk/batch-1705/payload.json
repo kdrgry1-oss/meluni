@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1705",
+  "created_at": "2026-12-12T18:11:09.426530+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "91d6572e-e66e-45d8-bd88-d8235041b357",
+      "name": "Yüksek Bel Tül Detaylı Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 150,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f4105bc5827f27d3a9cd.jpeg",
+        "https://modayakamoz.com/orj/69b21ca8c71a608c55f3.jpeg",
+        "https://modayakamoz.com/orj/119fb0d7d2e92d37b91c.jpeg",
+        "https://modayakamoz.com/orj/914bb9c99719b1a658a5.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/914bb9c99719b1a658a5.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "91d6572e-e66e-45d8-bd88-d8235041b357/front.jpg",
+          "sha256": "ad4b3fffe08ffc140ad3054603a59612a87d82200e13f3c65c1499236664f333",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-91d6572e-e66e-45d8-bd88-d8235041b357/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-91d6572e-e66e-45d8-bd88-d8235041b357/qa.json",
+          "sample": 1705
+        },
+        "fashion_model": {
+          "file": "91d6572e-e66e-45d8-bd88-d8235041b357/model.jpg",
+          "sha256": "7a263160765a8bd26b5e8626f10ede569a80d383f3015661784b419d9702f6c9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-91d6572e-e66e-45d8-bd88-d8235041b357/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-91d6572e-e66e-45d8-bd88-d8235041b357/qa.json",
+          "sample": 1705
+        },
+        "size_chart": {
+          "file": "91d6572e-e66e-45d8-bd88-d8235041b357/size-chart.jpg",
+          "sha256": "56bed561894016a9061700ff969d3e76b282f3a474291f32c68578dff967b9fb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-91d6572e-e66e-45d8-bd88-d8235041b357/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-91d6572e-e66e-45d8-bd88-d8235041b357/qa.json",
+          "sample": 1705
+        }
+      },
+      "sample": 1705
+    }
+  ]
+}
