@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1611",
+  "created_at": "2026-12-12T04:46:16.152891+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "49f334a5-c893-4962-ae9c-fdbf175bc24e",
+      "name": "Uzun Kollu Bisiklet Yaka Yırtmaçlı Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 167,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193955-1-1b1607ee9254.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193955-9aa3ebee60d998cd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193955-d367b2f5b0e932c0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193955-452d204ad9c180bd.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193955-452d204ad9c180bd.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "49f334a5-c893-4962-ae9c-fdbf175bc24e/front.jpg",
+          "sha256": "82fbb4b96d42206a4cbe345676e2e4571be71b0caea96fc631a767315a21bc50",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/qa.json",
+          "sample": 1611
+        },
+        "back": {
+          "file": "49f334a5-c893-4962-ae9c-fdbf175bc24e/back.jpg",
+          "sha256": "03645ca70aa9754a7211d9b46f8797d47dc96c7a397371dcb4234411b0c8a672",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/qa.json",
+          "sample": 1611
+        },
+        "fashion_model": {
+          "file": "49f334a5-c893-4962-ae9c-fdbf175bc24e/model.jpg",
+          "sha256": "aadb506dc528e6a682a1e0406842d4dd4cc77992431349b8941f6233a71c014c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/qa.json",
+          "sample": 1611
+        },
+        "size_chart": {
+          "file": "49f334a5-c893-4962-ae9c-fdbf175bc24e/size-chart.jpg",
+          "sha256": "160235c99a497e8067cdc2b158eeee0115ea76966abec273c39dc2b431809e74",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49f334a5-c893-4962-ae9c-fdbf175bc24e/qa.json",
+          "sample": 1611
+        }
+      },
+      "sample": 1611
+    }
+  ]
+}
