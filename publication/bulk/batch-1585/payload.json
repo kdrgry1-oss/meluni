@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1585",
+  "created_at": "2026-12-12T02:24:58.411880+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "368efff7-927a-4e83-b2ce-9acbd3dd3655",
+      "name": "Yüksek Bel Cepli Paçaya Doğru Hafif Geniş Deri Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 71,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192627-1-3b25538c91.jpg",
+        "https://modayakamoz.com/orj/janes-192627-2-b681bee9cd.jpg",
+        "https://modayakamoz.com/orj/janes-192627-3-507ce738bb.jpg",
+        "https://modayakamoz.com/orj/janes-192627-4-8fae3afbfd.jpg",
+        "https://modayakamoz.com/orj/janes-192627-8-7f68112b3e.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192627-8-7f68112b3e.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "368efff7-927a-4e83-b2ce-9acbd3dd3655/front.jpg",
+          "sha256": "f0e9a1dc30fd8749be7363c6f2311087eef4627d55c9031eaf078d324c4f895a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-368efff7-927a-4e83-b2ce-9acbd3dd3655/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-368efff7-927a-4e83-b2ce-9acbd3dd3655/qa.json",
+          "sample": 1585
+        },
+        "size_chart": {
+          "file": "368efff7-927a-4e83-b2ce-9acbd3dd3655/size-chart.jpg",
+          "sha256": "8ed4a7b440fb0d898d04c6648dcc507a3ef0384d4ba7c66f027b5b9ff0b95d48",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-368efff7-927a-4e83-b2ce-9acbd3dd3655/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-368efff7-927a-4e83-b2ce-9acbd3dd3655/qa.json",
+          "sample": 1585
+        }
+      },
+      "sample": 1585
+    }
+  ]
+}
