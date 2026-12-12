@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1696",
+  "created_at": "2026-12-12T17:05:01.997903+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a031f553-3bee-4016-9e54-fc2672265e4d",
+      "name": "Truvakar Kollu Degaje Yakalı Kemerli Kiloş Midi Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 164,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194923-1-052229cab73b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194923-8497cc4420aaf644.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194923-aef0d014af03e776.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194923-52607bfe928369f4.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a031f553-3bee-4016-9e54-fc2672265e4d/front.jpg",
+          "sha256": "177d19484fdc9161c9a31826b705b18bdc66aa9095fc85b8e003663468cfc7b9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a031f553-3bee-4016-9e54-fc2672265e4d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a031f553-3bee-4016-9e54-fc2672265e4d/qa.json",
+          "sample": 1696
+        },
+        "fashion_model": {
+          "file": "a031f553-3bee-4016-9e54-fc2672265e4d/model.jpg",
+          "sha256": "94e56e57b9a08edf42252268a00da72a6d1ebcbf1e802468d803a30a040469fe",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a031f553-3bee-4016-9e54-fc2672265e4d/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a031f553-3bee-4016-9e54-fc2672265e4d/qa.json",
+          "sample": 1696
+        }
+      },
+      "sample": 1696
+    }
+  ]
+}
