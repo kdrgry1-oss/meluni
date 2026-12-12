@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1593",
+  "created_at": "2026-12-12T03:09:26.987026+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "65b59302-853d-4176-9b93-f8da1976c99b",
+      "name": "Uzun Kollu Kapşonlu Bağcıklı Şardonlu Dalgıç Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 113,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192293-1-2bb8810b20.jpg",
+        "https://modayakamoz.com/orj/janes-192293-2-081fecc687.jpg",
+        "https://modayakamoz.com/orj/janes-192293-3-2460278517.jpg",
+        "https://modayakamoz.com/orj/janes-192293-7-084979433c.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192293-7-084979433c.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "65b59302-853d-4176-9b93-f8da1976c99b/front.jpg",
+          "sha256": "0a064a110425dea4ac0f709be8d8ed59519c06a54cb4003cb11e124869aef4bd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/qa.json",
+          "sample": 1593
+        },
+        "back": {
+          "file": "65b59302-853d-4176-9b93-f8da1976c99b/back.jpg",
+          "sha256": "f4e1d4c775f2d252849b55bfe988e5836b8df2894e5cb2584c4370b5ed746062",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/qa.json",
+          "sample": 1593
+        },
+        "fashion_model": {
+          "file": "65b59302-853d-4176-9b93-f8da1976c99b/model.jpg",
+          "sha256": "3159f1aa55b962d0b195e86628d37a56f99a00adbbab5b10e91d0253f5677b19",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/qa.json",
+          "sample": 1593
+        },
+        "size_chart": {
+          "file": "65b59302-853d-4176-9b93-f8da1976c99b/size-chart.jpg",
+          "sha256": "66047bc5581b7695749aeb8b93b00a9a6571a5344342322bbfe8bc4343994d34",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65b59302-853d-4176-9b93-f8da1976c99b/qa.json",
+          "sample": 1593
+        }
+      },
+      "sample": 1593
+    }
+  ]
+}
