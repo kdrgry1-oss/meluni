@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1609",
+  "created_at": "2026-12-12T04:36:25.218162+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e545eb06-8d0e-4ede-b936-d07022c52d47",
+      "name": "Uzun Kollu Yakalı Düğmeli Gömlek Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194749-1-082aae2b89a9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194749-79f8631c8adaac0a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194749-1733474bd4bb8ee1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194749-b75704db50951190.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194749-b75704db50951190.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e545eb06-8d0e-4ede-b936-d07022c52d47/front.jpg",
+          "sha256": "d6417cb935d73204e1c078ca575d0a8ba5523958ff74b725f428ac8c69e38166",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e545eb06-8d0e-4ede-b936-d07022c52d47/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e545eb06-8d0e-4ede-b936-d07022c52d47/qa.json",
+          "sample": 1609
+        },
+        "back": {
+          "file": "e545eb06-8d0e-4ede-b936-d07022c52d47/back.jpg",
+          "sha256": "30e198e042199c5de4212e0ea6d038ff9f917e2edd3ae960b09731597d80feaa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e545eb06-8d0e-4ede-b936-d07022c52d47/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e545eb06-8d0e-4ede-b936-d07022c52d47/qa.json",
+          "sample": 1609
+        },
+        "size_chart": {
+          "file": "e545eb06-8d0e-4ede-b936-d07022c52d47/size-chart.jpg",
+          "sha256": "842ef5efb81354c7f032880149474124466db4b4e958ec6c8a7f08f9762b6adb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e545eb06-8d0e-4ede-b936-d07022c52d47/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e545eb06-8d0e-4ede-b936-d07022c52d47/qa.json",
+          "sample": 1609
+        }
+      },
+      "sample": 1609
+    }
+  ]
+}
