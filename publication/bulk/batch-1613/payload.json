@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1613",
+  "created_at": "2026-12-12T05:02:52.548187+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bedb7c04-956e-473e-9f24-750e6316c8f7",
+      "name": "Uzun Kollu V Yakalı Çift Renkli Viskon Iki Iplik Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 45,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192756-1-7d2c00f973.jpg",
+        "https://modayakamoz.com/orj/janes-192756-2-8d3fb108d9.jpg",
+        "https://modayakamoz.com/orj/janes-192756-3-7f30f02923.jpg",
+        "https://modayakamoz.com/orj/janes-192756-7-473f64d6e7.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192756-7-473f64d6e7.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "bedb7c04-956e-473e-9f24-750e6316c8f7/front.jpg",
+          "sha256": "3be055f0161e62d239c1c929c4092ba959b77a6df2d25198a8a7099d52a4aee9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bedb7c04-956e-473e-9f24-750e6316c8f7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bedb7c04-956e-473e-9f24-750e6316c8f7/qa.json",
+          "sample": 1613
+        },
+        "back": {
+          "file": "bedb7c04-956e-473e-9f24-750e6316c8f7/back.jpg",
+          "sha256": "032a88883d974331efd2e97d5332b51879f6c19664acbd3d228471a7eb0fbe95",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bedb7c04-956e-473e-9f24-750e6316c8f7/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bedb7c04-956e-473e-9f24-750e6316c8f7/qa.json",
+          "sample": 1613
+        },
+        "size_chart": {
+          "file": "bedb7c04-956e-473e-9f24-750e6316c8f7/size-chart.jpg",
+          "sha256": "f9f849cea7d52a5e481dc5f2e59ddfe720a0c4d5a3b95ba9cb0e4ca5ac51c64c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bedb7c04-956e-473e-9f24-750e6316c8f7/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bedb7c04-956e-473e-9f24-750e6316c8f7/qa.json",
+          "sample": 1613
+        }
+      },
+      "sample": 1613
+    }
+  ]
+}
