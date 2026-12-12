@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1583",
+  "created_at": "2026-12-12T02:16:21.858151+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "94cb00d6-2267-4e88-9b34-f268866bb340",
+      "name": "Uzun Kollu Mikro Midi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/d7b2d8dfdf572edd8ec8.jpeg",
+        "https://modayakamoz.com/orj/fdc82c27b2f10d0d511c.jpeg",
+        "https://modayakamoz.com/orj/3e5cb2d3ea54096bd567.jpeg",
+        "https://modayakamoz.com/orj/ea211af14fc8731047f2.jpeg",
+        "https://modayakamoz.com/orj/209be7706992fda483d4.jpeg",
+        "https://modayakamoz.com/orj/49af782f2de97befaffb.jpeg",
+        "https://modayakamoz.com/orj/4563fdff0f8819fbfcb2.jpeg",
+        "https://modayakamoz.com/orj/71a6ffb91a795eba8f36.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/ea211af14fc8731047f2.jpeg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "94cb00d6-2267-4e88-9b34-f268866bb340/size-chart.jpg",
+          "sha256": "fdfdfb0abeb2cf75f7cc1f3fea0f4fefab23510a4295a8e60953ece3b082fc68",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94cb00d6-2267-4e88-9b34-f268866bb340/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94cb00d6-2267-4e88-9b34-f268866bb340/qa.json",
+          "sample": 1583
+        }
+      },
+      "sample": 1583
+    }
+  ]
+}
