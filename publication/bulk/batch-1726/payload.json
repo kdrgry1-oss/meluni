@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1726",
+  "created_at": "2026-12-12T20:55:59.282203+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8eabd70a-8a30-44dd-ab37-99348d0085fa",
+      "name": "Askılı V Yakalı Kuş Gözü Detaylı Desenli Kısa Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 74,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/83ccd9a0c511c46b63bf.jpeg",
+        "https://modayakamoz.com/orj/5dc5e28d3a5a8095fc5a.jpeg",
+        "https://modayakamoz.com/orj/b78f38db2b2df36b14f8.jpeg",
+        "https://modayakamoz.com/orj/2c589275e88049f90659.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/2c589275e88049f90659.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "8eabd70a-8a30-44dd-ab37-99348d0085fa/front.jpg",
+          "sha256": "b290bd70869e99a26867a6c5a927c3ff3f4c6f7b451343ebef9f8ade17f99826",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8eabd70a-8a30-44dd-ab37-99348d0085fa/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8eabd70a-8a30-44dd-ab37-99348d0085fa/qa.json",
+          "sample": 1726
+        },
+        "fashion_model": {
+          "file": "8eabd70a-8a30-44dd-ab37-99348d0085fa/model.jpg",
+          "sha256": "82e037bb89984e796cb2ece18c7f591a758e8d356f108921f319d7a766542ae3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8eabd70a-8a30-44dd-ab37-99348d0085fa/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8eabd70a-8a30-44dd-ab37-99348d0085fa/qa.json",
+          "sample": 1726
+        },
+        "size_chart": {
+          "file": "8eabd70a-8a30-44dd-ab37-99348d0085fa/size-chart.jpg",
+          "sha256": "a43f6ff723d708282d5b85f5724b42d75d5ec28b1037619a441ff65e9bf7fb21",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8eabd70a-8a30-44dd-ab37-99348d0085fa/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8eabd70a-8a30-44dd-ab37-99348d0085fa/qa.json",
+          "sample": 1726
+        }
+      },
+      "sample": 1726
+    }
+  ]
+}
