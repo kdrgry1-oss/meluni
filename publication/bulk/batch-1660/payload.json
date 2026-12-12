@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1660",
+  "created_at": "2026-12-12T11:59:16.968544+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "96072b39-a164-4e97-b727-ed5d97e6b967",
+      "name": "Uzun Kollu Bısiklet Yakalı Dantel Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 169,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/b89d5732106a0014963ce082b78aa48c.jpg",
+        "https://modayakamoz.com/orj/ec62be5ab86fa2af59de7f3f33ba94b3.jpg",
+        "https://modayakamoz.com/orj/af0a1b5f38b3c1feda0617702a9bd327.jpg",
+        "https://modayakamoz.com/orj/955f417c6fea340eaab380fa8435fe3e.jpg",
+        "https://modayakamoz.com/orj/da0690bea56ff4a21dd77dfadbb4ac8c.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "back": {
+          "file": "96072b39-a164-4e97-b727-ed5d97e6b967/back.jpg",
+          "sha256": "2289bd8c0b03ec4ce64d646f498dab698587a0e8acb2567ff8fe7aef3f2ac4a8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-96072b39-a164-4e97-b727-ed5d97e6b967/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-96072b39-a164-4e97-b727-ed5d97e6b967/qa.json",
+          "sample": 1660
+        }
+      },
+      "sample": 1660
+    }
+  ]
+}
