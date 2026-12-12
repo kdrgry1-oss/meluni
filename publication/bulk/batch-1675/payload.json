@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1675",
+  "created_at": "2026-12-12T14:14:27.457893+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "40fa61ac-676c-445d-ac6f-6475d99742ab",
+      "name": "Uzun Kollu Yakalı Düğmeli Ceket ve Kısa Etek Ikili Süet Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 47,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194319-1-d030fc091f85.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194319-ea9645c30f9f33d6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194319-e95a346dc0ae3901.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194319-baff28839c732437.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194319-e627860638e66b03.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194319-20149f9639e12792.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194319-d57ea70b009c95e6.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194319-baff28839c732437.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "40fa61ac-676c-445d-ac6f-6475d99742ab/front.jpg",
+          "sha256": "838d556256c255d47c247ce463828ce4c4b47e43b4006ea669586e03ccab3b16",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40fa61ac-676c-445d-ac6f-6475d99742ab/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40fa61ac-676c-445d-ac6f-6475d99742ab/qa.json",
+          "sample": 1675
+        },
+        "size_chart": {
+          "file": "40fa61ac-676c-445d-ac6f-6475d99742ab/size-chart.jpg",
+          "sha256": "8570904fc45238bb8f47f0bcb1b376532f3ed21026bf60fb360de034ef1a5b9a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40fa61ac-676c-445d-ac6f-6475d99742ab/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40fa61ac-676c-445d-ac6f-6475d99742ab/qa.json",
+          "sample": 1675
+        }
+      },
+      "sample": 1675
+    }
+  ]
+}
