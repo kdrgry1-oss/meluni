@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1605",
+  "published_at_utc": "2026-12-12T04:20:11.111579+00:00",
+  "products": [
+    {
+      "product_id": "b79088f1-ccc7-488e-85cd-4dcbd4ecf372",
+      "sample": 1605,
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Şeritli Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b79088f1-ccc7-488e-85cd-4dcbd4ecf372-front-eb018483e0bf.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b79088f1-ccc7-488e-85cd-4dcbd4ecf372-back-55fc6771ffbb.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b79088f1-ccc7-488e-85cd-4dcbd4ecf372-model-4f87674d893e.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "d814e6a8-ee7a-4269-a2cb-71ce01981757",
+      "sample": 1605,
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Şeritli Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d814e6a8-ee7a-4269-a2cb-71ce01981757-front-b03474b76532.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/d814e6a8-ee7a-4269-a2cb-71ce01981757-back-4ffcd5440a4e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d814e6a8-ee7a-4269-a2cb-71ce01981757-model-d6b1118c58b4.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
