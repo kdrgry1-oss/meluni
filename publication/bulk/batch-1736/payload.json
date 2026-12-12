@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1736",
+  "created_at": "2026-12-12T22:26:50.240569+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "aaa28744-97e2-41d0-baee-a9dfeeb1a139",
+      "name": "Viskon Iki Iplik Bluz ve Yan Şerit Detaylı Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 79,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192390-1-82261d2d2f.jpg",
+        "https://modayakamoz.com/orj/janes-192390-3-a8f1e9b34b.jpg",
+        "https://modayakamoz.com/orj/janes-192390-7-5d76463a63.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192390-7-5d76463a63.jpg"
+      ],
+      "remove_verified_conflicting_source_chart_without_replacement": true,
+      "source_chart_conflict_reason": "Chart sizes match live variants but component headings INSIDE/OUTSIDE cannot be linked reliably to blouse/pants: OUTSIDE section lists sleeve length although second piece is trousers. Values not recast into a Turkish product chart.",
+      "assets": {
+        "front": {
+          "file": "aaa28744-97e2-41d0-baee-a9dfeeb1a139/front.jpg",
+          "sha256": "9f2ccb6cc1d2479501f829c624c6834970c21c40dfa73d29150a29742296ae40",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aaa28744-97e2-41d0-baee-a9dfeeb1a139/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aaa28744-97e2-41d0-baee-a9dfeeb1a139/qa.json",
+          "sample": 1736
+        },
+        "fashion_model": {
+          "file": "aaa28744-97e2-41d0-baee-a9dfeeb1a139/model.jpg",
+          "sha256": "25d9c8597b5c952d0437f3d08d340e6f07ba38bc1c4aea2b0ac90d33f0743f07",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aaa28744-97e2-41d0-baee-a9dfeeb1a139/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aaa28744-97e2-41d0-baee-a9dfeeb1a139/qa.json",
+          "sample": 1736
+        }
+      },
+      "sample": 1736
+    }
+  ]
+}
