@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1587",
+  "created_at": "2026-12-12T02:34:28.066060+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ed249873-a226-4848-b8a6-19bf53e8af06",
+      "name": "Uzun Kollu Yakası Açık Toka Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192277-1-59cb806da8.jpg",
+        "https://modayakamoz.com/orj/janes-192277-2-956d60bbea.jpg",
+        "https://modayakamoz.com/orj/janes-192277-3-ad49e50c23.jpg",
+        "https://modayakamoz.com/orj/janes-192277-4-345445a572.jpg",
+        "https://modayakamoz.com/orj/janes-192277-6-737e396485.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192277-6-737e396485.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ed249873-a226-4848-b8a6-19bf53e8af06/front.jpg",
+          "sha256": "86fd73512eb2c58c2cd1162381fe113430eb5a9e14c7afe757ec9c144872fbac",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ed249873-a226-4848-b8a6-19bf53e8af06/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ed249873-a226-4848-b8a6-19bf53e8af06/qa.json",
+          "sample": 1587
+        },
+        "fashion_model": {
+          "file": "ed249873-a226-4848-b8a6-19bf53e8af06/model.jpg",
+          "sha256": "ad8d8feaef21ac6567bb10bab70c3f3a5472c455d5e6ce4c6d3d373537e69c29",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ed249873-a226-4848-b8a6-19bf53e8af06/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ed249873-a226-4848-b8a6-19bf53e8af06/qa.json",
+          "sample": 1587
+        },
+        "size_chart": {
+          "file": "ed249873-a226-4848-b8a6-19bf53e8af06/size-chart.jpg",
+          "sha256": "57164c8d987dcd939a6900e8a78c353ff9eb634eb5fd8084b0d429d582480ac0",
+          "qa_status": "passed_verified_reuse",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ed249873-a226-4848-b8a6-19bf53e8af06/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ed249873-a226-4848-b8a6-19bf53e8af06/qa.json",
+          "sample": 1587
+        }
+      },
+      "sample": 1587
+    }
+  ]
+}
