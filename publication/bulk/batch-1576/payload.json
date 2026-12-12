@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1576",
+  "created_at": "2026-12-12T01:08:30.864636+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f93be592-6e61-46b6-ab82-3c29ffa6a86c",
+      "name": "Uzun Kollu Bisiklet Yakalı Şerit Desenli Triko Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 95,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195183-1-1283acfcc564.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195183-55677322576005aa.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195183-cc768ce5adbc3a1a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195183-f581020907552368.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195183-6593dbbc3771fbad.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195183-ee8e0f8777d92e2a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195183-66c82e47bfe7a5bc.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195183-66c82e47bfe7a5bc.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "f93be592-6e61-46b6-ab82-3c29ffa6a86c/front.jpg",
+          "sha256": "5892ae1b54bba41bfe7de1d2abbf0796eb5fc7a80380edb5ae33a88566b496f6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f93be592-6e61-46b6-ab82-3c29ffa6a86c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f93be592-6e61-46b6-ab82-3c29ffa6a86c/qa.json",
+          "sample": 1576
+        },
+        "back": {
+          "file": "f93be592-6e61-46b6-ab82-3c29ffa6a86c/back.jpg",
+          "sha256": "638dd5c3c657702e2a6b1bb64e0678fd94e96b1d06bb6a72d14be155fae91f76",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f93be592-6e61-46b6-ab82-3c29ffa6a86c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f93be592-6e61-46b6-ab82-3c29ffa6a86c/qa.json",
+          "sample": 1576
+        },
+        "size_chart": {
+          "file": "f93be592-6e61-46b6-ab82-3c29ffa6a86c/size-chart.jpg",
+          "sha256": "0d749c2c7918d46c7664a985e9309afbdf16ce64bb4f5b8c0eb070d1af9fa182",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f93be592-6e61-46b6-ab82-3c29ffa6a86c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f93be592-6e61-46b6-ab82-3c29ffa6a86c/qa.json",
+          "sample": 1576
+        }
+      },
+      "sample": 1576
+    }
+  ]
+}
