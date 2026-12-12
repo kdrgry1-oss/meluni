@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1664",
+  "created_at": "2026-12-12T12:33:53.647779+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8c8be2fe-d916-4d88-8287-737fc505377b",
+      "name": "Yüksek Bel Cep Detaylı Skinny Kot Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 212,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193387-1-dd6645878328.jpg",
+        "https://modayakamoz.com/orj/janes-193387-2-cc191e5fc697.jpg",
+        "https://modayakamoz.com/orj/janes-193387-3-50fe4dcc778f.jpg",
+        "https://modayakamoz.com/orj/janes-193387-4-1d4ef22a4af5.jpg",
+        "https://modayakamoz.com/orj/janes-193387-5-070d4db373b0.jpg",
+        "https://modayakamoz.com/orj/janes-193387-10-047bb87b6ec3.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-193387-10-047bb87b6ec3.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "8c8be2fe-d916-4d88-8287-737fc505377b/front.jpg",
+          "sha256": "c5f55faf1fb9bf4854fb028b5f5d15e592b5c12b168e8677ea2dfd343c930b96",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/qa.json",
+          "sample": 1664
+        },
+        "back": {
+          "file": "8c8be2fe-d916-4d88-8287-737fc505377b/back.jpg",
+          "sha256": "5391b8c6dd743cd0c2d4143bbf0e8cafcc8e1ee35bbacaeff87614b2d6cb2fe0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/qa.json",
+          "sample": 1664
+        },
+        "fashion_model": {
+          "file": "8c8be2fe-d916-4d88-8287-737fc505377b/model.jpg",
+          "sha256": "adf481f07713864ddb19d68d3ade5ba6a68dd7156174e95454e408fd0567f607",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/qa.json",
+          "sample": 1664
+        },
+        "size_chart": {
+          "file": "8c8be2fe-d916-4d88-8287-737fc505377b/size-chart.jpg",
+          "sha256": "d09a94670718de525bfdf61f118c2d900d9affdc3e206d02c489cb98f72b7959",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c8be2fe-d916-4d88-8287-737fc505377b/qa.json",
+          "sample": 1664
+        }
+      },
+      "sample": 1664
+    }
+  ]
+}
