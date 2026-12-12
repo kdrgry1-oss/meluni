@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1608",
+  "created_at": "2026-12-12T04:31:20.006295+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "393f4015-127b-4054-b829-933a498fea96",
+      "name": "Uzun Kollu Kapşonlu Fermuarlı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 65,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194881-1-076a414000d3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194881-704a7759cea83f42.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194881-9424b6eec39c09d1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194881-37070407d9490f21.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194881-37070407d9490f21.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "393f4015-127b-4054-b829-933a498fea96/front.jpg",
+          "sha256": "6cea620387fa860b692fe0e4dae8f1d0f38c4e167bfaa0a37c5f37c5c1ac418a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-393f4015-127b-4054-b829-933a498fea96/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-393f4015-127b-4054-b829-933a498fea96/qa.json",
+          "sample": 1608
+        },
+        "back": {
+          "file": "393f4015-127b-4054-b829-933a498fea96/back.jpg",
+          "sha256": "73af45dc4716f626db80956e2ddc28963ed58f9f0e943cf1cbf261b2650e4ded",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-393f4015-127b-4054-b829-933a498fea96/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-393f4015-127b-4054-b829-933a498fea96/qa.json",
+          "sample": 1608
+        },
+        "size_chart": {
+          "file": "393f4015-127b-4054-b829-933a498fea96/size-chart.jpg",
+          "sha256": "d68ab7cdc995f5dacfb6009078115d24d1e5ec417d11e56dd28eb917e75b8794",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-393f4015-127b-4054-b829-933a498fea96/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-393f4015-127b-4054-b829-933a498fea96/qa.json",
+          "sample": 1608
+        }
+      },
+      "sample": 1608
+    }
+  ]
+}
