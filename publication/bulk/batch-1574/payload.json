@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1574",
+  "created_at": "2026-12-12T00:48:47.378275+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8c98f94b-b60d-44c0-a9f6-85ce26a06251",
+      "name": "Yüksek Bel Bağcıklı Şerıt Detaylı Dalgıç Tayt",
+      "active_at_poll": true,
+      "stock_at_poll": 140,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193760-1-7b5989cfebb6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193760-7a5cdd727f07ce9f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193760-efc4720cbb5c00b9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193760-5940463efe5d8020.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193760-78c2bb077e206f8e.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193760-5940463efe5d8020.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "8c98f94b-b60d-44c0-a9f6-85ce26a06251/front.jpg",
+          "sha256": "931ce8163a30bd73c16156a445471c2e1c8d1badce25afaed3e3b0b972b35067",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c98f94b-b60d-44c0-a9f6-85ce26a06251/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c98f94b-b60d-44c0-a9f6-85ce26a06251/qa.json",
+          "sample": 1574
+        },
+        "back": {
+          "file": "8c98f94b-b60d-44c0-a9f6-85ce26a06251/back.jpg",
+          "sha256": "0635b1d0b63f330b3ded247a9762efc4b66bd6d1a3378712f73fb5a34c4f6828",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c98f94b-b60d-44c0-a9f6-85ce26a06251/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c98f94b-b60d-44c0-a9f6-85ce26a06251/qa.json",
+          "sample": 1574
+        },
+        "size_chart": {
+          "file": "8c98f94b-b60d-44c0-a9f6-85ce26a06251/size-chart.jpg",
+          "sha256": "3ab03d1efd39ef2dcde77d9816ec35fa4aff57c1d3c2f248ce3b8a8e0e269594",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c98f94b-b60d-44c0-a9f6-85ce26a06251/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c98f94b-b60d-44c0-a9f6-85ce26a06251/qa.json",
+          "sample": 1574
+        }
+      },
+      "sample": 1574
+    }
+  ]
+}
