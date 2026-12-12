@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1605",
+  "created_at": "2026-12-12T04:16:47.763686+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b79088f1-ccc7-488e-85cd-4dcbd4ecf372",
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Şeritli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 38,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193923-1-6c50154c6291.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-4ca7e3caf78d0455.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-3f991c5db747622a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-bb3a900348721b38.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193923-e246a2a0695d8f1d.jpg",
+        {
+          "id": "5a7aa095-c31b-593c-865d-9b36758b4d99",
+          "url": "https://cdn.meluni.com.tr/ai-products/b79088f1-ccc7-488e-85cd-4dcbd4ecf372-size-chart-f200736edc77.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-12T03:05:39.310024+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b79088f1-ccc7-488e-85cd-4dcbd4ecf372/front.jpg",
+          "sha256": "eb018483e0bfdd5aca05cf0c745b8d4340f075b79756386e3947cf8bc931ba96",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/qa.json",
+          "sample": 1605
+        },
+        "back": {
+          "file": "b79088f1-ccc7-488e-85cd-4dcbd4ecf372/back.jpg",
+          "sha256": "55fc6771ffbbf014b2732d4df70d25449a4afdf4c614256ef2392e6062dc302f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/qa.json",
+          "sample": 1605
+        },
+        "fashion_model": {
+          "file": "b79088f1-ccc7-488e-85cd-4dcbd4ecf372/model.jpg",
+          "sha256": "4f87674d893e9944b642d790838bdd404b401e3219c25c06b24a84358857ca1c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b79088f1-ccc7-488e-85cd-4dcbd4ecf372/qa.json",
+          "sample": 1605
+        }
+      },
+      "sample": 1605
+    },
+    {
+      "product_id": "d814e6a8-ee7a-4269-a2cb-71ce01981757",
+      "name": "Uzun Kollu Yarı Balıkçı Yakalı Şeritli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 44,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193922-1-3b073be64680.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193922-6d88d0fcd5900a4f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193922-4afccd2306f47a19.jpg",
+        {
+          "id": "a4f255f7-ac26-5c26-817b-50dd05428d90",
+          "url": "https://cdn.meluni.com.tr/ai-products/d814e6a8-ee7a-4269-a2cb-71ce01981757-size-chart-f200736edc77.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-12T03:05:39.310024+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "d814e6a8-ee7a-4269-a2cb-71ce01981757/front.jpg",
+          "sha256": "b03474b76532beb17d0668f125811fcfe720c673b93bf4437205529aa22ad630",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/qa.json",
+          "sample": 1605
+        },
+        "back": {
+          "file": "d814e6a8-ee7a-4269-a2cb-71ce01981757/back.jpg",
+          "sha256": "4ffcd5440a4efff92bae5848e7bca5e54c01faba4e4d03fe6f64f092094ec6bb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/qa.json",
+          "sample": 1605
+        },
+        "fashion_model": {
+          "file": "d814e6a8-ee7a-4269-a2cb-71ce01981757/model.jpg",
+          "sha256": "d6b1118c58b47d81dc504ff3e50fbb7b14b92fdec4b4335e1cb896beec96cf7c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d814e6a8-ee7a-4269-a2cb-71ce01981757/qa.json",
+          "sample": 1605
+        }
+      },
+      "sample": 1605
+    }
+  ]
+}
