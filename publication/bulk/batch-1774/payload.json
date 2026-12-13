@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1774",
+  "created_at": "2026-12-13T06:00:02.331595+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "30448f73-5af3-4e84-8b0f-7e71edda17e1",
+      "name": "Uzun Kollu Bisiklet Yakalı Fırfırlı Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 96,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194130-1-a7d01d4a1d6a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194130-20ac47c7fb628969.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194130-bdb7cc26c6fb7a1b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194130-403deebd771fef0a.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194130-403deebd771fef0a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "30448f73-5af3-4e84-8b0f-7e71edda17e1/front.jpg",
+          "sha256": "ed9db378a96b25ed60d9805b1154af08a79656cb683edc6f35d6412c6ccc54c2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/qa.json",
+          "sample": 1774
+        },
+        "back": {
+          "file": "30448f73-5af3-4e84-8b0f-7e71edda17e1/back.jpg",
+          "sha256": "3eb525c74b8a58d2ed09cc5ac22cdcb7a069a269f2aa99e5a151d3f8068137d3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/qa.json",
+          "sample": 1774
+        },
+        "fashion_model": {
+          "file": "30448f73-5af3-4e84-8b0f-7e71edda17e1/model.jpg",
+          "sha256": "f9d75daf64783e0c620ec1b679e1f9a90bc7dffbc36d704867dc7e74d851db93",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/qa.json",
+          "sample": 1774
+        },
+        "size_chart": {
+          "file": "30448f73-5af3-4e84-8b0f-7e71edda17e1/size-chart.jpg",
+          "sha256": "246cc5b056279cd730a290e5e58ffb850556de2ac4d9dbd77524c751159bb2ae",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30448f73-5af3-4e84-8b0f-7e71edda17e1/qa.json",
+          "sample": 1774
+        }
+      },
+      "sample": 1774
+    },
+    {
+      "product_id": "c17a6f0e-b073-42be-adb1-b237bf26746d",
+      "name": "Oversize Fermuarlı Uzun Kol Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 1100,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fe68644959066fe686449592.png",
+        "https://modayakamoz.com/orj/TY66fe686919f3766fe686919f3a.png",
+        "https://modayakamoz.com/orj/TY66fe686cccdb766fe686cccdb9.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c17a6f0e-b073-42be-adb1-b237bf26746d/front.jpg",
+          "sha256": "cc8f3802b8621f3681d1c8bc691e9ae4939c3e5927ff206cd02ec92a355c9d4d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c17a6f0e-b073-42be-adb1-b237bf26746d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c17a6f0e-b073-42be-adb1-b237bf26746d/qa.json",
+          "sample": 1774
+        }
+      },
+      "sample": 1774
+    },
+    {
+      "product_id": "94585a63-d5a4-4915-8f32-c594dd0b12ad",
+      "name": "Kontrast Biyeli Kolsuz Bisiklet Yaka Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 4991,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a7bfe425256b1a7bfe42527.webp",
+        "https://modayakamoz.com/orj/TY6b1a7bff4643a6b1a7bff4643c.webp",
+        "https://modayakamoz.com/orj/TY6b1a7c00460296b1a7c004602b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "94585a63-d5a4-4915-8f32-c594dd0b12ad/front.jpg",
+          "sha256": "51f23af1d5360266ea095beff4f49adc29a565dc46b1c0ed6fc44fbc8b7359a9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94585a63-d5a4-4915-8f32-c594dd0b12ad/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94585a63-d5a4-4915-8f32-c594dd0b12ad/qa.json",
+          "sample": 1774
+        },
+        "back": {
+          "file": "94585a63-d5a4-4915-8f32-c594dd0b12ad/back.jpg",
+          "sha256": "b7dd8976f0bf1b33c62030e0a75e55055729a5be9d0b4e5b56f44afd795c5343",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94585a63-d5a4-4915-8f32-c594dd0b12ad/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94585a63-d5a4-4915-8f32-c594dd0b12ad/qa.json",
+          "sample": 1774
+        },
+        "fashion_model": {
+          "file": "94585a63-d5a4-4915-8f32-c594dd0b12ad/model.jpg",
+          "sha256": "6539f42c3bfe06158052621ff3e2486cc7499463c133423b99533ac2ae25c009",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94585a63-d5a4-4915-8f32-c594dd0b12ad/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94585a63-d5a4-4915-8f32-c594dd0b12ad/qa.json",
+          "sample": 1774
+        }
+      },
+      "sample": 1774
+    }
+  ]
+}
