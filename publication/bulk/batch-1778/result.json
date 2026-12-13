@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1778",
+  "published_at_utc": "2026-12-13T07:08:16.318539+00:00",
+  "products": [
+    {
+      "product_id": "a2a7f9d5-38a9-4702-9659-b5437106be16",
+      "sample": 1778,
+      "name": "Uzun Kollu V Yakalı Çizgili Triko Bluz",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a2a7f9d5-38a9-4702-9659-b5437106be16-model-1eca67b40934.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "556aa8ba-60df-414d-b7d0-3a03847bd8a2",
+      "sample": 1778,
+      "name": "Uzun Kollu V Yakalı Kolları Dantelli ve Düğmeli Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/556aa8ba-60df-414d-b7d0-3a03847bd8a2-front-424efa3a09c9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/556aa8ba-60df-414d-b7d0-3a03847bd8a2-back-e0c94f02bbec.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/556aa8ba-60df-414d-b7d0-3a03847bd8a2-model-235361a74dc4.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/556aa8ba-60df-414d-b7d0-3a03847bd8a2-size-chart-549388f80bd6.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
