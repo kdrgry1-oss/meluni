@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1785",
+  "created_at": "2026-12-13T08:49:50.199195+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6b94c9fd-ece3-4211-94cd-51c0740bcb2a",
+      "name": "Oversize Boru Paça Baskılı Eşofman Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 245,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6712282bb0e266712282bb0e28.png",
+        "https://modayakamoz.com/orj/TY67122830366df67122830366e1.png",
+        "https://modayakamoz.com/orj/TY67122837d6f5867122837d6f59.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "6b94c9fd-ece3-4211-94cd-51c0740bcb2a/front.jpg",
+          "sha256": "3a713ba20f31e1917928c89cf59d425e92987adf220cf61ba24d3bea63297bb6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b94c9fd-ece3-4211-94cd-51c0740bcb2a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b94c9fd-ece3-4211-94cd-51c0740bcb2a/qa.json",
+          "sample": 1785
+        },
+        "fashion_model": {
+          "file": "6b94c9fd-ece3-4211-94cd-51c0740bcb2a/model.jpg",
+          "sha256": "7e0d4d35a80d5ac1440f5b7c464004545e1a4eb8f6e8ef4a8e04c6c17d70110a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b94c9fd-ece3-4211-94cd-51c0740bcb2a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6b94c9fd-ece3-4211-94cd-51c0740bcb2a/qa.json",
+          "sample": 1785
+        }
+      },
+      "sample": 1785
+    },
+    {
+      "product_id": "0a9ff29e-6842-4c04-8ace-55ef5d36cd33",
+      "name": "Yarım Fermuarlı Üç İplik Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 522,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a6ad0dd8116b1a6ad0dd812.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0a9ff29e-6842-4c04-8ace-55ef5d36cd33/front.jpg",
+          "sha256": "9b402106ee6007da5d6733f18b6e351bc827853a0cdf5cfd217cc52bd33df51c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0a9ff29e-6842-4c04-8ace-55ef5d36cd33/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0a9ff29e-6842-4c04-8ace-55ef5d36cd33/qa.json",
+          "sample": 1785
+        }
+      },
+      "sample": 1785
+    }
+  ]
+}
