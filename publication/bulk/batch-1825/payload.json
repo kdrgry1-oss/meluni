@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1825",
+  "created_at": "2026-12-13T23:16:01.823502+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "229977eb-5950-4b0a-a517-69319db26563",
+      "name": "Askılı Çiçek Desenli Keten Kumaş Kat Kat Salaş Maxi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 490,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a1f160f878f96a1f160f878fb.webp",
+        "https://modayakamoz.com/orj/TY6a1f1610cd6886a1f1610cd68a.webp",
+        "https://modayakamoz.com/orj/TY6a1f161292c006a1f161292c02.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "229977eb-5950-4b0a-a517-69319db26563/front.jpg",
+          "sha256": "b1d8cde48a33bcc776c1502c5ee5b7647acea47de4482282336f5435a370265f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-229977eb-5950-4b0a-a517-69319db26563/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-229977eb-5950-4b0a-a517-69319db26563/qa.json",
+          "sample": 1825
+        },
+        "back": {
+          "file": "229977eb-5950-4b0a-a517-69319db26563/back.jpg",
+          "sha256": "905f0ed930262f38573be60bc295914cd62c9f9fe18c6921ea640e99ed1b1ebe",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-229977eb-5950-4b0a-a517-69319db26563/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-229977eb-5950-4b0a-a517-69319db26563/qa.json",
+          "sample": 1825
+        },
+        "fashion_model": {
+          "file": "229977eb-5950-4b0a-a517-69319db26563/model.jpg",
+          "sha256": "aacf9c57f0635cbf2e5047d805d12f5892be27ade01eeb7ef656410597f5d869",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-229977eb-5950-4b0a-a517-69319db26563/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-229977eb-5950-4b0a-a517-69319db26563/qa.json",
+          "sample": 1825
+        }
+      },
+      "sample": 1825
+    },
+    {
+      "product_id": "1583b96c-9b09-40b5-aa11-2a9aacc0e2ba",
+      "name": "Düz Kaşmir Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ae35469c75d16ae35469c75d2.webp",
+        "https://modayakamoz.com/orj/TY6ae3546d806ee6ae3546d806f0.webp",
+        "https://modayakamoz.com/orj/TY6ae3546ee8db76ae3546ee8db9.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "1583b96c-9b09-40b5-aa11-2a9aacc0e2ba/front.jpg",
+          "sha256": "278a804b8d730b78b2d685c23f59cc551f6d8f436ec43eca1f833f019135f290",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1583b96c-9b09-40b5-aa11-2a9aacc0e2ba/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1583b96c-9b09-40b5-aa11-2a9aacc0e2ba/qa.json",
+          "sample": 1825
+        }
+      },
+      "sample": 1825
+    }
+  ]
+}
