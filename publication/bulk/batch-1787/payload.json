@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1787",
+  "created_at": "2026-12-13T09:46:33.592597+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "235995e9-9ab8-4228-a24e-a5062355dae7",
+      "name": "Üç İplik Pamuklu Paçası Lastikli Baskılı Eşofman Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 1104,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a74eb78c8c6b1a74eb78c8e.webp",
+        "https://modayakamoz.com/orj/TY6b1a74ec542196b1a74ec5421b.webp",
+        "https://modayakamoz.com/orj/TY6b1a74ed22e236b1a74ed22e26.webp",
+        "https://modayakamoz.com/orj/TY6b1a74ede7a186b1a74ede7a1a.webp",
+        "https://modayakamoz.com/orj/TY6b1a74eeb4d5e6b1a74eeb4d60.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "235995e9-9ab8-4228-a24e-a5062355dae7/front.jpg",
+          "sha256": "aabeac31b60273b8a20d551b65e6972ccc449c9456398a58da623c44987a77a5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-235995e9-9ab8-4228-a24e-a5062355dae7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-235995e9-9ab8-4228-a24e-a5062355dae7/qa.json",
+          "sample": 1787
+        },
+        "back": {
+          "file": "235995e9-9ab8-4228-a24e-a5062355dae7/back.jpg",
+          "sha256": "6cd2e58078bedbae929c999f449d9f5686872a4f2b1811a34e93e0fb4fd11049",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-235995e9-9ab8-4228-a24e-a5062355dae7/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-235995e9-9ab8-4228-a24e-a5062355dae7/qa.json",
+          "sample": 1787
+        },
+        "fashion_model": {
+          "file": "235995e9-9ab8-4228-a24e-a5062355dae7/model.jpg",
+          "sha256": "42ba7f68e37c55033ff57f65d0e4ab093bcc28b57db0aa649c1ffde749a114b2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-235995e9-9ab8-4228-a24e-a5062355dae7/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-235995e9-9ab8-4228-a24e-a5062355dae7/qa.json",
+          "sample": 1787
+        }
+      },
+      "sample": 1787
+    },
+    {
+      "product_id": "9b60cd62-db2a-4128-8385-e2b35f8440e8",
+      "name": "Üç İplik Pamuklu Baskılı Paçası Lastikli Eşofman Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 1250,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a7afe2fcca6b1a7afe2fccc.webp",
+        "https://modayakamoz.com/orj/TY6b1a7aff122126b1a7aff12214.webp",
+        "https://modayakamoz.com/orj/TY6b1a7affc9ca66b1a7affc9ca9.webp",
+        "https://modayakamoz.com/orj/TY6b1a7b009d6ac6b1a7b009d6ae.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "9b60cd62-db2a-4128-8385-e2b35f8440e8/front.jpg",
+          "sha256": "53ebfd38379743796fa7dba64f3fb2e95ad4930d53eead3bf7daf64088cb2692",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b60cd62-db2a-4128-8385-e2b35f8440e8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b60cd62-db2a-4128-8385-e2b35f8440e8/qa.json",
+          "sample": 1787
+        },
+        "back": {
+          "file": "9b60cd62-db2a-4128-8385-e2b35f8440e8/back.jpg",
+          "sha256": "6cd2e58078bedbae929c999f449d9f5686872a4f2b1811a34e93e0fb4fd11049",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b60cd62-db2a-4128-8385-e2b35f8440e8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9b60cd62-db2a-4128-8385-e2b35f8440e8/qa.json",
+          "sample": 1787
+        }
+      },
+      "sample": 1787
+    }
+  ]
+}
