@@ -1,0 +1,46 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1822",
+  "published_at_utc": "2026-12-13T23:03:01.697253+00:00",
+  "products": [
+    {
+      "product_id": "efd98f65-7b23-412c-9fe4-5ba956512482",
+      "sample": 1822,
+      "name": "Kolsuz Askılı Sırt Çapraz Detay To Do List Baskı Süprem Gecelik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/efd98f65-7b23-412c-9fe4-5ba956512482-front-7c4cf7b010a1.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "1caabfc8-0da3-40d6-8190-66a4de546809",
+      "sample": 1822,
+      "name": "Askılı V Yakalı Çiçek Dantel Detaylı Sandy Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1caabfc8-0da3-40d6-8190-66a4de546809-front-518b4bf4dff0.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/1caabfc8-0da3-40d6-8190-66a4de546809-size-chart-0addbddac9da.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "fc316439-2347-4619-a171-35ee4a51cefb",
+      "sample": 1822,
+      "name": "Uzun Kollu Düğmeli Klasik Yaka Gömlek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fc316439-2347-4619-a171-35ee4a51cefb-front-a988cada7478.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/fc316439-2347-4619-a171-35ee4a51cefb-model-6b7cc4886e8d.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "3cf2697c-a9c6-4162-9541-f5578106b03b",
+      "sample": 1822,
+      "name": "Düz Kaşmir Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3cf2697c-a9c6-4162-9541-f5578106b03b-front-70451ac04051.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
