@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1832",
+  "published_at_utc": "2026-12-13T23:49:18.061734+00:00",
+  "products": [
+    {
+      "product_id": "8fd9834f-7fbd-46df-8413-bf131deb36f9",
+      "sample": 1832,
+      "name": "Uzun Kollu V Yakalı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8fd9834f-7fbd-46df-8413-bf131deb36f9-front-28d3b71a4614.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8fd9834f-7fbd-46df-8413-bf131deb36f9-size-chart-665ef9372045.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "6fc9852d-c55c-4840-bf8f-a0b52f9ba561",
+      "sample": 1832,
+      "name": "Uzun Kollu Bisiklet Yakalı Kolları Tullu Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/6fc9852d-c55c-4840-bf8f-a0b52f9ba561-size-chart-6e410f966d1e.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
