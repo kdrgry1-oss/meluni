@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1772",
+  "created_at": "2026-12-13T05:49:55.525982+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "976f71bf-a0f2-4431-8ea3-6cbc6c93cd99",
+      "name": "Uzun Kollu V Yakalı Waffle Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 254,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ab83e41ef9b727dd949001aca193a1fa.jpg",
+        "https://modayakamoz.com/orj/218d5cf77ccc1ecdbed96199df1a7843.jpg",
+        "https://modayakamoz.com/orj/5e7a9c52799e6ad8a0fa8193f8bc35ad.jpg",
+        "https://modayakamoz.com/orj/20d72c7fb08c433c11951636e3c32578.jpg",
+        "https://modayakamoz.com/orj/bd87d95decf56cfa332b7d14c1e02287.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/front.jpg",
+          "sha256": "a0f598d5b4028d47471fc0f01793776779943745a6eec40621625a877eab049c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/qa.json",
+          "sample": 1772
+        },
+        "back": {
+          "file": "976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/back.jpg",
+          "sha256": "e2f70baa8289442c356acf8c3e7252241e9c4260c7b9639d99a17f35f9f6bb43",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/qa.json",
+          "sample": 1772
+        },
+        "fashion_model": {
+          "file": "976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/model.jpg",
+          "sha256": "3f0862a0246e691ead3b636978c5a812b7c08b94cb5d31a3f0e0ece8e05c3eb6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-976f71bf-a0f2-4431-8ea3-6cbc6c93cd99/qa.json",
+          "sample": 1772
+        }
+      },
+      "sample": 1772
+    },
+    {
+      "product_id": "9168f1b3-6e66-47f4-9d84-3dc97cf21c9c",
+      "name": "Üç İplik Dık Yaka Yarım Fermuarlı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1650,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY68c882d5576fb68c882d5576fd.png",
+        "https://modayakamoz.com/orj/TY68c882d6a831668c882d6a8318.png",
+        "https://modayakamoz.com/orj/TY68c882d7e864d68c882d7e864f.png",
+        "https://modayakamoz.com/orj/TY68c882d942c2c68c882d942c2f.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "9168f1b3-6e66-47f4-9d84-3dc97cf21c9c/front.jpg",
+          "sha256": "e57e3a3a19c8b09b703f2cf41bd7aaeca19d50262e37bca0b42dd8f951371679",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9168f1b3-6e66-47f4-9d84-3dc97cf21c9c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9168f1b3-6e66-47f4-9d84-3dc97cf21c9c/qa.json",
+          "sample": 1772
+        }
+      },
+      "sample": 1772
+    },
+    {
+      "product_id": "63f42862-a6c9-4e23-8344-edcafe073621",
+      "name": "Düz Bisiklet Yaka 3 İplik Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1099,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a6acc10f6d6b1a6acc10f6e.webp",
+        "https://modayakamoz.com/orj/TY6b1a6acd58ce06b1a6acd58ce2.webp",
+        "https://modayakamoz.com/orj/TY6b1a6aceb7edb6b1a6aceb7edd.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b1a6aceb7edb6b1a6aceb7edd.webp"
+      ],
+      "assets": {
+        "back": {
+          "file": "63f42862-a6c9-4e23-8344-edcafe073621/back.jpg",
+          "sha256": "bd81fcb52f4210f11edd158c5ffabb15cfffc3a4d08b681ef7beec4bb3fe0aea",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63f42862-a6c9-4e23-8344-edcafe073621/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63f42862-a6c9-4e23-8344-edcafe073621/qa.json",
+          "sample": 1772
+        },
+        "size_chart": {
+          "file": "63f42862-a6c9-4e23-8344-edcafe073621/size-chart.jpg",
+          "sha256": "62e136d56c9acac557ea4e35890cf61589afbbf9e409b4348b1f768ef5145d63",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63f42862-a6c9-4e23-8344-edcafe073621/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63f42862-a6c9-4e23-8344-edcafe073621/qa.json",
+          "sample": 1772
+        }
+      },
+      "sample": 1772
+    }
+  ]
+}
