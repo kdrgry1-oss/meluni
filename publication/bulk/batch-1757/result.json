@@ -1,0 +1,42 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1757",
+  "published_at_utc": "2026-12-13T02:39:16.069266+00:00",
+  "products": [
+    {
+      "product_id": "916c3a1e-2565-4e51-87de-08e375430a29",
+      "sample": 1757,
+      "name": "Uzun Kollu Yakalı Dantelli Waffle Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/916c3a1e-2565-4e51-87de-08e375430a29-front-5561c9f9802f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/916c3a1e-2565-4e51-87de-08e375430a29-back-2bf5d0ac9452.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/916c3a1e-2565-4e51-87de-08e375430a29-model-1b29eaa566c9.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/916c3a1e-2565-4e51-87de-08e375430a29-size-chart-4fd2cecbda56.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1",
+      "sample": 1757,
+      "name": "Uzun Kollu V Şerit Yakalı Midi Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1-front-8236d288dcce.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1-back-45f65c5d16a8.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1-size-chart-20af104bca2a.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "f04d2eed-3295-4b65-b394-1fed763dbe72",
+      "sample": 1757,
+      "name": "Uzun Kollu Kare Yakalı Kısa Dalgıç Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f04d2eed-3295-4b65-b394-1fed763dbe72-front-0089b11e9017.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f04d2eed-3295-4b65-b394-1fed763dbe72-back-4f73cc0fe218.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/f04d2eed-3295-4b65-b394-1fed763dbe72-size-chart-8b382a1b23a0.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
