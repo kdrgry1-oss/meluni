@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1762",
+  "created_at": "2026-12-13T04:20:43.704121+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d6a440d5-967d-40e9-86cf-8694e45959df",
+      "name": "Uzun Kollu Kapşonlu Bağcıklı Kadife Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 121,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193550-1-cae8e3779207.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193550-f1dd844ccf032d75.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193550-cae8e37792071ba1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193550-773b80b56dcec487.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193550-780f0f174a0e72e1.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193550-780f0f174a0e72e1.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "d6a440d5-967d-40e9-86cf-8694e45959df/size-chart.jpg",
+          "sha256": "c339cf2053c8c20a66e6e33b91a59a9bcd6f4dfce44ed65aac69d2a803030664",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6a440d5-967d-40e9-86cf-8694e45959df/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6a440d5-967d-40e9-86cf-8694e45959df/qa.json",
+          "sample": 1762
+        }
+      },
+      "sample": 1762
+    },
+    {
+      "product_id": "ad88be2c-a753-4cac-ab67-29ce6aa72348",
+      "name": "Dik Yaka Fermuarlı İki Cepli Regular Fit Polar Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b11956dc39336b11956dc3935.webp",
+        "https://modayakamoz.com/orj/TY6b11956f2ef966b11956f2ef99.webp",
+        "https://modayakamoz.com/orj/TY6b1195710fede6b1195710fee1.webp",
+        "https://modayakamoz.com/orj/TY6b1195728d0096b1195728d00c.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ad88be2c-a753-4cac-ab67-29ce6aa72348/front.jpg",
+          "sha256": "8c87df1ce1c9727004d2bffb8a5126f0d7560defa724c08c63ca567d274da979",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad88be2c-a753-4cac-ab67-29ce6aa72348/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad88be2c-a753-4cac-ab67-29ce6aa72348/qa.json",
+          "sample": 1762
+        },
+        "back": {
+          "file": "ad88be2c-a753-4cac-ab67-29ce6aa72348/back.jpg",
+          "sha256": "b2092acfde07807225b03c72ba4cece343d6bac8a24d11c0faa5b0131e738309",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad88be2c-a753-4cac-ab67-29ce6aa72348/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad88be2c-a753-4cac-ab67-29ce6aa72348/qa.json",
+          "sample": 1762
+        }
+      },
+      "sample": 1762
+    },
+    {
+      "product_id": "47928571-70ff-4777-966f-3efc2911779b",
+      "name": "Ispanyol Paça Dantel Detay Dalgıç Tayt",
+      "active_at_poll": true,
+      "stock_at_poll": 131,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c2cdaaa8cdab6e75d6f7.jpeg",
+        "https://modayakamoz.com/orj/69455c5a148675d32336.jpeg",
+        "https://modayakamoz.com/orj/333d4af2dfa9af8233ce.jpeg",
+        "https://modayakamoz.com/orj/3ccedbc4884f83f83d14.jpeg",
+        "https://modayakamoz.com/orj/1a65058aa5b59565ed9e.jpeg",
+        "https://modayakamoz.com/orj/7b3355aa4ec287e52316.jpeg",
+        "https://modayakamoz.com/orj/53c2160ea223c138eafa.jpeg",
+        "https://modayakamoz.com/orj/050bc65a96644cf5262b.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/3ccedbc4884f83f83d14.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "47928571-70ff-4777-966f-3efc2911779b/front.jpg",
+          "sha256": "10b751044ac227dfd214b632f80bdfdf2a6e2ee1e98e950ad2f31b17fce9b83b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47928571-70ff-4777-966f-3efc2911779b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47928571-70ff-4777-966f-3efc2911779b/qa.json",
+          "sample": 1762
+        },
+        "size_chart": {
+          "file": "47928571-70ff-4777-966f-3efc2911779b/size-chart.jpg",
+          "sha256": "b6e25031338797599f61537819d7f1b794c1515ab55048471f52dbc135a98e03",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47928571-70ff-4777-966f-3efc2911779b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-47928571-70ff-4777-966f-3efc2911779b/qa.json",
+          "sample": 1762
+        }
+      },
+      "sample": 1762
+    }
+  ]
+}
