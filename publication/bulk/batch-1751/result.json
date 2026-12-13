@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1751",
+  "published_at_utc": "2026-12-13T01:59:25.358561+00:00",
+  "products": [
+    {
+      "product_id": "9a69c0eb-fe59-4f6f-8305-4e99945ceea3",
+      "sample": 1751,
+      "name": "Uzun Kollu Truvakar Kol Düğmeli Cepli Dantelli Atlas Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9a69c0eb-fe59-4f6f-8305-4e99945ceea3-front-26a64e537d37.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/9a69c0eb-fe59-4f6f-8305-4e99945ceea3-back-aa2b2b5c2966.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/9a69c0eb-fe59-4f6f-8305-4e99945ceea3-model-a386b577550b.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/9a69c0eb-fe59-4f6f-8305-4e99945ceea3-size-chart-df017f109313.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "52b0abaa-66a7-4ee0-8c69-75f4d1019102",
+      "sample": 1751,
+      "name": "Asimetrik Parça Kesimli Dik Yaka Fermuarlı İki Cepli Polar Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/52b0abaa-66a7-4ee0-8c69-75f4d1019102-front-2425891939a6.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/52b0abaa-66a7-4ee0-8c69-75f4d1019102-model-7053a00f1fd9.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
