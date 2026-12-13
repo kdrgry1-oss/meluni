@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1785",
+  "published_at_utc": "2026-12-13T08:52:02.067590+00:00",
+  "products": [
+    {
+      "product_id": "6b94c9fd-ece3-4211-94cd-51c0740bcb2a",
+      "sample": 1785,
+      "name": "Oversize Boru Paça Baskılı Eşofman Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/6b94c9fd-ece3-4211-94cd-51c0740bcb2a-front-3a713ba20f31.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/6b94c9fd-ece3-4211-94cd-51c0740bcb2a-model-7e0d4d35a80d.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "0a9ff29e-6842-4c04-8ace-55ef5d36cd33",
+      "sample": 1785,
+      "name": "Yarım Fermuarlı Üç İplik Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0a9ff29e-6842-4c04-8ace-55ef5d36cd33-front-9b402106ee60.jpg"
+      },
+      "gallery_image_count": 2
+    }
+  ],
+  "skipped": []
+}
