@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1782",
+  "created_at": "2026-12-13T07:31:03.332531+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ecd7f365-9270-4e0a-b3f0-cf096284ce52",
+      "name": "Uzun Kollu Bisiklet Yaka Yandan Büzgü ve Leopar Detaylı Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 155,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/91f57665856dd63be2c4.jpeg",
+        "https://modayakamoz.com/orj/79227bf2592b5bf6accc.jpeg",
+        "https://modayakamoz.com/orj/5c407e5e4ee920fd312c.jpeg",
+        "https://modayakamoz.com/orj/c3bdb5c02dad96e92769.jpeg",
+        "https://modayakamoz.com/orj/d01874daa4a8978a01bc.jpeg",
+        "https://modayakamoz.com/orj/4346789438b7dafff6f9.jpeg",
+        "https://modayakamoz.com/orj/79767b8a46705b6b4903.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/79767b8a46705b6b4903.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ecd7f365-9270-4e0a-b3f0-cf096284ce52/front.jpg",
+          "sha256": "1ca1ca98bd0f6624317c68b4dc683a1cacb9dbf181dac9682cb9f5fd3e0df852",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/qa.json",
+          "sample": 1782
+        },
+        "back": {
+          "file": "ecd7f365-9270-4e0a-b3f0-cf096284ce52/back.jpg",
+          "sha256": "e6efe27c3f8e5cddfbb553ee0415d98a4f1dc3484f3465c33016ef4ef9d07fae",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/qa.json",
+          "sample": 1782
+        },
+        "fashion_model": {
+          "file": "ecd7f365-9270-4e0a-b3f0-cf096284ce52/model.jpg",
+          "sha256": "8f028ac735275bb82a618a3615c07f1b1bbaa1706d37d7caa1fe35ffeca30fa5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/qa.json",
+          "sample": 1782
+        },
+        "size_chart": {
+          "file": "ecd7f365-9270-4e0a-b3f0-cf096284ce52/size-chart.jpg",
+          "sha256": "a664c84f9717579ffabb64e8a4a12d4c8d999cca0f7a0491d4effe96ca01423b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecd7f365-9270-4e0a-b3f0-cf096284ce52/qa.json",
+          "sample": 1782
+        }
+      },
+      "sample": 1782
+    },
+    {
+      "product_id": "9e0e79d9-ab5d-48d5-944d-cd09d639c539",
+      "name": "Yüksek Bel Paçaya Doğru Genişleyen Janjan Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 127,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-extra-193926-218c948a2818c89a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193926-979cb88a02e12dfd.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "9e0e79d9-ab5d-48d5-944d-cd09d639c539/front.jpg",
+          "sha256": "51bd7f85967359bcede1f64214fcb2428b575253701111b99814bd9bd3555779",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e0e79d9-ab5d-48d5-944d-cd09d639c539/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9e0e79d9-ab5d-48d5-944d-cd09d639c539/qa.json",
+          "sample": 1782
+        }
+      },
+      "sample": 1782
+    },
+    {
+      "product_id": "7ce6e159-e29b-4581-beef-0781c261480e",
+      "name": "Kapşonlu Üç İplik Penye SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1247,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fe617b8f8e066fe617b8f8e2.png",
+        "https://modayakamoz.com/orj/TY66fe617e514ca66fe617e514cc.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "7ce6e159-e29b-4581-beef-0781c261480e/front.jpg",
+          "sha256": "d2ff5062033bd7c61673a004e7414bdbc4f4c872d90dfb2b2a4a892b20fe452e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ce6e159-e29b-4581-beef-0781c261480e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7ce6e159-e29b-4581-beef-0781c261480e/qa.json",
+          "sample": 1782
+        }
+      },
+      "sample": 1782
+    },
+    {
+      "product_id": "f8781a41-ced6-496d-a8cc-daf048876503",
+      "name": "Uzun Kollu Yuvarlak Yakalı Dantelli Pile Detaylı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 102,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192962-1-fc47846ec1.jpg",
+        "https://modayakamoz.com/orj/janes-192962-2-081d0b276e.jpg",
+        "https://modayakamoz.com/orj/janes-192962-3-68d79ad85d.jpg",
+        "https://modayakamoz.com/orj/janes-192962-4-37efea1fdc.jpg",
+        "https://modayakamoz.com/orj/janes-192962-7-83329a5233.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192962-7-83329a5233.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "f8781a41-ced6-496d-a8cc-daf048876503/front.jpg",
+          "sha256": "d32a06ca804c757c0f3a65a83de4fd1eb239a83fcd6922b9c8721fab3bd3dd2b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8781a41-ced6-496d-a8cc-daf048876503/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8781a41-ced6-496d-a8cc-daf048876503/qa.json",
+          "sample": 1782
+        },
+        "back": {
+          "file": "f8781a41-ced6-496d-a8cc-daf048876503/back.jpg",
+          "sha256": "5699faba713a8f652a5701ea968445990af7a552eee42bcc90c3d0934d2aca9e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8781a41-ced6-496d-a8cc-daf048876503/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8781a41-ced6-496d-a8cc-daf048876503/qa.json",
+          "sample": 1782
+        },
+        "size_chart": {
+          "file": "f8781a41-ced6-496d-a8cc-daf048876503/size-chart.jpg",
+          "sha256": "6db4a68726725007dc727323fe59c26cf51ae20bdee30b7d3bdf40b14929f72d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8781a41-ced6-496d-a8cc-daf048876503/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8781a41-ced6-496d-a8cc-daf048876503/qa.json",
+          "sample": 1782
+        }
+      },
+      "sample": 1782
+    }
+  ]
+}
