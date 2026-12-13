@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1794",
+  "published_at_utc": "2026-12-13T12:15:23.670367+00:00",
+  "products": [
+    {
+      "product_id": "263e5368-dc05-4e48-ae0f-79e4c417382b",
+      "sample": 1794,
+      "name": "Uzun Kollu V Yakalı Yırtmaçlı Cep Detaylı Kadife Uzun Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/263e5368-dc05-4e48-ae0f-79e4c417382b-front-39b5c77013f7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/263e5368-dc05-4e48-ae0f-79e4c417382b-back-d0375538a9f2.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/263e5368-dc05-4e48-ae0f-79e4c417382b-model-17dfcbaab58a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/263e5368-dc05-4e48-ae0f-79e4c417382b-size-chart-226c69614d14.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "38886a4a-500e-4075-a3fc-25eec5ab649e",
+      "sample": 1794,
+      "name": "Uzun Kollu Geniş V Yakalı Kolları Tüllü Yırtmaçlı Kısa Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/38886a4a-500e-4075-a3fc-25eec5ab649e-front-9458e5db46ad.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/38886a4a-500e-4075-a3fc-25eec5ab649e-size-chart-0063fd0d446b.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "ab3a56b3-8d2b-4516-8b8f-ebee008023c1",
+      "sample": 1794,
+      "name": "Uzun Kollu Bisiklet Yakalı Büzgülü Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ab3a56b3-8d2b-4516-8b8f-ebee008023c1-front-e1ea168513e3.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ab3a56b3-8d2b-4516-8b8f-ebee008023c1-back-d27f1b183ca5.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ab3a56b3-8d2b-4516-8b8f-ebee008023c1-size-chart-ab90e43f04c5.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
