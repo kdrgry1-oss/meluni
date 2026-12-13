@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1805",
+  "published_at_utc": "2026-12-13T15:57:19.234844+00:00",
+  "products": [
+    {
+      "product_id": "9597a38d-a95e-422b-a2b2-752890d7804a",
+      "sample": 1805,
+      "name": "Bisiklet Yaka Baskılı Kısa Kol Oversize T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9597a38d-a95e-422b-a2b2-752890d7804a-front-01efdfd17353.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/9597a38d-a95e-422b-a2b2-752890d7804a-model-9df242600d87.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "331eb2bd-6129-418b-ba83-80b7b6d22457",
+      "sample": 1805,
+      "name": "3 İplik Pamuklu Bisiklet Yaka Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/331eb2bd-6129-418b-ba83-80b7b6d22457-front-c8897ece8767.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/331eb2bd-6129-418b-ba83-80b7b6d22457-size-chart-f5d55702cdb5.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
