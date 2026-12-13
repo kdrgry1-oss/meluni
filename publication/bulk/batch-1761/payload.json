@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1761",
+  "created_at": "2026-12-13T04:15:32.538769+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f9c00402-36c1-4fc3-b478-33e723268cc9",
+      "name": "Uzun Kollu Balıkçı Yaka Çift Renkli Kısa Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 128,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192967-1-4396b56f9d.jpg",
+        "https://modayakamoz.com/orj/janes-192967-2-22a44a8aec.jpg",
+        "https://modayakamoz.com/orj/janes-192967-3-d4f34d2019.jpg",
+        "https://modayakamoz.com/orj/janes-192967-4-27e0fc2103.jpg",
+        "https://modayakamoz.com/orj/janes-192967-5-444ddb27b7.jpg",
+        "https://modayakamoz.com/orj/janes-192967-6-93323b51e7.jpg",
+        "https://modayakamoz.com/orj/janes-192967-7-5ca2d91a05.jpg",
+        "https://modayakamoz.com/orj/janes-192967-9-0dcce74dcc.jpg",
+        "https://modayakamoz.com/orj/janes-192967-11-fc275732a8.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192967-11-fc275732a8.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "f9c00402-36c1-4fc3-b478-33e723268cc9/front.jpg",
+          "sha256": "b076c3e49de2259072d5071f0c50dce4660241b377c45fc271205ac8041f60a4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9c00402-36c1-4fc3-b478-33e723268cc9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9c00402-36c1-4fc3-b478-33e723268cc9/qa.json",
+          "sample": 1761
+        },
+        "back": {
+          "file": "f9c00402-36c1-4fc3-b478-33e723268cc9/back.jpg",
+          "sha256": "a9bd8f39a2b3cf9bdbe17cc3b2581b677710118afc1363964b3e497686eb0d15",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9c00402-36c1-4fc3-b478-33e723268cc9/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9c00402-36c1-4fc3-b478-33e723268cc9/qa.json",
+          "sample": 1761
+        },
+        "size_chart": {
+          "file": "f9c00402-36c1-4fc3-b478-33e723268cc9/size-chart.jpg",
+          "sha256": "5eec16b5be5c1c91c99d09d2f953dad7d052b750ecc12c191f3f543e66da280e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9c00402-36c1-4fc3-b478-33e723268cc9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9c00402-36c1-4fc3-b478-33e723268cc9/qa.json",
+          "sample": 1761
+        }
+      },
+      "sample": 1761
+    },
+    {
+      "product_id": "94dd2597-c973-49f4-80bf-e37efe90d75a",
+      "name": "Büyük Beden Battal Boy Kapüşonlu Fermuarlı İki Cepli Uzun Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 4996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b03228c3098d6b03228c3098e.webp",
+        "https://modayakamoz.com/orj/TY6b03228e708e66b03228e708e9.webp",
+        "https://modayakamoz.com/orj/TY6b03228fd08ec6b03228fd08ee.webp",
+        "https://modayakamoz.com/orj/TY6b032291976246b03229197626.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "94dd2597-c973-49f4-80bf-e37efe90d75a/front.jpg",
+          "sha256": "ee0c1a6ead5b95fb0c9b4358b7473b2d8c407ba3c135314cc0a205d9b9fa9eb7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94dd2597-c973-49f4-80bf-e37efe90d75a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94dd2597-c973-49f4-80bf-e37efe90d75a/qa.json",
+          "sample": 1761
+        },
+        "back": {
+          "file": "94dd2597-c973-49f4-80bf-e37efe90d75a/back.jpg",
+          "sha256": "31d5e9c6bdec79b5ae07fa99ee364e0e0a0a72969911e627ec91a166f712a1ec",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94dd2597-c973-49f4-80bf-e37efe90d75a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-94dd2597-c973-49f4-80bf-e37efe90d75a/qa.json",
+          "sample": 1761
+        }
+      },
+      "sample": 1761
+    },
+    {
+      "product_id": "b7be687e-cf00-4357-81ed-174af2db20a3",
+      "name": "Uzun Kollu Yarasa Bisiklet Yakalı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 48,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194055-1-4b308a8c0ecf.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194055-8fada5f46a008cf1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194055-08c446fd20e9897f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194055-15fc84ab0f481dfd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194055-a35fa073499e44af.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194055-a35fa073499e44af.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b7be687e-cf00-4357-81ed-174af2db20a3/front.jpg",
+          "sha256": "b42b1fb465bc926f3874a7f9491d6289c84ffbfc2a4e1bd8b2ff383949c5deba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/qa.json",
+          "sample": 1761
+        },
+        "back": {
+          "file": "b7be687e-cf00-4357-81ed-174af2db20a3/back.jpg",
+          "sha256": "9640529a85858368228b35536ff80fe94b35597401bb5b647f0aa01f44eab9cc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/qa.json",
+          "sample": 1761
+        },
+        "fashion_model": {
+          "file": "b7be687e-cf00-4357-81ed-174af2db20a3/model.jpg",
+          "sha256": "340ba44e5dadca47b5d22cdb87dd4404e92d6a6e8563f31c75d2553afa4490ae",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/qa.json",
+          "sample": 1761
+        },
+        "size_chart": {
+          "file": "b7be687e-cf00-4357-81ed-174af2db20a3/size-chart.jpg",
+          "sha256": "c11e74edf03dc50c4aba9903493e9b13ea69802ef199351b5c640449d06680ba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7be687e-cf00-4357-81ed-174af2db20a3/qa.json",
+          "sample": 1761
+        }
+      },
+      "sample": 1761
+    }
+  ]
+}
