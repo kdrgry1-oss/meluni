@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1765",
+  "created_at": "2026-12-13T05:14:26.794939+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8928d709-e988-4983-8001-d50f7f19ce9e",
+      "name": "Uzun Kollu Asimetrik Yaka Detaylı Yırtmaçlı Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 31,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193705-1-31169c6e58cc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193705-310fb440f1192d24.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193705-31169c6e58cce5d2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193705-a04a45a615d0841f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193705-ad2eeb0eac6e53d8.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193705-ad2eeb0eac6e53d8.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "8928d709-e988-4983-8001-d50f7f19ce9e/size-chart.jpg",
+          "sha256": "9bae14b2ae2618c5795889c30c253cc459beb4a7d4ad0afb66d2520a6fa9fa6e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8928d709-e988-4983-8001-d50f7f19ce9e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8928d709-e988-4983-8001-d50f7f19ce9e/qa.json",
+          "sample": 1765
+        }
+      },
+      "sample": 1765
+    },
+    {
+      "product_id": "a0b5ffc1-2c75-48c1-aeb9-b49b664de95d",
+      "name": "Uzun Kollu Yakalı Ince Şerit Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 49,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194450-1-67e05880bea9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194450-2d614719aad7bab4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194450-9169672a3591ed16.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194450-3d215b62a495f80f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194450-aff15f68d01cdbb0.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194450-aff15f68d01cdbb0.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/front.jpg",
+          "sha256": "93b7deeab35514654317e79232e24f03a9df2869fdfb1716008ff56047afc2e8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/qa.json",
+          "sample": 1765
+        },
+        "back": {
+          "file": "a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/back.jpg",
+          "sha256": "17fbb989e61e0a8acce8c5dcb770adc0e0ccae51c0998dcc1bef213c110b6312",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/qa.json",
+          "sample": 1765
+        },
+        "size_chart": {
+          "file": "a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/size-chart.jpg",
+          "sha256": "696140bc602ae66d25c69fa5e04a5289cd29a0cad53918bc4a6197690427cd55",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0b5ffc1-2c75-48c1-aeb9-b49b664de95d/qa.json",
+          "sample": 1765
+        }
+      },
+      "sample": 1765
+    }
+  ]
+}
