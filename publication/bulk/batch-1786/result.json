@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1786",
+  "published_at_utc": "2026-12-13T08:57:26.307855+00:00",
+  "products": [
+    {
+      "product_id": "3b7d7a03-994d-4ef8-bec0-3410eaaa2121",
+      "sample": 1786,
+      "name": "Baskılı Yazlık Tişört Kısa Kol Oversize T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3b7d7a03-994d-4ef8-bec0-3410eaaa2121-front-a70aea5006f4.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/3b7d7a03-994d-4ef8-bec0-3410eaaa2121-model-4eab4ad04904.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "e027f1e3-ecc7-4e0c-a24e-46707b982708",
+      "sample": 1786,
+      "name": "Oversize Boru Paça Baskılı Eşofman Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e027f1e3-ecc7-4e0c-a24e-46707b982708-front-91d8dc2aaa5e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e027f1e3-ecc7-4e0c-a24e-46707b982708-model-2f1364a5703e.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
