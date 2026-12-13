@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1801",
+  "created_at": "2026-12-13T13:44:59.495896+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "911a9594-af50-4f39-97fa-d9491239b6e3",
+      "name": "Süet Penye Kiraz Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1c00db804526b1c00db80454.webp",
+        "https://modayakamoz.com/orj/TY6b1c00dcd74e36b1c00dcd74e5.webp",
+        "https://modayakamoz.com/orj/TY6b1c00de1ff0d6b1c00de1ff10.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "911a9594-af50-4f39-97fa-d9491239b6e3/front.jpg",
+          "sha256": "919e7eca9f46fd79e7c653fac313ac79240c7f9623f448de53f679e7aaa2e69a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-911a9594-af50-4f39-97fa-d9491239b6e3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-911a9594-af50-4f39-97fa-d9491239b6e3/qa.json",
+          "sample": 1801
+        },
+        "back": {
+          "file": "911a9594-af50-4f39-97fa-d9491239b6e3/back.jpg",
+          "sha256": "735dd43888ddee61dcd47ed14d38c2fdf60058e46824bd4895a0f59636190072",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-911a9594-af50-4f39-97fa-d9491239b6e3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-911a9594-af50-4f39-97fa-d9491239b6e3/qa.json",
+          "sample": 1801
+        }
+      },
+      "sample": 1801
+    },
+    {
+      "product_id": "ea10e78f-b333-449d-8cf0-235bab8638ad",
+      "name": "Üç İplik Kapşonlu Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5746,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fb163421b9566fb163421b96.png",
+        "https://modayakamoz.com/orj/TY66fb1637959f466fb1637959f6.png",
+        "https://modayakamoz.com/orj/TY66fb1639e7f3e66fb1639e7f40.png",
+        "https://modayakamoz.com/orj/TY66fb163c74ffa66fb163c74ffd.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ea10e78f-b333-449d-8cf0-235bab8638ad/front.jpg",
+          "sha256": "d341a8455689ce445ce6575aa95147ac9766d1bf52d6469e74dd00f8e4d852a9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ea10e78f-b333-449d-8cf0-235bab8638ad/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ea10e78f-b333-449d-8cf0-235bab8638ad/qa.json",
+          "sample": 1801
+        },
+        "fashion_model": {
+          "file": "ea10e78f-b333-449d-8cf0-235bab8638ad/model.jpg",
+          "sha256": "2d87b37c6e3188405883a1605685c50188b446f3746799496c9b58fb14772614",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ea10e78f-b333-449d-8cf0-235bab8638ad/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ea10e78f-b333-449d-8cf0-235bab8638ad/qa.json",
+          "sample": 1801
+        }
+      },
+      "sample": 1801
+    }
+  ]
+}
