@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1817",
+  "created_at": "2026-12-13T18:08:42.830518+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "398bb007-ba99-49af-b883-06a20a5722f2",
+      "name": "Tek Askılı Uzun Kollu Şerit Tül Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 77,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/398bb007-ba99-49af-b883-06a20a5722f2-front-a30b9c48d722.jpg",
+        "https://cdn.meluni.com.tr/ai-products/398bb007-ba99-49af-b883-06a20a5722f2-back-f315f4ee1066.jpg",
+        "https://cdn.meluni.com.tr/ai-products/398bb007-ba99-49af-b883-06a20a5722f2-model-d3a56841874c.jpg",
+        "https://modayakamoz.com/orj/janes-194173-1-f98debcb9fc8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194173-bbce107c380fc536.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194173-d4dfd46f0db8ccf1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194173-0e6644ae89d2862e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194173-b79896cc70387b52.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194173-b79896cc70387b52.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "398bb007-ba99-49af-b883-06a20a5722f2/size-chart.jpg",
+          "sha256": "325f815864a5f3176390fa636fd03aa026fa37cdbdaee7e2f6b33eb350007d96",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-398bb007-ba99-49af-b883-06a20a5722f2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-398bb007-ba99-49af-b883-06a20a5722f2/production-record.json",
+          "sample": 1817
+        }
+      },
+      "sample": 1817
+    },
+    {
+      "product_id": "2b6f5333-7105-4c0d-99bd-280c38e04668",
+      "name": "Truvakar Kollu Düğmeli Önden Bağmalı Kısa Şifon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 103,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/2b6f5333-7105-4c0d-99bd-280c38e04668-front-4fbf1be3726f.jpg",
+        "https://cdn.meluni.com.tr/ai-products/2b6f5333-7105-4c0d-99bd-280c38e04668-model-e02dfc1b01fa.jpg",
+        "https://modayakamoz.com/orj/janes-194718-1-68f79ee94018.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194718-37fe7de9913af061.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194718-18ee42b8a7d41a65.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194718-5084f2fe1a2c7caa.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194718-2452ac72bf6e1980.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194718-890bcb4972c47bad.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194718-890bcb4972c47bad.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "2b6f5333-7105-4c0d-99bd-280c38e04668/size-chart.jpg",
+          "sha256": "7b924a466fa14b97bafc0375d2749dbfc331573742882d46b443fb25580ef5ca",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2b6f5333-7105-4c0d-99bd-280c38e04668/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2b6f5333-7105-4c0d-99bd-280c38e04668/worker-status.json",
+          "sample": 1817
+        }
+      },
+      "sample": 1817
+    }
+  ]
+}
