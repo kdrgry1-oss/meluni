@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1750",
+  "created_at": "2026-12-13T01:52:18.907297+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace",
+      "name": "Uzun Kollu Yakalı Düğmeli Gömlek Bluz ve Pantolon Ikılı Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 268,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194215-1-e3d69facf2d3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194215-d4ed4a6dd654f172.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194215-7451f8db7b24bd41.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194215-7426f34acecb07ac.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194215-7ee11017ab94a325.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194215-ca9496c24347ff06.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194215-ca9496c24347ff06.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/front.jpg",
+          "sha256": "66292f5bab7778e84401708608312d452e140dec8b3559a2ab0b2d666c799a38",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/qa.json",
+          "sample": 1750
+        },
+        "back": {
+          "file": "3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/back.jpg",
+          "sha256": "0d69c9d5112b46507e913fb2465880f230078f13ad0cca95beb606377110e38c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/qa.json",
+          "sample": 1750
+        },
+        "fashion_model": {
+          "file": "3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/model.jpg",
+          "sha256": "4c4db52ab732d9963938c4f9e7b8c1bbe57d59eaf3e422efbd7d5117bdf05b02",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/qa.json",
+          "sample": 1750
+        },
+        "size_chart": {
+          "file": "3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/size-chart.jpg",
+          "sha256": "4b2dd351004740b11afd060a7d0b2ec2de4b17edee47c560d3f07d9fdf604878",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace/qa.json",
+          "sample": 1750
+        }
+      },
+      "sample": 1750
+    },
+    {
+      "product_id": "6e751d6f-c5b7-431c-8c36-4e5959786451",
+      "name": "Uzun Kollu Kare Yakalı Etek Ucu Lazer Çiçek Detaylı Midi Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 73,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192472-1-621411d0db.jpg",
+        "https://modayakamoz.com/orj/janes-192472-2-17b75995a2.jpg",
+        "https://modayakamoz.com/orj/janes-192472-3-7c6ab3b598.jpg",
+        "https://modayakamoz.com/orj/janes-192472-7-9792f6bd03.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192472-7-9792f6bd03.jpg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "6e751d6f-c5b7-431c-8c36-4e5959786451/model.jpg",
+          "sha256": "bf89959bdde5edf8725c3fea9d1cace9b3b49930b24ff8e9a8b4133a56a8cefd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6e751d6f-c5b7-431c-8c36-4e5959786451/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6e751d6f-c5b7-431c-8c36-4e5959786451/qa.json",
+          "sample": 1750
+        },
+        "size_chart": {
+          "file": "6e751d6f-c5b7-431c-8c36-4e5959786451/size-chart.jpg",
+          "sha256": "3d8655a18fded0c2f8eb54a43ad2f2216bc3b590221d50b7b017bd39e11dde46",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6e751d6f-c5b7-431c-8c36-4e5959786451/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6e751d6f-c5b7-431c-8c36-4e5959786451/qa.json",
+          "sample": 1750
+        }
+      },
+      "sample": 1750
+    },
+    {
+      "product_id": "3011672d-3998-4656-a791-4b8a82f54557",
+      "name": "Uzun Kollu Kruvaze Yakalı Bel Korsaj Detaylı Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 119,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/29f23fb1b020dfdead2d.jpeg",
+        "https://modayakamoz.com/orj/44a8add4ad0fecbabad5.jpeg",
+        "https://modayakamoz.com/orj/4c431ec057f3f75981ab.jpeg",
+        "https://modayakamoz.com/orj/00d6645b55d12036d884.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/00d6645b55d12036d884.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "3011672d-3998-4656-a791-4b8a82f54557/front.jpg",
+          "sha256": "0c16eb40707fddc009bcee370e48288d5dc537329b937728a4819279e8ee7a1c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3011672d-3998-4656-a791-4b8a82f54557/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3011672d-3998-4656-a791-4b8a82f54557/qa.json",
+          "sample": 1750
+        },
+        "fashion_model": {
+          "file": "3011672d-3998-4656-a791-4b8a82f54557/model.jpg",
+          "sha256": "2f365f43325c35629341248f072a9a4be7c3dad6fe7878f6d206c9b283bfb0da",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3011672d-3998-4656-a791-4b8a82f54557/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3011672d-3998-4656-a791-4b8a82f54557/qa.json",
+          "sample": 1750
+        },
+        "size_chart": {
+          "file": "3011672d-3998-4656-a791-4b8a82f54557/size-chart.jpg",
+          "sha256": "f33104a00c2267c7a74c9baba4133cf78af84c6e0e6ce434ccc22c0841a3c714",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3011672d-3998-4656-a791-4b8a82f54557/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3011672d-3998-4656-a791-4b8a82f54557/qa.json",
+          "sample": 1750
+        }
+      },
+      "sample": 1750
+    }
+  ]
+}
