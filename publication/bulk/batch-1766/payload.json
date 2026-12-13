@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1766",
+  "created_at": "2026-12-13T05:20:08.008352+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "10145816-b2f7-4c7c-8ba8-99fd15581335",
+      "name": "Uzun Kollu Kruvaze Yakalı Belde Toka ve Düğme Detaylı Akrilik Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 279,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193866-1-bde360312866.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193866-969ebbc339a1cbcd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193866-5fef38626a1b99be.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193866-c42fd42904117ab3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193866-943918d3252b62cd.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "10145816-b2f7-4c7c-8ba8-99fd15581335/front.jpg",
+          "sha256": "5e03d0fa224a7b504dda610af281241aa2962a765e17160189ec2422a58478e2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10145816-b2f7-4c7c-8ba8-99fd15581335/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10145816-b2f7-4c7c-8ba8-99fd15581335/qa.json",
+          "sample": 1766
+        },
+        "back": {
+          "file": "10145816-b2f7-4c7c-8ba8-99fd15581335/back.jpg",
+          "sha256": "0775628a051f49742d1019e7b28cf12a765490d2db52c330646d41c42e774919",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10145816-b2f7-4c7c-8ba8-99fd15581335/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-10145816-b2f7-4c7c-8ba8-99fd15581335/qa.json",
+          "sample": 1766
+        }
+      },
+      "sample": 1766
+    },
+    {
+      "product_id": "fb54996c-83bd-4cdd-a2ed-4036811d3c82",
+      "name": "Pelüş Kapüşonlu Düğmeli Kanguru Cepli Regular Fit Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 4995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aebca84b52546aebca84b5256.webp",
+        "https://modayakamoz.com/orj/TY6aebca86baaae6aebca86baab1.webp",
+        "https://modayakamoz.com/orj/TY6aebca88c11b86aebca88c11ba.webp",
+        "https://modayakamoz.com/orj/TY6aebca8b50d3e6aebca8b50d41.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "fb54996c-83bd-4cdd-a2ed-4036811d3c82/front.jpg",
+          "sha256": "d14c1f77a24c2eb22c8b9c3254bfb8add69eb32174ae623f695683bc631716a3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb54996c-83bd-4cdd-a2ed-4036811d3c82/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb54996c-83bd-4cdd-a2ed-4036811d3c82/qa.json",
+          "sample": 1766
+        },
+        "back": {
+          "file": "fb54996c-83bd-4cdd-a2ed-4036811d3c82/back.jpg",
+          "sha256": "eaa2597b1230874f3ffbbc965a611a19b28fbb56d4b521d44cb96c87ee70521f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb54996c-83bd-4cdd-a2ed-4036811d3c82/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb54996c-83bd-4cdd-a2ed-4036811d3c82/qa.json",
+          "sample": 1766
+        }
+      },
+      "sample": 1766
+    }
+  ]
+}
