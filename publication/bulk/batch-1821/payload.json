@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1821",
+  "created_at": "2026-12-13T22:53:23.645414+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b6fe49f7-8b74-43a1-8849-6e6a0e3cd3d3",
+      "name": "Uzun Kollu Bisiklet Yakalı ve Tül Detaylı Kısa Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 304,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193212-1-19e940a5a502.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193212-c7279d0d71cab526.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193212-0c77a68226329993.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193212-711d38ec728ce195.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193212-8ead982b2ce2a322.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193212-dace6e1f923e0724.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193212-195988531dd9dda9.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193212-195988531dd9dda9.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "b6fe49f7-8b74-43a1-8849-6e6a0e3cd3d3/size-chart.jpg",
+          "sha256": "b789f3d4a2a607b89ede73d8a15ea04316866d7e3f511e212c6f5c79f4035f82",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b6fe49f7-8b74-43a1-8849-6e6a0e3cd3d3/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b6fe49f7-8b74-43a1-8849-6e6a0e3cd3d3/qa.json",
+          "sample": 1821
+        }
+      },
+      "sample": 1821
+    },
+    {
+      "product_id": "af1da38e-5e9e-4625-8e9f-42e0dd8989ab",
+      "name": "Uzun Kollu Balıkçı Yaka Dantelli Janjan Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 349,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193863-1-ee6203f317f2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193863-87827a062cb1778b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193863-9a6f16b5ec0ccaca.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193863-9a6f16b5ec0ccaca.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "af1da38e-5e9e-4625-8e9f-42e0dd8989ab/size-chart.jpg",
+          "sha256": "f318146d2795173d5dfebe80d2b14dc1b15c715950ba66045b484ce17dd2fc3a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af1da38e-5e9e-4625-8e9f-42e0dd8989ab/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-af1da38e-5e9e-4625-8e9f-42e0dd8989ab/qa.json",
+          "sample": 1821
+        }
+      },
+      "sample": 1821
+    },
+    {
+      "product_id": "49a40fb0-d826-4458-bcf3-4c5f3db4df3c",
+      "name": "İçi Astarlı Düz Bomber Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY671e0576eaf6d671e0576eaf6e.png",
+        "https://modayakamoz.com/orj/TY671e057950594671e057950595.png",
+        "https://modayakamoz.com/orj/TY671e057b84efc671e057b84eff.png",
+        "https://modayakamoz.com/orj/TY671e057e88035671e057e88036.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "49a40fb0-d826-4458-bcf3-4c5f3db4df3c/front.jpg",
+          "sha256": "e7af7633390ae7cea25178d9171a8544a5b677ba7c1eef03e78209e97ed1b073",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49a40fb0-d826-4458-bcf3-4c5f3db4df3c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49a40fb0-d826-4458-bcf3-4c5f3db4df3c/qa.json",
+          "sample": 1821
+        },
+        "fashion_model": {
+          "file": "49a40fb0-d826-4458-bcf3-4c5f3db4df3c/model.jpg",
+          "sha256": "5550642d5f7f33a07a6b672958ab6de62d7ea0134264d18692402c04a8a6de40",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49a40fb0-d826-4458-bcf3-4c5f3db4df3c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-49a40fb0-d826-4458-bcf3-4c5f3db4df3c/qa.json",
+          "sample": 1821
+        }
+      },
+      "sample": 1821
+    }
+  ]
+}
