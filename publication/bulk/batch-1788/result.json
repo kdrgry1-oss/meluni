@@ -1,0 +1,39 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1788",
+  "published_at_utc": "2026-12-13T09:57:11.962893+00:00",
+  "products": [
+    {
+      "product_id": "eb0c5827-28e5-45d2-ae6f-7a45247f669c",
+      "sample": 1788,
+      "name": "2Li Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Slim Fit Badi Body",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/eb0c5827-28e5-45d2-ae6f-7a45247f669c-front-aa782eae41b7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/eb0c5827-28e5-45d2-ae6f-7a45247f669c-back-f509189046d7.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/eb0c5827-28e5-45d2-ae6f-7a45247f669c-model-d3859f3a0e86.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "4ee895ea-7e38-46a9-99ae-5fe2378cae80",
+      "sample": 1788,
+      "name": "Minimal Geyik Logolu Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4ee895ea-7e38-46a9-99ae-5fe2378cae80-front-294432af3aee.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "169aa8e6-f484-40c8-9afa-5be7f3383a4b",
+      "sample": 1788,
+      "name": "Uzun Kollu V Yakalı Şerit Detaylı Şardonlu Dalgıç Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/169aa8e6-f484-40c8-9afa-5be7f3383a4b-front-27a42b83ea43.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/169aa8e6-f484-40c8-9afa-5be7f3383a4b-back-8911c0e5029e.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/169aa8e6-f484-40c8-9afa-5be7f3383a4b-size-chart-d94426ac1566.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
