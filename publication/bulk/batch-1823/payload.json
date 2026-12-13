@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1823",
+  "created_at": "2026-12-13T23:04:28.456965+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "412d21bc-304b-4083-867f-c028db7986bd",
+      "name": "Askılı Yuvarlak Yakalı Beli Kusaklı Leopar Desenli Kısa Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 174,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/3dbb331a7a236ce0c1e468f8eac67bf6.png",
+        "https://modayakamoz.com/orj/24e2db261b7af73f4c1e4c8004a39cd9.png",
+        "https://modayakamoz.com/orj/cc3e5c54fb20e6aa422196967afe9dfc.png",
+        "https://modayakamoz.com/orj/79a9934e3452ad86a18131bc2e24f1d9.png",
+        "https://modayakamoz.com/orj/9581fc215ad89c386bc62a9a7a4d1a4b.png",
+        "https://modayakamoz.com/orj/8d4715c7211d0fc1ca775ab63fbf9305.png",
+        "https://modayakamoz.com/orj/6d8a295233b236119e43c793a758de82.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "412d21bc-304b-4083-867f-c028db7986bd/front.jpg",
+          "sha256": "07cec47ecdb71de1284bb5d74b2368aac1b29d879f2ce6b4090a33ea6788ece3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-412d21bc-304b-4083-867f-c028db7986bd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-412d21bc-304b-4083-867f-c028db7986bd/qa.json",
+          "sample": 1823
+        },
+        "fashion_model": {
+          "file": "412d21bc-304b-4083-867f-c028db7986bd/model.jpg",
+          "sha256": "28540a7323f27f77e2c81d1e96a73808e5153372aeab7a04706f1dd90f39d161",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-412d21bc-304b-4083-867f-c028db7986bd/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-412d21bc-304b-4083-867f-c028db7986bd/qa.json",
+          "sample": 1823
+        }
+      },
+      "sample": 1823
+    },
+    {
+      "product_id": "be9bea53-1c99-44bc-8adc-a7956029d1e6",
+      "name": "Yüksel Bel Paçaya Doğru Genişleyen Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 46,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192308-1-af14a50866.jpg",
+        "https://modayakamoz.com/orj/janes-192308-2-c84c274f75.jpg",
+        "https://modayakamoz.com/orj/janes-192308-3-b1e3c87117.jpg",
+        "https://modayakamoz.com/orj/janes-192308-7-583e867e31.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192308-7-583e867e31.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "be9bea53-1c99-44bc-8adc-a7956029d1e6/front.jpg",
+          "sha256": "c92eca0d81d83f7449a39081ae628c6fa9f88870ca43de5aef0c02df27fe1a02",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be9bea53-1c99-44bc-8adc-a7956029d1e6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be9bea53-1c99-44bc-8adc-a7956029d1e6/qa.json",
+          "sample": 1823
+        },
+        "fashion_model": {
+          "file": "be9bea53-1c99-44bc-8adc-a7956029d1e6/model.jpg",
+          "sha256": "1fb1ea732fc295b6fb57344ec7974376bb7412c2da077a63849756c0ce3bcd23",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be9bea53-1c99-44bc-8adc-a7956029d1e6/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be9bea53-1c99-44bc-8adc-a7956029d1e6/qa.json",
+          "sample": 1823
+        },
+        "size_chart": {
+          "file": "be9bea53-1c99-44bc-8adc-a7956029d1e6/size-chart.jpg",
+          "sha256": "7f58674d77e2a1683329881e7dbf63fd46fbb0138127c4c138d608c6a194f927",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be9bea53-1c99-44bc-8adc-a7956029d1e6/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be9bea53-1c99-44bc-8adc-a7956029d1e6/qa.json",
+          "sample": 1823
+        }
+      },
+      "sample": 1823
+    },
+    {
+      "product_id": "3b8c2199-84f3-4fa4-a1e6-577ed9db04d2",
+      "name": "Uzun Kollu Bisiklet Yakalı Kolları Tullu Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 14,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192987-1-ea00d54665.jpg",
+        "https://modayakamoz.com/orj/janes-192987-2-6b142e16ae.jpg",
+        "https://modayakamoz.com/orj/janes-192987-3-9572991c50.jpg",
+        "https://modayakamoz.com/orj/janes-192987-7-9450c72acc.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192987-7-9450c72acc.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "3b8c2199-84f3-4fa4-a1e6-577ed9db04d2/size-chart.jpg",
+          "sha256": "13fa173f2675044a1aa67ae330809f3064c1a742f4cd4041e47057d8aa3752ae",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3b8c2199-84f3-4fa4-a1e6-577ed9db04d2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3b8c2199-84f3-4fa4-a1e6-577ed9db04d2/qa.json",
+          "sample": 1823
+        }
+      },
+      "sample": 1823
+    }
+  ]
+}
