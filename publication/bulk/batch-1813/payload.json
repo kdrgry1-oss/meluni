@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1813",
+  "created_at": "2026-12-13T17:38:54.474815+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0e8aedd7-c673-4313-9ad1-4117715756e6",
+      "name": "Yüksek Bel Geniş Paça Detaylı Kot Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193305-1-7f2c7744b272.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193305-c097edacb26b36ac.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193305-b502376049adff55.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193305-1288d91a5a9b53af.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193305-dd52888045dfa04c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193305-d43f44df166ff558.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193305-8b1a336387287938.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193305-b502376049adff55.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193305-dd52888045dfa04c.jpg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "0e8aedd7-c673-4313-9ad1-4117715756e6/model.jpg",
+          "sha256": "a4fc7007ae892384696bae68eb2bd9c72e07768e2c1535bc05fbdc1e4c2928c3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0e8aedd7-c673-4313-9ad1-4117715756e6/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0e8aedd7-c673-4313-9ad1-4117715756e6/production-record.json",
+          "sample": 1813
+        },
+        "size_chart": {
+          "file": "0e8aedd7-c673-4313-9ad1-4117715756e6/size-chart.jpg",
+          "sha256": "84ce14ed9fcbe55dd4dd9fc3bcbc92319b864e353d6ed37acd1ab7d13ed7171a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0e8aedd7-c673-4313-9ad1-4117715756e6/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0e8aedd7-c673-4313-9ad1-4117715756e6/production-record.json",
+          "sample": 1813
+        }
+      },
+      "sample": 1813
+    },
+    {
+      "product_id": "9eb4f16b-53d7-444a-9936-836eb8ffdff4",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b02d564b377c6b02d564b377e.webp",
+        "https://modayakamoz.com/orj/TY6b02d5660f0e56b02d5660f0e8.webp",
+        "https://modayakamoz.com/orj/TY6b02d567b3cc06b02d567b3cc3.webp",
+        "https://modayakamoz.com/orj/TY6b02d56a0d1b16b02d56a0d1b2.webp",
+        "https://modayakamoz.com/orj/TY6b0d897b453756b0d897b45377.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d897b453756b0d897b45377.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "9eb4f16b-53d7-444a-9936-836eb8ffdff4/front.jpg",
+          "sha256": "f24b2a989192054ae1d3e27dd090041d917a4c5be772d7905fa27f0ee7a55543",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9eb4f16b-53d7-444a-9936-836eb8ffdff4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9eb4f16b-53d7-444a-9936-836eb8ffdff4/production-record.json",
+          "sample": 1813
+        },
+        "size_chart": {
+          "file": "9eb4f16b-53d7-444a-9936-836eb8ffdff4/size-chart.jpg",
+          "sha256": "af59366961ae2f7a30e0acaa8056365f98ec3de4b54fc4702eface04318e71bd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9eb4f16b-53d7-444a-9936-836eb8ffdff4/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9eb4f16b-53d7-444a-9936-836eb8ffdff4/production-record.json",
+          "sample": 1813
+        }
+      },
+      "sample": 1813
+    },
+    {
+      "product_id": "e56cbbf7-d28d-4a15-9845-3cf2da96d770",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5969,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b02d5216a7106b02d5216a711.webp",
+        "https://modayakamoz.com/orj/TY6b02d52360fe16b02d52360fe3.webp",
+        "https://modayakamoz.com/orj/TY6b02d524976616b02d52497662.webp",
+        "https://modayakamoz.com/orj/TY6b02d525f1eb86b02d525f1ebb.webp",
+        "https://modayakamoz.com/orj/TY6b0d89810250e6b0d89810250f.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d89810250e6b0d89810250f.webp"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "e56cbbf7-d28d-4a15-9845-3cf2da96d770/model.jpg",
+          "sha256": "bb4cdf6de67d081acc877f99625183bf66eaa19134e8165f97968774f470af6e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/production-qa.json",
+          "sample": 1813
+        },
+        "size_chart": {
+          "file": "e56cbbf7-d28d-4a15-9845-3cf2da96d770/size-chart.jpg",
+          "sha256": "d4f585dcca4daa854b3973ef69156f1cfc4e83c0b78ce20e0bebcf2a5618fc94",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/production-qa.json",
+          "sample": 1813
+        }
+      },
+      "sample": 1813
+    },
+    {
+      "product_id": "f04f3e37-3481-4238-9b16-ded316be54f7",
+      "name": "Uzun Kollu Düğmeli Süs Cepli Bluz ve Etek Şardonlu Dalgıç Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 116,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194993-1-804314757e08.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-c4a414a1c214f4fc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-32816f3b33d33b62.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-4ed9d693f594715c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-4c62575a2541c578.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "f04f3e37-3481-4238-9b16-ded316be54f7/model.jpg",
+          "sha256": "48613697fe019341b0cfc487f223c7ff11abf8f581f367a843c7aabf2e4f2b18",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04f3e37-3481-4238-9b16-ded316be54f7/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04f3e37-3481-4238-9b16-ded316be54f7/production-qa.json",
+          "sample": 1813
+        }
+      },
+      "sample": 1813
+    },
+    {
+      "product_id": "b66bbc2d-7d6e-4ee8-abc4-c6c4f01c3cfa",
+      "name": "Uzun Kollu Yakalı Düğmeli Cepli Midi Aerrobin Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 189,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/b66bbc2d-7d6e-4ee8-abc4-c6c4f01c3cfa-back-fc8a5fcc39bf.jpg",
+        "https://modayakamoz.com/orj/janes-194683-1-fb538201d909.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194683-e33f7b402512e192.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194683-bcee2dac6047e67a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194683-efa364516ebf649e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194683-c80f55c706d51bbc.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194683-c80f55c706d51bbc.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "b66bbc2d-7d6e-4ee8-abc4-c6c4f01c3cfa/size-chart.jpg",
+          "sha256": "3586d0258aa348081a1f7d6862084aaef9ec0af1e375337cdb779ef83fc93724",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b66bbc2d-7d6e-4ee8-abc4-c6c4f01c3cfa/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b66bbc2d-7d6e-4ee8-abc4-c6c4f01c3cfa/qa.json",
+          "sample": 1813
+        }
+      },
+      "sample": 1813
+    }
+  ]
+}
