@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1816",
+  "created_at": "2026-12-13T17:58:38.525104+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f40221d3-86f0-403e-85af-d3c34c27caf6",
+      "name": "Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5994,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b045ef2cc18e6b045ef2cc191.webp",
+        "https://modayakamoz.com/orj/TY6b045ef47d1776b045ef47d17a.webp",
+        "https://modayakamoz.com/orj/TY6b045ef56f9c66b045ef56f9c9.webp",
+        "https://modayakamoz.com/orj/TY6b045ef6750ab6b045ef6750ad.webp",
+        "https://modayakamoz.com/orj/TY6b0d89713c72d6b0d89713c731.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f40221d3-86f0-403e-85af-d3c34c27caf6/front.jpg",
+          "sha256": "9b7ea860258009ca7c407771d0dae5eeb4e8a775ed9a86bacf4fa14211b9861b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f40221d3-86f0-403e-85af-d3c34c27caf6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f40221d3-86f0-403e-85af-d3c34c27caf6/production-record.json",
+          "sample": 1816
+        },
+        "fashion_model": {
+          "file": "f40221d3-86f0-403e-85af-d3c34c27caf6/model.jpg",
+          "sha256": "0341504c03fd39722dd6898c8668d06cb93281c1ea852795b93f28502e2ff471",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f40221d3-86f0-403e-85af-d3c34c27caf6/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f40221d3-86f0-403e-85af-d3c34c27caf6/production-record.json",
+          "sample": 1816
+        }
+      },
+      "sample": 1816
+    },
+    {
+      "product_id": "0ed40424-6075-4723-a691-f43bec2c6ac1",
+      "name": "Dik Yaka Omuz Dekolteli Kaşkorse Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 70,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6d8a7d92b8f2bfd1e493aee8bbe5d158.jpg",
+        "https://modayakamoz.com/orj/6fd25d24f45a2c73ce813799bd069a54.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "0ed40424-6075-4723-a691-f43bec2c6ac1/model.jpg",
+          "sha256": "fc25304e8576e2ab442c4f2328fb3eb30dafe98669bd13472f36abccdbb781b6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0ed40424-6075-4723-a691-f43bec2c6ac1/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0ed40424-6075-4723-a691-f43bec2c6ac1/qa.json",
+          "sample": 1816
+        }
+      },
+      "sample": 1816
+    },
+    {
+      "product_id": "ad9221f7-33be-4bbf-a097-217545435141",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b02d55cc9d2d6b02d55cc9d2f.webp",
+        "https://modayakamoz.com/orj/TY6b02d55e42a476b02d55e42a49.webp",
+        "https://modayakamoz.com/orj/TY6b02d55fb8f606b02d55fb8f62.webp",
+        "https://modayakamoz.com/orj/TY6b02d561efb086b02d561efb0b.webp",
+        "https://modayakamoz.com/orj/TY6b0d897c0e34c6b0d897c0e350.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ad9221f7-33be-4bbf-a097-217545435141/front.jpg",
+          "sha256": "90519011b951b6e0839e45dfe57e267e4e13639c1df9236d6eca912b95e06b1e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad9221f7-33be-4bbf-a097-217545435141/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad9221f7-33be-4bbf-a097-217545435141/production-record.json",
+          "sample": 1816
+        },
+        "back": {
+          "file": "ad9221f7-33be-4bbf-a097-217545435141/back.jpg",
+          "sha256": "9842856e13c1778d85b64c21b2f2298bf86010ed89d230ec1b3447285bef53bb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad9221f7-33be-4bbf-a097-217545435141/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad9221f7-33be-4bbf-a097-217545435141/production-record.json",
+          "sample": 1816
+        }
+      },
+      "sample": 1816
+    },
+    {
+      "product_id": "c83402ce-0876-4f68-957c-876cd64b727e",
+      "name": "Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5982,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b045eec4c0306b045eec4c032.webp",
+        "https://modayakamoz.com/orj/TY6b045eee541006b045eee54102.webp",
+        "https://modayakamoz.com/orj/TY6b045eef449de6b045eef449df.webp",
+        "https://modayakamoz.com/orj/TY6b045ef052d196b045ef052d1b.webp",
+        "https://modayakamoz.com/orj/TY6b0d897240c966b0d897240c9a.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c83402ce-0876-4f68-957c-876cd64b727e/front.jpg",
+          "sha256": "38e2e1d048098c56bb82cb7fb5b76423142165969c393c2e98bdc68ffab944ca",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c83402ce-0876-4f68-957c-876cd64b727e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c83402ce-0876-4f68-957c-876cd64b727e/production-record.json",
+          "sample": 1816
+        },
+        "fashion_model": {
+          "file": "c83402ce-0876-4f68-957c-876cd64b727e/model.jpg",
+          "sha256": "4f914ae556581f08195ed26df8074be91607d9c8e22c5f3777c42e2c63be3d96",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c83402ce-0876-4f68-957c-876cd64b727e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c83402ce-0876-4f68-957c-876cd64b727e/production-record.json",
+          "sample": 1816
+        }
+      },
+      "sample": 1816
+    }
+  ]
+}
