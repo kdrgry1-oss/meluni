@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1799",
+  "created_at": "2026-12-13T12:47:09.184525+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "13abb557-070d-45db-a45d-4c719a17010b",
+      "name": "Süet Penye Yılbaşı Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1c00c7db3896b1c00c7db38b.webp",
+        "https://modayakamoz.com/orj/TY6b1c00c8cd72d6b1c00c8cd72f.webp",
+        "https://modayakamoz.com/orj/TY6b1c00c9e2cc06b1c00c9e2cc2.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "13abb557-070d-45db-a45d-4c719a17010b/front.jpg",
+          "sha256": "971cbf3ce1634efa7314459c92f120f74caef5abfe4ed543ad3b216988779e18",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13abb557-070d-45db-a45d-4c719a17010b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13abb557-070d-45db-a45d-4c719a17010b/qa.json",
+          "sample": 1799
+        },
+        "back": {
+          "file": "13abb557-070d-45db-a45d-4c719a17010b/back.jpg",
+          "sha256": "279bc6c0b4519d32008f35cb77f7e5213c28d2687821b9f01d3d962429604136",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13abb557-070d-45db-a45d-4c719a17010b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-13abb557-070d-45db-a45d-4c719a17010b/qa.json",
+          "sample": 1799
+        }
+      },
+      "sample": 1799
+    },
+    {
+      "product_id": "20720a1b-5d71-46cf-8036-926733684575",
+      "name": "Dik Yaka Fermuarlı İki Cepli Regular Fit Polar Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b11959f1d47c6b11959f1d47d.webp",
+        "https://modayakamoz.com/orj/TY6b1195a0987176b1195a09871a.webp",
+        "https://modayakamoz.com/orj/TY6b1195a29c9496b1195a29c94b.webp",
+        "https://modayakamoz.com/orj/TY6b1195a4503cc6b1195a4503ce.webp",
+        "https://modayakamoz.com/orj/TY6b1195a62e6a06b1195a62e6a4.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "20720a1b-5d71-46cf-8036-926733684575/front.jpg",
+          "sha256": "171c588a88f4cd54cc7e7bb0be04fb5d92fc856bdd0079bfbd648e77c0b5ba53",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-20720a1b-5d71-46cf-8036-926733684575/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-20720a1b-5d71-46cf-8036-926733684575/qa.json",
+          "sample": 1799
+        }
+      },
+      "sample": 1799
+    },
+    {
+      "product_id": "22763c34-532a-4ba5-8998-9ebeb5caf5a8",
+      "name": "Uzun Kollu V Yakalı Viskon Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 17,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193904-1-6c2388dc0b7f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193904-c3b48aa740acca58.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193904-42d32552ab6a5f8f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193904-c2a16ec6f77f1dec.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193904-e31dc48c5d494def.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193904-e0653805158a5d98.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "22763c34-532a-4ba5-8998-9ebeb5caf5a8/front.jpg",
+          "sha256": "b0f674a868420396552075ca158c9923adbc82e101adfbeaa6e0b68df4c6b8d3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-22763c34-532a-4ba5-8998-9ebeb5caf5a8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-22763c34-532a-4ba5-8998-9ebeb5caf5a8/qa.json",
+          "sample": 1799
+        },
+        "back": {
+          "file": "22763c34-532a-4ba5-8998-9ebeb5caf5a8/back.jpg",
+          "sha256": "f78678c8d7f10e20216693a75d1a80fbbcd7be3097be59da6e52dd2a8cdc6f9a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-22763c34-532a-4ba5-8998-9ebeb5caf5a8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-22763c34-532a-4ba5-8998-9ebeb5caf5a8/qa.json",
+          "sample": 1799
+        }
+      },
+      "sample": 1799
+    },
+    {
+      "product_id": "a3d11031-a553-4e52-a0c1-e077a4933f71",
+      "name": "Süet Penye Ayıcık Desenli Ekose Gömlek Yaka Düğmeli Pijama Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1c00cc8b18f6b1c00cc8b191.webp",
+        "https://modayakamoz.com/orj/TY6b1c00cdb2cdf6b1c00cdb2ce1.webp",
+        "https://modayakamoz.com/orj/TY6b1c00cede7446b1c00cede747.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a3d11031-a553-4e52-a0c1-e077a4933f71/front.jpg",
+          "sha256": "2464a419c0587fa60cac70904203c4b98bf73e057dece2f47c23816338e00b10",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a3d11031-a553-4e52-a0c1-e077a4933f71/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a3d11031-a553-4e52-a0c1-e077a4933f71/qa.json",
+          "sample": 1799
+        },
+        "fashion_model": {
+          "file": "a3d11031-a553-4e52-a0c1-e077a4933f71/model.jpg",
+          "sha256": "78fffae687813910699d03ccb324b52409ea174a3e07f52873ec380c75c2beb9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a3d11031-a553-4e52-a0c1-e077a4933f71/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a3d11031-a553-4e52-a0c1-e077a4933f71/qa.json",
+          "sample": 1799
+        }
+      },
+      "sample": 1799
+    },
+    {
+      "product_id": "60aa38fb-df3b-4faf-8578-7126701417cd",
+      "name": "Yüksek Bel Desenli Dalgıç Tayt Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 34,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192305-1-fd21d3735e.jpg",
+        "https://modayakamoz.com/orj/janes-192305-2-2dd8a6f818.jpg",
+        "https://modayakamoz.com/orj/janes-192305-3-87a426f6c7.jpg",
+        "https://modayakamoz.com/orj/janes-192305-7-a4cd74d238.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192305-7-a4cd74d238.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "60aa38fb-df3b-4faf-8578-7126701417cd/front.jpg",
+          "sha256": "979e7fffeba7d3f4bca49c94a7db7023aa9199bbe608b5c9fb4587f5543b3856",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60aa38fb-df3b-4faf-8578-7126701417cd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60aa38fb-df3b-4faf-8578-7126701417cd/qa.json",
+          "sample": 1799
+        },
+        "back": {
+          "file": "60aa38fb-df3b-4faf-8578-7126701417cd/back.jpg",
+          "sha256": "6892e2db1fb201549b66b8d77542aa95841184acc0f54c3cdb425d0f555dcf82",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60aa38fb-df3b-4faf-8578-7126701417cd/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60aa38fb-df3b-4faf-8578-7126701417cd/qa.json",
+          "sample": 1799
+        },
+        "size_chart": {
+          "file": "60aa38fb-df3b-4faf-8578-7126701417cd/size-chart.jpg",
+          "sha256": "bded69e64cf2f71c46b24f23a83fedc4f3233f78104a67c1b3b50fc0af65a19e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60aa38fb-df3b-4faf-8578-7126701417cd/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60aa38fb-df3b-4faf-8578-7126701417cd/qa.json",
+          "sample": 1799
+        }
+      },
+      "sample": 1799
+    }
+  ]
+}
