@@ -1,0 +1,39 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1831",
+  "published_at_utc": "2026-12-13T23:46:31.328294+00:00",
+  "products": [
+    {
+      "product_id": "23e187ae-8725-48fd-9421-6ddff3e5efa9",
+      "sample": 1831,
+      "name": "Beli Lastikli Bağcıklı Pötikareli Şort",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/23e187ae-8725-48fd-9421-6ddff3e5efa9-front-2eea1fe0d722.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/23e187ae-8725-48fd-9421-6ddff3e5efa9-model-4b55c801a070.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "4a194b7b-7b76-41a6-b599-d96cedb7d0ee",
+      "sample": 1831,
+      "name": "Omuzlardan Açık Uzun Kollu Fermuarlı Kaşkorse Kısa Şort Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4a194b7b-7b76-41a6-b599-d96cedb7d0ee-front-071c59b09231.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/4a194b7b-7b76-41a6-b599-d96cedb7d0ee-back-df0c88593b53.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/4a194b7b-7b76-41a6-b599-d96cedb7d0ee-size-chart-6761634bf993.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "23fb26ff-2f90-4802-82ac-068e1b270039",
+      "sample": 1831,
+      "name": "Beli Lastikli Bağcıklı Pötikareli Şort",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/23fb26ff-2f90-4802-82ac-068e1b270039-front-d9b01852baa8.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/23fb26ff-2f90-4802-82ac-068e1b270039-model-39c0db850cb7.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
