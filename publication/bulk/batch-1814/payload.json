@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1814",
+  "created_at": "2026-12-13T17:49:11.127520+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c2c4e80f-3914-4cac-8a8a-5714f53c0e07",
+      "name": "Yüksek Bel Bağcıklı Desenli Iki Iplik Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 99,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1b0317d8ad0658ba8ef0.jpeg",
+        "https://modayakamoz.com/orj/cb5fcd7a18c7415a7924.jpeg",
+        "https://modayakamoz.com/orj/6e99870028ba53e8c565.jpeg",
+        "https://modayakamoz.com/orj/45697b9bfbdfc13d57d6.jpeg",
+        "https://modayakamoz.com/orj/e20c965c8c2fdc9ad1a0.jpeg",
+        "https://modayakamoz.com/orj/211ab499798ab2221cf9.jpeg",
+        "https://modayakamoz.com/orj/ab396b7dde942f6ca293.jpeg",
+        "https://modayakamoz.com/orj/a8dcb81dec9fa1fe9873.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c2c4e80f-3914-4cac-8a8a-5714f53c0e07/front.jpg",
+          "sha256": "cc663bba4b6bb2e06a437a777051c15880b55f5471283b0490b9b8d05b281199",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2c4e80f-3914-4cac-8a8a-5714f53c0e07/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2c4e80f-3914-4cac-8a8a-5714f53c0e07/worker-status.json",
+          "sample": 1814
+        },
+        "back": {
+          "file": "c2c4e80f-3914-4cac-8a8a-5714f53c0e07/back.jpg",
+          "sha256": "f1916d7e73016440617343692f1eacebd54c35b760d8e70505f3347cfb6251fa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2c4e80f-3914-4cac-8a8a-5714f53c0e07/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2c4e80f-3914-4cac-8a8a-5714f53c0e07/worker-status.json",
+          "sample": 1814
+        },
+        "fashion_model": {
+          "file": "c2c4e80f-3914-4cac-8a8a-5714f53c0e07/model.jpg",
+          "sha256": "ce25f138a2d3fb4627de0178d8dd7dea989024ce504cdedb31a251ce655f7eeb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2c4e80f-3914-4cac-8a8a-5714f53c0e07/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2c4e80f-3914-4cac-8a8a-5714f53c0e07/worker-status.json",
+          "sample": 1814
+        }
+      },
+      "sample": 1814
+    },
+    {
+      "product_id": "902aeb8c-a118-4bdf-ab2b-81490929df23",
+      "name": "Uzun Kollu Dalgıç Bluz ve Dantel Detaylı Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 150,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192512-1-4fcdc4f35d.jpg",
+        "https://modayakamoz.com/orj/janes-192512-2-d1db4358b1.jpg",
+        "https://modayakamoz.com/orj/janes-192512-3-d9184eaa83.jpg",
+        "https://modayakamoz.com/orj/janes-192512-7-34b3c98a9c.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "902aeb8c-a118-4bdf-ab2b-81490929df23/front.jpg",
+          "sha256": "48395744cf9aa20730515ce47fc58193f46cf1751a10690ace96981f215150e3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-902aeb8c-a118-4bdf-ab2b-81490929df23/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-902aeb8c-a118-4bdf-ab2b-81490929df23/worker-status.json",
+          "sample": 1814
+        },
+        "back": {
+          "file": "902aeb8c-a118-4bdf-ab2b-81490929df23/back.jpg",
+          "sha256": "a4373b6aca80630a61c02426a6e793155a7f3bc1c3b69f9046e9cd3832e67391",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-902aeb8c-a118-4bdf-ab2b-81490929df23/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-902aeb8c-a118-4bdf-ab2b-81490929df23/worker-status.json",
+          "sample": 1814
+        },
+        "fashion_model": {
+          "file": "902aeb8c-a118-4bdf-ab2b-81490929df23/model.jpg",
+          "sha256": "5597a0ce2eb2465d1b68fb78706b60f5a5641fc1b7367e3292a633c189290f37",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-902aeb8c-a118-4bdf-ab2b-81490929df23/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-902aeb8c-a118-4bdf-ab2b-81490929df23/worker-status.json",
+          "sample": 1814
+        }
+      },
+      "sample": 1814
+    },
+    {
+      "product_id": "c2f5382f-2f2a-437a-ba7c-4bed774ec9e5",
+      "name": "Uzun Kollu Degaje Yakalı Dantel Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 148,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194070-1-561f388e8093.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194070-f6fc840357ab6d27.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194070-ab17fb95ea6ff29e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194070-eaa8420975c1f96f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194070-2d95f62587193766.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "back": {
+          "file": "c2f5382f-2f2a-437a-ba7c-4bed774ec9e5/back.jpg",
+          "sha256": "395139277531b06af68aab728ca272342970acb7d487dce84d2ecb262dc1a20e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2f5382f-2f2a-437a-ba7c-4bed774ec9e5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2f5382f-2f2a-437a-ba7c-4bed774ec9e5/production-record.json",
+          "sample": 1814
+        },
+        "fashion_model": {
+          "file": "c2f5382f-2f2a-437a-ba7c-4bed774ec9e5/model.jpg",
+          "sha256": "dec90f3e0895460fcc40c24be093518e038256caa9be98994ce99a583c22021e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2f5382f-2f2a-437a-ba7c-4bed774ec9e5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2f5382f-2f2a-437a-ba7c-4bed774ec9e5/production-record.json",
+          "sample": 1814
+        }
+      },
+      "sample": 1814
+    },
+    {
+      "product_id": "4e5c3871-5b15-43f3-b335-ac00a4b5f42c",
+      "name": "Uzun Kollu Yarı Balıkçı Yaka Omuzlardan Kat Detaylı Sandy Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 25,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193384-1-5777a6b6ef6b.jpg",
+        "https://modayakamoz.com/orj/janes-193384-2-396d9f8e5b44.jpg",
+        "https://modayakamoz.com/orj/janes-193384-3-15e9f6d9df41.jpg",
+        "https://modayakamoz.com/orj/janes-193384-4-67f72f3fdfef.jpg",
+        "https://modayakamoz.com/orj/janes-193384-5-7ef8d323f2e4.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4e5c3871-5b15-43f3-b335-ac00a4b5f42c/front.jpg",
+          "sha256": "27830dd9a70b4071e8af20e752ed43ab289c4b0780c73a53819e2e12a1c7871d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4e5c3871-5b15-43f3-b335-ac00a4b5f42c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4e5c3871-5b15-43f3-b335-ac00a4b5f42c/production-record.json",
+          "sample": 1814
+        },
+        "back": {
+          "file": "4e5c3871-5b15-43f3-b335-ac00a4b5f42c/back.jpg",
+          "sha256": "f9dcc80a460784e83b775739fce8b16cdca71d9a0b94ed89327ec3ebc5161cb5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4e5c3871-5b15-43f3-b335-ac00a4b5f42c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4e5c3871-5b15-43f3-b335-ac00a4b5f42c/production-record.json",
+          "sample": 1814
+        }
+      },
+      "sample": 1814
+    },
+    {
+      "product_id": "37100f8f-e3ea-473d-99f0-1bf0c4ac0aa5",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b02d55333c826b02d55333c84.webp",
+        "https://modayakamoz.com/orj/TY6b02d554e3d176b02d554e3d1a.webp",
+        "https://modayakamoz.com/orj/TY6b02d556bae326b02d556bae35.webp",
+        "https://modayakamoz.com/orj/TY6b02d5590f51c6b02d5590f51f.webp",
+        "https://modayakamoz.com/orj/TY6b0d897d08daa6b0d897d08dad.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "37100f8f-e3ea-473d-99f0-1bf0c4ac0aa5/front.jpg",
+          "sha256": "fa1e0ce089e4250c7a7fb072b6ea0b330f0b4a07e75b68112f21f25ec1ac6603",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37100f8f-e3ea-473d-99f0-1bf0c4ac0aa5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37100f8f-e3ea-473d-99f0-1bf0c4ac0aa5/production-record.json",
+          "sample": 1814
+        }
+      },
+      "sample": 1814
+    }
+  ]
+}
