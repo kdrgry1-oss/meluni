@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1788",
+  "created_at": "2026-12-13T09:54:21.822747+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "eb0c5827-28e5-45d2-ae6f-7a45247f669c",
+      "name": "2Li Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Slim Fit Badi Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5994,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a82c48b8f96b1a82c48b8fa.webp",
+        "https://modayakamoz.com/orj/TY6b1a82c5c3d436b1a82c5c3d45.webp",
+        "https://modayakamoz.com/orj/TY6b1a82c6b76686b1a82c6b766a.webp",
+        "https://modayakamoz.com/orj/TY6b1a82c7c14906b1a82c7c1492.webp",
+        "https://modayakamoz.com/orj/TY6b1a82c8b9e206b1a82c8b9e22.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "eb0c5827-28e5-45d2-ae6f-7a45247f669c/front.jpg",
+          "sha256": "aa782eae41b70588aca987761134944a74cf8db21d4e956b801d9bdd43f05e24",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0c5827-28e5-45d2-ae6f-7a45247f669c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0c5827-28e5-45d2-ae6f-7a45247f669c/qa.json",
+          "sample": 1788
+        },
+        "back": {
+          "file": "eb0c5827-28e5-45d2-ae6f-7a45247f669c/back.jpg",
+          "sha256": "f509189046d7fbc9bbec83a3825957a5d27f47c3d9ecea362239d0e91c62e00f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0c5827-28e5-45d2-ae6f-7a45247f669c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0c5827-28e5-45d2-ae6f-7a45247f669c/qa.json",
+          "sample": 1788
+        },
+        "fashion_model": {
+          "file": "eb0c5827-28e5-45d2-ae6f-7a45247f669c/model.jpg",
+          "sha256": "d3859f3a0e868b0793afefb21c7a15ac60436b2999782b3be8bc21657516f160",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0c5827-28e5-45d2-ae6f-7a45247f669c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0c5827-28e5-45d2-ae6f-7a45247f669c/qa.json",
+          "sample": 1788
+        }
+      },
+      "sample": 1788
+    },
+    {
+      "product_id": "4ee895ea-7e38-46a9-99ae-5fe2378cae80",
+      "name": "Minimal Geyik Logolu Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a7bf70ca516b1a7bf70ca53.webp",
+        "https://modayakamoz.com/orj/TY6b1a7bf8328b96b1a7bf8328bb.webp",
+        "https://modayakamoz.com/orj/TY6b1a7bf9454ea6b1a7bf9454ed.webp",
+        "https://modayakamoz.com/orj/TY6b1a7bfa5e8056b1a7bfa5e808.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4ee895ea-7e38-46a9-99ae-5fe2378cae80/front.jpg",
+          "sha256": "294432af3aee8d6a309b52ec8694389fafb6295ac675bb9d8ed41b8e5c4ab57c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4ee895ea-7e38-46a9-99ae-5fe2378cae80/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4ee895ea-7e38-46a9-99ae-5fe2378cae80/qa.json",
+          "sample": 1788
+        }
+      },
+      "sample": 1788
+    },
+    {
+      "product_id": "169aa8e6-f484-40c8-9afa-5be7f3383a4b",
+      "name": "Uzun Kollu V Yakalı Şerit Detaylı Şardonlu Dalgıç Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 189,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195231-1-61036ad5e5f1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195231-d2e97fe81556feea.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195231-742cd92e16a9b3cc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195231-dec7d4b5c8472610.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195231-4b3ce9db5f62247f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195231-75d9c89d79a6f013.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195231-9ed5dfdb892bb767.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195231-1d2d1bb92218b899.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195231-1d2d1bb92218b899.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "169aa8e6-f484-40c8-9afa-5be7f3383a4b/front.jpg",
+          "sha256": "27a42b83ea435e4fbd10871e23b6482c64e0933e00a74b8f38a4c4f89738e35f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-169aa8e6-f484-40c8-9afa-5be7f3383a4b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-169aa8e6-f484-40c8-9afa-5be7f3383a4b/qa.json",
+          "sample": 1788
+        },
+        "back": {
+          "file": "169aa8e6-f484-40c8-9afa-5be7f3383a4b/back.jpg",
+          "sha256": "8911c0e5029eee565b3c140e1d4c796d6921c88649679b37a1863af9b5a84a27",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-169aa8e6-f484-40c8-9afa-5be7f3383a4b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-169aa8e6-f484-40c8-9afa-5be7f3383a4b/qa.json",
+          "sample": 1788
+        },
+        "size_chart": {
+          "file": "169aa8e6-f484-40c8-9afa-5be7f3383a4b/size-chart.jpg",
+          "sha256": "d94426ac15661a2523f9f904df92c17692c725244628ba0c773271f5093b51b5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-169aa8e6-f484-40c8-9afa-5be7f3383a4b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-169aa8e6-f484-40c8-9afa-5be7f3383a4b/qa.json",
+          "sample": 1788
+        }
+      },
+      "sample": 1788
+    }
+  ]
+}
