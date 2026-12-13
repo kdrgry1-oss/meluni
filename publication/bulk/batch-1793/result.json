@@ -1,0 +1,42 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1793",
+  "published_at_utc": "2026-12-13T12:10:23.814445+00:00",
+  "products": [
+    {
+      "product_id": "c63c8448-820a-4436-b1c2-e3e79beb2786",
+      "sample": 1793,
+      "name": "Uzun Kollu Bisiklet Yakalı Kaz Ayağı Detaylı Modal Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c63c8448-820a-4436-b1c2-e3e79beb2786-front-00795d7828e3.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c63c8448-820a-4436-b1c2-e3e79beb2786-back-0821c8e2b967.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c63c8448-820a-4436-b1c2-e3e79beb2786-model-39215917dad9.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c63c8448-820a-4436-b1c2-e3e79beb2786-size-chart-460a60e44235.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "8a138d08-1adb-4cf5-9463-78ed2a2e4b64",
+      "sample": 1793,
+      "name": "Yüksek Bel Cepli Düz Kot Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8a138d08-1adb-4cf5-9463-78ed2a2e4b64-front-e5b12852ffe9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8a138d08-1adb-4cf5-9463-78ed2a2e4b64-back-4d3361f96a29.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8a138d08-1adb-4cf5-9463-78ed2a2e4b64-size-chart-56c7be0d06cc.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "55d36945-10e0-46b0-af58-6553866e4ae3",
+      "sample": 1793,
+      "name": "Uzun Kollu Bisiklet Yakalı Büzgülü Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/55d36945-10e0-46b0-af58-6553866e4ae3-front-f5ac6189ad4f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/55d36945-10e0-46b0-af58-6553866e4ae3-model-44fb20397db6.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/55d36945-10e0-46b0-af58-6553866e4ae3-size-chart-565ac30f21e7.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
