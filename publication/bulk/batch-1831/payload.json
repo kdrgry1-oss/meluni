@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1831",
+  "created_at": "2026-12-13T23:44:44.915788+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "23e187ae-8725-48fd-9421-6ddff3e5efa9",
+      "name": "Beli Lastikli Bağcıklı Pötikareli Şort",
+      "active_at_poll": true,
+      "stock_at_poll": 497,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6995bab922ebc6995bab922ebe.webp",
+        "https://modayakamoz.com/orj/TY6995baba174b96995baba174bb.webp",
+        "https://modayakamoz.com/orj/TY6995babb006466995babb00649.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "23e187ae-8725-48fd-9421-6ddff3e5efa9/front.jpg",
+          "sha256": "2eea1fe0d7228985cd0f07ee18270f70acfcbf4bff0b8814454bd24842f46256",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23e187ae-8725-48fd-9421-6ddff3e5efa9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23e187ae-8725-48fd-9421-6ddff3e5efa9/qa.json",
+          "sample": 1831
+        },
+        "fashion_model": {
+          "file": "23e187ae-8725-48fd-9421-6ddff3e5efa9/model.jpg",
+          "sha256": "4b55c801a07064beaaeec6a411842e05c71d8163b6cf7afe5b0bae94d1129733",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23e187ae-8725-48fd-9421-6ddff3e5efa9/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23e187ae-8725-48fd-9421-6ddff3e5efa9/qa.json",
+          "sample": 1831
+        }
+      },
+      "sample": 1831
+    },
+    {
+      "product_id": "4a194b7b-7b76-41a6-b599-d96cedb7d0ee",
+      "name": "Omuzlardan Açık Uzun Kollu Fermuarlı Kaşkorse Kısa Şort Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192744-1-4cce9a5ede.jpg",
+        "https://modayakamoz.com/orj/janes-192744-2-0c4602d33e.jpg",
+        "https://modayakamoz.com/orj/janes-192744-3-c5add81b4d.jpg",
+        "https://modayakamoz.com/orj/janes-192744-7-107ac51c6d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192744-7-107ac51c6d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4a194b7b-7b76-41a6-b599-d96cedb7d0ee/front.jpg",
+          "sha256": "071c59b09231f3822786d72e1da2f99168910dc710df952232f645ab46b8c53d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a194b7b-7b76-41a6-b599-d96cedb7d0ee/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a194b7b-7b76-41a6-b599-d96cedb7d0ee/qa.json",
+          "sample": 1831
+        },
+        "back": {
+          "file": "4a194b7b-7b76-41a6-b599-d96cedb7d0ee/back.jpg",
+          "sha256": "df0c88593b5398cbdbc9d5616d6be132fceeed477d716715ef21f18ac91e6932",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a194b7b-7b76-41a6-b599-d96cedb7d0ee/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a194b7b-7b76-41a6-b599-d96cedb7d0ee/qa.json",
+          "sample": 1831
+        },
+        "size_chart": {
+          "file": "4a194b7b-7b76-41a6-b599-d96cedb7d0ee/size-chart.jpg",
+          "sha256": "6761634bf993332ef35796f73c5dc2318efda1c16228cb1961fc3c75e7388a18",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a194b7b-7b76-41a6-b599-d96cedb7d0ee/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a194b7b-7b76-41a6-b599-d96cedb7d0ee/qa.json",
+          "sample": 1831
+        }
+      },
+      "sample": 1831
+    },
+    {
+      "product_id": "23fb26ff-2f90-4802-82ac-068e1b270039",
+      "name": "Beli Lastikli Bağcıklı Pötikareli Şort",
+      "active_at_poll": true,
+      "stock_at_poll": 491,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6995bab5222906995bab522292.webp",
+        "https://modayakamoz.com/orj/TY6995bab622e6b6995bab622e6e.webp",
+        "https://modayakamoz.com/orj/TY6995bab7151326995bab715133.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "23fb26ff-2f90-4802-82ac-068e1b270039/front.jpg",
+          "sha256": "d9b01852baa82539eb04862982820841b9beb6170518689a1e343a07b7606050",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23fb26ff-2f90-4802-82ac-068e1b270039/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23fb26ff-2f90-4802-82ac-068e1b270039/qa.json",
+          "sample": 1831
+        },
+        "fashion_model": {
+          "file": "23fb26ff-2f90-4802-82ac-068e1b270039/model.jpg",
+          "sha256": "39c0db850cb74ff8634a5a46d12feb2d07d2bd61bb820cb1269ff3d7d8be6f6f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23fb26ff-2f90-4802-82ac-068e1b270039/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-23fb26ff-2f90-4802-82ac-068e1b270039/qa.json",
+          "sample": 1831
+        }
+      },
+      "sample": 1831
+    }
+  ]
+}
