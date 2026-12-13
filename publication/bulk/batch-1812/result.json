@@ -1,0 +1,54 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1812",
+  "published_at_utc": "2026-12-13T17:35:39.690088+00:00",
+  "products": [
+    {
+      "product_id": "22a54f9c-c9b8-4fc7-9aa9-0357fe0008e0",
+      "sample": 1812,
+      "name": "Uzun Kollu Yakalı Düğmeli Cepli Midi Aerrobin Elbise",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/22a54f9c-c9b8-4fc7-9aa9-0357fe0008e0-back-60f97192b507.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/22a54f9c-c9b8-4fc7-9aa9-0357fe0008e0-size-chart-3586d0258aa3.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "3ec712c6-faf9-4fe3-aeb9-42a2a9c91ffe",
+      "sample": 1812,
+      "name": "Yüksek Bel Bağcıklı Desenli Iki Iplik Pantolon",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3ec712c6-faf9-4fe3-aeb9-42a2a9c91ffe-size-chart-a913db585e8a.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "5a960a84-fdff-404d-b073-f9cef50f8374",
+      "sample": 1812,
+      "name": "Dik Yaka Su İtici Fermuarlı Yan Cepli Regular Fit Kapitone Şişme Mont",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/5a960a84-fdff-404d-b073-f9cef50f8374-size-chart-99e710f28b9f.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "320e97a1-7500-4bfd-a852-238e7e056307",
+      "sample": 1812,
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/320e97a1-7500-4bfd-a852-238e7e056307-size-chart-d4f585dcca4d.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "9a562326-2f43-4a9f-af11-ea9391c919c5",
+      "sample": 1812,
+      "name": "Yüksek Bel Genis Paça Detaylı Kot Pantolon",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/9a562326-2f43-4a9f-af11-ea9391c919c5-size-chart-84ce14ed9fcb.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
