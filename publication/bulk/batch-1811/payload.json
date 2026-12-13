@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1811",
+  "created_at": "2026-12-13T17:28:54.891321+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5dab403a-5610-40c8-bf05-dcfd583c618d",
+      "name": "Büyük Beden Battal Boy Kapüşonlu Fermuarlı İki Cepli Uzun Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 4987,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0322c6b018f6b0322c6b0191.webp",
+        "https://modayakamoz.com/orj/TY6b0322c8508156b0322c85081a.webp",
+        "https://modayakamoz.com/orj/TY6b0322ca8cfd46b0322ca8cfd6.webp",
+        "https://modayakamoz.com/orj/TY6b0322cce323f6b0322cce3241.webp",
+        "https://modayakamoz.com/orj/TY6b0d8974485b36b0d8974485b7.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d8974485b36b0d8974485b7.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "5dab403a-5610-40c8-bf05-dcfd583c618d/front.jpg",
+          "sha256": "4bce44664c58764bbffd5ec930f9e5d901d026352f63d746a6b68fd751d4575a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dab403a-5610-40c8-bf05-dcfd583c618d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dab403a-5610-40c8-bf05-dcfd583c618d/production-record.json",
+          "sample": 1811
+        },
+        "back": {
+          "file": "5dab403a-5610-40c8-bf05-dcfd583c618d/back.jpg",
+          "sha256": "8b523f2136b3c248baf21c00742026d9fe3e00fc51bb8342d2069068d90029d4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dab403a-5610-40c8-bf05-dcfd583c618d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dab403a-5610-40c8-bf05-dcfd583c618d/production-record.json",
+          "sample": 1811
+        },
+        "size_chart": {
+          "file": "5dab403a-5610-40c8-bf05-dcfd583c618d/size-chart.jpg",
+          "sha256": "6fbc1e1ee97b2d18b188c7bfee3cd9ebb902e399077802b62dbe1524e23a2966",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dab403a-5610-40c8-bf05-dcfd583c618d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5dab403a-5610-40c8-bf05-dcfd583c618d/production-record.json",
+          "sample": 1811
+        }
+      },
+      "sample": 1811
+    },
+    {
+      "product_id": "fa902a05-e31d-4ad2-b251-983377811998",
+      "name": "Büyük Beden Battal Boy Kapüşonlu Fermuarlı İki Cepli Uzun Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 4912,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b03229c9535a6b03229c9535c.webp",
+        "https://modayakamoz.com/orj/TY6b03229e025fc6b03229e025ff.webp",
+        "https://modayakamoz.com/orj/TY6b03229fa4f7e6b03229fa4f81.webp",
+        "https://modayakamoz.com/orj/TY6b0322a100eef6b0322a100ef1.webp",
+        "https://modayakamoz.com/orj/TY6b0d8977678256b0d897767828.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d8977678256b0d897767828.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "fa902a05-e31d-4ad2-b251-983377811998/front.jpg",
+          "sha256": "adc427b0bf79b5f851cfb87cb35d50cfc545c8a91ca61c0a71c51b69eda41d4f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa902a05-e31d-4ad2-b251-983377811998/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa902a05-e31d-4ad2-b251-983377811998/production-record.json",
+          "sample": 1811
+        },
+        "back": {
+          "file": "fa902a05-e31d-4ad2-b251-983377811998/back.jpg",
+          "sha256": "4596c2cd6e52f1a3d9e590879742701859283da45a4d9faec2f3e3f4dec791e7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa902a05-e31d-4ad2-b251-983377811998/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa902a05-e31d-4ad2-b251-983377811998/production-record.json",
+          "sample": 1811
+        },
+        "size_chart": {
+          "file": "fa902a05-e31d-4ad2-b251-983377811998/size-chart.jpg",
+          "sha256": "6fbc1e1ee97b2d18b188c7bfee3cd9ebb902e399077802b62dbe1524e23a2966",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa902a05-e31d-4ad2-b251-983377811998/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa902a05-e31d-4ad2-b251-983377811998/production-record.json",
+          "sample": 1811
+        }
+      },
+      "sample": 1811
+    },
+    {
+      "product_id": "406cafd3-0c77-4ba1-b7f8-efb006c8bbf1",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5989,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b02d56cb85ac6b02d56cb85ae.webp",
+        "https://modayakamoz.com/orj/TY6b02d56e226bb6b02d56e226bd.webp",
+        "https://modayakamoz.com/orj/TY6b02d570018906b02d57001893.webp",
+        "https://modayakamoz.com/orj/TY6b02d5717f68c6b02d5717f690.webp",
+        "https://modayakamoz.com/orj/TY6b0d897a876ac6b0d897a876af.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d897a876ac6b0d897a876af.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/front.jpg",
+          "sha256": "32dd925a636ab6f3cdcd46fbce74285c869f56ab6c75b0155ef3473946261175",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/production-record.json",
+          "sample": 1811
+        },
+        "back": {
+          "file": "406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/back.jpg",
+          "sha256": "1acd32c803fe225db77d5626ebf5a2169e70b78a39fdd27504fe3645f464a8ef",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/production-record.json",
+          "sample": 1811
+        },
+        "size_chart": {
+          "file": "406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/size-chart.jpg",
+          "sha256": "af59366961ae2f7a30e0acaa8056365f98ec3de4b54fc4702eface04318e71bd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-406cafd3-0c77-4ba1-b7f8-efb006c8bbf1/production-record.json",
+          "sample": 1811
+        }
+      },
+      "sample": 1811
+    },
+    {
+      "product_id": "cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e",
+      "name": "Büyük Beden Battal Boy Kapüşonlu Fermuarlı İki Cepli Uzun Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 4988,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0322b4867a66b0322b4867a7.webp",
+        "https://modayakamoz.com/orj/TY6b0322b61c2d76b0322b61c2d8.webp",
+        "https://modayakamoz.com/orj/TY6b0322b7d5fd06b0322b7d5fd3.webp",
+        "https://modayakamoz.com/orj/TY6b0322b9e07486b0322b9e074a.webp",
+        "https://modayakamoz.com/orj/TY6b0d8975d79c26b0d8975d79c6.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d8975d79c26b0d8975d79c6.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/front.jpg",
+          "sha256": "6af9580a38b8ece50e037c2c1923176375766b9186465cf90f15569dc57767fd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/production-record.json",
+          "sample": 1811
+        },
+        "back": {
+          "file": "cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/back.jpg",
+          "sha256": "6e9d411ed07355ae306309387da3ab988c12fc2a30a9a9eef76dc57e4e4c4141",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/production-record.json",
+          "sample": 1811
+        },
+        "size_chart": {
+          "file": "cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/size-chart.jpg",
+          "sha256": "6fbc1e1ee97b2d18b188c7bfee3cd9ebb902e399077802b62dbe1524e23a2966",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cb8b1f94-6ce0-4f7c-b07f-4ef8ed8d670e/production-record.json",
+          "sample": 1811
+        }
+      },
+      "sample": 1811
+    },
+    {
+      "product_id": "602a2fa4-49ca-41cf-8ed8-6947e34e568d",
+      "name": "Büyük Beden Battal Boy Kapüşonlu Fermuarlı İki Cepli Uzun Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 4981,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0322a3c84706b0322a3c8472.webp",
+        "https://modayakamoz.com/orj/TY6b0322a5aa1f26b0322a5aa1f4.webp",
+        "https://modayakamoz.com/orj/TY6b0322a77c9456b0322a77c947.webp",
+        "https://modayakamoz.com/orj/TY6b0322a94aab66b0322a94aab8.webp",
+        "https://modayakamoz.com/orj/TY6b0d89769dd006b0d89769dd02.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b0d89769dd006b0d89769dd02.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "602a2fa4-49ca-41cf-8ed8-6947e34e568d/front.jpg",
+          "sha256": "d70cd2677b6b3922273d6d9ef9b290066240224f70a1e0cecd4156b95e1f5a87",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-602a2fa4-49ca-41cf-8ed8-6947e34e568d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-602a2fa4-49ca-41cf-8ed8-6947e34e568d/production-record.json",
+          "sample": 1811
+        },
+        "back": {
+          "file": "602a2fa4-49ca-41cf-8ed8-6947e34e568d/back.jpg",
+          "sha256": "fa29a81ef5669deee65b248f326795a024d1db9626694515a8120a28cbaf7eff",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-602a2fa4-49ca-41cf-8ed8-6947e34e568d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-602a2fa4-49ca-41cf-8ed8-6947e34e568d/production-record.json",
+          "sample": 1811
+        },
+        "size_chart": {
+          "file": "602a2fa4-49ca-41cf-8ed8-6947e34e568d/size-chart.jpg",
+          "sha256": "6fbc1e1ee97b2d18b188c7bfee3cd9ebb902e399077802b62dbe1524e23a2966",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-602a2fa4-49ca-41cf-8ed8-6947e34e568d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-602a2fa4-49ca-41cf-8ed8-6947e34e568d/production-record.json",
+          "sample": 1811
+        }
+      },
+      "sample": 1811
+    }
+  ]
+}
