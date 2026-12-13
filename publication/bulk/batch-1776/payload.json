@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1776",
+  "created_at": "2026-12-13T06:55:01.334554+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "532ffcce-365c-461b-b91f-807080d8424d",
+      "name": "Uzun Kollu Fermuarlı Cepli Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 137,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193858-1-7d7e68da239d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193858-cbe5d4a31c1bc52b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193858-7d7e68da239d18fc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193858-8847d23266a2d082.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193858-363ce24b699d4046.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193858-363ce24b699d4046.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "532ffcce-365c-461b-b91f-807080d8424d/front.jpg",
+          "sha256": "37a91e851ecb5a27057dfee193d82c7a653c5df28c6d1a476a95a470cbf1a50e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-532ffcce-365c-461b-b91f-807080d8424d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-532ffcce-365c-461b-b91f-807080d8424d/qa.json",
+          "sample": 1776
+        },
+        "back": {
+          "file": "532ffcce-365c-461b-b91f-807080d8424d/back.jpg",
+          "sha256": "7d8ae6cb1016ac2c357f4f91026d549a4558ab087d2f23b24bafd977d0a23b7a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-532ffcce-365c-461b-b91f-807080d8424d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-532ffcce-365c-461b-b91f-807080d8424d/qa.json",
+          "sample": 1776
+        },
+        "size_chart": {
+          "file": "532ffcce-365c-461b-b91f-807080d8424d/size-chart.jpg",
+          "sha256": "68fca83094da6f3a9b48cf259addec81d14f492ae2e57992655faa86dafe980e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-532ffcce-365c-461b-b91f-807080d8424d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-532ffcce-365c-461b-b91f-807080d8424d/qa.json",
+          "sample": 1776
+        }
+      },
+      "sample": 1776
+    },
+    {
+      "product_id": "d19e8220-60ed-4094-ac96-6fe50511de34",
+      "name": "Dantel Detaylı V Yaka Arkası Kaşmir Dokulu Uzun Kollu Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69d3f0a39a4a769d3f0a39a4a9.webp",
+        "https://modayakamoz.com/orj/TY69d3f0a56233769d3f0a56233a.webp",
+        "https://modayakamoz.com/orj/TY69d3f0a7cc92d69d3f0a7cc92f.webp",
+        "https://modayakamoz.com/orj/TY69d3f0aa0708169d3f0aa07083.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d19e8220-60ed-4094-ac96-6fe50511de34/front.jpg",
+          "sha256": "2cfe58230826eeb5fb19cfb8b30b3f05993cda7e02db6b031c2cd7c7a1bb5c69",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d19e8220-60ed-4094-ac96-6fe50511de34/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d19e8220-60ed-4094-ac96-6fe50511de34/qa.json",
+          "sample": 1776
+        }
+      },
+      "sample": 1776
+    }
+  ]
+}
