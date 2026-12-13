@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1753",
+  "published_at_utc": "2026-12-13T02:09:42.971640+00:00",
+  "products": [
+    {
+      "product_id": "3a4fc001-aef7-41f4-b218-f83f7691eeef",
+      "sample": 1753,
+      "name": "Uzun Kollu Viskon Iki Iplik Bluz ve Yırtmaç Detaylı Ikili Takım",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/3a4fc001-aef7-41f4-b218-f83f7691eeef-model-a514eb988ed4.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3a4fc001-aef7-41f4-b218-f83f7691eeef-size-chart-a76247b41044.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "c1705577-b56f-44fa-b533-1b00c12a7396",
+      "sample": 1753,
+      "name": "Uzun Kollu Viskon Iki Iplik Bluz ve Yırtmaç Detaylı Ikili Takım",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c1705577-b56f-44fa-b533-1b00c12a7396-model-fc846622babc.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c1705577-b56f-44fa-b533-1b00c12a7396-size-chart-2eae104ea714.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "785397bd-74fd-4c9e-9dd8-47cce57022e0",
+      "sample": 1753,
+      "name": "Uzun Kollu Kruvaze Yakalı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/785397bd-74fd-4c9e-9dd8-47cce57022e0-front-6103c0e53b5b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/785397bd-74fd-4c9e-9dd8-47cce57022e0-back-1fc9179c57da.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/785397bd-74fd-4c9e-9dd8-47cce57022e0-model-6717d84b7d20.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/785397bd-74fd-4c9e-9dd8-47cce57022e0-size-chart-8da641579a19.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
