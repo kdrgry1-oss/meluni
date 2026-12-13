@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1798",
+  "created_at": "2026-12-13T12:37:32.730406+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "25f56d43-0b2e-46be-87d1-9021077dedd2",
+      "name": "Süet Penye Ekose Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1c00c3b30ba6b1c00c3b30bb.webp",
+        "https://modayakamoz.com/orj/TY6b1c00c4a6ffb6b1c00c4a6ffe.webp",
+        "https://modayakamoz.com/orj/TY6b1c00c598cec6b1c00c598cee.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "25f56d43-0b2e-46be-87d1-9021077dedd2/front.jpg",
+          "sha256": "6a62fd10e7485c5303db8b84760e511f4072c1de2f73de3e49a278a244c339ce",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25f56d43-0b2e-46be-87d1-9021077dedd2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25f56d43-0b2e-46be-87d1-9021077dedd2/qa.json",
+          "sample": 1798
+        },
+        "fashion_model": {
+          "file": "25f56d43-0b2e-46be-87d1-9021077dedd2/model.jpg",
+          "sha256": "9441299204df9d1b589d428552706140fbc18adb68f87fd2b2a3fa2070b5704b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25f56d43-0b2e-46be-87d1-9021077dedd2/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25f56d43-0b2e-46be-87d1-9021077dedd2/qa.json",
+          "sample": 1798
+        }
+      },
+      "sample": 1798
+    },
+    {
+      "product_id": "944d7ef7-2244-499b-a52b-fe31fe22fca8",
+      "name": "Uzun Kollu Kruvaze Yakalı Düğmeli Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 27,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194859-1-a2fda7dd902b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194859-c6f700e8e1916a31.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194859-23ff66e8f5b2557d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194859-21cfa8ce55a5372a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194859-dcd2db974a7f89b9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194859-2fe585c9f616127f.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194859-2fe585c9f616127f.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "944d7ef7-2244-499b-a52b-fe31fe22fca8/front.jpg",
+          "sha256": "957fe9c973fad5237f2bedad2b8687f72b03ec10304596723ea6a290b6bfda30",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/qa.json",
+          "sample": 1798
+        },
+        "back": {
+          "file": "944d7ef7-2244-499b-a52b-fe31fe22fca8/back.jpg",
+          "sha256": "0bdc970476285440b80117d02514abb137242baf0d028b16ca46885806b86969",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/qa.json",
+          "sample": 1798
+        },
+        "fashion_model": {
+          "file": "944d7ef7-2244-499b-a52b-fe31fe22fca8/model.jpg",
+          "sha256": "700912a2c7ecf4e9c459b50da92833d31df2c57db636b824ab2f5990b60ff728",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/qa.json",
+          "sample": 1798
+        },
+        "size_chart": {
+          "file": "944d7ef7-2244-499b-a52b-fe31fe22fca8/size-chart.jpg",
+          "sha256": "aaf3e030fba3312fc76c8342bb1db4a85e7528cd52dfb7fca6ae1ea3d01e0a48",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-944d7ef7-2244-499b-a52b-fe31fe22fca8/qa.json",
+          "sample": 1798
+        }
+      },
+      "sample": 1798
+    },
+    {
+      "product_id": "e1752001-e952-4191-844f-008b34084833",
+      "name": "Dik Yaka Fermuarlı İki Cepli Regular Fit Polar Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b119594215096b1195942150b.webp",
+        "https://modayakamoz.com/orj/TY6b11959602e0c6b11959602e0f.webp",
+        "https://modayakamoz.com/orj/TY6b119597ed8726b119597ed875.webp",
+        "https://modayakamoz.com/orj/TY6b119599e74416b119599e7444.webp",
+        "https://modayakamoz.com/orj/TY6b11959b64a1d6b11959b64a20.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e1752001-e952-4191-844f-008b34084833/front.jpg",
+          "sha256": "09c63cad68ba0900976504ccf2ffa8ce91e1616b651fd5a6fd63bbaaa70b9a5a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1752001-e952-4191-844f-008b34084833/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1752001-e952-4191-844f-008b34084833/qa.json",
+          "sample": 1798
+        },
+        "back": {
+          "file": "e1752001-e952-4191-844f-008b34084833/back.jpg",
+          "sha256": "61bcd7b9bbf07b771878db6af5b828c86dff6d76b6b81ca4c29c1758659f0f49",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1752001-e952-4191-844f-008b34084833/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1752001-e952-4191-844f-008b34084833/qa.json",
+          "sample": 1798
+        },
+        "fashion_model": {
+          "file": "e1752001-e952-4191-844f-008b34084833/model.jpg",
+          "sha256": "85fd738ed5ecde4bfef336cfb109bf86c566f8c186c43f11d9c6ee92249d804e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1752001-e952-4191-844f-008b34084833/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1752001-e952-4191-844f-008b34084833/qa.json",
+          "sample": 1798
+        }
+      },
+      "sample": 1798
+    }
+  ]
+}
