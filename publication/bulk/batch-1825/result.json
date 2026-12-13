@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1825",
+  "published_at_utc": "2026-12-13T23:19:40.701938+00:00",
+  "products": [
+    {
+      "product_id": "229977eb-5950-4b0a-a517-69319db26563",
+      "sample": 1825,
+      "name": "Askılı Çiçek Desenli Keten Kumaş Kat Kat Salaş Maxi Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/229977eb-5950-4b0a-a517-69319db26563-front-b1d8cde48a33.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/229977eb-5950-4b0a-a517-69319db26563-back-905f0ed93026.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/229977eb-5950-4b0a-a517-69319db26563-model-aacf9c57f063.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "1583b96c-9b09-40b5-aa11-2a9aacc0e2ba",
+      "sample": 1825,
+      "name": "Düz Kaşmir Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1583b96c-9b09-40b5-aa11-2a9aacc0e2ba-front-278a804b8d73.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
