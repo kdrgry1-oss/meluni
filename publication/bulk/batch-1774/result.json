@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1774",
+  "published_at_utc": "2026-12-13T06:02:39.129708+00:00",
+  "products": [
+    {
+      "product_id": "30448f73-5af3-4e84-8b0f-7e71edda17e1",
+      "sample": 1774,
+      "name": "Uzun Kollu Bisiklet Yakalı Fırfırlı Uzun Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/30448f73-5af3-4e84-8b0f-7e71edda17e1-front-ed9db378a96b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/30448f73-5af3-4e84-8b0f-7e71edda17e1-back-3eb525c74b8a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/30448f73-5af3-4e84-8b0f-7e71edda17e1-model-f9d75daf6478.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/30448f73-5af3-4e84-8b0f-7e71edda17e1-size-chart-246cc5b05627.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "c17a6f0e-b073-42be-adb1-b237bf26746d",
+      "sample": 1774,
+      "name": "Oversize Fermuarlı Uzun Kol Hırka",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c17a6f0e-b073-42be-adb1-b237bf26746d-front-cc8f3802b862.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "94585a63-d5a4-4915-8f32-c594dd0b12ad",
+      "sample": 1774,
+      "name": "Kontrast Biyeli Kolsuz Bisiklet Yaka Atlet",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/94585a63-d5a4-4915-8f32-c594dd0b12ad-front-51f23af1d536.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/94585a63-d5a4-4915-8f32-c594dd0b12ad-back-b7dd8976f0bf.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/94585a63-d5a4-4915-8f32-c594dd0b12ad-model-6539f42c3bfe.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
