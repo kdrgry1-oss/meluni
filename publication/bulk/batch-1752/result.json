@@ -1,0 +1,48 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1752",
+  "published_at_utc": "2026-12-13T02:04:51.813014+00:00",
+  "products": [
+    {
+      "product_id": "0239bd3f-7df4-416d-96b7-d0cdf69d4d92",
+      "sample": 1752,
+      "name": "Uzun Kollu V Yakalı Düğmeli Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0239bd3f-7df4-416d-96b7-d0cdf69d4d92-front-e73d3674e4c8.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "01c9c5d6-d024-4555-bbf9-5d5207ac444f",
+      "sample": 1752,
+      "name": "Asimetrik Parça Kesimli Dik Yaka Fermuarlı İki Cepli Polar Ceket",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/01c9c5d6-d024-4555-bbf9-5d5207ac444f-model-b1ba73ce5824.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "89ae102b-f0ad-4454-8359-d8d184cef237",
+      "sample": 1752,
+      "name": "Asimetrik Parça Kesimli Dik Yaka Fermuarlı İki Cepli Polar Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/89ae102b-f0ad-4454-8359-d8d184cef237-front-4766de8d5fc4.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/89ae102b-f0ad-4454-8359-d8d184cef237-model-8eb618f0ed1b.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "ec0ad5c2-6488-48b8-8702-6bff94013866",
+      "sample": 1752,
+      "name": "Uzun Kollu Bisiklet Yakalı Şerit Detaylı Kadife Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ec0ad5c2-6488-48b8-8702-6bff94013866-front-74f6094137a4.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ec0ad5c2-6488-48b8-8702-6bff94013866-back-428377d22ec3.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ec0ad5c2-6488-48b8-8702-6bff94013866-model-7b526f878f14.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ec0ad5c2-6488-48b8-8702-6bff94013866-size-chart-d9643b94ed0b.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
