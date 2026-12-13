@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1790",
+  "published_at_utc": "2026-12-13T10:50:54.687913+00:00",
+  "products": [
+    {
+      "product_id": "3edcf0b0-8835-479e-8f11-7a689eba186e",
+      "sample": 1790,
+      "name": "Uzun Kollu Yuvarlak Yakalı Pulpayet Işlemeli Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3edcf0b0-8835-479e-8f11-7a689eba186e-front-b3f5819b3ff9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/3edcf0b0-8835-479e-8f11-7a689eba186e-back-49d9ab2ff343.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3edcf0b0-8835-479e-8f11-7a689eba186e-size-chart-5e5d617fac30.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "045ce085-8391-46fa-af1b-dc49902b5cd4",
+      "sample": 1790,
+      "name": "Uzun Kollu Balıçı Yakalı Tül Detaylı Kısa Sandy Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/045ce085-8391-46fa-af1b-dc49902b5cd4-front-d0145a1273fe.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/045ce085-8391-46fa-af1b-dc49902b5cd4-model-fa71c04dd5b0.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
