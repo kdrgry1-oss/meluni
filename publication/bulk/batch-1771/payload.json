@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1771",
+  "created_at": "2026-12-13T05:44:54.416146+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7afa243e-67ea-42d8-9c3f-1ed10c524a0f",
+      "name": "Modal Yumuşak Dokulu Bisiklet Yaka Uzun Kollu Tişört Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ac3cc66cdae36ac3cc66cdae4.webp",
+        "https://modayakamoz.com/orj/TY6ac3cc680e75e6ac3cc680e761.webp",
+        "https://modayakamoz.com/orj/TY6ac3cc6936a596ac3cc6936a5b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "7afa243e-67ea-42d8-9c3f-1ed10c524a0f/front.jpg",
+          "sha256": "ca8f03acebe10e2153e577b9a159314c005e2f43428b770764e136c46d5a41c6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7afa243e-67ea-42d8-9c3f-1ed10c524a0f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7afa243e-67ea-42d8-9c3f-1ed10c524a0f/qa.json",
+          "sample": 1771
+        },
+        "fashion_model": {
+          "file": "7afa243e-67ea-42d8-9c3f-1ed10c524a0f/model.jpg",
+          "sha256": "c21b33d403efc95ee45db51ca64b9b10c4010a330cd559026218cb1aaa7e5f68",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7afa243e-67ea-42d8-9c3f-1ed10c524a0f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7afa243e-67ea-42d8-9c3f-1ed10c524a0f/qa.json",
+          "sample": 1771
+        }
+      },
+      "sample": 1771
+    },
+    {
+      "product_id": "fea1f3e3-a822-42e2-b672-dfadec753c4c",
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5994,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b00396930c3a6b00396930c3c.webp",
+        "https://modayakamoz.com/orj/TY6b00396a344f06b00396a344f3.webp",
+        "https://modayakamoz.com/orj/TY6b00396b485476b00396b4854a.webp",
+        "https://modayakamoz.com/orj/TY6b00396c5b01e6b00396c5b021.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "fea1f3e3-a822-42e2-b672-dfadec753c4c/front.jpg",
+          "sha256": "a042576f88b51307ee65dcfe0964e07ea7f830dbd944014873405edab099e72f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fea1f3e3-a822-42e2-b672-dfadec753c4c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fea1f3e3-a822-42e2-b672-dfadec753c4c/qa.json",
+          "sample": 1771
+        }
+      },
+      "sample": 1771
+    }
+  ]
+}
