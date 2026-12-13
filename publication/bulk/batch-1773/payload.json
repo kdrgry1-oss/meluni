@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1773",
+  "created_at": "2026-12-13T05:55:06.384820+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0dabb77e-2283-4435-8e32-0b4f3599ad00",
+      "name": "Yarım Balıkçı Yaka Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 3995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY65d49ddbd45d065d49ddbd45d2.webp",
+        "https://modayakamoz.com/orj/TY65d49ddd93c4a65d49ddd93c4d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0dabb77e-2283-4435-8e32-0b4f3599ad00/front.jpg",
+          "sha256": "290718f776b456f2db7efffc1e06db328b569c6de30c58920fe26141226b7498",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0dabb77e-2283-4435-8e32-0b4f3599ad00/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0dabb77e-2283-4435-8e32-0b4f3599ad00/qa.json",
+          "sample": 1773
+        }
+      },
+      "sample": 1773
+    },
+    {
+      "product_id": "8f6fe3fb-367a-4722-9577-171e6aaad091",
+      "name": "Yarım Fermuarlı Selanik Örgü Dik Yaka Dokuma Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4953,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a7b770b5ff6b1a7b770b601.webp",
+        "https://modayakamoz.com/orj/TY6b1a7b780fd4c6b1a7b780fd4f.webp",
+        "https://modayakamoz.com/orj/TY6b1a7b791fb256b1a7b791fb28.webp",
+        "https://modayakamoz.com/orj/TY6b1a7b7a1bfa16b1a7b7a1bfa5.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b1a7b7a1bfa16b1a7b7a1bfa5.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "8f6fe3fb-367a-4722-9577-171e6aaad091/front.jpg",
+          "sha256": "619122118fbbd0529429ab1ffa35dd456f1b6935b2e6c924e841859199c161c2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/qa.json",
+          "sample": 1773
+        },
+        "back": {
+          "file": "8f6fe3fb-367a-4722-9577-171e6aaad091/back.jpg",
+          "sha256": "bdc3acb75968aa18afe9a6188ff59c37354bcfed08159f14c1143c2c654d3225",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/qa.json",
+          "sample": 1773
+        },
+        "fashion_model": {
+          "file": "8f6fe3fb-367a-4722-9577-171e6aaad091/model.jpg",
+          "sha256": "aecd70831f45c5861ad25aa9522f481d3ec037a1fc9cb759a485269a47d7cb6d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/qa.json",
+          "sample": 1773
+        },
+        "size_chart": {
+          "file": "8f6fe3fb-367a-4722-9577-171e6aaad091/size-chart.jpg",
+          "sha256": "f38e12e146d3518435ea15b12b6dcaa0483c713896cc89a6c9e51d20222a8ef8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8f6fe3fb-367a-4722-9577-171e6aaad091/qa.json",
+          "sample": 1773
+        }
+      },
+      "sample": 1773
+    },
+    {
+      "product_id": "1b9269dc-e37f-4427-9acd-769909f41ebc",
+      "name": "Uzun Kollu Kruvaze Yaka Büzgülü Kadife Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 12,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5372792a0169ad2c08ea.jpeg",
+        "https://modayakamoz.com/orj/ffc5956865b2eaeaabdc.jpeg",
+        "https://modayakamoz.com/orj/7506370a734e7ba9ac38.jpeg",
+        "https://modayakamoz.com/orj/7ae5680ff32b33429d28.jpeg",
+        "https://modayakamoz.com/orj/139082e9004446333701.jpeg",
+        "https://modayakamoz.com/orj/5ba5f42230f731e83fee.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/5ba5f42230f731e83fee.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1b9269dc-e37f-4427-9acd-769909f41ebc/front.jpg",
+          "sha256": "af24590fdc6c238ca9677cb1abefe5d38c20ed6a5b7cbb8e2381e29b2b356e68",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9269dc-e37f-4427-9acd-769909f41ebc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9269dc-e37f-4427-9acd-769909f41ebc/qa.json",
+          "sample": 1773
+        },
+        "back": {
+          "file": "1b9269dc-e37f-4427-9acd-769909f41ebc/back.jpg",
+          "sha256": "c345c0d143ac559d869369932f1454bdb3f8a1015502db13f73c1527f74e1f77",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9269dc-e37f-4427-9acd-769909f41ebc/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9269dc-e37f-4427-9acd-769909f41ebc/qa.json",
+          "sample": 1773
+        },
+        "size_chart": {
+          "file": "1b9269dc-e37f-4427-9acd-769909f41ebc/size-chart.jpg",
+          "sha256": "e9806b234281ac80ea4c2aa75a9dc13215a893178b908b24ed4aaf61fa609b84",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9269dc-e37f-4427-9acd-769909f41ebc/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b9269dc-e37f-4427-9acd-769909f41ebc/qa.json",
+          "sample": 1773
+        }
+      },
+      "sample": 1773
+    }
+  ]
+}
