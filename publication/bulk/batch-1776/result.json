@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1776",
+  "published_at_utc": "2026-12-13T06:57:18.174138+00:00",
+  "products": [
+    {
+      "product_id": "532ffcce-365c-461b-b91f-807080d8424d",
+      "sample": 1776,
+      "name": "Uzun Kollu Fermuarlı Cepli Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/532ffcce-365c-461b-b91f-807080d8424d-front-37a91e851ecb.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/532ffcce-365c-461b-b91f-807080d8424d-back-7d8ae6cb1016.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/532ffcce-365c-461b-b91f-807080d8424d-size-chart-68fca83094da.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "d19e8220-60ed-4094-ac96-6fe50511de34",
+      "sample": 1776,
+      "name": "Dantel Detaylı V Yaka Arkası Kaşmir Dokulu Uzun Kollu Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d19e8220-60ed-4094-ac96-6fe50511de34-front-2cfe58230826.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
