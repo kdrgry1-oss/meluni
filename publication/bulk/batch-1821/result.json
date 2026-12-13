@@ -1,0 +1,36 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1821",
+  "published_at_utc": "2026-12-13T22:58:48.394714+00:00",
+  "products": [
+    {
+      "product_id": "b6fe49f7-8b74-43a1-8849-6e6a0e3cd3d3",
+      "sample": 1821,
+      "name": "Uzun Kollu Bisiklet Yakalı ve Tül Detaylı Kısa Modal Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b6fe49f7-8b74-43a1-8849-6e6a0e3cd3d3-size-chart-b789f3d4a2a6.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "af1da38e-5e9e-4625-8e9f-42e0dd8989ab",
+      "sample": 1821,
+      "name": "Uzun Kollu Balıkçı Yaka Dantelli Janjan Krep Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/af1da38e-5e9e-4625-8e9f-42e0dd8989ab-size-chart-f318146d2795.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "49a40fb0-d826-4458-bcf3-4c5f3db4df3c",
+      "sample": 1821,
+      "name": "İçi Astarlı Düz Bomber Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/49a40fb0-d826-4458-bcf3-4c5f3db4df3c-front-e7af7633390a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/49a40fb0-d826-4458-bcf3-4c5f3db4df3c-model-5550642d5f7f.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
