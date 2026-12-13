@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1829",
+  "published_at_utc": "2026-12-13T23:33:25.553297+00:00",
+  "products": [
+    {
+      "product_id": "5f103a57-6025-4177-b41f-5093fd221061",
+      "sample": 1829,
+      "name": "Uzun Kollu Kruvaze Yakalı Büzgülü Desenli Uzun Dalgıç Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5f103a57-6025-4177-b41f-5093fd221061-front-a3dbfff45759.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/5f103a57-6025-4177-b41f-5093fd221061-size-chart-9003a951112d.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "956339e0-b219-48a1-8351-d2ac66345e55",
+      "sample": 1829,
+      "name": "Battal Big Size Basic Tişört Bisiklet Yaka T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/956339e0-b219-48a1-8351-d2ac66345e55-front-229d6e0ac12b.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "87621c10-09d5-4b8c-bce3-8aff1e74743f",
+      "sample": 1829,
+      "name": "Dik Yaka Su İtici Şişme Kapitone Üç Cepli Mont Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/87621c10-09d5-4b8c-bce3-8aff1e74743f-front-5c4e8e321430.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/87621c10-09d5-4b8c-bce3-8aff1e74743f-back-4850898ac963.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
