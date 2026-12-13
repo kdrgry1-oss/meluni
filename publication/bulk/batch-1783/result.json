@@ -1,0 +1,31 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1783",
+  "published_at_utc": "2026-12-13T07:37:38.309490+00:00",
+  "products": [
+    {
+      "product_id": "cdbdc57d-564a-477e-a8b2-03886a07c42e",
+      "sample": 1783,
+      "name": "Uzun Kollu Derin V Yakalı Sırtı Dantelli Kısa Janjan Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/cdbdc57d-564a-477e-a8b2-03886a07c42e-front-870499236aee.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/cdbdc57d-564a-477e-a8b2-03886a07c42e-back-bbff441613bb.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/cdbdc57d-564a-477e-a8b2-03886a07c42e-model-21ccb01eaa76.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/cdbdc57d-564a-477e-a8b2-03886a07c42e-size-chart-54119c8e11bf.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "04525d92-bdb9-4380-ac05-9c0db09f433b",
+      "sample": 1783,
+      "name": "Üç İplik Lastikli Baskılı Eşofman Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/04525d92-bdb9-4380-ac05-9c0db09f433b-front-be22af530b7c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/04525d92-bdb9-4380-ac05-9c0db09f433b-back-770ef1dfbaa3.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/04525d92-bdb9-4380-ac05-9c0db09f433b-model-c8cb2e1bf6c8.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
