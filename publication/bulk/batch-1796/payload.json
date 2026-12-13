@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1796",
+  "created_at": "2026-12-13T12:26:59.979839+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4b4e35b7-25b6-4e63-a59b-0391ce96e1bd",
+      "name": "Tek Omuzdan Açık Salaş Geniş Detaylı Modal Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 68,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194283-1-31ac4f7a4916.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194283-f08f6b4e42e35f50.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194283-7ec998ee1ad8dcb0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194283-aef1c49f1aab59e1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194283-a327c8d35b0a8e5b.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194283-a327c8d35b0a8e5b.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/front.jpg",
+          "sha256": "52736437b82a4e78eb249eaa434f5a4a1c31bf8d2754a45c7f0bebea91340d57",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/qa.json",
+          "sample": 1796
+        },
+        "back": {
+          "file": "4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/back.jpg",
+          "sha256": "54a5c543520e546791173f8e62f25756b8e5e750af3124c8967adb4dd3da9985",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/qa.json",
+          "sample": 1796
+        },
+        "size_chart": {
+          "file": "4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/size-chart.jpg",
+          "sha256": "8dbbdb84299b1092615f2a51a837644308d7bc786e22ea9a83060774972d0936",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4b4e35b7-25b6-4e63-a59b-0391ce96e1bd/qa.json",
+          "sample": 1796
+        }
+      },
+      "sample": 1796
+    }
+  ]
+}
