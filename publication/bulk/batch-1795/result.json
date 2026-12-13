@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1795",
+  "published_at_utc": "2026-12-13T12:21:25.568337+00:00",
+  "products": [
+    {
+      "product_id": "b702db08-8e22-483b-818c-1c4182559801",
+      "sample": 1795,
+      "name": "Uzun Kollu Bisiklet Yakalı Leopar Şerit Detaylı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b702db08-8e22-483b-818c-1c4182559801-front-ec04a2aa6405.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b702db08-8e22-483b-818c-1c4182559801-back-0eb4569e0684.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b702db08-8e22-483b-818c-1c4182559801-model-948ad0e7c551.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "f219311c-fff2-4a21-94e5-932c4dbe9544",
+      "sample": 1795,
+      "name": "Uzun Kollu Bisiklet Yakalı Düğmeli Triko Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f219311c-fff2-4a21-94e5-932c4dbe9544-front-4f290652501b.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/f219311c-fff2-4a21-94e5-932c4dbe9544-size-chart-e5cb1c5e305b.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "46930a30-ad9b-4337-ab0c-cd2a72f6250c",
+      "sample": 1795,
+      "name": "Uzun Kollu Bisiklet Yakalı Fırfırlı Uzun Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/46930a30-ad9b-4337-ab0c-cd2a72f6250c-front-f0169554fa39.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/46930a30-ad9b-4337-ab0c-cd2a72f6250c-back-97a27228409c.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/46930a30-ad9b-4337-ab0c-cd2a72f6250c-size-chart-38b905e3c2f9.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
