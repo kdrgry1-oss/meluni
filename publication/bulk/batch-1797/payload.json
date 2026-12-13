@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1797",
+  "created_at": "2026-12-13T12:32:31.701538+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "db874dc0-1d51-4162-a5aa-eeada3554db5",
+      "name": "Uzun Kollu Bisiklet Yakalı Desenli Vİskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 55,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194625-1-95e62dceaccc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194625-d28138408d103fb1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194625-2b143640cfe6b70e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194625-c595a37fa6be4ca8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194625-b731f5427814ea20.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194625-b731f5427814ea20.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "db874dc0-1d51-4162-a5aa-eeada3554db5/front.jpg",
+          "sha256": "7a46b1108f55ebbff9de29def50b3e82270c152b9e0a799313abf26fd496f963",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db874dc0-1d51-4162-a5aa-eeada3554db5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db874dc0-1d51-4162-a5aa-eeada3554db5/qa.json",
+          "sample": 1797
+        },
+        "back": {
+          "file": "db874dc0-1d51-4162-a5aa-eeada3554db5/back.jpg",
+          "sha256": "c03d2d8897c938c5353dce483925eccbb3dcaf7962108d459ff4fc260c06e4b9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db874dc0-1d51-4162-a5aa-eeada3554db5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db874dc0-1d51-4162-a5aa-eeada3554db5/qa.json",
+          "sample": 1797
+        },
+        "size_chart": {
+          "file": "db874dc0-1d51-4162-a5aa-eeada3554db5/size-chart.jpg",
+          "sha256": "bb740e954bb42a5e67fd1ceaa4389f26175189832b72e2448dd5ef8e97352bad",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db874dc0-1d51-4162-a5aa-eeada3554db5/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db874dc0-1d51-4162-a5aa-eeada3554db5/qa.json",
+          "sample": 1797
+        }
+      },
+      "sample": 1797
+    },
+    {
+      "product_id": "298031e1-ca30-45ea-bf14-316558edd8f0",
+      "name": "Uzun Kollu Yuvarlak Yakalı Pulpayet Işlemeli Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 212,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195451-1-9d5baf9b32cd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195451-902be02622c422b8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195451-9bdaaa383f8e1820.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195451-c3803dbfe345ab57.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195451-a34d19c2604854ee.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195451-84fd780120a11bda.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195451-c9f791627d95a3ec.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195451-476c3afc2b15a230.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195451-476c3afc2b15a230.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "298031e1-ca30-45ea-bf14-316558edd8f0/front.jpg",
+          "sha256": "39c923da4c1924979d66ebb69caaa49a454e3fbefcf6d559f4b011d2907a9d51",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-298031e1-ca30-45ea-bf14-316558edd8f0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-298031e1-ca30-45ea-bf14-316558edd8f0/qa.json",
+          "sample": 1797
+        },
+        "back": {
+          "file": "298031e1-ca30-45ea-bf14-316558edd8f0/back.jpg",
+          "sha256": "2d90b2d0c366c1bffbeac9608cef0fa1d32fec4bd6509b1b62a343e044cecd08",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-298031e1-ca30-45ea-bf14-316558edd8f0/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-298031e1-ca30-45ea-bf14-316558edd8f0/qa.json",
+          "sample": 1797
+        },
+        "size_chart": {
+          "file": "298031e1-ca30-45ea-bf14-316558edd8f0/size-chart.jpg",
+          "sha256": "eb402a5b5bc2b0bc86c95ade6bf19dc5ae2bbcd3b3a14f0b28c6d1cf83459006",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-298031e1-ca30-45ea-bf14-316558edd8f0/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-298031e1-ca30-45ea-bf14-316558edd8f0/qa.json",
+          "sample": 1797
+        }
+      },
+      "sample": 1797
+    },
+    {
+      "product_id": "67e516b1-7347-4b93-92a1-65cf8b4f7825",
+      "name": "Tek Omuzdan Açık Askılı Uzun Kollu Yırtmaçlı Uzun Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 39,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194388-1-f9513735406b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194388-464e8ee28fc05130.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194388-20eb7a36de9aebb1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194388-7f92459bd5cd1b98.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194388-7f92459bd5cd1b98.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "67e516b1-7347-4b93-92a1-65cf8b4f7825/size-chart.jpg",
+          "sha256": "413d7de9e5e48101d240f83901b4c8634768ac54bfa734db891a6d19be26aa8f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67e516b1-7347-4b93-92a1-65cf8b4f7825/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-67e516b1-7347-4b93-92a1-65cf8b4f7825/qa.json",
+          "sample": 1797
+        }
+      },
+      "sample": 1797
+    },
+    {
+      "product_id": "e1753462-ee62-481d-b2a0-5d1ee8bc0fb6",
+      "name": "Yüksek Bel Lastikli Kot Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 232,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193761-1-c0c86c718c71.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193761-c9cd340dbd841825.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193761-5ddb2cde5f4a55e3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193761-beb4cf46dfaee99c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193761-33377f0d035e8aac.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193761-1b132d04878e2ee4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193761-20796ada8d30f573.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193761-2e9de09f70c8c383.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193761-2e9de09f70c8c383.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/front.jpg",
+          "sha256": "5d88dd1d7382e3fa8b51ecadd272b8e52bd542ea9d79320fff27b221a45362ab",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/qa.json",
+          "sample": 1797
+        },
+        "back": {
+          "file": "e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/back.jpg",
+          "sha256": "cc8a7c60ad1448cd39c276da1ce7e23d25653307ac0f8540d363f3b7f36ee5d8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/qa.json",
+          "sample": 1797
+        },
+        "size_chart": {
+          "file": "e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/size-chart.jpg",
+          "sha256": "9d7ed1d3a655234521a696e242d3d27f28de1647dccda6601eb5d069ec0c6b4c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1753462-ee62-481d-b2a0-5d1ee8bc0fb6/qa.json",
+          "sample": 1797
+        }
+      },
+      "sample": 1797
+    }
+  ]
+}
