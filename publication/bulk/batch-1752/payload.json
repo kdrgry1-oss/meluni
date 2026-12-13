@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1752",
+  "created_at": "2026-12-13T02:02:39.664828+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0239bd3f-7df4-416d-96b7-d0cdf69d4d92",
+      "name": "Uzun Kollu V Yakalı Düğmeli Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 100,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194913-1-efdb78f2b9ce.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194913-cde4fd89774c22b5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194913-dfe34771876838dc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194913-edc7558d172b0347.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194913-d9a567e7d01f73dc.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "0239bd3f-7df4-416d-96b7-d0cdf69d4d92/front.jpg",
+          "sha256": "e73d3674e4c8ddfdaf484548b064cf241e004178831626eadd2ba2b5caa8ad12",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0239bd3f-7df4-416d-96b7-d0cdf69d4d92/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0239bd3f-7df4-416d-96b7-d0cdf69d4d92/qa.json",
+          "sample": 1752
+        }
+      },
+      "sample": 1752
+    },
+    {
+      "product_id": "01c9c5d6-d024-4555-bbf9-5d5207ac444f",
+      "name": "Asimetrik Parça Kesimli Dik Yaka Fermuarlı İki Cepli Polar Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b102e5f4f5d76b102e5f4f5d9.webp",
+        "https://modayakamoz.com/orj/TY6b102e60bc79d6b102e60bc7a1.webp",
+        "https://modayakamoz.com/orj/TY6b102e62ae9f56b102e62ae9f8.webp",
+        "https://modayakamoz.com/orj/TY6b102e64a55606b102e64a5563.webp",
+        "https://modayakamoz.com/orj/TY6b102e669cfab6b102e669cfae.webp"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "01c9c5d6-d024-4555-bbf9-5d5207ac444f/model.jpg",
+          "sha256": "b1ba73ce5824b40b08980ee94d01efa9b06aec967cacbf701cc05493ca9136d3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-01c9c5d6-d024-4555-bbf9-5d5207ac444f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-01c9c5d6-d024-4555-bbf9-5d5207ac444f/qa.json",
+          "sample": 1752
+        }
+      },
+      "sample": 1752
+    },
+    {
+      "product_id": "89ae102b-f0ad-4454-8359-d8d184cef237",
+      "name": "Asimetrik Parça Kesimli Dik Yaka Fermuarlı İki Cepli Polar Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b102e69ec48a6b102e69ec48c.webp",
+        "https://modayakamoz.com/orj/TY6b102e6bcd8436b102e6bcd847.webp",
+        "https://modayakamoz.com/orj/TY6b102e6d556e76b102e6d556ea.webp",
+        "https://modayakamoz.com/orj/TY6b102e6eec3c06b102e6eec3c2.webp",
+        "https://modayakamoz.com/orj/TY6b102e70bd50f6b102e70bd512.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "89ae102b-f0ad-4454-8359-d8d184cef237/front.jpg",
+          "sha256": "4766de8d5fc449272b1e6dcdd6ba1ccc02f803b61a094eea70e1b31bbdeaa731",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-89ae102b-f0ad-4454-8359-d8d184cef237/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-89ae102b-f0ad-4454-8359-d8d184cef237/qa.json",
+          "sample": 1752
+        },
+        "fashion_model": {
+          "file": "89ae102b-f0ad-4454-8359-d8d184cef237/model.jpg",
+          "sha256": "8eb618f0ed1be69e99d1f4234300d63a1db53dd0017219b0c6c318272543aef3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-89ae102b-f0ad-4454-8359-d8d184cef237/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-89ae102b-f0ad-4454-8359-d8d184cef237/qa.json",
+          "sample": 1752
+        }
+      },
+      "sample": 1752
+    },
+    {
+      "product_id": "ec0ad5c2-6488-48b8-8702-6bff94013866",
+      "name": "Uzun Kollu Bisiklet Yakalı Şerit Detaylı Kadife Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 8,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195178-1-9e71ebc8d0b4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195178-560a7744d84954ba.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195178-db12eebe93eced8a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195178-a63d35629b9c91fa.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195178-241c41db52d8812a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195178-5d268653cefffd39.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195178-80e6b82729086898.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ec0ad5c2-6488-48b8-8702-6bff94013866/front.jpg",
+          "sha256": "74f6094137a4e6d7cf934f4975852da8902c067333a8bb168e10ddf91d69c50c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/qa.json",
+          "sample": 1752
+        },
+        "back": {
+          "file": "ec0ad5c2-6488-48b8-8702-6bff94013866/back.jpg",
+          "sha256": "428377d22ec3a1b0e810caecb417ab557c118411bb5415c54d53769e7153c525",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/qa.json",
+          "sample": 1752
+        },
+        "fashion_model": {
+          "file": "ec0ad5c2-6488-48b8-8702-6bff94013866/model.jpg",
+          "sha256": "7b526f878f147ca8b2b9963bd28d2f150c4f4b40c6385465f558ce0390994685",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/qa.json",
+          "sample": 1752
+        },
+        "size_chart": {
+          "file": "ec0ad5c2-6488-48b8-8702-6bff94013866/size-chart.jpg",
+          "sha256": "d9643b94ed0ba66cf379be52dcddfc91ce6bcd6e82ac0b5b79347b9273b40cd1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ec0ad5c2-6488-48b8-8702-6bff94013866/qa.json",
+          "sample": 1752
+        }
+      },
+      "sample": 1752,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195178-80e6b82729086898.jpg"
+      ]
+    }
+  ]
+}
