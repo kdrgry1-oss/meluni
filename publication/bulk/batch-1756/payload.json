@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1756",
+  "created_at": "2026-12-13T02:27:33.843409+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "cc34d9ac-147e-482f-b2f3-a7d9bff28cd7",
+      "name": "Uzun Kollu V Yakalı Desenli Dubai Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 48,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192883-1-5d881143b3.jpg",
+        "https://modayakamoz.com/orj/janes-192883-2-d1b1b254ff.jpg",
+        "https://modayakamoz.com/orj/janes-192883-3-876c1020d2.jpg",
+        "https://modayakamoz.com/orj/janes-192883-4-de89570220.jpg",
+        "https://modayakamoz.com/orj/janes-192883-8-91b87278a7.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192883-8-91b87278a7.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "cc34d9ac-147e-482f-b2f3-a7d9bff28cd7/size-chart.jpg",
+          "sha256": "d55b1df6ab6dbdb99a55e12d1228c674805a2e946975401506df432860ffd932",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cc34d9ac-147e-482f-b2f3-a7d9bff28cd7/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cc34d9ac-147e-482f-b2f3-a7d9bff28cd7/qa.json",
+          "sample": 1756
+        }
+      },
+      "sample": 1756
+    },
+    {
+      "product_id": "a810ba5f-0779-4d80-8362-7c26e7814afa",
+      "name": "Krep Balon Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 53,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a44bb3e3e7eba63642f86f2082ce6ab9.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "a810ba5f-0779-4d80-8362-7c26e7814afa/model.jpg",
+          "sha256": "5719848914841f6cdc90f9ebec4dd8587b484d0defc6e8dd2d0527e4869eb590",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a810ba5f-0779-4d80-8362-7c26e7814afa/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a810ba5f-0779-4d80-8362-7c26e7814afa/qa.json",
+          "sample": 1756
+        }
+      },
+      "sample": 1756
+    },
+    {
+      "product_id": "3d2fe70a-ef51-41d5-be9b-1c299831e581",
+      "name": "Uzun Kollu Yaka Detaylı Düğmeli Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 481,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f1b2b1a13ce7d1825d90.jpeg",
+        "https://modayakamoz.com/orj/efd6a5a8edb22658f3a6.jpeg",
+        "https://modayakamoz.com/orj/fd1688fcb6a854713d49.jpeg",
+        "https://modayakamoz.com/orj/f9270644ecfca43a56d0.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/f9270644ecfca43a56d0.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "3d2fe70a-ef51-41d5-be9b-1c299831e581/front.jpg",
+          "sha256": "0791943130a6f1327a15687aa5e8d50443ec39f3e681720676f182f8a1387fa3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d2fe70a-ef51-41d5-be9b-1c299831e581/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d2fe70a-ef51-41d5-be9b-1c299831e581/qa.json",
+          "sample": 1756
+        },
+        "back": {
+          "file": "3d2fe70a-ef51-41d5-be9b-1c299831e581/back.jpg",
+          "sha256": "9155f32e481be97f5df86df15842f3afe89d31f150c8de5637f6ae166f9c1844",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d2fe70a-ef51-41d5-be9b-1c299831e581/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d2fe70a-ef51-41d5-be9b-1c299831e581/qa.json",
+          "sample": 1756
+        },
+        "size_chart": {
+          "file": "3d2fe70a-ef51-41d5-be9b-1c299831e581/size-chart.jpg",
+          "sha256": "b0e21f1d9e0b9ccc498fc4a80b1b95fad2c004ce3d2eaa7ac66bf2b6f0bfc68d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d2fe70a-ef51-41d5-be9b-1c299831e581/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3d2fe70a-ef51-41d5-be9b-1c299831e581/qa.json",
+          "sample": 1756
+        }
+      },
+      "sample": 1756
+    }
+  ]
+}
