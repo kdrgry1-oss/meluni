@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1749",
+  "created_at": "2026-12-13T01:22:18.541913+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "87c3a15d-2aea-422b-a803-7518fe2962a4",
+      "name": "Uzun Kollu Önden Zincir Aksesuar Detaylı Janjan Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 232,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192807-1-aef3ff450d.jpg",
+        "https://modayakamoz.com/orj/janes-192807-2-74333faca0.jpg",
+        "https://modayakamoz.com/orj/janes-192807-3-ccdaf9a828.jpg",
+        "https://modayakamoz.com/orj/janes-192807-4-bfc763bf51.jpg",
+        "https://modayakamoz.com/orj/janes-192807-6-2068de653d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192807-6-2068de653d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "87c3a15d-2aea-422b-a803-7518fe2962a4/front.jpg",
+          "sha256": "d47619728aad327895b3b11bf58479e5b7a49a9f25bde3fc85d4271e46626d08",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87c3a15d-2aea-422b-a803-7518fe2962a4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87c3a15d-2aea-422b-a803-7518fe2962a4/qa.json",
+          "sample": 1749
+        },
+        "fashion_model": {
+          "file": "87c3a15d-2aea-422b-a803-7518fe2962a4/model.jpg",
+          "sha256": "7e29d850830c6f489de5c7e294e6e066f7ad0f60eda10859fc61f857107b655b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87c3a15d-2aea-422b-a803-7518fe2962a4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87c3a15d-2aea-422b-a803-7518fe2962a4/qa.json",
+          "sample": 1749
+        },
+        "size_chart": {
+          "file": "87c3a15d-2aea-422b-a803-7518fe2962a4/size-chart.jpg",
+          "sha256": "b8bb90d8c34d7d70c50b8e7ad95d9e5728a7de4b35667284ec0e1324847c479a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87c3a15d-2aea-422b-a803-7518fe2962a4/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87c3a15d-2aea-422b-a803-7518fe2962a4/qa.json",
+          "sample": 1749
+        }
+      },
+      "sample": 1749
+    },
+    {
+      "product_id": "ecab454d-6764-48f6-9979-36251ca88dc8",
+      "name": "Uzun Kollu Önden Zincir Aksesuar Detaylı Janjan Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 13,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192520-1-d984782e6c.jpg",
+        "https://modayakamoz.com/orj/janes-192520-2-a56e34c773.jpg",
+        "https://modayakamoz.com/orj/janes-192520-3-efbfe35db8.jpg",
+        "https://modayakamoz.com/orj/janes-192520-4-c199b81312.jpg",
+        "https://modayakamoz.com/orj/janes-192520-7-3bd063a83e.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192520-7-3bd063a83e.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ecab454d-6764-48f6-9979-36251ca88dc8/front.jpg",
+          "sha256": "c434acc0b63b82afdda2cbb0a3f2238a4384f166abd3bbd5fe51d2ad74fc1ec5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecab454d-6764-48f6-9979-36251ca88dc8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecab454d-6764-48f6-9979-36251ca88dc8/qa.json",
+          "sample": 1749
+        },
+        "fashion_model": {
+          "file": "ecab454d-6764-48f6-9979-36251ca88dc8/model.jpg",
+          "sha256": "d831a72e771e692266160cd02e79378d685cd5220c5a29f6f0014f295a2b8758",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecab454d-6764-48f6-9979-36251ca88dc8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecab454d-6764-48f6-9979-36251ca88dc8/qa.json",
+          "sample": 1749
+        },
+        "size_chart": {
+          "file": "ecab454d-6764-48f6-9979-36251ca88dc8/size-chart.jpg",
+          "sha256": "6fff997e785a9e84fc79ab637ba8adbbfe5eecb224577859b115235e2ab8dca3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecab454d-6764-48f6-9979-36251ca88dc8/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecab454d-6764-48f6-9979-36251ca88dc8/qa.json",
+          "sample": 1749
+        }
+      },
+      "sample": 1749
+    },
+    {
+      "product_id": "208871fb-4a88-4c41-befd-88f2ec6151ce",
+      "name": "Uzun Kollu Önden Zincir Aksesuar Detaylı Janjan Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 148,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192518-1-94f2aba6b4.jpg",
+        "https://modayakamoz.com/orj/janes-192518-2-2652f0dbb9.jpg",
+        "https://modayakamoz.com/orj/janes-192518-3-76be401118.jpg",
+        "https://modayakamoz.com/orj/janes-192518-4-41656772c0.jpg",
+        "https://modayakamoz.com/orj/janes-192518-7-e40b4192ce.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192518-7-e40b4192ce.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "208871fb-4a88-4c41-befd-88f2ec6151ce/front.jpg",
+          "sha256": "4804df3cc8b3bf1d83f783b699817f61208f72f1d22d342dcf7aa3cfd64a055b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/qa.json",
+          "sample": 1749
+        },
+        "back": {
+          "file": "208871fb-4a88-4c41-befd-88f2ec6151ce/back.jpg",
+          "sha256": "3abdfcd3cc0d57909b8e65c6b583bc5bdfe60f190378d958b235d6c0b5e43167",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/qa.json",
+          "sample": 1749
+        },
+        "fashion_model": {
+          "file": "208871fb-4a88-4c41-befd-88f2ec6151ce/model.jpg",
+          "sha256": "997d44f41bbb5f171648cbb356bd791c3922b6ca329e28fe0b4d54670fd0518a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/qa.json",
+          "sample": 1749
+        },
+        "size_chart": {
+          "file": "208871fb-4a88-4c41-befd-88f2ec6151ce/size-chart.jpg",
+          "sha256": "2027ca857d30f81838a3b2e086095b17145ebe43970123519387702b4662d9d0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-208871fb-4a88-4c41-befd-88f2ec6151ce/qa.json",
+          "sample": 1749
+        }
+      },
+      "sample": 1749
+    }
+  ]
+}
