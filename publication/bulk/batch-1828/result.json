@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1828",
+  "published_at_utc": "2026-12-13T23:29:41.597476+00:00",
+  "products": [
+    {
+      "product_id": "60c4e4ab-9c6b-472b-a08a-2577b9845526",
+      "sample": 1828,
+      "name": "Şişme Kapüşonlu Fermuarlı Su Itici Kapitone Astarlı Cepli Mont",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/60c4e4ab-9c6b-472b-a08a-2577b9845526-front-5935a1f50348.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "1b0dad35-513a-4bd9-aa03-19876ea3ca26",
+      "sample": 1828,
+      "name": "Düz Paça Beli Lastikli Spor Eşofman",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1b0dad35-513a-4bd9-aa03-19876ea3ca26-front-a581b5e5fc82.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/1b0dad35-513a-4bd9-aa03-19876ea3ca26-model-16551c37ec5f.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
