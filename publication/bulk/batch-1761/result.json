@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1761",
+  "published_at_utc": "2026-12-13T04:18:19.370247+00:00",
+  "products": [
+    {
+      "product_id": "f9c00402-36c1-4fc3-b478-33e723268cc9",
+      "sample": 1761,
+      "name": "Uzun Kollu Balıkçı Yaka Çift Renkli Kısa Triko Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f9c00402-36c1-4fc3-b478-33e723268cc9-front-b076c3e49de2.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f9c00402-36c1-4fc3-b478-33e723268cc9-back-a9bd8f39a2b3.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/f9c00402-36c1-4fc3-b478-33e723268cc9-size-chart-5eec16b5be5c.jpg"
+      },
+      "gallery_image_count": 11
+    },
+    {
+      "product_id": "94dd2597-c973-49f4-80bf-e37efe90d75a",
+      "sample": 1761,
+      "name": "Büyük Beden Battal Boy Kapüşonlu Fermuarlı İki Cepli Uzun Kaban",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/94dd2597-c973-49f4-80bf-e37efe90d75a-front-ee0c1a6ead5b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/94dd2597-c973-49f4-80bf-e37efe90d75a-back-31d5e9c6bdec.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "b7be687e-cf00-4357-81ed-174af2db20a3",
+      "sample": 1761,
+      "name": "Uzun Kollu Yarasa Bisiklet Yakalı Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b7be687e-cf00-4357-81ed-174af2db20a3-front-b42b1fb465bc.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b7be687e-cf00-4357-81ed-174af2db20a3-back-9640529a8585.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b7be687e-cf00-4357-81ed-174af2db20a3-model-340ba44e5dad.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b7be687e-cf00-4357-81ed-174af2db20a3-size-chart-c11e74edf03d.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
