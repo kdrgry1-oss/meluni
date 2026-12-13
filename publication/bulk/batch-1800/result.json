@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1800",
+  "published_at_utc": "2026-12-13T12:54:54.808672+00:00",
+  "products": [
+    {
+      "product_id": "c4c58425-4c12-4d1c-b9a4-b5652a8a32f3",
+      "sample": 1800,
+      "name": "Yüksek Bel Desenli Dalgıç Tayt Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c4c58425-4c12-4d1c-b9a4-b5652a8a32f3-front-525452cd709a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c4c58425-4c12-4d1c-b9a4-b5652a8a32f3-back-7e7dcae6b832.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c4c58425-4c12-4d1c-b9a4-b5652a8a32f3-model-3217c39460b2.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c4c58425-4c12-4d1c-b9a4-b5652a8a32f3-size-chart-bded69e64cf2.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "55acaab4-8cb8-4d5c-beb8-c03c24d70fe0",
+      "sample": 1800,
+      "name": "Uzun Kollu Bisiklet Yakalı Desenli Vİskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/55acaab4-8cb8-4d5c-beb8-c03c24d70fe0-front-d439eb649dd4.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/55acaab4-8cb8-4d5c-beb8-c03c24d70fe0-back-d01ac8b01c21.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/55acaab4-8cb8-4d5c-beb8-c03c24d70fe0-size-chart-1b8943b13c7c.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "6f9d6ee7-b65e-4667-82fa-bf647c23b15f",
+      "sample": 1800,
+      "name": "Süet Penye Ayıcık Desenli Ekose Gömlek Yaka Düğmeli Pijama Takımı",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/6f9d6ee7-b65e-4667-82fa-bf647c23b15f-front-8dea39243e67.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
