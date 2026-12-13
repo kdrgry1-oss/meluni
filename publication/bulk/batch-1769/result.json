@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1769",
+  "published_at_utc": "2026-12-13T05:37:37.053168+00:00",
+  "products": [
+    {
+      "product_id": "a5426a10-82a0-479e-8572-4e5b50fdcdc5",
+      "sample": 1769,
+      "name": "Uzun Kollu Bisiklet Yakalı Kısa Viskon Ikı Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a5426a10-82a0-479e-8572-4e5b50fdcdc5-front-ddf085794a96.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a5426a10-82a0-479e-8572-4e5b50fdcdc5-model-9eb752656974.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "a9040a49-9bf7-4d5d-a8fe-6e86883415d7",
+      "sample": 1769,
+      "name": "Düz Bisiklet Yaka Sweat",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a9040a49-9bf7-4d5d-a8fe-6e86883415d7-front-d217b1803927.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "c1e155f6-700a-4742-b636-c8bf4e2d90c6",
+      "sample": 1769,
+      "name": "Selanik Örgü Bisiklet Yaka Uzun Kollu Regular Fit Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c1e155f6-700a-4742-b636-c8bf4e2d90c6-front-dc5713434611.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c1e155f6-700a-4742-b636-c8bf4e2d90c6-back-268bcbef9ffa.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c1e155f6-700a-4742-b636-c8bf4e2d90c6-model-1a0541384ca6.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
