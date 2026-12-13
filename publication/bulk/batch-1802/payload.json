@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1802",
+  "created_at": "2026-12-13T14:52:08.047492+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9991acfd-a21f-4ce7-b4c0-cbe29a521458",
+      "name": "Süet Penye Çizgili Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1c00d65fe0a6b1c00d65fe0b.webp",
+        "https://modayakamoz.com/orj/TY6b1c00d7aeb7a6b1c00d7aeb7d.webp",
+        "https://modayakamoz.com/orj/TY6b1c00d8c9ee36b1c00d8c9ee6.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "9991acfd-a21f-4ce7-b4c0-cbe29a521458/front.jpg",
+          "sha256": "97979ef0f6421650b104109c06d4b8ddc9f176f007fc8cf443dc5b75f9642bbd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9991acfd-a21f-4ce7-b4c0-cbe29a521458/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9991acfd-a21f-4ce7-b4c0-cbe29a521458/qa.json",
+          "sample": 1802
+        },
+        "back": {
+          "file": "9991acfd-a21f-4ce7-b4c0-cbe29a521458/back.jpg",
+          "sha256": "2a6dec4acd300b5ab7370de7b88e9911e08e4e7cfe11004ae649a451f3d7441c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9991acfd-a21f-4ce7-b4c0-cbe29a521458/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9991acfd-a21f-4ce7-b4c0-cbe29a521458/qa.json",
+          "sample": 1802
+        }
+      },
+      "sample": 1802
+    },
+    {
+      "product_id": "346040c5-e965-45af-b446-da64019a07a1",
+      "name": "Süet Penye Leopar Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1c00e1a327b6b1c00e1a327d.webp",
+        "https://modayakamoz.com/orj/TY6b1c00e2ae4306b1c00e2ae433.webp",
+        "https://modayakamoz.com/orj/TY6b1c00e3960586b1c00e39605b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "346040c5-e965-45af-b446-da64019a07a1/front.jpg",
+          "sha256": "3b993868b7043ac219c65379c01f26319978e790888620b9393ed31ad85a828e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-346040c5-e965-45af-b446-da64019a07a1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-346040c5-e965-45af-b446-da64019a07a1/qa.json",
+          "sample": 1802
+        }
+      },
+      "sample": 1802
+    },
+    {
+      "product_id": "7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a",
+      "name": "Üç İplik Kapşonlu Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5748,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fb162b1da6366fb162b1da66.png",
+        "https://modayakamoz.com/orj/TY66fb162d9c3d966fb162d9c3da.png",
+        "https://modayakamoz.com/orj/TY66fb16300090c66fb16300090e.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a/front.jpg",
+          "sha256": "7d0dc4aa286a287d8559907a336b15a0bd54cbd1bacadad8b5540d1df2f1c51f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a/qa.json",
+          "sample": 1802
+        },
+        "fashion_model": {
+          "file": "7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a/model.jpg",
+          "sha256": "08e05f062c780bcf1947972e590f30e9e7e1d9bd188bafbf33de3ff982263144",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a/qa.json",
+          "sample": 1802
+        }
+      },
+      "sample": 1802
+    }
+  ]
+}
