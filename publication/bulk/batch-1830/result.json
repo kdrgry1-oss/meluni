@@ -1,0 +1,49 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1830",
+  "published_at_utc": "2026-12-13T23:41:55.357098+00:00",
+  "products": [
+    {
+      "product_id": "e14e6e68-bcf6-4f8e-bf6a-fcc5b48fee1e",
+      "sample": 1830,
+      "name": "Beli Lastikli Bağcıklı Pötikareli Şort",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e14e6e68-bcf6-4f8e-bf6a-fcc5b48fee1e-front-ac62fdc67560.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "18ba514d-8a54-4c38-9917-ecc88ed63599",
+      "sample": 1830,
+      "name": "Omuzlardan Açık Uzun Kollu Fermuarlı Kaşkorse Kısa Şort Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/18ba514d-8a54-4c38-9917-ecc88ed63599-front-c4e04634620a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/18ba514d-8a54-4c38-9917-ecc88ed63599-back-a357f2d586c9.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/18ba514d-8a54-4c38-9917-ecc88ed63599-size-chart-6761634bf993.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "7a208732-2f85-45e0-9ce7-d90c43d0e91c",
+      "sample": 1830,
+      "name": "Uzun Kollu Kruvaze Yakalı Büzgülü Taşlı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7a208732-2f85-45e0-9ce7-d90c43d0e91c-front-8d87422b3053.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7a208732-2f85-45e0-9ce7-d90c43d0e91c-model-082f39007fc9.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/7a208732-2f85-45e0-9ce7-d90c43d0e91c-size-chart-815378544890.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "d7c05e3f-e27a-419b-920a-37d551de2ea7",
+      "sample": 1830,
+      "name": "Beli Lastikli Bağcıklı Pötikareli Şort",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d7c05e3f-e27a-419b-920a-37d551de2ea7-front-4709707b730c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d7c05e3f-e27a-419b-920a-37d551de2ea7-model-15bf859d742d.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
