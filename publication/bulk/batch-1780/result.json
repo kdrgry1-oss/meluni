@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1780",
+  "published_at_utc": "2026-12-13T07:22:57.279407+00:00",
+  "products": [
+    {
+      "product_id": "fd358ebe-5c85-49e2-b183-570dd786f07a",
+      "sample": 1780,
+      "name": "Uzun Kollu Bisiklet Yakalı Desenli Vİskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fd358ebe-5c85-49e2-b183-570dd786f07a-front-1e9830e55260.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/fd358ebe-5c85-49e2-b183-570dd786f07a-back-e4a9f9476f82.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/fd358ebe-5c85-49e2-b183-570dd786f07a-model-995a8c921ded.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/fd358ebe-5c85-49e2-b183-570dd786f07a-size-chart-5617bc8f1af7.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "1ab54a30-260b-412b-b7fc-aa5d2c2d0da2",
+      "sample": 1780,
+      "name": "Uzun Kollu Kruvaze Yakalı Dantelli Fermuar Detaylı Mini Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1ab54a30-260b-412b-b7fc-aa5d2c2d0da2-front-d9aa9a53f93f.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/1ab54a30-260b-412b-b7fc-aa5d2c2d0da2-size-chart-606146eea895.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
