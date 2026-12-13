@@ -1,0 +1,46 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1835",
+  "published_at_utc": "2026-12-13T23:59:40.712531+00:00",
+  "products": [
+    {
+      "product_id": "4223a261-9940-48fa-bf1e-20f5686fb295",
+      "sample": 1835,
+      "name": "Geniş Pamuklu Tişört",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4223a261-9940-48fa-bf1e-20f5686fb295-front-670cb1d78df5.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/4223a261-9940-48fa-bf1e-20f5686fb295-back-72e510d12ab6.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4223a261-9940-48fa-bf1e-20f5686fb295-model-9a07abb3eb76.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "51ab051b-9add-4459-94ad-657a76840bf2",
+      "sample": 1835,
+      "name": "Uzun Kollu Kruvaze Yakalı Yanları Taşlı Yırtmaçlı Uzun Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/51ab051b-9add-4459-94ad-657a76840bf2-size-chart-275cfaac0dad.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "0d2bd07d-21fa-4a13-986c-026b30ae118b",
+      "sample": 1835,
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0d2bd07d-21fa-4a13-986c-026b30ae118b-front-fa59d4ecde53.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "34fa64f3-0f0f-4cae-b662-a8ba1d2ef81c",
+      "sample": 1835,
+      "name": "Iki Iplik Viskon Pamuk Kumaş Arma Detaylı Ikili Takım",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/34fa64f3-0f0f-4cae-b662-a8ba1d2ef81c-model-efc30819cf12.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
