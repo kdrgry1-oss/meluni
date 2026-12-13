@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1772",
+  "published_at_utc": "2026-12-13T05:52:37.798261+00:00",
+  "products": [
+    {
+      "product_id": "976f71bf-a0f2-4431-8ea3-6cbc6c93cd99",
+      "sample": 1772,
+      "name": "Uzun Kollu V Yakalı Waffle Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/976f71bf-a0f2-4431-8ea3-6cbc6c93cd99-front-a0f598d5b402.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/976f71bf-a0f2-4431-8ea3-6cbc6c93cd99-back-e2f70baa8289.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/976f71bf-a0f2-4431-8ea3-6cbc6c93cd99-model-3f0862a0246e.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "9168f1b3-6e66-47f4-9d84-3dc97cf21c9c",
+      "sample": 1772,
+      "name": "Üç İplik Dık Yaka Yarım Fermuarlı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9168f1b3-6e66-47f4-9d84-3dc97cf21c9c-front-e57e3a3a19c8.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "63f42862-a6c9-4e23-8344-edcafe073621",
+      "sample": 1772,
+      "name": "Düz Bisiklet Yaka 3 İplik Sweatshirt",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/63f42862-a6c9-4e23-8344-edcafe073621-back-bd81fcb52f42.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/63f42862-a6c9-4e23-8344-edcafe073621-size-chart-62e136d56c9a.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
