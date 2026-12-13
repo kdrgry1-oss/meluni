@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1806",
+  "created_at": "2026-12-13T16:26:15.004944+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "38485a65-fe68-44bd-9a72-e4a062ae73a9",
+      "name": "Bisiklet Yaka Baskılı Dokuma Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4440,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a74520e5a86b1a74520e5a9.webp",
+        "https://modayakamoz.com/orj/TY6b1a745300ab16b1a745300ab3.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b1a745300ab16b1a745300ab3.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "38485a65-fe68-44bd-9a72-e4a062ae73a9/front.jpg",
+          "sha256": "3dae26a12efdfdf57ac3a710230afb14927056daa074d27e192362073e56fba4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38485a65-fe68-44bd-9a72-e4a062ae73a9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38485a65-fe68-44bd-9a72-e4a062ae73a9/qa.json",
+          "sample": 1806
+        },
+        "size_chart": {
+          "file": "38485a65-fe68-44bd-9a72-e4a062ae73a9/size-chart.jpg",
+          "sha256": "8502f1ed63b5300b7bbaaa82d13658b05ff63de6ec295807bab6a7002fa21980",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38485a65-fe68-44bd-9a72-e4a062ae73a9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38485a65-fe68-44bd-9a72-e4a062ae73a9/qa.json",
+          "sample": 1806
+        }
+      },
+      "sample": 1806
+    },
+    {
+      "product_id": "03563a93-7dfe-40cb-9824-afa46375f262",
+      "name": "T-Shirt Penguen Baskılı Bisiklet Yaka Kısa Kol Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 500,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a7be066b986b1a7be066baa.webp",
+        "https://modayakamoz.com/orj/TY6b1a7be30bb7c6b1a7be30bb80.webp",
+        "https://modayakamoz.com/orj/TY6b1a7be5e39e46b1a7be5e39e8.webp",
+        "https://modayakamoz.com/orj/TY6b1a7be73ce1d6b1a7be73ce20.webp",
+        "https://modayakamoz.com/orj/TY6b1a7be937c0a6b1a7be937c0d.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b1a7be937c0a6b1a7be937c0d.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "03563a93-7dfe-40cb-9824-afa46375f262/front.jpg",
+          "sha256": "d8d9ba7e497f0a9837cf592fcd202b10881ea080a27d26b6caf333931953d101",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03563a93-7dfe-40cb-9824-afa46375f262/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03563a93-7dfe-40cb-9824-afa46375f262/qa.json",
+          "sample": 1806
+        },
+        "back": {
+          "file": "03563a93-7dfe-40cb-9824-afa46375f262/back.jpg",
+          "sha256": "2c8dab7d92193e3a6b2c0d4f49a41a25f21e7da7e4e4c828afc510eef60d6693",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03563a93-7dfe-40cb-9824-afa46375f262/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03563a93-7dfe-40cb-9824-afa46375f262/qa.json",
+          "sample": 1806
+        },
+        "size_chart": {
+          "file": "03563a93-7dfe-40cb-9824-afa46375f262/size-chart.jpg",
+          "sha256": "a6736b406d2163d76ed061ae7f2eed9a0fc7e6d4c660fb7f91cc19ac76f84426",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03563a93-7dfe-40cb-9824-afa46375f262/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03563a93-7dfe-40cb-9824-afa46375f262/qa.json",
+          "sample": 1806
+        }
+      },
+      "sample": 1806
+    },
+    {
+      "product_id": "34042fa4-e545-473b-8339-d270424098a4",
+      "name": "Askılı Yuvarlak Yakalı Şardonlu Kaşkorse Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 37,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194554-1-f91c44bec0e1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194554-c9993671c4861d92.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194554-963ff1c81f44ebe6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194554-dd77d6d475f5ab46.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194554-94121e6cdbd5f08a.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "34042fa4-e545-473b-8339-d270424098a4/front.jpg",
+          "sha256": "335c1eccd0e09c1606e72eebf6ade414057c8dd1b3af83725fd06f3e059b60b7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-34042fa4-e545-473b-8339-d270424098a4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-34042fa4-e545-473b-8339-d270424098a4/qa.json",
+          "sample": 1806
+        },
+        "back": {
+          "file": "34042fa4-e545-473b-8339-d270424098a4/back.jpg",
+          "sha256": "6c70ff98a3f85d9ddaa194c92fc413a0e186aea13e249a296df756a3517670fe",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-34042fa4-e545-473b-8339-d270424098a4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-34042fa4-e545-473b-8339-d270424098a4/qa.json",
+          "sample": 1806
+        }
+      },
+      "sample": 1806
+    }
+  ]
+}
