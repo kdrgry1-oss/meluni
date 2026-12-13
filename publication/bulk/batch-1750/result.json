@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1750",
+  "published_at_utc": "2026-12-13T01:54:34.861680+00:00",
+  "products": [
+    {
+      "product_id": "3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace",
+      "sample": 1750,
+      "name": "Uzun Kollu Yakalı Düğmeli Gömlek Bluz ve Pantolon Ikılı Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace-front-66292f5bab77.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace-back-0d69c9d5112b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace-model-4c4db52ab732.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3f0c1e22-26b8-40b2-b7d4-efa0b2ceaace-size-chart-4b2dd3510047.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "6e751d6f-c5b7-431c-8c36-4e5959786451",
+      "sample": 1750,
+      "name": "Uzun Kollu Kare Yakalı Etek Ucu Lazer Çiçek Detaylı Midi Krep Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/6e751d6f-c5b7-431c-8c36-4e5959786451-model-bf89959bdde5.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/6e751d6f-c5b7-431c-8c36-4e5959786451-size-chart-3d8655a18fde.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "3011672d-3998-4656-a791-4b8a82f54557",
+      "sample": 1750,
+      "name": "Uzun Kollu Kruvaze Yakalı Bel Korsaj Detaylı Uzun Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3011672d-3998-4656-a791-4b8a82f54557-front-0c16eb40707f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/3011672d-3998-4656-a791-4b8a82f54557-model-2f365f43325c.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3011672d-3998-4656-a791-4b8a82f54557-size-chart-f33104a00c22.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
