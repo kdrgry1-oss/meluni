@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1801",
+  "published_at_utc": "2026-12-13T14:04:19.661050+00:00",
+  "products": [
+    {
+      "product_id": "911a9594-af50-4f39-97fa-d9491239b6e3",
+      "sample": 1801,
+      "name": "Süet Penye Kiraz Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/911a9594-af50-4f39-97fa-d9491239b6e3-front-919e7eca9f46.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/911a9594-af50-4f39-97fa-d9491239b6e3-back-735dd43888dd.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "ea10e78f-b333-449d-8cf0-235bab8638ad",
+      "sample": 1801,
+      "name": "Üç İplik Kapşonlu Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ea10e78f-b333-449d-8cf0-235bab8638ad-front-d341a8455689.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ea10e78f-b333-449d-8cf0-235bab8638ad-model-2d87b37c6e31.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
