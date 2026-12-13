@@ -1,0 +1,47 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1824",
+  "published_at_utc": "2026-12-13T23:15:09.778461+00:00",
+  "products": [
+    {
+      "product_id": "c11783ac-8e15-4ea2-b26e-68e490c46024",
+      "sample": 1824,
+      "name": "Askılı Yuvarlak Yakalı Desenli Dalgıç Bluz ve Tayt Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c11783ac-8e15-4ea2-b26e-68e490c46024-front-6a08fa3823b9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c11783ac-8e15-4ea2-b26e-68e490c46024-back-4faddd4f40b3.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "0477df3c-2e0b-4e0b-b730-ef2510111367",
+      "sample": 1824,
+      "name": "Tek Omuzdan Açık Uzun Kollu Bağcıklı Uzun Viskon Iki Iplik Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0477df3c-2e0b-4e0b-b730-ef2510111367-front-59a4f0c1f9db.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0477df3c-2e0b-4e0b-b730-ef2510111367-model-ba5f88cd4f2a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/0477df3c-2e0b-4e0b-b730-ef2510111367-size-chart-64b3905fd067.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "41540f6a-de8b-4f13-813f-90d99c75ed65",
+      "sample": 1824,
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/41540f6a-de8b-4f13-813f-90d99c75ed65-front-5b807154516a.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "db196bc4-83da-40e8-a87a-5b448c4c09c3",
+      "sample": 1824,
+      "name": "Uzun Kollu Bisiklet Yakalı Şerit Detaylı Kadife Ikili Takım",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/db196bc4-83da-40e8-a87a-5b448c4c09c3-size-chart-674655a3ae6e.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
