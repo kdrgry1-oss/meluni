@@ -1,0 +1,47 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1816",
+  "published_at_utc": "2026-12-13T18:01:19.350194+00:00",
+  "products": [
+    {
+      "product_id": "f40221d3-86f0-403e-85af-d3c34c27caf6",
+      "sample": 1816,
+      "name": "Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f40221d3-86f0-403e-85af-d3c34c27caf6-front-9b7ea8602580.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f40221d3-86f0-403e-85af-d3c34c27caf6-model-0341504c03fd.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "0ed40424-6075-4723-a691-f43bec2c6ac1",
+      "sample": 1816,
+      "name": "Dik Yaka Omuz Dekolteli Kaşkorse Bluz",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0ed40424-6075-4723-a691-f43bec2c6ac1-model-fc25304e8576.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "ad9221f7-33be-4bbf-a097-217545435141",
+      "sample": 1816,
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ad9221f7-33be-4bbf-a097-217545435141-front-90519011b951.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ad9221f7-33be-4bbf-a097-217545435141-back-9842856e13c1.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "c83402ce-0876-4f68-957c-876cd64b727e",
+      "sample": 1816,
+      "name": "Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c83402ce-0876-4f68-957c-876cd64b727e-front-38e2e1d04809.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c83402ce-0876-4f68-957c-876cd64b727e-model-4f914ae55658.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
