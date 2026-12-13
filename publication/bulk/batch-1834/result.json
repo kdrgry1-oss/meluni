@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1834",
+  "published_at_utc": "2026-12-13T23:55:20.641300+00:00",
+  "products": [
+    {
+      "product_id": "8b4f8604-1623-422d-ab41-78f7a294ce06",
+      "sample": 1834,
+      "name": "Uzun Kollu Asimetrik Viskon Bluz ve Çatlak Deri Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8b4f8604-1623-422d-ab41-78f7a294ce06-front-f3c6dc43542c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/8b4f8604-1623-422d-ab41-78f7a294ce06-model-68303d4cd731.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8b4f8604-1623-422d-ab41-78f7a294ce06-size-chart-f86fe3313453.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "31ca6c14-721c-4961-ac07-af70d8368abb",
+      "sample": 1834,
+      "name": "Uzun Kollu Asimetrik Yakalı Düğmeli Kiloş Midi Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/31ca6c14-721c-4961-ac07-af70d8368abb-front-18684ad84bf5.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/31ca6c14-721c-4961-ac07-af70d8368abb-back-de1960cc2417.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/31ca6c14-721c-4961-ac07-af70d8368abb-size-chart-601d325b3167.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
