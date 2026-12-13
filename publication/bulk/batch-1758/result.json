@@ -1,0 +1,42 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1758",
+  "published_at_utc": "2026-12-13T03:28:08.543036+00:00",
+  "products": [
+    {
+      "product_id": "09ec47f1-e635-4195-ba81-d48abd1ee553",
+      "sample": 1758,
+      "name": "Yüksek Bel Paçası Dantel Detaylı Deri Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/09ec47f1-e635-4195-ba81-d48abd1ee553-front-fd71707c381d.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/09ec47f1-e635-4195-ba81-d48abd1ee553-back-bc20afc4b438.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/09ec47f1-e635-4195-ba81-d48abd1ee553-model-82860031768a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/09ec47f1-e635-4195-ba81-d48abd1ee553-size-chart-e45b8ef80f20.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "84c3d6b5-24ab-43b9-a9ac-18c289a716e5",
+      "sample": 1758,
+      "name": "Uzun Kollu Taşlı Tül Detaylı Kalp Yakalı Sandy Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/84c3d6b5-24ab-43b9-a9ac-18c289a716e5-front-e65ecd062ae5.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/84c3d6b5-24ab-43b9-a9ac-18c289a716e5-back-64bc5d6bd18c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/84c3d6b5-24ab-43b9-a9ac-18c289a716e5-model-ebe8b9378b35.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/84c3d6b5-24ab-43b9-a9ac-18c289a716e5-size-chart-b3cef1e079df.jpg"
+      },
+      "gallery_image_count": 11
+    },
+    {
+      "product_id": "5b3865ab-95c4-4885-82fc-db32fb96e2cd",
+      "sample": 1758,
+      "name": "Uzun Kollu Bisiklet Yaka Cep Detaylı Iki Yırtmaçlı Viskon Iplık Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5b3865ab-95c4-4885-82fc-db32fb96e2cd-front-6c1fa410eae9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5b3865ab-95c4-4885-82fc-db32fb96e2cd-back-4970aa362284.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
