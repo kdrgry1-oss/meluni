@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1746",
+  "created_at": "2026-12-13T00:01:34.860565+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9c2d1669-3c70-430f-a1cd-79bb778370e9",
+      "name": "Uzun Kollu Bisiklet Yakalı Mini Kadife Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 122,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192625-1-4fb459f7a9.jpg",
+        "https://modayakamoz.com/orj/janes-192625-2-46c53cdfa7.jpg",
+        "https://modayakamoz.com/orj/janes-192625-3-54f6b8685c.jpg",
+        "https://modayakamoz.com/orj/janes-192625-6-3e0471f08d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192625-6-3e0471f08d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9c2d1669-3c70-430f-a1cd-79bb778370e9/front.jpg",
+          "sha256": "691a39b452113d5339d02799e12c2a5b3084ea3381913b61a0eeddf9e04d6090",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c2d1669-3c70-430f-a1cd-79bb778370e9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c2d1669-3c70-430f-a1cd-79bb778370e9/qa.json",
+          "sample": 1746
+        },
+        "fashion_model": {
+          "file": "9c2d1669-3c70-430f-a1cd-79bb778370e9/model.jpg",
+          "sha256": "179e47d4708397d8e3395e30e4b71d6b0952e05e7f5e74fc3e96841f39474fa6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c2d1669-3c70-430f-a1cd-79bb778370e9/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c2d1669-3c70-430f-a1cd-79bb778370e9/qa.json",
+          "sample": 1746
+        },
+        "size_chart": {
+          "file": "9c2d1669-3c70-430f-a1cd-79bb778370e9/size-chart.jpg",
+          "sha256": "f9c9f73c8335928ba24906b610ec75ad6ead0e6b7283fb386c597c589f1a6444",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c2d1669-3c70-430f-a1cd-79bb778370e9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9c2d1669-3c70-430f-a1cd-79bb778370e9/qa.json",
+          "sample": 1746
+        }
+      },
+      "sample": 1746
+    }
+  ]
+}
