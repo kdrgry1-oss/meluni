@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1792",
+  "created_at": "2026-12-13T12:00:52.768327+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2216be7-0d9c-43cd-903e-f38f4c1547f9",
+      "name": "Uzun Kollu Kolları ve Etek Ucu Marul Detaylı Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 61,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193900-1-f028ff46cc2c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193900-f775d218c586242a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193900-2cf2792d4f08fcb7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193900-7398e314ec574d94.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193900-f028ff46cc2c9d4b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193900-7003f481b9a14cfe.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193900-f4f7d2b4f97b7103.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193900-f4f7d2b4f97b7103.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b2216be7-0d9c-43cd-903e-f38f4c1547f9/front.jpg",
+          "sha256": "5be817e5cbe492cedd47dc477b4a89489341b484f5bb67f41fe0219f3c6dfa37",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2216be7-0d9c-43cd-903e-f38f4c1547f9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2216be7-0d9c-43cd-903e-f38f4c1547f9/qa.json",
+          "sample": 1792
+        },
+        "size_chart": {
+          "file": "b2216be7-0d9c-43cd-903e-f38f4c1547f9/size-chart.jpg",
+          "sha256": "ef8f99a5b4e10aa994929763682caf16f716210df34216beba1b7613675df1b3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2216be7-0d9c-43cd-903e-f38f4c1547f9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2216be7-0d9c-43cd-903e-f38f4c1547f9/qa.json",
+          "sample": 1792
+        }
+      },
+      "sample": 1792
+    }
+  ]
+}
