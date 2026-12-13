@@ -1,0 +1,49 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1782",
+  "published_at_utc": "2026-12-13T07:33:25.160944+00:00",
+  "products": [
+    {
+      "product_id": "ecd7f365-9270-4e0a-b3f0-cf096284ce52",
+      "sample": 1782,
+      "name": "Uzun Kollu Bisiklet Yaka Yandan Büzgü ve Leopar Detaylı Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ecd7f365-9270-4e0a-b3f0-cf096284ce52-front-1ca1ca98bd0f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ecd7f365-9270-4e0a-b3f0-cf096284ce52-back-e6efe27c3f8e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ecd7f365-9270-4e0a-b3f0-cf096284ce52-model-8f028ac73527.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ecd7f365-9270-4e0a-b3f0-cf096284ce52-size-chart-a664c84f9717.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "9e0e79d9-ab5d-48d5-944d-cd09d639c539",
+      "sample": 1782,
+      "name": "Yüksek Bel Paçaya Doğru Genişleyen Janjan Krep Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9e0e79d9-ab5d-48d5-944d-cd09d639c539-front-51bd7f859673.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "7ce6e159-e29b-4581-beef-0781c261480e",
+      "sample": 1782,
+      "name": "Kapşonlu Üç İplik Penye SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7ce6e159-e29b-4581-beef-0781c261480e-front-d2ff5062033b.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "f8781a41-ced6-496d-a8cc-daf048876503",
+      "sample": 1782,
+      "name": "Uzun Kollu Yuvarlak Yakalı Dantelli Pile Detaylı Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f8781a41-ced6-496d-a8cc-daf048876503-front-d32a06ca804c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f8781a41-ced6-496d-a8cc-daf048876503-back-5699faba713a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/f8781a41-ced6-496d-a8cc-daf048876503-size-chart-6db4a6872672.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
