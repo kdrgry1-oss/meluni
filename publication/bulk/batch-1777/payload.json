@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1777",
+  "created_at": "2026-12-13T07:00:35.286612+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "66f78305-1ae0-428b-a463-6cac5273d8b1",
+      "name": "Uzun Kollu Yuvarlak Yakalı Kemersiz Kısa Triko Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 115,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195247-1-759884931a0f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-993b0b33b33129a9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-28bec70697e75b56.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-759884931a0f3a39.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-9f8bf2b8a8c4f9d3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-3361984c1b23493b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-2b24674e0b7eb52e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-3f89c8551a109ccb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195247-88660dde4ba1d5b2.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195247-88660dde4ba1d5b2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "66f78305-1ae0-428b-a463-6cac5273d8b1/front.jpg",
+          "sha256": "28c06cca813cd3f27e1dda2d0421ab5ed7884d3e676f62cec9ffa799b2187ac2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66f78305-1ae0-428b-a463-6cac5273d8b1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66f78305-1ae0-428b-a463-6cac5273d8b1/qa.json",
+          "sample": 1777
+        },
+        "size_chart": {
+          "file": "66f78305-1ae0-428b-a463-6cac5273d8b1/size-chart.jpg",
+          "sha256": "1f3c23fe5f5700a3f9748aeb2b481685c7f39e7dc7bdf59c6924fbecdb18bd97",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66f78305-1ae0-428b-a463-6cac5273d8b1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66f78305-1ae0-428b-a463-6cac5273d8b1/qa.json",
+          "sample": 1777
+        }
+      },
+      "sample": 1777
+    },
+    {
+      "product_id": "ff7f59bb-01bc-4b09-9aec-6ba74d78856d",
+      "name": "Kısa Kollu V Yakalı Dantelli Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 68,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/ff7f59bb-01bc-4b09-9aec-6ba74d78856d-front-005d10e9fb82.jpg",
+        "https://cdn.meluni.com.tr/ai-products/ff7f59bb-01bc-4b09-9aec-6ba74d78856d-model-7388cc6f208b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194829-5722c8b5f0b58e39.jpg",
+        "https://modayakamoz.com/orj/janes-194829-1-8b1b13e6ca31.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194829-440d5c1314efe1c8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194829-7c31c444df77a6ca.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194829-35735b28eb89f2b6.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194829-35735b28eb89f2b6.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "ff7f59bb-01bc-4b09-9aec-6ba74d78856d/size-chart.jpg",
+          "sha256": "79ebe3f98ef4b175d347a89da4b2fa5100ae61585f580d0c7ea475cd68ce4579",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ff7f59bb-01bc-4b09-9aec-6ba74d78856d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ff7f59bb-01bc-4b09-9aec-6ba74d78856d/qa.json",
+          "sample": 1777
+        }
+      },
+      "sample": 1777
+    },
+    {
+      "product_id": "2471f6f1-8192-42e4-b4cd-c67003140ede",
+      "name": "Uzun Kollu Pulpayet Detaylı Fermuarlı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 73,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193763-1-db3185f02487.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193763-7a83a07495669258.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193763-4b4a6f9420db006b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193763-b81f7974ca596431.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193763-36f771111304b39d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193763-c7e12e9d6e9d7937.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193763-40662700cfd23964.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193763-40662700cfd23964.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "2471f6f1-8192-42e4-b4cd-c67003140ede/size-chart.jpg",
+          "sha256": "a055f22153431408d8ee1c11c9a9f031be0053cbaa7de48549aefbf77e06f083",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2471f6f1-8192-42e4-b4cd-c67003140ede/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2471f6f1-8192-42e4-b4cd-c67003140ede/qa.json",
+          "sample": 1777
+        }
+      },
+      "sample": 1777
+    }
+  ]
+}
