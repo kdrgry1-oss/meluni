@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1756",
+  "published_at_utc": "2026-12-13T02:30:03.049448+00:00",
+  "products": [
+    {
+      "product_id": "cc34d9ac-147e-482f-b2f3-a7d9bff28cd7",
+      "sample": 1756,
+      "name": "Uzun Kollu V Yakalı Desenli Dubai Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/cc34d9ac-147e-482f-b2f3-a7d9bff28cd7-size-chart-d55b1df6ab6d.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "a810ba5f-0779-4d80-8362-7c26e7814afa",
+      "sample": 1756,
+      "name": "Krep Balon Pantolon",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a810ba5f-0779-4d80-8362-7c26e7814afa-model-571984891484.jpg"
+      },
+      "gallery_image_count": 2
+    },
+    {
+      "product_id": "3d2fe70a-ef51-41d5-be9b-1c299831e581",
+      "sample": 1756,
+      "name": "Uzun Kollu Yaka Detaylı Düğmeli Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3d2fe70a-ef51-41d5-be9b-1c299831e581-front-0791943130a6.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/3d2fe70a-ef51-41d5-be9b-1c299831e581-back-9155f32e481b.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3d2fe70a-ef51-41d5-be9b-1c299831e581-size-chart-b0e21f1d9e0b.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
