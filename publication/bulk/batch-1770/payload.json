@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1770",
+  "created_at": "2026-12-13T05:39:56.145838+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4418daaa-6c2d-4750-b473-37028d4ac129",
+      "name": "Uzun Kollu Viskon Iki Iplik Bluz ve Yırtmaç Detaylı Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192578-1-8296a6bbf0.jpg",
+        "https://modayakamoz.com/orj/janes-192578-2-3bad51ed3e.jpg",
+        "https://modayakamoz.com/orj/janes-192578-3-387ca96dfe.jpg",
+        "https://modayakamoz.com/orj/janes-192578-4-cfc9520529.jpg",
+        "https://modayakamoz.com/orj/janes-192578-8-c054e8d26d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192578-8-c054e8d26d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4418daaa-6c2d-4750-b473-37028d4ac129/front.jpg",
+          "sha256": "c6afd6051ce6c0af252b8c4ece881395592eba92f44fcfc46833d023d4e3b1f3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4418daaa-6c2d-4750-b473-37028d4ac129/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4418daaa-6c2d-4750-b473-37028d4ac129/qa.json",
+          "sample": 1770
+        },
+        "fashion_model": {
+          "file": "4418daaa-6c2d-4750-b473-37028d4ac129/model.jpg",
+          "sha256": "e83c4c1a02883877d0a8dc6516c863da7c194b8b644ee134c3904a38a932184f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4418daaa-6c2d-4750-b473-37028d4ac129/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4418daaa-6c2d-4750-b473-37028d4ac129/qa.json",
+          "sample": 1770
+        },
+        "size_chart": {
+          "file": "4418daaa-6c2d-4750-b473-37028d4ac129/size-chart.jpg",
+          "sha256": "839fe79dcceada18ba468acd91b5186b26ee1696933760382683386c440c8b42",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4418daaa-6c2d-4750-b473-37028d4ac129/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4418daaa-6c2d-4750-b473-37028d4ac129/qa.json",
+          "sample": 1770
+        }
+      },
+      "sample": 1770
+    },
+    {
+      "product_id": "37b6a6a9-0432-4ffc-bb63-f874058bdf9a",
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 4995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad8a5577c6bb6ad8a5577c6be.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5588fb896ad8a5588fb8b.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5597884c6ad8a5597884f.webp",
+        "https://modayakamoz.com/orj/TY6ad8a55a694da6ad8a55a694db.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "37b6a6a9-0432-4ffc-bb63-f874058bdf9a/front.jpg",
+          "sha256": "1889367705ad17de73a98a581047d66ec141f0067a3fc4f1cbb3246372054946",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6a6a9-0432-4ffc-bb63-f874058bdf9a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6a6a9-0432-4ffc-bb63-f874058bdf9a/qa.json",
+          "sample": 1770
+        },
+        "fashion_model": {
+          "file": "37b6a6a9-0432-4ffc-bb63-f874058bdf9a/model.jpg",
+          "sha256": "3d902ee070e6ab050acd9ee67d0caee5e75e085022fc01f2510353534529ea8f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6a6a9-0432-4ffc-bb63-f874058bdf9a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-37b6a6a9-0432-4ffc-bb63-f874058bdf9a/qa.json",
+          "sample": 1770
+        }
+      },
+      "sample": 1770
+    },
+    {
+      "product_id": "f3c9f656-c4bc-42e5-bebb-812f3638a282",
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "active_at_poll": true,
+      "stock_at_poll": 5994,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b0039587e4266b0039587e428.webp",
+        "https://modayakamoz.com/orj/TY6b0039597649e6b003959764a1.webp",
+        "https://modayakamoz.com/orj/TY6b00395a780236b00395a78026.webp",
+        "https://modayakamoz.com/orj/TY6b00395b820446b00395b82047.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f3c9f656-c4bc-42e5-bebb-812f3638a282/front.jpg",
+          "sha256": "4f65ecdd414aa5428955e0ea51de38f098489e9b5beecf24d4abccaacefd2017",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f3c9f656-c4bc-42e5-bebb-812f3638a282/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f3c9f656-c4bc-42e5-bebb-812f3638a282/qa.json",
+          "sample": 1770
+        },
+        "back": {
+          "file": "f3c9f656-c4bc-42e5-bebb-812f3638a282/back.jpg",
+          "sha256": "1d9655f32bc01725321d07caef0c9b4141d1b880103274d794667ad06c07e793",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f3c9f656-c4bc-42e5-bebb-812f3638a282/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f3c9f656-c4bc-42e5-bebb-812f3638a282/qa.json",
+          "sample": 1770
+        }
+      },
+      "sample": 1770
+    }
+  ]
+}
