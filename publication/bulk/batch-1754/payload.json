@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1754",
+  "created_at": "2026-12-13T02:12:11.777096+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "dfa9c01e-a239-4737-8f3e-72c011e489e0",
+      "name": "Balıkçı Yakalı Üzeri Tüllü ve Incili Iç Viskon Şifon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 22,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194634-1-d5e4af506254.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194634-ccc6c7e772274e84.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194634-7113ca447a97a65c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194634-e026a0174a868bdb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194634-1c7f62d8588144ce.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194634-1c7f62d8588144ce.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "dfa9c01e-a239-4737-8f3e-72c011e489e0/front.jpg",
+          "sha256": "a7202631b03d2017c9b3b8b1bfb2b79974a65ec1e9959db5f891d563d3e5a11e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dfa9c01e-a239-4737-8f3e-72c011e489e0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dfa9c01e-a239-4737-8f3e-72c011e489e0/qa.json",
+          "sample": 1754
+        },
+        "fashion_model": {
+          "file": "dfa9c01e-a239-4737-8f3e-72c011e489e0/model.jpg",
+          "sha256": "476d44fad8f1fb23d741a31d0386c3061793324b3d60d69c15ea6a7ab943d3d7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dfa9c01e-a239-4737-8f3e-72c011e489e0/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dfa9c01e-a239-4737-8f3e-72c011e489e0/qa.json",
+          "sample": 1754
+        },
+        "size_chart": {
+          "file": "dfa9c01e-a239-4737-8f3e-72c011e489e0/size-chart.jpg",
+          "sha256": "22890e14a97d5c654315ff2ece4a70d88aa0363041808a33bd124639a6477cee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dfa9c01e-a239-4737-8f3e-72c011e489e0/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dfa9c01e-a239-4737-8f3e-72c011e489e0/qa.json",
+          "sample": 1754
+        }
+      },
+      "sample": 1754
+    },
+    {
+      "product_id": "043afd82-4cfc-45c4-9c2e-9e04922bdc03",
+      "name": "Yüksek Belli Önden Nervır Detaylı Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 75,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-extra-193525-3b5dd3a5954a3ad1.jpg",
+        "https://modayakamoz.com/orj/janes-193525-1-1b727c2a01f6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193525-e394888524825f0c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193525-aad7b3854b133930.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193525-aad7b3854b133930.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "043afd82-4cfc-45c4-9c2e-9e04922bdc03/front.jpg",
+          "sha256": "4b4525ceb710f13a8b3eb872193b9d4483818982c16e2978681c3d770aaa42b6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-043afd82-4cfc-45c4-9c2e-9e04922bdc03/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-043afd82-4cfc-45c4-9c2e-9e04922bdc03/qa.json",
+          "sample": 1754
+        },
+        "fashion_model": {
+          "file": "043afd82-4cfc-45c4-9c2e-9e04922bdc03/model.jpg",
+          "sha256": "277184fea674115a6851a732aff6acc96150c317f7b0e00d57562f4f919e8920",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-043afd82-4cfc-45c4-9c2e-9e04922bdc03/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-043afd82-4cfc-45c4-9c2e-9e04922bdc03/qa.json",
+          "sample": 1754
+        },
+        "size_chart": {
+          "file": "043afd82-4cfc-45c4-9c2e-9e04922bdc03/size-chart.jpg",
+          "sha256": "87a97f8004f3d7fa711f1950aca6713a9b943830d8e98647d2ae293b5c672782",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-043afd82-4cfc-45c4-9c2e-9e04922bdc03/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-043afd82-4cfc-45c4-9c2e-9e04922bdc03/qa.json",
+          "sample": 1754
+        }
+      },
+      "sample": 1754
+    },
+    {
+      "product_id": "9592e2bd-db95-4b7c-a994-eec78953a069",
+      "name": "Uzun Kollu Bisiklet Yaka Modal Bluz ve Leopar Desenli Etek Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 190,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8da0f5fc98b45480a390.jpeg",
+        "https://modayakamoz.com/orj/a982ee4f6fae69201460.jpeg",
+        "https://modayakamoz.com/orj/1d42230e6a51a9770794.jpeg",
+        "https://modayakamoz.com/orj/91e5b5ce7b0e1ab330c9.jpeg",
+        "https://modayakamoz.com/orj/a11200a708ebee2c3186.jpeg",
+        "https://modayakamoz.com/orj/dc8091d207d635595bfb.jpeg",
+        "https://modayakamoz.com/orj/f45f6564698f0d55383e.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/f45f6564698f0d55383e.jpeg"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "9592e2bd-db95-4b7c-a994-eec78953a069/model.jpg",
+          "sha256": "28f5c84d0977705f8b46ac543c461f00ce5dd8f7dbac6ea0266ae6a0a2d2cc54",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9592e2bd-db95-4b7c-a994-eec78953a069/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9592e2bd-db95-4b7c-a994-eec78953a069/qa.json",
+          "sample": 1754
+        },
+        "size_chart": {
+          "file": "9592e2bd-db95-4b7c-a994-eec78953a069/size-chart.jpg",
+          "sha256": "a5f125f278585e932dceb761a7fa36b9b758f4a848c63234c751e0964844fc7a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9592e2bd-db95-4b7c-a994-eec78953a069/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9592e2bd-db95-4b7c-a994-eec78953a069/qa.json",
+          "sample": 1754
+        }
+      },
+      "sample": 1754
+    }
+  ]
+}
