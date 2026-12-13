@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1760",
+  "created_at": "2026-12-13T04:10:02.575907+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e397deee-4a0e-4b13-a18c-b51895d1d8d1",
+      "name": "Yüksek Bel Dantel Detaylı Dalgıç Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 541,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5e671ce48d9321a3936e.jpeg",
+        "https://modayakamoz.com/orj/ab3dca71bb59d84209e5.jpeg",
+        "https://modayakamoz.com/orj/23991d1cde35ae159a8b.jpeg",
+        "https://modayakamoz.com/orj/090a3898503ea936c175.jpeg",
+        "https://modayakamoz.com/orj/4e677f9e626ddef4bab7.jpeg",
+        "https://modayakamoz.com/orj/53b8907b8fbf78c7e291.jpeg",
+        "https://modayakamoz.com/orj/41380db78b53789fe85d.jpeg",
+        "https://modayakamoz.com/orj/603b4616e2ea6f8c0061.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/603b4616e2ea6f8c0061.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e397deee-4a0e-4b13-a18c-b51895d1d8d1/front.jpg",
+          "sha256": "65e5b0168d4c9a6e56434791ee485ebb4ec3043487815014318b85d03c2e32b4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/qa.json",
+          "sample": 1760
+        },
+        "back": {
+          "file": "e397deee-4a0e-4b13-a18c-b51895d1d8d1/back.jpg",
+          "sha256": "9d37756fa5576ab633184e1316b6c4940fc1a0a6db71882670dffc9810d4b9bc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/qa.json",
+          "sample": 1760
+        },
+        "fashion_model": {
+          "file": "e397deee-4a0e-4b13-a18c-b51895d1d8d1/model.jpg",
+          "sha256": "294de10025dd517efa49e0d6998113485a86e2f1361bdbb65089e05bf22caa3f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/qa.json",
+          "sample": 1760
+        },
+        "size_chart": {
+          "file": "e397deee-4a0e-4b13-a18c-b51895d1d8d1/size-chart.jpg",
+          "sha256": "fb137bd0c8123e11bed0c02cfb3682787881533ff98bf24dfe5136d1d43ad84c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e397deee-4a0e-4b13-a18c-b51895d1d8d1/qa.json",
+          "sample": 1760
+        }
+      },
+      "sample": 1760
+    },
+    {
+      "product_id": "f83a7181-1423-4ee7-a990-fab45ae1298c",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b02d53b2f2af6b02d53b2f2b1.webp",
+        "https://modayakamoz.com/orj/TY6b02d53c9f6166b02d53c9f618.webp",
+        "https://modayakamoz.com/orj/TY6b02d53e8af716b02d53e8af73.webp",
+        "https://modayakamoz.com/orj/TY6b02d5409dab46b02d5409dab5.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f83a7181-1423-4ee7-a990-fab45ae1298c/front.jpg",
+          "sha256": "5db61547afe48a95772f109821dbcb986645060ebb63f5de33adbc7be023295a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f83a7181-1423-4ee7-a990-fab45ae1298c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f83a7181-1423-4ee7-a990-fab45ae1298c/qa.json",
+          "sample": 1760
+        }
+      },
+      "sample": 1760
+    },
+    {
+      "product_id": "c8cb7e7a-f2c8-477f-b8af-06596193dac4",
+      "name": "Bisiklet Yakacep Detaylı Iki Yırtmaçlı Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 49,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193855-1-913cce8fb1da.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193855-11dd16d7c53bc038.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193855-f8eced63be1b95d0.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c8cb7e7a-f2c8-477f-b8af-06596193dac4/front.jpg",
+          "sha256": "fb1a21d0706c32878205c42a24d8ecff9eb216cf90c84c587d2ff83c9dd4d926",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c8cb7e7a-f2c8-477f-b8af-06596193dac4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c8cb7e7a-f2c8-477f-b8af-06596193dac4/qa.json",
+          "sample": 1760
+        },
+        "back": {
+          "file": "c8cb7e7a-f2c8-477f-b8af-06596193dac4/back.jpg",
+          "sha256": "2a4d3022c1304b796660e9df1e3166603b0b54570af1812ca0093b017d55e443",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c8cb7e7a-f2c8-477f-b8af-06596193dac4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c8cb7e7a-f2c8-477f-b8af-06596193dac4/qa.json",
+          "sample": 1760
+        },
+        "fashion_model": {
+          "file": "c8cb7e7a-f2c8-477f-b8af-06596193dac4/model.jpg",
+          "sha256": "b164f17cee8e43058a62c233acfe11a640b6e59dcd4cee2438b2b20e1295a385",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c8cb7e7a-f2c8-477f-b8af-06596193dac4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c8cb7e7a-f2c8-477f-b8af-06596193dac4/qa.json",
+          "sample": 1760
+        }
+      },
+      "sample": 1760
+    }
+  ]
+}
