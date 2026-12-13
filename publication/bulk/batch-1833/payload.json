@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1833",
+  "created_at": "2026-12-13T23:50:43.596487+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "860eba97-4d91-48d8-bfcf-2f3f464b40c4",
+      "name": "Uzun Kollu Bisiklet Yakalı Kiloş Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192752-1-5f971a4c2b.jpg",
+        "https://modayakamoz.com/orj/janes-192752-2-a7b6f89fbd.jpg",
+        "https://modayakamoz.com/orj/janes-192752-3-d68bbe6230.jpg",
+        "https://modayakamoz.com/orj/janes-192752-7-404245c214.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192752-7-404245c214.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "860eba97-4d91-48d8-bfcf-2f3f464b40c4/front.jpg",
+          "sha256": "d5bebd24223fc3374cb6ea5196d6137f70ff870a1af442763bfb844cd72eb661",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-860eba97-4d91-48d8-bfcf-2f3f464b40c4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-860eba97-4d91-48d8-bfcf-2f3f464b40c4/qa.json",
+          "sample": 1833
+        },
+        "back": {
+          "file": "860eba97-4d91-48d8-bfcf-2f3f464b40c4/back.jpg",
+          "sha256": "83caed0a473a0585f7872f11be4f0e2d6d2093e3020e439217fde5c6ae136541",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-860eba97-4d91-48d8-bfcf-2f3f464b40c4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-860eba97-4d91-48d8-bfcf-2f3f464b40c4/qa.json",
+          "sample": 1833
+        },
+        "size_chart": {
+          "file": "860eba97-4d91-48d8-bfcf-2f3f464b40c4/size-chart.jpg",
+          "sha256": "845d09439bc910978cd8969d11ac1d3b993e6cedbfd93b890df3e35986ddb5b9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-860eba97-4d91-48d8-bfcf-2f3f464b40c4/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-860eba97-4d91-48d8-bfcf-2f3f464b40c4/qa.json",
+          "sample": 1833
+        }
+      },
+      "sample": 1833
+    }
+  ]
+}
