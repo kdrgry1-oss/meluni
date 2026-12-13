@@ -1,0 +1,39 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1806",
+  "published_at_utc": "2026-12-13T16:28:58.100312+00:00",
+  "products": [
+    {
+      "product_id": "38485a65-fe68-44bd-9a72-e4a062ae73a9",
+      "sample": 1806,
+      "name": "Bisiklet Yaka Baskılı Dokuma Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/38485a65-fe68-44bd-9a72-e4a062ae73a9-front-3dae26a12efd.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/38485a65-fe68-44bd-9a72-e4a062ae73a9-size-chart-8502f1ed63b5.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "03563a93-7dfe-40cb-9824-afa46375f262",
+      "sample": 1806,
+      "name": "T-Shirt Penguen Baskılı Bisiklet Yaka Kısa Kol Tişört",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/03563a93-7dfe-40cb-9824-afa46375f262-front-d8d9ba7e497f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/03563a93-7dfe-40cb-9824-afa46375f262-back-2c8dab7d9219.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/03563a93-7dfe-40cb-9824-afa46375f262-size-chart-a6736b406d21.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "34042fa4-e545-473b-8339-d270424098a4",
+      "sample": 1806,
+      "name": "Askılı Yuvarlak Yakalı Şardonlu Kaşkorse Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/34042fa4-e545-473b-8339-d270424098a4-front-335c1eccd0e0.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/34042fa4-e545-473b-8339-d270424098a4-back-6c70ff98a3f8.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
