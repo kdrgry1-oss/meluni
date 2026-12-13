@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1835",
+  "created_at": "2026-12-13T23:58:24.189345+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4223a261-9940-48fa-bf1e-20f5686fb295",
+      "name": "Geniş Pamuklu Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 4495,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d54dbdb31c680d54dbdb31e.png",
+        "https://modayakamoz.com/orj/TY680d54dd5b4e7680d54dd5b4ea.png",
+        "https://modayakamoz.com/orj/TY680d54de2d564680d54de2d567.png",
+        "https://modayakamoz.com/orj/TY680d54dee9374680d54dee9377.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4223a261-9940-48fa-bf1e-20f5686fb295/front.jpg",
+          "sha256": "670cb1d78df54ee10d64ddb7f5e503599ea0962f694e0e89b7a20f74215654b1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4223a261-9940-48fa-bf1e-20f5686fb295/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4223a261-9940-48fa-bf1e-20f5686fb295/qa.json",
+          "sample": 1835
+        },
+        "back": {
+          "file": "4223a261-9940-48fa-bf1e-20f5686fb295/back.jpg",
+          "sha256": "72e510d12ab6e12eaafc3a28d83b4c55fb6765f6ed5b81bef8b95dccdaede045",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4223a261-9940-48fa-bf1e-20f5686fb295/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4223a261-9940-48fa-bf1e-20f5686fb295/qa.json",
+          "sample": 1835
+        },
+        "fashion_model": {
+          "file": "4223a261-9940-48fa-bf1e-20f5686fb295/model.jpg",
+          "sha256": "9a07abb3eb7647108839a6a9004a31442613ef20eea545b558881dab5848a8b3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4223a261-9940-48fa-bf1e-20f5686fb295/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4223a261-9940-48fa-bf1e-20f5686fb295/qa.json",
+          "sample": 1835
+        }
+      },
+      "sample": 1835
+    },
+    {
+      "product_id": "51ab051b-9add-4459-94ad-657a76840bf2",
+      "name": "Uzun Kollu Kruvaze Yakalı Yanları Taşlı Yırtmaçlı Uzun Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 488,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e6b4c231324800aa4e16.jpeg",
+        "https://modayakamoz.com/orj/ebc8a036a0228c02c44a.jpeg",
+        "https://modayakamoz.com/orj/c94b3c4ebdefdd517bfc.jpeg",
+        "https://modayakamoz.com/orj/61e06e1aae13368ede46.jpeg",
+        "https://modayakamoz.com/orj/25be8864ae0c426be708.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/25be8864ae0c426be708.jpeg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "51ab051b-9add-4459-94ad-657a76840bf2/size-chart.jpg",
+          "sha256": "275cfaac0dadafe4b486e6bf6c3157fd8fd0e0cdbb389bf8f91372aae74601b6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51ab051b-9add-4459-94ad-657a76840bf2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-51ab051b-9add-4459-94ad-657a76840bf2/qa.json",
+          "sample": 1835
+        }
+      },
+      "sample": 1835
+    },
+    {
+      "product_id": "0d2bd07d-21fa-4a13-986c-026b30ae118b",
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad8a552678516ad8a55267853.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5534cfef6ad8a5534cff2.webp",
+        "https://modayakamoz.com/orj/TY6ad8a554466d26ad8a554466d5.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5553fd6f6ad8a5553fd71.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0d2bd07d-21fa-4a13-986c-026b30ae118b/front.jpg",
+          "sha256": "fa59d4ecde536da3a06bde9eec7f0d135d74b5ae16cb29122b6ac09c2352805c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0d2bd07d-21fa-4a13-986c-026b30ae118b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0d2bd07d-21fa-4a13-986c-026b30ae118b/qa.json",
+          "sample": 1835
+        }
+      },
+      "sample": 1835
+    },
+    {
+      "product_id": "34fa64f3-0f0f-4cae-b662-a8ba1d2ef81c",
+      "name": "Iki Iplik Viskon Pamuk Kumaş Arma Detaylı Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 66,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/0a9633b964c2c25ad355cb6aabac2cd6.jpeg",
+        "https://modayakamoz.com/orj/dde53a9acac5b313faca408878e61315.jpeg",
+        "https://modayakamoz.com/orj/4f64a19d7295286775378d77b706a4f5.jpeg",
+        "https://modayakamoz.com/orj/c823d51df7f2464ae2aceb15477211c7.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "34fa64f3-0f0f-4cae-b662-a8ba1d2ef81c/model.jpg",
+          "sha256": "efc30819cf1297750713e394d7ff37288dcff7a32cf81b0218dd08dc0abb6a7c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-34fa64f3-0f0f-4cae-b662-a8ba1d2ef81c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-34fa64f3-0f0f-4cae-b662-a8ba1d2ef81c/qa.json",
+          "sample": 1835
+        }
+      },
+      "sample": 1835
+    }
+  ]
+}
