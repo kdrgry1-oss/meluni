@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1798",
+  "published_at_utc": "2026-12-13T12:39:53.205284+00:00",
+  "products": [
+    {
+      "product_id": "25f56d43-0b2e-46be-87d1-9021077dedd2",
+      "sample": 1798,
+      "name": "Süet Penye Ekose Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/25f56d43-0b2e-46be-87d1-9021077dedd2-front-6a62fd10e748.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/25f56d43-0b2e-46be-87d1-9021077dedd2-model-9441299204df.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "944d7ef7-2244-499b-a52b-fe31fe22fca8",
+      "sample": 1798,
+      "name": "Uzun Kollu Kruvaze Yakalı Düğmeli Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/944d7ef7-2244-499b-a52b-fe31fe22fca8-front-957fe9c973fa.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/944d7ef7-2244-499b-a52b-fe31fe22fca8-back-0bdc97047628.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/944d7ef7-2244-499b-a52b-fe31fe22fca8-model-700912a2c7ec.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/944d7ef7-2244-499b-a52b-fe31fe22fca8-size-chart-aaf3e030fba3.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "e1752001-e952-4191-844f-008b34084833",
+      "sample": 1798,
+      "name": "Dik Yaka Fermuarlı İki Cepli Regular Fit Polar Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e1752001-e952-4191-844f-008b34084833-front-09c63cad68ba.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e1752001-e952-4191-844f-008b34084833-back-61bcd7b9bbf0.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e1752001-e952-4191-844f-008b34084833-model-85fd738ed5ec.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
