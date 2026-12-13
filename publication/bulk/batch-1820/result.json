@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1820",
+  "published_at_utc": "2026-12-13T22:54:35.013956+00:00",
+  "products": [
+    {
+      "product_id": "fe1ca50e-a992-454c-9f55-15a1a6370067",
+      "sample": 1820,
+      "name": "Uzun Kollu Bisiklet Yakalı Kol Ağzı Deri Detaylı Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fe1ca50e-a992-454c-9f55-15a1a6370067-front-33dd7ecdeced.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/fe1ca50e-a992-454c-9f55-15a1a6370067-back-48d0f5e0fb1b.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/fe1ca50e-a992-454c-9f55-15a1a6370067-size-chart-601cbbf4018e.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "4a0b75e3-8138-4ec8-916f-9d10cd5cb6bc",
+      "sample": 1820,
+      "name": "Üç İplik Düz Bisiklet Yaka SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4a0b75e3-8138-4ec8-916f-9d10cd5cb6bc-front-05c354d15539.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
