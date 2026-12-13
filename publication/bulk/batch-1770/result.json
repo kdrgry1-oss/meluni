@@ -1,0 +1,39 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1770",
+  "published_at_utc": "2026-12-13T05:42:29.214306+00:00",
+  "products": [
+    {
+      "product_id": "4418daaa-6c2d-4750-b473-37028d4ac129",
+      "sample": 1770,
+      "name": "Uzun Kollu Viskon Iki Iplik Bluz ve Yırtmaç Detaylı Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4418daaa-6c2d-4750-b473-37028d4ac129-front-c6afd6051ce6.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4418daaa-6c2d-4750-b473-37028d4ac129-model-e83c4c1a0288.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/4418daaa-6c2d-4750-b473-37028d4ac129-size-chart-839fe79dccea.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "37b6a6a9-0432-4ffc-bb63-f874058bdf9a",
+      "sample": 1770,
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/37b6a6a9-0432-4ffc-bb63-f874058bdf9a-front-1889367705ad.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/37b6a6a9-0432-4ffc-bb63-f874058bdf9a-model-3d902ee070e6.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "f3c9f656-c4bc-42e5-bebb-812f3638a282",
+      "sample": 1770,
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f3c9f656-c4bc-42e5-bebb-812f3638a282-front-4f65ecdd414a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f3c9f656-c4bc-42e5-bebb-812f3638a282-back-1d9655f32bc0.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
