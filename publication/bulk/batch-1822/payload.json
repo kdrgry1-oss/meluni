@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1822",
+  "created_at": "2026-12-13T22:56:39.821276+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "efd98f65-7b23-412c-9fe4-5ba956512482",
+      "name": "Kolsuz Askılı Sırt Çapraz Detay To Do List Baskı Süprem Gecelik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/16388df6aae1fd468e67.jpeg",
+        "https://modayakamoz.com/orj/da22835f167c16d6730a.jpeg",
+        "https://modayakamoz.com/orj/17a0bb45bb660c23cb09.jpeg",
+        "https://modayakamoz.com/orj/28f26277093bc2e60da6.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "efd98f65-7b23-412c-9fe4-5ba956512482/front.jpg",
+          "sha256": "7c4cf7b010a16df090f3c46958f36117b1873d35f50e65f11fc12259ecc9f399",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-efd98f65-7b23-412c-9fe4-5ba956512482/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-efd98f65-7b23-412c-9fe4-5ba956512482/qa.json",
+          "sample": 1822
+        }
+      },
+      "sample": 1822
+    },
+    {
+      "product_id": "1caabfc8-0da3-40d6-8190-66a4de546809",
+      "name": "Askılı V Yakalı Çiçek Dantel Detaylı Sandy Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 89,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/79602432f80039fb3690.jpeg",
+        "https://modayakamoz.com/orj/318ff5bcc0dab61114f3.jpeg",
+        "https://modayakamoz.com/orj/03e66838b3653763907f.jpeg",
+        "https://modayakamoz.com/orj/8052572979b47b6a7a02.jpeg",
+        "https://modayakamoz.com/orj/467c5a3cd825fe1744e6.jpeg",
+        "https://modayakamoz.com/orj/9d2fb5ff9047ced871c8.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/9d2fb5ff9047ced871c8.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1caabfc8-0da3-40d6-8190-66a4de546809/front.jpg",
+          "sha256": "518b4bf4dff000186e4c911d17423d4949179071901a608b65648c6b01dd33e0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1caabfc8-0da3-40d6-8190-66a4de546809/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1caabfc8-0da3-40d6-8190-66a4de546809/qa.json",
+          "sample": 1822
+        },
+        "size_chart": {
+          "file": "1caabfc8-0da3-40d6-8190-66a4de546809/size-chart.jpg",
+          "sha256": "0addbddac9da0868dc78fbe09e917500a1f468725bf5badaf7a9cc33634430d2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1caabfc8-0da3-40d6-8190-66a4de546809/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1caabfc8-0da3-40d6-8190-66a4de546809/qa.json",
+          "sample": 1822
+        }
+      },
+      "sample": 1822
+    },
+    {
+      "product_id": "fc316439-2347-4619-a171-35ee4a51cefb",
+      "name": "Uzun Kollu Düğmeli Klasik Yaka Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 3382,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69a01589f0b4c69a01589f0b4e.webp",
+        "https://modayakamoz.com/orj/TY69a0158b3653b69a0158b3653f.webp",
+        "https://modayakamoz.com/orj/TY69a0158c402ae69a0158c402b1.webp",
+        "https://modayakamoz.com/orj/TY69a0158d3bb8869a0158d3bb8b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "fc316439-2347-4619-a171-35ee4a51cefb/front.jpg",
+          "sha256": "a988cada747830e91d5a7fe455872d6d9e14aa43e2a75f18555476d25b1049ab",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc316439-2347-4619-a171-35ee4a51cefb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc316439-2347-4619-a171-35ee4a51cefb/qa.json",
+          "sample": 1822
+        },
+        "fashion_model": {
+          "file": "fc316439-2347-4619-a171-35ee4a51cefb/model.jpg",
+          "sha256": "6b7cc4886e8d272a22fdf454d444d89887bfd0007d324de0bd66a76733a75504",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc316439-2347-4619-a171-35ee4a51cefb/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fc316439-2347-4619-a171-35ee4a51cefb/qa.json",
+          "sample": 1822
+        }
+      },
+      "sample": 1822
+    },
+    {
+      "product_id": "3cf2697c-a9c6-4162-9541-f5578106b03b",
+      "name": "Düz Kaşmir Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ae35461067506ae3546106752.webp",
+        "https://modayakamoz.com/orj/TY6ae35464986846ae3546498685.webp",
+        "https://modayakamoz.com/orj/TY6ae354669b6566ae354669b658.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "3cf2697c-a9c6-4162-9541-f5578106b03b/front.jpg",
+          "sha256": "70451ac040516fe507c530ab9410a4e4c72cbe7445ca85d8ab6ec5ae92446ec0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3cf2697c-a9c6-4162-9541-f5578106b03b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3cf2697c-a9c6-4162-9541-f5578106b03b/qa.json",
+          "sample": 1822
+        }
+      },
+      "sample": 1822
+    }
+  ]
+}
