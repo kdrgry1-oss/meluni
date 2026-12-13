@@ -1,0 +1,49 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1826",
+  "published_at_utc": "2026-12-13T23:23:36.617182+00:00",
+  "products": [
+    {
+      "product_id": "e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad",
+      "sample": 1826,
+      "name": "Balıkçı Yaka Regular Fit Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad-front-0656d66bfa71.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad-back-dbea1ca7d2ca.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "27374a3c-53f0-434b-bc0f-3eba91b33b97",
+      "sample": 1826,
+      "name": "Askılı Çiçek Desenli Keten Kumaş Kat Kat Salaş Maxi Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/27374a3c-53f0-434b-bc0f-3eba91b33b97-front-276bdec00a57.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/27374a3c-53f0-434b-bc0f-3eba91b33b97-back-fb5b883bec7e.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "1a94f870-5bca-40c6-a439-990778663b36",
+      "sample": 1826,
+      "name": "Uzun Kollu Kare Yakalı Viskon Desenli Kısa Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1a94f870-5bca-40c6-a439-990778663b36-front-ea19d92c2880.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/1a94f870-5bca-40c6-a439-990778663b36-back-8fde7fbfe78e.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/1a94f870-5bca-40c6-a439-990778663b36-size-chart-4eab1073dd0b.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "17e62468-c3ed-4582-8713-19a7e0c9932b",
+      "sample": 1826,
+      "name": "Şişme Kapüşonlu Fermuarlı Su Itici Kapitone Astarlı Cepli Mont",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/17e62468-c3ed-4582-8713-19a7e0c9932b-front-93e249925e7c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/17e62468-c3ed-4582-8713-19a7e0c9932b-model-62c71907437c.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
