@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1791",
+  "published_at_utc": "2026-12-13T10:56:39.063396+00:00",
+  "products": [
+    {
+      "product_id": "66d6e225-186c-424d-a59e-eb0b543a864f",
+      "sample": 1791,
+      "name": "Uzun Kollu Yuvarlak Yakalı Uzun Viskon Iki Iplik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/66d6e225-186c-424d-a59e-eb0b543a864f-front-e0a90bbb1881.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/66d6e225-186c-424d-a59e-eb0b543a864f-back-a23ea2098617.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/66d6e225-186c-424d-a59e-eb0b543a864f-model-4b28b6c898d1.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/66d6e225-186c-424d-a59e-eb0b543a864f-size-chart-6bdd618b69b3.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "c6b19d13-0cf0-49f3-a32d-16bf99dcf4d7",
+      "sample": 1791,
+      "name": "Uzun Kollu Kruvaze Yakalı Kuşaklı Krep Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c6b19d13-0cf0-49f3-a32d-16bf99dcf4d7-front-57f71e027515.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "fd8a59d5-f378-46da-8ace-dd6176f77288",
+      "sample": 1791,
+      "name": "Uzun Kollu Kruvaze Yakalı Kuşaklı Krep Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fd8a59d5-f378-46da-8ace-dd6176f77288-front-c6b4139c1fbf.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
