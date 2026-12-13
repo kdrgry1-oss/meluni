@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1784",
+  "created_at": "2026-12-13T08:44:15.332975+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e97d6c12-9926-42e3-aba2-7726f618f4d9",
+      "name": "Lastikli Baskılı Eşofman Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 1245,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY671227f7af033671227f7af035.png",
+        "https://modayakamoz.com/orj/TY671227fa90b93671227fa90b96.png",
+        "https://modayakamoz.com/orj/TY6712280029bf86712280029bfa.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e97d6c12-9926-42e3-aba2-7726f618f4d9/front.jpg",
+          "sha256": "760ac246ffff0158cf62259e6146fad2680c0114217efa4429b67cf37c81d2c5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97d6c12-9926-42e3-aba2-7726f618f4d9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97d6c12-9926-42e3-aba2-7726f618f4d9/qa.json",
+          "sample": 1784
+        },
+        "fashion_model": {
+          "file": "e97d6c12-9926-42e3-aba2-7726f618f4d9/model.jpg",
+          "sha256": "82da93ef63399c88d0cfa6fc1fe989f686aa954f431481ead1024c64f0ba5eaa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97d6c12-9926-42e3-aba2-7726f618f4d9/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e97d6c12-9926-42e3-aba2-7726f618f4d9/qa.json",
+          "sample": 1784
+        }
+      },
+      "sample": 1784
+    },
+    {
+      "product_id": "9a906698-20f8-49ca-b9e3-5fc79ccef7b3",
+      "name": "Yüksek Bel Paçaya Doğru Genişleyen Janjan Krep Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 19,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-extra-193928-c0ab956ea2683ee0.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "9a906698-20f8-49ca-b9e3-5fc79ccef7b3/front.jpg",
+          "sha256": "8f630f5107571cfc2f2acdfb6e24a5d7aba81258c9534e73e8ee4b11d6edde43",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a906698-20f8-49ca-b9e3-5fc79ccef7b3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a906698-20f8-49ca-b9e3-5fc79ccef7b3/qa.json",
+          "sample": 1784
+        }
+      },
+      "sample": 1784
+    },
+    {
+      "product_id": "8497a3a6-9371-4d92-9ca9-4ecb9bf6c4e3",
+      "name": "Pötikare Desen Harf Nakışlı Kolej Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 160,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a6a336248d6b1a6a336248f.webp",
+        "https://modayakamoz.com/orj/TY6b1a6a353921f6b1a6a3539222.webp",
+        "https://modayakamoz.com/orj/TY6b1a6a379b60f6b1a6a379b612.webp",
+        "https://modayakamoz.com/orj/TY6b1a6a39420b06b1a6a39420b3.webp",
+        "https://modayakamoz.com/orj/TY6b1a6a3ace6dd6b1a6a3ace6df.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "8497a3a6-9371-4d92-9ca9-4ecb9bf6c4e3/front.jpg",
+          "sha256": "0da28f999e7f182b41a4c53f2b3418f990886d7f73031e339c39a1645937cf0d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8497a3a6-9371-4d92-9ca9-4ecb9bf6c4e3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8497a3a6-9371-4d92-9ca9-4ecb9bf6c4e3/qa.json",
+          "sample": 1784
+        },
+        "fashion_model": {
+          "file": "8497a3a6-9371-4d92-9ca9-4ecb9bf6c4e3/model.jpg",
+          "sha256": "f33772ad02992af890f79395981546cc9d728ec97888d5e5a2a70e0bc9ac25d9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8497a3a6-9371-4d92-9ca9-4ecb9bf6c4e3/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8497a3a6-9371-4d92-9ca9-4ecb9bf6c4e3/qa.json",
+          "sample": 1784
+        }
+      },
+      "sample": 1784
+    }
+  ]
+}
