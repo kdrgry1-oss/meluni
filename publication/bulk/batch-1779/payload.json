@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1779",
+  "created_at": "2026-12-13T07:14:40.537478+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "12dbf95c-8826-4a71-86d1-3338d22b3ca4",
+      "name": "Uzun Kollu Yakalı Ince Şerit Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 192,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194448-1-8e43a3f122b1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194448-1c4a5134067ec7cc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194448-4258b25caa623550.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194448-852ddace26862ff5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194448-d7281ec7513315f5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194448-aff15f68d01cdbb0.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "12dbf95c-8826-4a71-86d1-3338d22b3ca4/front.jpg",
+          "sha256": "e06d546cd736880053e443a15193eafabd77b6873293a96474e799a0a786b34f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-12dbf95c-8826-4a71-86d1-3338d22b3ca4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-12dbf95c-8826-4a71-86d1-3338d22b3ca4/qa.json",
+          "sample": 1779
+        },
+        "back": {
+          "file": "12dbf95c-8826-4a71-86d1-3338d22b3ca4/back.jpg",
+          "sha256": "028870ed54ad61b2ab7c2e4722d4ca7e6a4a12bae38321ea610a59444adad6c1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-12dbf95c-8826-4a71-86d1-3338d22b3ca4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-12dbf95c-8826-4a71-86d1-3338d22b3ca4/qa.json",
+          "sample": 1779
+        },
+        "fashion_model": {
+          "file": "12dbf95c-8826-4a71-86d1-3338d22b3ca4/model.jpg",
+          "sha256": "f6a80b62dd093b3c83e611ebadf7ad7501b950a81d5b5db3eb2c7fd41cf76349",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-12dbf95c-8826-4a71-86d1-3338d22b3ca4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-12dbf95c-8826-4a71-86d1-3338d22b3ca4/qa.json",
+          "sample": 1779
+        }
+      },
+      "sample": 1779
+    }
+  ]
+}
