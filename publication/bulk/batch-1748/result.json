@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1748",
+  "published_at_utc": "2026-12-13T01:18:04.772830+00:00",
+  "products": [
+    {
+      "product_id": "b3833b6a-57b2-4374-886b-c3f51cea9e2d",
+      "sample": 1748,
+      "name": "Uzun Kollu Balıkçı Yakalı Dantelli Kısa Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b3833b6a-57b2-4374-886b-c3f51cea9e2d-front-9545e869c7be.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b3833b6a-57b2-4374-886b-c3f51cea9e2d-back-5194bde56492.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b3833b6a-57b2-4374-886b-c3f51cea9e2d-model-ac36661576e1.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "f681cbca-c963-4b21-b2c8-8f1345d4918f",
+      "sample": 1748,
+      "name": "Uzun Kollu Düğmeli Kapitone Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f681cbca-c963-4b21-b2c8-8f1345d4918f-front-7ef6eb40c933.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f681cbca-c963-4b21-b2c8-8f1345d4918f-back-9e66f59268bf.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f681cbca-c963-4b21-b2c8-8f1345d4918f-model-ed006217fb12.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "a8f0cad2-c4c0-432a-b8d4-36482df2097e",
+      "sample": 1748,
+      "name": "Uzun Kollu Önden Asimetrik Dantel Detaylı Kısa Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a8f0cad2-c4c0-432a-b8d4-36482df2097e-front-2bdbba2b10cf.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a8f0cad2-c4c0-432a-b8d4-36482df2097e-model-2bdddae85ff9.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/a8f0cad2-c4c0-432a-b8d4-36482df2097e-size-chart-7896a5eb8fb7.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
