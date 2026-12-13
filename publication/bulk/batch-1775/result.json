@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1775",
+  "published_at_utc": "2026-12-13T06:47:19.904582+00:00",
+  "products": [
+    {
+      "product_id": "2df79022-a8f4-4346-98a9-d507f6d28dd1",
+      "sample": 1775,
+      "name": "Uzun Kollu Omuzlardan Açık Sırttan Çapraz Detaylı Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/2df79022-a8f4-4346-98a9-d507f6d28dd1-front-8d77151e61ff.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/2df79022-a8f4-4346-98a9-d507f6d28dd1-back-4954357c0b69.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/2df79022-a8f4-4346-98a9-d507f6d28dd1-model-ac76722f8e71.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/2df79022-a8f4-4346-98a9-d507f6d28dd1-size-chart-638f149d9729.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "e554144e-94d1-426a-aa8b-1ed1fc0a9e74",
+      "sample": 1775,
+      "name": "Dantel Detaylı V Yaka Arkası Kaşmir Dokulu Uzun Kollu Bluz",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e554144e-94d1-426a-aa8b-1ed1fc0a9e74-model-a1bca5db2df9.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
