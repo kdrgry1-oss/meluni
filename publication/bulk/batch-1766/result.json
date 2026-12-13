@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1766",
+  "published_at_utc": "2026-12-13T05:22:16.660758+00:00",
+  "products": [
+    {
+      "product_id": "10145816-b2f7-4c7c-8ba8-99fd15581335",
+      "sample": 1766,
+      "name": "Uzun Kollu Kruvaze Yakalı Belde Toka ve Düğme Detaylı Akrilik Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/10145816-b2f7-4c7c-8ba8-99fd15581335-front-5e03d0fa224a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/10145816-b2f7-4c7c-8ba8-99fd15581335-back-0775628a051f.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "fb54996c-83bd-4cdd-a2ed-4036811d3c82",
+      "sample": 1766,
+      "name": "Pelüş Kapüşonlu Düğmeli Kanguru Cepli Regular Fit Hırka",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fb54996c-83bd-4cdd-a2ed-4036811d3c82-front-d14c1f77a24c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/fb54996c-83bd-4cdd-a2ed-4036811d3c82-back-eaa2597b1230.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
