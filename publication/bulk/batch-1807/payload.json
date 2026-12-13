@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1807",
+  "created_at": "2026-12-13T16:37:41.442649+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a056761b-4762-40b5-8ae6-405cadf5c978",
+      "name": "Baskılı Uzun Kol Yarım Boğazlı Dokuma Triko",
+      "active_at_poll": true,
+      "stock_at_poll": 4440,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66d388b429e4d66d388b429e4f.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a056761b-4762-40b5-8ae6-405cadf5c978/front.jpg",
+          "sha256": "c720c8744f2cd81dfa50830b66a7c7bcfe22f853792b8cedc3554af131a65d7c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a056761b-4762-40b5-8ae6-405cadf5c978/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a056761b-4762-40b5-8ae6-405cadf5c978/qa.json",
+          "sample": 1807
+        },
+        "fashion_model": {
+          "file": "a056761b-4762-40b5-8ae6-405cadf5c978/model.jpg",
+          "sha256": "7ab4af05e4249355c60ed48430e7a970f304b42331ecc3157f215c38b36928e6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a056761b-4762-40b5-8ae6-405cadf5c978/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a056761b-4762-40b5-8ae6-405cadf5c978/qa.json",
+          "sample": 1807
+        }
+      },
+      "sample": 1807
+    },
+    {
+      "product_id": "b84b50a2-2472-41ad-bdcc-4cb6cc5eeba5",
+      "name": "Baskılı Uzun Kol Yarım Boğazlı Dokuma Triko",
+      "active_at_poll": true,
+      "stock_at_poll": 4440,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66d388b77b31e66d388b77b320.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b84b50a2-2472-41ad-bdcc-4cb6cc5eeba5/front.jpg",
+          "sha256": "1b67eced31ae5b41de4ce7e490f2e275b078b85274001a2859eca81f5b34cc6d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b84b50a2-2472-41ad-bdcc-4cb6cc5eeba5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b84b50a2-2472-41ad-bdcc-4cb6cc5eeba5/qa.json",
+          "sample": 1807
+        }
+      },
+      "sample": 1807
+    }
+  ]
+}
