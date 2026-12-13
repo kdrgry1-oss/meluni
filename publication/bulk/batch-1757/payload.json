@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1757",
+  "created_at": "2026-12-13T02:37:01.830737+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "916c3a1e-2565-4e51-87de-08e375430a29",
+      "name": "Uzun Kollu Yakalı Dantelli Waffle Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 191,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194324-1-f99fa07aa73e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194324-6e43e37856b60366.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194324-d2a097479d022428.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194324-984f457730f80495.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194324-73e72835788937de.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194324-c375423085805b78.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194324-c375423085805b78.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "916c3a1e-2565-4e51-87de-08e375430a29/front.jpg",
+          "sha256": "5561c9f9802fd2d8bd997866e0d27e54f2c09cd31585fdd0359dc8e4d0f85b5a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/qa.json",
+          "sample": 1757
+        },
+        "back": {
+          "file": "916c3a1e-2565-4e51-87de-08e375430a29/back.jpg",
+          "sha256": "2bf5d0ac9452bfe567dfcd417df3797c0d440584e9c7a20c3c26e1badb7ec2a4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/qa.json",
+          "sample": 1757
+        },
+        "fashion_model": {
+          "file": "916c3a1e-2565-4e51-87de-08e375430a29/model.jpg",
+          "sha256": "1b29eaa566c9f79bfc7ec069d3873cec03c6b4d6ea7aca3e9ed7b92f9a08fec5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/qa.json",
+          "sample": 1757
+        },
+        "size_chart": {
+          "file": "916c3a1e-2565-4e51-87de-08e375430a29/size-chart.jpg",
+          "sha256": "4fd2cecbda5646e0f863963c7785dce058014cc98b3afcaad331434143412a83",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-916c3a1e-2565-4e51-87de-08e375430a29/qa.json",
+          "sample": 1757
+        }
+      },
+      "sample": 1757
+    },
+    {
+      "product_id": "0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1",
+      "name": "Uzun Kollu V Şerit Yakalı Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 122,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194723-1-c1803e8ca2cf.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194723-4ef01e47eb863308.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194723-6dc804bc685f8430.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194723-2bc656c4593b4ea6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194723-4c84138437e851a7.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194723-4c84138437e851a7.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/front.jpg",
+          "sha256": "8236d288dccec115379603cfffb5863a74740e7e9e333a1b2912c3d66ebb2a92",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/qa.json",
+          "sample": 1757
+        },
+        "back": {
+          "file": "0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/back.jpg",
+          "sha256": "45f65c5d16a8beed0040f65c9fa155193272abbc409ae6f9e9cfa26296caa6f7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/qa.json",
+          "sample": 1757
+        },
+        "size_chart": {
+          "file": "0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/size-chart.jpg",
+          "sha256": "20af104bca2a18a3884a4488c73784f78cc94741e96702537ded344e4f44e2c4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f3dbf08-9fec-4c82-ba2d-ae4dbef0baf1/qa.json",
+          "sample": 1757
+        }
+      },
+      "sample": 1757
+    },
+    {
+      "product_id": "f04d2eed-3295-4b65-b394-1fed763dbe72",
+      "name": "Uzun Kollu Kare Yakalı Kısa Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 127,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193738-1-deb01ee7e044.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193738-beffd0ea670c2601.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193738-ed903353c5428344.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193738-4e87842b4ae91fcf.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193738-26954f6c0ad6ee9e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193738-3ba8af68ba9c918a.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193738-3ba8af68ba9c918a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "f04d2eed-3295-4b65-b394-1fed763dbe72/front.jpg",
+          "sha256": "0089b11e9017f3ea09fde0ceb845a5f39b71da8a2fe4e8e84f500abcadb5303c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04d2eed-3295-4b65-b394-1fed763dbe72/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04d2eed-3295-4b65-b394-1fed763dbe72/qa.json",
+          "sample": 1757
+        },
+        "back": {
+          "file": "f04d2eed-3295-4b65-b394-1fed763dbe72/back.jpg",
+          "sha256": "4f73cc0fe21823e65f0795a63d4e4a71ff2c49f298eab5566420b58198fe3d21",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04d2eed-3295-4b65-b394-1fed763dbe72/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04d2eed-3295-4b65-b394-1fed763dbe72/qa.json",
+          "sample": 1757
+        },
+        "size_chart": {
+          "file": "f04d2eed-3295-4b65-b394-1fed763dbe72/size-chart.jpg",
+          "sha256": "8b382a1b23a0c7a888496eb14b7dfc66256383e48914b843f9bdcd3f8b2b9d3b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04d2eed-3295-4b65-b394-1fed763dbe72/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04d2eed-3295-4b65-b394-1fed763dbe72/qa.json",
+          "sample": 1757
+        }
+      },
+      "sample": 1757
+    }
+  ]
+}
