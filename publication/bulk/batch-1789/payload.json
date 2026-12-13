@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1789",
+  "created_at": "2026-12-13T09:58:41.462858+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1dfe731e-eaa1-48ab-86a1-0c52dc759dc7",
+      "name": "Kısa Kol Oversize Baskılı T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1247,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a826378abf6b1a826378ac2.webp",
+        "https://modayakamoz.com/orj/TY6b1a8264722556b1a826472257.webp",
+        "https://modayakamoz.com/orj/TY6b1a82657cec16b1a82657cec3.webp",
+        "https://modayakamoz.com/orj/TY6b1a82668c0ab6b1a82668c0ae.webp",
+        "https://modayakamoz.com/orj/TY6b1a82676b9a76b1a82676b9a9.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "1dfe731e-eaa1-48ab-86a1-0c52dc759dc7/front.jpg",
+          "sha256": "a70aea5006f4faa2a2d8ea3b34836054f8a8c0c652a772b1fa715481d8e3ec14",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1dfe731e-eaa1-48ab-86a1-0c52dc759dc7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1dfe731e-eaa1-48ab-86a1-0c52dc759dc7/qa.json",
+          "sample": 1789
+        },
+        "fashion_model": {
+          "file": "1dfe731e-eaa1-48ab-86a1-0c52dc759dc7/model.jpg",
+          "sha256": "4eab4ad049041482a4679d890944980d38d0a7fb65d2e50d35388d8cf7e54b47",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1dfe731e-eaa1-48ab-86a1-0c52dc759dc7/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1dfe731e-eaa1-48ab-86a1-0c52dc759dc7/qa.json",
+          "sample": 1789
+        }
+      },
+      "sample": 1789
+    }
+  ]
+}
