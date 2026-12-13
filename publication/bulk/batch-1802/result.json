@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1802",
+  "published_at_utc": "2026-12-13T14:54:28.101388+00:00",
+  "products": [
+    {
+      "product_id": "9991acfd-a21f-4ce7-b4c0-cbe29a521458",
+      "sample": 1802,
+      "name": "Süet Penye Çizgili Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9991acfd-a21f-4ce7-b4c0-cbe29a521458-front-97979ef0f642.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/9991acfd-a21f-4ce7-b4c0-cbe29a521458-back-2a6dec4acd30.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "346040c5-e965-45af-b446-da64019a07a1",
+      "sample": 1802,
+      "name": "Süet Penye Leopar Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/346040c5-e965-45af-b446-da64019a07a1-front-3b993868b704.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a",
+      "sample": 1802,
+      "name": "Üç İplik Kapşonlu Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a-front-7d0dc4aa286a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7fb0563c-6c1e-4d0c-80d9-c2f6ea5dfb3a-model-08e05f062c78.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
