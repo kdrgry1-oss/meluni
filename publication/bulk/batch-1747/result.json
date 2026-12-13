@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1747",
+  "published_at_utc": "2026-12-13T00:08:53.790172+00:00",
+  "products": [
+    {
+      "product_id": "4782d0a3-5e0c-49fd-9e8f-8354d83c4b38",
+      "sample": 1747,
+      "name": "Uzun Kollu Önden Halka Detaylı Yırtmaçlı Viskon Iki Iplik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4782d0a3-5e0c-49fd-9e8f-8354d83c4b38-front-84d54f6f5426.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4782d0a3-5e0c-49fd-9e8f-8354d83c4b38-model-358e2cfdc105.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/4782d0a3-5e0c-49fd-9e8f-8354d83c4b38-size-chart-9bcd46a9c76d.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "e5901d53-4a25-441f-83ac-aa84067b981f",
+      "sample": 1747,
+      "name": "Uzun Kollu Önden Halka Detaylı Yırtmaçlı Viskon Iki Iplik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e5901d53-4a25-441f-83ac-aa84067b981f-front-60d171dd69ae.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e5901d53-4a25-441f-83ac-aa84067b981f-model-8bcca354bcef.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e5901d53-4a25-441f-83ac-aa84067b981f-size-chart-9c07c10fa8a3.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
