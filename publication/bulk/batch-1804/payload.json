@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1804",
+  "created_at": "2026-12-13T15:11:48.625343+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ce748b8a-b473-412d-b8e1-64d93fd9c4d9",
+      "name": "Baskılı Kısa Kol Yazlık Tişört Oversize T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1101,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a6dc7062086b1a6dc70620a.webp",
+        "https://modayakamoz.com/orj/TY6b1a6dc84108a6b1a6dc84108c.webp",
+        "https://modayakamoz.com/orj/TY6b1a6dc9ae96d6b1a6dc9ae970.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b1a6dc9ae96d6b1a6dc9ae970.webp"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "ce748b8a-b473-412d-b8e1-64d93fd9c4d9/size-chart.jpg",
+          "sha256": "93fd10476e36794643bd5a3abd2b381af59db8f6dea0b838b3f375bb1e5fc3b9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce748b8a-b473-412d-b8e1-64d93fd9c4d9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ce748b8a-b473-412d-b8e1-64d93fd9c4d9/qa.json",
+          "sample": 1804
+        }
+      },
+      "sample": 1804
+    }
+  ]
+}
