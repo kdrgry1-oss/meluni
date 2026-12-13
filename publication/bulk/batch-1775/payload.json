@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1775",
+  "created_at": "2026-12-13T06:45:00.502614+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2df79022-a8f4-4346-98a9-d507f6d28dd1",
+      "name": "Uzun Kollu Omuzlardan Açık Sırttan Çapraz Detaylı Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 55,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194563-1-5fc5d1875ef2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194563-13c629b3510b0e62.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194563-513a6e41aec5d380.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194563-e6d29bdfffcf5d91.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194563-211bb9b944c81ad1.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194563-211bb9b944c81ad1.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "2df79022-a8f4-4346-98a9-d507f6d28dd1/front.jpg",
+          "sha256": "8d77151e61ff9f12d80b2b8163b8b98dc473ff8af57275e79e0987fff8355bf2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/qa.json",
+          "sample": 1775
+        },
+        "back": {
+          "file": "2df79022-a8f4-4346-98a9-d507f6d28dd1/back.jpg",
+          "sha256": "4954357c0b69ce1ca081b41f6e5a7879d03243f9b2f7bcf0869b9c6816316505",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/qa.json",
+          "sample": 1775
+        },
+        "fashion_model": {
+          "file": "2df79022-a8f4-4346-98a9-d507f6d28dd1/model.jpg",
+          "sha256": "ac76722f8e7199fb54c3c6de9204e1239b4aa8002b60e7c881040c31c4ffed4e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/qa.json",
+          "sample": 1775
+        },
+        "size_chart": {
+          "file": "2df79022-a8f4-4346-98a9-d507f6d28dd1/size-chart.jpg",
+          "sha256": "638f149d9729636261ae648f4cfd0096a98ad2aa7ac50035999b189b6a9b5bfc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2df79022-a8f4-4346-98a9-d507f6d28dd1/qa.json",
+          "sample": 1775
+        }
+      },
+      "sample": 1775
+    },
+    {
+      "product_id": "e554144e-94d1-426a-aa8b-1ed1fc0a9e74",
+      "name": "Dantel Detaylı V Yaka Arkası Kaşmir Dokulu Uzun Kollu Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 3980,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69d3f08ea986269d3f08ea9864.webp",
+        "https://modayakamoz.com/orj/TY69d3f090b30ec69d3f090b30ee.webp",
+        "https://modayakamoz.com/orj/TY69d3f0942559469d3f09425597.webp",
+        "https://modayakamoz.com/orj/TY69d3f09645e2a69d3f09645e2d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "e554144e-94d1-426a-aa8b-1ed1fc0a9e74/model.jpg",
+          "sha256": "a1bca5db2df9eab2a7853130bfa96035ee5ba403e5767dbeaeba5526bc35c8e1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e554144e-94d1-426a-aa8b-1ed1fc0a9e74/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e554144e-94d1-426a-aa8b-1ed1fc0a9e74/qa.json",
+          "sample": 1775
+        }
+      },
+      "sample": 1775
+    }
+  ]
+}
