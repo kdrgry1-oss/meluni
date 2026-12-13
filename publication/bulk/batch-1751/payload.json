@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1751",
+  "created_at": "2026-12-13T01:57:14.730592+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9a69c0eb-fe59-4f6f-8305-4e99945ceea3",
+      "name": "Uzun Kollu Truvakar Kol Düğmeli Cepli Dantelli Atlas Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 84,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/fc3c7a4a786b6e235d70.jpeg",
+        "https://modayakamoz.com/orj/3082d5a7a1cefe6ae0f2.jpeg",
+        "https://modayakamoz.com/orj/e968250493b666ceccb7.jpeg",
+        "https://modayakamoz.com/orj/a2793024d064074adbd5.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9a69c0eb-fe59-4f6f-8305-4e99945ceea3/front.jpg",
+          "sha256": "26a64e537d3738276189fa93af7cf7793b1e8f00fe7a91f754ead3e9c7c3f2ec",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/qa.json",
+          "sample": 1751
+        },
+        "back": {
+          "file": "9a69c0eb-fe59-4f6f-8305-4e99945ceea3/back.jpg",
+          "sha256": "aa2b2b5c296604d05c33eb443ad047bd138c76a5f070dd4c741f3a2805dd5c41",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/qa.json",
+          "sample": 1751
+        },
+        "fashion_model": {
+          "file": "9a69c0eb-fe59-4f6f-8305-4e99945ceea3/model.jpg",
+          "sha256": "a386b577550b5747365e301665842ea1478631b78e925f00c6c5e5137df1df60",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/qa.json",
+          "sample": 1751
+        },
+        "size_chart": {
+          "file": "9a69c0eb-fe59-4f6f-8305-4e99945ceea3/size-chart.jpg",
+          "sha256": "df017f109313146513c3e9fefe093e0d10c6c58f5e6238249ad1a9be2a7ef435",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9a69c0eb-fe59-4f6f-8305-4e99945ceea3/qa.json",
+          "sample": 1751
+        }
+      },
+      "sample": 1751,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a2793024d064074adbd5.jpeg"
+      ]
+    },
+    {
+      "product_id": "52b0abaa-66a7-4ee0-8c69-75f4d1019102",
+      "name": "Asimetrik Parça Kesimli Dik Yaka Fermuarlı İki Cepli Polar Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b102e549d2e96b102e549d2eb.webp",
+        "https://modayakamoz.com/orj/TY6b102e56371ed6b102e56371f1.webp",
+        "https://modayakamoz.com/orj/TY6b102e57eaf7d6b102e57eaf80.webp",
+        "https://modayakamoz.com/orj/TY6b102e5ae5fef6b102e5ae5ff2.webp",
+        "https://modayakamoz.com/orj/TY6b102e5c6465e6b102e5c64661.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "52b0abaa-66a7-4ee0-8c69-75f4d1019102/front.jpg",
+          "sha256": "2425891939a6bbffe36039a152e8606f1af5ca63ba345200f1d10d48cac16b8b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-52b0abaa-66a7-4ee0-8c69-75f4d1019102/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-52b0abaa-66a7-4ee0-8c69-75f4d1019102/qa.json",
+          "sample": 1751
+        },
+        "fashion_model": {
+          "file": "52b0abaa-66a7-4ee0-8c69-75f4d1019102/model.jpg",
+          "sha256": "7053a00f1fd98c8a568f6e4822a4965554a3ef50a819524707aedfe8b21a91c8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-52b0abaa-66a7-4ee0-8c69-75f4d1019102/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-52b0abaa-66a7-4ee0-8c69-75f4d1019102/qa.json",
+          "sample": 1751
+        }
+      },
+      "sample": 1751
+    }
+  ]
+}
