@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1771",
+  "published_at_utc": "2026-12-13T05:47:15.216603+00:00",
+  "products": [
+    {
+      "product_id": "7afa243e-67ea-42d8-9c3f-1ed10c524a0f",
+      "sample": 1771,
+      "name": "Modal Yumuşak Dokulu Bisiklet Yaka Uzun Kollu Tişört Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7afa243e-67ea-42d8-9c3f-1ed10c524a0f-front-ca8f03acebe1.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7afa243e-67ea-42d8-9c3f-1ed10c524a0f-model-c21b33d403ef.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "fea1f3e3-a822-42e2-b672-dfadec753c4c",
+      "sample": 1771,
+      "name": "Balıkçı Yaka Boğazlı Likralı Fitilli Kaşkorse Uzun Kollu Slim Fit Body",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fea1f3e3-a822-42e2-b672-dfadec753c4c-front-a042576f88b5.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
