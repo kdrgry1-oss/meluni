@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1800",
+  "created_at": "2026-12-13T12:52:36.061963+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c4c58425-4c12-4d1c-b9a4-b5652a8a32f3",
+      "name": "Yüksek Bel Desenli Dalgıç Tayt Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 118,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192735-1-415531cb55.jpg",
+        "https://modayakamoz.com/orj/janes-192735-2-c430d8d143.jpg",
+        "https://modayakamoz.com/orj/janes-192735-3-2f097b45e4.jpg",
+        "https://modayakamoz.com/orj/janes-192735-7-79efc11232.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192735-7-79efc11232.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/front.jpg",
+          "sha256": "525452cd709ac5f7c90cc54397920d5d1b7c824f7afcc4472ae615d19b8b0678",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/qa.json",
+          "sample": 1800
+        },
+        "back": {
+          "file": "c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/back.jpg",
+          "sha256": "7e7dcae6b832f1cda5e0f57206fdb3bb323c60474e9376c89a67f057317338cc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/qa.json",
+          "sample": 1800
+        },
+        "fashion_model": {
+          "file": "c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/model.jpg",
+          "sha256": "3217c39460b20086b39d6570e3461984cf2406fa5205f387c2995ad4ffd6a3a8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/qa.json",
+          "sample": 1800
+        },
+        "size_chart": {
+          "file": "c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/size-chart.jpg",
+          "sha256": "bded69e64cf2f71c46b24f23a83fedc4f3233f78104a67c1b3b50fc0af65a19e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4c58425-4c12-4d1c-b9a4-b5652a8a32f3/qa.json",
+          "sample": 1800
+        }
+      },
+      "sample": 1800
+    },
+    {
+      "product_id": "55acaab4-8cb8-4d5c-beb8-c03c24d70fe0",
+      "name": "Uzun Kollu Bisiklet Yakalı Desenli Vİskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 47,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194626-1-682a3d666301.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194626-f539c0d57ae6c16b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194626-f1ea9b734b8a9778.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194626-bd7ebc3833f50c98.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194626-b731f5427814ea20.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194626-b731f5427814ea20.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/front.jpg",
+          "sha256": "d439eb649dd4eb8fce00024e8d5f837f94fa81f26f3e40cd77f0704274734280",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/qa.json",
+          "sample": 1800
+        },
+        "back": {
+          "file": "55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/back.jpg",
+          "sha256": "d01ac8b01c21c946ca7585e487dede9066773291b7775aae000ed4f37df123ab",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/qa.json",
+          "sample": 1800
+        },
+        "size_chart": {
+          "file": "55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/size-chart.jpg",
+          "sha256": "1b8943b13c7c8e13837c3c0009380f45d3b53547146d3e0b0cfede0a7ca49d2f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-55acaab4-8cb8-4d5c-beb8-c03c24d70fe0/qa.json",
+          "sample": 1800
+        }
+      },
+      "sample": 1800
+    },
+    {
+      "product_id": "6f9d6ee7-b65e-4667-82fa-bf647c23b15f",
+      "name": "Süet Penye Ayıcık Desenli Ekose Gömlek Yaka Düğmeli Pijama Takımı",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1c00d1584ea6b1c00d1584ec.webp",
+        "https://modayakamoz.com/orj/TY6b1c00d2adfdc6b1c00d2adfde.webp",
+        "https://modayakamoz.com/orj/TY6b1c00d3bd1f56b1c00d3bd1f9.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "6f9d6ee7-b65e-4667-82fa-bf647c23b15f/front.jpg",
+          "sha256": "8dea39243e67bb4d5cefaaab5fa78dfff20dbae56bcdf0e20f21b80893488a80",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6f9d6ee7-b65e-4667-82fa-bf647c23b15f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6f9d6ee7-b65e-4667-82fa-bf647c23b15f/qa.json",
+          "sample": 1800
+        }
+      },
+      "sample": 1800
+    }
+  ]
+}
