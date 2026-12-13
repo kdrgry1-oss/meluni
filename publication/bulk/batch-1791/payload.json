@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1791",
+  "created_at": "2026-12-13T10:54:10.753635+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "66d6e225-186c-424d-a59e-eb0b543a864f",
+      "name": "Uzun Kollu Yuvarlak Yakalı Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 37,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194511-1-cb7fce03fe95.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194511-925bf1e99d767c8b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194511-2c49fad668c7a81e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194511-08d200bbcbc6dcf0.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194511-08d200bbcbc6dcf0.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "66d6e225-186c-424d-a59e-eb0b543a864f/front.jpg",
+          "sha256": "e0a90bbb1881976e28ca88ce673c21204a6373faf88c436eb440a1a33a81632c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/qa.json",
+          "sample": 1791
+        },
+        "back": {
+          "file": "66d6e225-186c-424d-a59e-eb0b543a864f/back.jpg",
+          "sha256": "a23ea20986170899bf31babefed78d4c8394c146125778ec4930315fd6e63a55",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/qa.json",
+          "sample": 1791
+        },
+        "fashion_model": {
+          "file": "66d6e225-186c-424d-a59e-eb0b543a864f/model.jpg",
+          "sha256": "4b28b6c898d1a11ba9418fffd13b0f6d77412481201840ed9bf4c5432f1a38b5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/qa.json",
+          "sample": 1791
+        },
+        "size_chart": {
+          "file": "66d6e225-186c-424d-a59e-eb0b543a864f/size-chart.jpg",
+          "sha256": "6bdd618b69b3f9b21b8d7d247e6bd3a789e6addfdaf9a81cc4046d1ea7a6568e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66d6e225-186c-424d-a59e-eb0b543a864f/qa.json",
+          "sample": 1791
+        }
+      },
+      "sample": 1791
+    },
+    {
+      "product_id": "c6b19d13-0cf0-49f3-a32d-16bf99dcf4d7",
+      "name": "Uzun Kollu Kruvaze Yakalı Kuşaklı Krep Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 69,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194560-1-d83bb1ace428.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194560-f7a061bcafe8a738.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194560-e322b806670ba400.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194560-c901151ac77a2b7b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194560-2b3ec6cf95196309.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c6b19d13-0cf0-49f3-a32d-16bf99dcf4d7/front.jpg",
+          "sha256": "57f71e027515f6bf5dd2d92fb9a5fb0f42848f549790fe84e5447fd33d128d27",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c6b19d13-0cf0-49f3-a32d-16bf99dcf4d7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c6b19d13-0cf0-49f3-a32d-16bf99dcf4d7/qa.json",
+          "sample": 1791
+        }
+      },
+      "sample": 1791
+    },
+    {
+      "product_id": "fd8a59d5-f378-46da-8ace-dd6176f77288",
+      "name": "Uzun Kollu Kruvaze Yakalı Kuşaklı Krep Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 93,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194559-1-f2fc87eb1007.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194559-303fdf6712b1271d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194559-4080e49f87ca5142.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194559-2b3ec6cf95196309.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "fd8a59d5-f378-46da-8ace-dd6176f77288/front.jpg",
+          "sha256": "c6b4139c1fbffbcdca7183b0520dd2ba73695bf54cbc276cb1af97e21dc6902b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd8a59d5-f378-46da-8ace-dd6176f77288/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fd8a59d5-f378-46da-8ace-dd6176f77288/qa.json",
+          "sample": 1791
+        }
+      },
+      "sample": 1791
+    }
+  ]
+}
