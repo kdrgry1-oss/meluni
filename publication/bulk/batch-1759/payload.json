@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1759",
+  "created_at": "2026-12-13T03:32:37.407195+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fb61afaa-5c02-44ee-ba43-a5a8c55ed33c",
+      "name": "Uzun Kollu ve Fermuarlı Inci Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 34,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194651-1-c5dadd76d9e9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194651-c36b9a00989813d6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194651-0b8d1117a14210b7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194651-1da38b24684691ce.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194651-a630ec7d6afb9c83.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194651-c1986b4c14012364.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194651-c1986b4c14012364.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "fb61afaa-5c02-44ee-ba43-a5a8c55ed33c/front.jpg",
+          "sha256": "1f12a641aa7864485e6ae1353275f0c4705d0f225b7dd16d09c1211650edaeff",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb61afaa-5c02-44ee-ba43-a5a8c55ed33c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb61afaa-5c02-44ee-ba43-a5a8c55ed33c/qa.json",
+          "sample": 1759
+        },
+        "size_chart": {
+          "file": "fb61afaa-5c02-44ee-ba43-a5a8c55ed33c/size-chart.jpg",
+          "sha256": "929291eb4b1064dddbb71682dcd9964ff06403d400d157587e4013bf752eefdf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb61afaa-5c02-44ee-ba43-a5a8c55ed33c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fb61afaa-5c02-44ee-ba43-a5a8c55ed33c/qa.json",
+          "sample": 1759
+        }
+      },
+      "sample": 1759
+    },
+    {
+      "product_id": "e166079c-2443-42a5-a1b6-281aa8410973",
+      "name": "Su İtici Saten Astarlı Fermuarlı Cepli Regular Fit Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aee26a15a5066aee26a15a508.webp",
+        "https://modayakamoz.com/orj/TY6aee26a2ae3c76aee26a2ae3c9.webp",
+        "https://modayakamoz.com/orj/TY6aee26a3d450f6aee26a3d4512.webp",
+        "https://modayakamoz.com/orj/TY6aee26a53af2c6aee26a53af2e.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e166079c-2443-42a5-a1b6-281aa8410973/front.jpg",
+          "sha256": "67de166fd31715a9b1e31cd5e439a26a8be3e297cb5b0403e0c72f21b86c0baf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e166079c-2443-42a5-a1b6-281aa8410973/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e166079c-2443-42a5-a1b6-281aa8410973/qa.json",
+          "sample": 1759
+        },
+        "back": {
+          "file": "e166079c-2443-42a5-a1b6-281aa8410973/back.jpg",
+          "sha256": "129efc1acbe18fc9d940d8b0465447febb259c2a9abc51e507bb692218f036a0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e166079c-2443-42a5-a1b6-281aa8410973/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e166079c-2443-42a5-a1b6-281aa8410973/qa.json",
+          "sample": 1759
+        }
+      },
+      "sample": 1759
+    },
+    {
+      "product_id": "d6f2d4dd-83e8-486c-bb69-993a04f79b3f",
+      "name": "Bisiklet Yakacep Detaylı Iki Yırtmaçlı Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193854-1-71796ad0c0bd.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193854-40e4f5a57b6bb79f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193854-a770741cfab4c275.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193854-fbf850663e1cee0c.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d6f2d4dd-83e8-486c-bb69-993a04f79b3f/front.jpg",
+          "sha256": "45172d1cfc4bf7159d4f5b74b328f512661a18f40d437771ab004a1f1efdabe2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6f2d4dd-83e8-486c-bb69-993a04f79b3f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6f2d4dd-83e8-486c-bb69-993a04f79b3f/qa.json",
+          "sample": 1759
+        },
+        "back": {
+          "file": "d6f2d4dd-83e8-486c-bb69-993a04f79b3f/back.jpg",
+          "sha256": "a31e65a02ae32a686a17d8ffb6d6de8e777a91346529956360b6007dd45d2560",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6f2d4dd-83e8-486c-bb69-993a04f79b3f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6f2d4dd-83e8-486c-bb69-993a04f79b3f/qa.json",
+          "sample": 1759
+        },
+        "fashion_model": {
+          "file": "d6f2d4dd-83e8-486c-bb69-993a04f79b3f/model.jpg",
+          "sha256": "83107d6f1c0e625251b539adeb93db4c09d3aae0d53d0dfa0f69e3c46afba1b6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6f2d4dd-83e8-486c-bb69-993a04f79b3f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6f2d4dd-83e8-486c-bb69-993a04f79b3f/qa.json",
+          "sample": 1759
+        }
+      },
+      "sample": 1759
+    }
+  ]
+}
