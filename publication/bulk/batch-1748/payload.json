@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1748",
+  "created_at": "2026-12-13T00:43:39.954067+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b3833b6a-57b2-4374-886b-c3f51cea9e2d",
+      "name": "Uzun Kollu Balıkçı Yakalı Dantelli Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 350,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194577-1-c14f094bd27f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194577-c775c658d831637e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194577-d676c8b7840eb4c7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194577-0f5071f1ddba7d71.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194577-d2bc7c03cd2a9b85.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194577-02853e0537104f2c.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b3833b6a-57b2-4374-886b-c3f51cea9e2d/front.jpg",
+          "sha256": "9545e869c7be863b63f40f6c5e3c138ec18f47e918ce27679025cbfd2d698cd7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3833b6a-57b2-4374-886b-c3f51cea9e2d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3833b6a-57b2-4374-886b-c3f51cea9e2d/qa.json",
+          "sample": 1748
+        },
+        "back": {
+          "file": "b3833b6a-57b2-4374-886b-c3f51cea9e2d/back.jpg",
+          "sha256": "5194bde5649207a0c7d4bad3c79a24a3c9ae9d96679ad409c21de5195cd50503",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3833b6a-57b2-4374-886b-c3f51cea9e2d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3833b6a-57b2-4374-886b-c3f51cea9e2d/qa.json",
+          "sample": 1748
+        },
+        "fashion_model": {
+          "file": "b3833b6a-57b2-4374-886b-c3f51cea9e2d/model.jpg",
+          "sha256": "ac36661576e16c5386923d411c1be86cdcd08b7521a97380ef8dd05dca031b94",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3833b6a-57b2-4374-886b-c3f51cea9e2d/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3833b6a-57b2-4374-886b-c3f51cea9e2d/qa.json",
+          "sample": 1748
+        }
+      },
+      "sample": 1748
+    },
+    {
+      "product_id": "f681cbca-c963-4b21-b2c8-8f1345d4918f",
+      "name": "Uzun Kollu Düğmeli Kapitone Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 134,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-extra-194933-07780cdd9781c645.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194933-287ac1dcb7099ba9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194933-c03cbe2c7f02d5ae.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194933-24525352c67e9a3f.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "f681cbca-c963-4b21-b2c8-8f1345d4918f/front.jpg",
+          "sha256": "7ef6eb40c9330bac3e27d5fdf248151e5028405b3b9285856d286f9f26f928cf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f681cbca-c963-4b21-b2c8-8f1345d4918f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f681cbca-c963-4b21-b2c8-8f1345d4918f/qa.json",
+          "sample": 1748
+        },
+        "back": {
+          "file": "f681cbca-c963-4b21-b2c8-8f1345d4918f/back.jpg",
+          "sha256": "9e66f59268bf8a61f30d2bf31a59cff2d5c148372f01b028718059f159fa7ff8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f681cbca-c963-4b21-b2c8-8f1345d4918f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f681cbca-c963-4b21-b2c8-8f1345d4918f/qa.json",
+          "sample": 1748
+        },
+        "fashion_model": {
+          "file": "f681cbca-c963-4b21-b2c8-8f1345d4918f/model.jpg",
+          "sha256": "ed006217fb12f245b2bc0aec7bb3ce77570a1a92c0fd0ebd863011703b3a0460",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f681cbca-c963-4b21-b2c8-8f1345d4918f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f681cbca-c963-4b21-b2c8-8f1345d4918f/qa.json",
+          "sample": 1748
+        }
+      },
+      "sample": 1748
+    },
+    {
+      "product_id": "a8f0cad2-c4c0-432a-b8d4-36482df2097e",
+      "name": "Uzun Kollu Önden Asimetrik Dantel Detaylı Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 92,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194992-1-0afcee5bfe9c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194992-f02f49330dc0ad6a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194992-51949f5b26c7768e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194992-c431e1b497274047.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194992-ac899ae514f073ed.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194992-c445db3781cd62fb.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a8f0cad2-c4c0-432a-b8d4-36482df2097e/front.jpg",
+          "sha256": "2bdbba2b10cfda25f2a56ab9b19f15c935ca0182aff1d4bfb7d591dac00939c2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8f0cad2-c4c0-432a-b8d4-36482df2097e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8f0cad2-c4c0-432a-b8d4-36482df2097e/qa.json",
+          "sample": 1748
+        },
+        "fashion_model": {
+          "file": "a8f0cad2-c4c0-432a-b8d4-36482df2097e/model.jpg",
+          "sha256": "2bdddae85ff9ca5d6aa7799a878197af55ce63ddeb542a0e9574d175107c029a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8f0cad2-c4c0-432a-b8d4-36482df2097e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8f0cad2-c4c0-432a-b8d4-36482df2097e/qa.json",
+          "sample": 1748
+        },
+        "size_chart": {
+          "file": "a8f0cad2-c4c0-432a-b8d4-36482df2097e/size-chart.jpg",
+          "sha256": "7896a5eb8fb7f35aacd06839706077c481b4b031c1e6a1a25dd53b3f5a98a569",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8f0cad2-c4c0-432a-b8d4-36482df2097e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8f0cad2-c4c0-432a-b8d4-36482df2097e/qa.json",
+          "sample": 1748
+        }
+      },
+      "sample": 1748,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194992-c445db3781cd62fb.jpg"
+      ]
+    }
+  ]
+}
