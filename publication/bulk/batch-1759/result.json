@@ -1,0 +1,39 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1759",
+  "published_at_utc": "2026-12-13T03:35:12.185823+00:00",
+  "products": [
+    {
+      "product_id": "fb61afaa-5c02-44ee-ba43-a5a8c55ed33c",
+      "sample": 1759,
+      "name": "Uzun Kollu ve Fermuarlı Inci Detaylı Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fb61afaa-5c02-44ee-ba43-a5a8c55ed33c-front-1f12a641aa78.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/fb61afaa-5c02-44ee-ba43-a5a8c55ed33c-size-chart-929291eb4b10.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "e166079c-2443-42a5-a1b6-281aa8410973",
+      "sample": 1759,
+      "name": "Su İtici Saten Astarlı Fermuarlı Cepli Regular Fit Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e166079c-2443-42a5-a1b6-281aa8410973-front-67de166fd317.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e166079c-2443-42a5-a1b6-281aa8410973-back-129efc1acbe1.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "d6f2d4dd-83e8-486c-bb69-993a04f79b3f",
+      "sample": 1759,
+      "name": "Bisiklet Yakacep Detaylı Iki Yırtmaçlı Viskon Iki Iplik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d6f2d4dd-83e8-486c-bb69-993a04f79b3f-front-45172d1cfc4b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/d6f2d4dd-83e8-486c-bb69-993a04f79b3f-back-a31e65a02ae3.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d6f2d4dd-83e8-486c-bb69-993a04f79b3f-model-83107d6f1c0e.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
