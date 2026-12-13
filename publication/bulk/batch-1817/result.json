@@ -1,0 +1,31 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1817",
+  "published_at_utc": "2026-12-13T18:11:12.704031+00:00",
+  "products": [
+    {
+      "product_id": "398bb007-ba99-49af-b883-06a20a5722f2",
+      "sample": 1817,
+      "name": "Tek Askılı Uzun Kollu Şerit Tül Detaylı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/398bb007-ba99-49af-b883-06a20a5722f2-front-a30b9c48d722.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/398bb007-ba99-49af-b883-06a20a5722f2-back-f315f4ee1066.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/398bb007-ba99-49af-b883-06a20a5722f2-model-d3a56841874c.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/398bb007-ba99-49af-b883-06a20a5722f2-size-chart-325f815864a5.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "2b6f5333-7105-4c0d-99bd-280c38e04668",
+      "sample": 1817,
+      "name": "Truvakar Kollu Düğmeli Önden Bağmalı Kısa Şifon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/2b6f5333-7105-4c0d-99bd-280c38e04668-front-4fbf1be3726f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/2b6f5333-7105-4c0d-99bd-280c38e04668-model-e02dfc1b01fa.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/2b6f5333-7105-4c0d-99bd-280c38e04668-size-chart-7b924a466fa1.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
