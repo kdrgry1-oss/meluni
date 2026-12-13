@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1818",
+  "created_at": "2026-12-13T18:18:36.822849+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f6a176e5-4148-43d8-8422-f7fc3ac60dd5",
+      "name": "Şifon Kumaş Astalı Kloş Kruvaze Yaka Midi Boy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 46,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/99205c2ea3277e822fdced087c5e7618.jpg",
+        "https://modayakamoz.com/orj/b86bc08f100174de24c5873fbe0ce848.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f6a176e5-4148-43d8-8422-f7fc3ac60dd5/front.jpg",
+          "sha256": "2cd2e81b33b5cbbf52017f552c6f2003eb43d412f33d48e6d4738daf6da36b6d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a176e5-4148-43d8-8422-f7fc3ac60dd5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a176e5-4148-43d8-8422-f7fc3ac60dd5/qa.json",
+          "sample": 1818
+        },
+        "fashion_model": {
+          "file": "f6a176e5-4148-43d8-8422-f7fc3ac60dd5/model.jpg",
+          "sha256": "b095ebce6297dd805e27cc0e3a6af037d5228ec24a8cc4cbeef768c8217da25a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a176e5-4148-43d8-8422-f7fc3ac60dd5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a176e5-4148-43d8-8422-f7fc3ac60dd5/qa.json",
+          "sample": 1818
+        }
+      },
+      "sample": 1818
+    },
+    {
+      "product_id": "f04f3e37-3481-4238-9b16-ded316be54f7",
+      "name": "Uzun Kollu Düğmeli Süs Cepli Bluz ve Etek Şardonlu Dalgıç Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 116,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/f04f3e37-3481-4238-9b16-ded316be54f7-model-48613697fe01.jpg",
+        "https://modayakamoz.com/orj/janes-194993-1-804314757e08.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-c4a414a1c214f4fc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-32816f3b33d33b62.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-4ed9d693f594715c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194993-4c62575a2541c578.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f04f3e37-3481-4238-9b16-ded316be54f7/front.jpg",
+          "sha256": "d00d0ca36aab078f2473818080badeb15e3dd9c31034beeb6684a198f94fabbb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04f3e37-3481-4238-9b16-ded316be54f7/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04f3e37-3481-4238-9b16-ded316be54f7/production-qa.json",
+          "sample": 1818
+        },
+        "back": {
+          "file": "f04f3e37-3481-4238-9b16-ded316be54f7/back.jpg",
+          "sha256": "78e9f819d6d682cc2b1503584b31fb1ea4df4eb25477037df9ac46c8ee0c7c30",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04f3e37-3481-4238-9b16-ded316be54f7/back-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f04f3e37-3481-4238-9b16-ded316be54f7/production-qa.json",
+          "sample": 1818
+        }
+      },
+      "sample": 1818
+    },
+    {
+      "product_id": "e56cbbf7-d28d-4a15-9845-3cf2da96d770",
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 5969,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/e56cbbf7-d28d-4a15-9845-3cf2da96d770-model-bb4cdf6de67d.jpg",
+        "https://modayakamoz.com/orj/TY6b02d5216a7106b02d5216a711.webp",
+        "https://modayakamoz.com/orj/TY6b02d52360fe16b02d52360fe3.webp",
+        "https://modayakamoz.com/orj/TY6b02d524976616b02d52497662.webp",
+        "https://modayakamoz.com/orj/TY6b02d525f1eb86b02d525f1ebb.webp",
+        {
+          "id": "b165711b-88c4-57e0-bd49-41859b3ccac3",
+          "url": "https://cdn.meluni.com.tr/ai-products/e56cbbf7-d28d-4a15-9845-3cf2da96d770-size-chart-d4f585dcca4d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-13T17:41:38.490757+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e56cbbf7-d28d-4a15-9845-3cf2da96d770/front.jpg",
+          "sha256": "92f7bb156783089b1ebc5d532d7e50fb8b7c4d0477779e6ea0615c3c07b19a35",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/front-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/production-qa.json",
+          "sample": 1818
+        },
+        "back": {
+          "file": "e56cbbf7-d28d-4a15-9845-3cf2da96d770/back.jpg",
+          "sha256": "634c417993d3c2a853352a79783e55b1c823d5279b6d303b5dc69f762cd704a7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/back-ghost-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e56cbbf7-d28d-4a15-9845-3cf2da96d770/production-qa.json",
+          "sample": 1818
+        }
+      },
+      "sample": 1818
+    }
+  ]
+}
