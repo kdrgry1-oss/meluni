@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1786",
+  "created_at": "2026-12-13T08:54:47.595015+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3b7d7a03-994d-4ef8-bec0-3410eaaa2121",
+      "name": "Baskılı Yazlık Tişört Kısa Kol Oversize T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1257,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1a6db4e802e6b1a6db4e8030.webp",
+        "https://modayakamoz.com/orj/TY6b1a6db5eda2f6b1a6db5eda31.webp",
+        "https://modayakamoz.com/orj/TY6b1a6db71155e6b1a6db711561.webp",
+        "https://modayakamoz.com/orj/TY6b1a6db80af606b1a6db80af63.webp",
+        "https://modayakamoz.com/orj/TY6b1a6db9082e56b1a6db9082e7.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "3b7d7a03-994d-4ef8-bec0-3410eaaa2121/front.jpg",
+          "sha256": "a70aea5006f4faa2a2d8ea3b34836054f8a8c0c652a772b1fa715481d8e3ec14",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3b7d7a03-994d-4ef8-bec0-3410eaaa2121/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3b7d7a03-994d-4ef8-bec0-3410eaaa2121/qa.json",
+          "sample": 1786
+        },
+        "fashion_model": {
+          "file": "3b7d7a03-994d-4ef8-bec0-3410eaaa2121/model.jpg",
+          "sha256": "4eab4ad049041482a4679d890944980d38d0a7fb65d2e50d35388d8cf7e54b47",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3b7d7a03-994d-4ef8-bec0-3410eaaa2121/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3b7d7a03-994d-4ef8-bec0-3410eaaa2121/qa.json",
+          "sample": 1786
+        }
+      },
+      "sample": 1786
+    },
+    {
+      "product_id": "e027f1e3-ecc7-4e0c-a24e-46707b982708",
+      "name": "Oversize Boru Paça Baskılı Eşofman Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 1235,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY671228525b322671228525b326.png",
+        "https://modayakamoz.com/orj/TY6712285875dd36712285875dd4.png",
+        "https://modayakamoz.com/orj/TY6712285b223676712285b22369.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e027f1e3-ecc7-4e0c-a24e-46707b982708/front.jpg",
+          "sha256": "91d8dc2aaa5e0c1384437e9e682faaed40b9642d30c690a2ca1bb8dfb96743bf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e027f1e3-ecc7-4e0c-a24e-46707b982708/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e027f1e3-ecc7-4e0c-a24e-46707b982708/qa.json",
+          "sample": 1786
+        },
+        "fashion_model": {
+          "file": "e027f1e3-ecc7-4e0c-a24e-46707b982708/model.jpg",
+          "sha256": "2f1364a5703e2a011edb1470002879514b015885013b5ab7654b70c25fac8dbe",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e027f1e3-ecc7-4e0c-a24e-46707b982708/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e027f1e3-ecc7-4e0c-a24e-46707b982708/qa.json",
+          "sample": 1786
+        }
+      },
+      "sample": 1786
+    }
+  ]
+}
