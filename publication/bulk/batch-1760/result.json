@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1760",
+  "published_at_utc": "2026-12-13T04:12:14.827342+00:00",
+  "products": [
+    {
+      "product_id": "e397deee-4a0e-4b13-a18c-b51895d1d8d1",
+      "sample": 1760,
+      "name": "Yüksek Bel Dantel Detaylı Dalgıç Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e397deee-4a0e-4b13-a18c-b51895d1d8d1-front-65e5b0168d4c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e397deee-4a0e-4b13-a18c-b51895d1d8d1-back-9d37756fa557.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e397deee-4a0e-4b13-a18c-b51895d1d8d1-model-294de10025dd.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e397deee-4a0e-4b13-a18c-b51895d1d8d1-size-chart-fb137bd0c812.jpg"
+      },
+      "gallery_image_count": 11
+    },
+    {
+      "product_id": "f83a7181-1423-4ee7-a990-fab45ae1298c",
+      "sample": 1760,
+      "name": "Kapüşonlu Fermuarlı İki Cepli Uzun Pelüş Mont Kaban",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f83a7181-1423-4ee7-a990-fab45ae1298c-front-5db61547afe4.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "c8cb7e7a-f2c8-477f-b8af-06596193dac4",
+      "sample": 1760,
+      "name": "Bisiklet Yakacep Detaylı Iki Yırtmaçlı Viskon Iki Iplik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c8cb7e7a-f2c8-477f-b8af-06596193dac4-front-fb1a21d0706c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c8cb7e7a-f2c8-477f-b8af-06596193dac4-back-2a4d3022c130.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c8cb7e7a-f2c8-477f-b8af-06596193dac4-model-b164f17cee8e.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
