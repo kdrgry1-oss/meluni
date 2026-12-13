@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1767",
+  "published_at_utc": "2026-12-13T05:27:58.253031+00:00",
+  "products": [
+    {
+      "product_id": "1fe546bf-c7b6-4b02-bf2a-266b1c43357c",
+      "sample": 1767,
+      "name": "Uzun Kollu V Şerit Yakalı Yırtmaçlı Detaylı Viskon Iki Iplik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1fe546bf-c7b6-4b02-bf2a-266b1c43357c-front-faaa89dbc682.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "85cff8de-8321-48e6-aa3a-25240541ef2b",
+      "sample": 1767,
+      "name": "Yarım Balıkçı Yaka Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/85cff8de-8321-48e6-aa3a-25240541ef2b-front-4be6edd3cb2d.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/85cff8de-8321-48e6-aa3a-25240541ef2b-model-6f899eb46bbf.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "d85cde29-e5a5-4030-b9b4-94754a73e588",
+      "sample": 1767,
+      "name": "Su İtici Saten Astarlı Fermuarlı Cepli Regular Fit Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d85cde29-e5a5-4030-b9b4-94754a73e588-front-c5075047a1aa.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/d85cde29-e5a5-4030-b9b4-94754a73e588-back-7d3f832f3074.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
