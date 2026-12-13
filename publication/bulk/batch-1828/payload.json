@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1828",
+  "created_at": "2026-12-13T23:28:15.565283+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "60c4e4ab-9c6b-472b-a08a-2577b9845526",
+      "name": "Şişme Kapüşonlu Fermuarlı Su Itici Kapitone Astarlı Cepli Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 4814,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6940174eca0ef6940174eca0f0.webp",
+        "https://modayakamoz.com/orj/TY6940174fbbe1d6940174fbbe1e.webp",
+        "https://modayakamoz.com/orj/TY69401750b355669401750b3558.webp",
+        "https://modayakamoz.com/orj/TY6940175200c536940175200c55.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "60c4e4ab-9c6b-472b-a08a-2577b9845526/front.jpg",
+          "sha256": "5935a1f50348de8afa5c181459a1de8d5e604e2b5c7db3df50de459e258878be",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60c4e4ab-9c6b-472b-a08a-2577b9845526/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60c4e4ab-9c6b-472b-a08a-2577b9845526/qa.json",
+          "sample": 1828
+        }
+      },
+      "sample": 1828
+    },
+    {
+      "product_id": "1b0dad35-513a-4bd9-aa03-19876ea3ca26",
+      "name": "Düz Paça Beli Lastikli Spor Eşofman",
+      "active_at_poll": true,
+      "stock_at_poll": 2842,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY699601043213f6996010432141.webp",
+        "https://modayakamoz.com/orj/TY6996010591a696996010591a6c.webp",
+        "https://modayakamoz.com/orj/TY699601077e664699601077e666.webp",
+        "https://modayakamoz.com/orj/TY69960109929eb69960109929ed.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "1b0dad35-513a-4bd9-aa03-19876ea3ca26/front.jpg",
+          "sha256": "a581b5e5fc829f00f9138bc0a26246c73da03ae4345973fd5414572fddce6f46",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b0dad35-513a-4bd9-aa03-19876ea3ca26/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b0dad35-513a-4bd9-aa03-19876ea3ca26/qa.json",
+          "sample": 1828
+        },
+        "fashion_model": {
+          "file": "1b0dad35-513a-4bd9-aa03-19876ea3ca26/model.jpg",
+          "sha256": "16551c37ec5fcbd1d6d87cdd0f479d3164f7e5597f9ce40e7422f79b92205617",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b0dad35-513a-4bd9-aa03-19876ea3ca26/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1b0dad35-513a-4bd9-aa03-19876ea3ca26/qa.json",
+          "sample": 1828
+        }
+      },
+      "sample": 1828
+    }
+  ]
+}
