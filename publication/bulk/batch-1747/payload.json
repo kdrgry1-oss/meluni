@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1747",
+  "created_at": "2026-12-13T00:06:36.402410+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4782d0a3-5e0c-49fd-9e8f-8354d83c4b38",
+      "name": "Uzun Kollu Önden Halka Detaylı Yırtmaçlı Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 76,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a6d24cc4adcaf92752dc.jpeg",
+        "https://modayakamoz.com/orj/0cfbefb9b36d6afa7a1d.jpeg",
+        "https://modayakamoz.com/orj/6712dd961320a2cf814c.jpeg",
+        "https://modayakamoz.com/orj/c8769875095d8c828a57.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/c8769875095d8c828a57.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/front.jpg",
+          "sha256": "84d54f6f5426c57b61d8e7ba23b7aeb4f111f0ccbbeddf09166ee8b78ce235fb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/qa.json",
+          "sample": 1747
+        },
+        "fashion_model": {
+          "file": "4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/model.jpg",
+          "sha256": "358e2cfdc105116240ede07c6df5fc0aeaa0335869d5f1ba594fa81c800932bd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/qa.json",
+          "sample": 1747
+        },
+        "size_chart": {
+          "file": "4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/size-chart.jpg",
+          "sha256": "9bcd46a9c76d85f8a9bbc3a414728fe0b77f5bc3ba05840ab640eb5564cea2af",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4782d0a3-5e0c-49fd-9e8f-8354d83c4b38/qa.json",
+          "sample": 1747
+        }
+      },
+      "sample": 1747
+    },
+    {
+      "product_id": "e5901d53-4a25-441f-83ac-aa84067b981f",
+      "name": "Uzun Kollu Önden Halka Detaylı Yırtmaçlı Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 131,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/99fb5395ee07fbd7158e.jpeg",
+        "https://modayakamoz.com/orj/d35bef61fbaa461a761a.jpeg",
+        "https://modayakamoz.com/orj/52e59cb4eb7a47941f3e.jpeg",
+        "https://modayakamoz.com/orj/f361b2f9344d25e959c4.jpeg",
+        "https://modayakamoz.com/orj/3443f732fdb970776c12.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/3443f732fdb970776c12.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e5901d53-4a25-441f-83ac-aa84067b981f/front.jpg",
+          "sha256": "60d171dd69aee8bd261526663c169ebe7fc832f20461a5063092f3785b5e089c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5901d53-4a25-441f-83ac-aa84067b981f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5901d53-4a25-441f-83ac-aa84067b981f/qa.json",
+          "sample": 1747
+        },
+        "fashion_model": {
+          "file": "e5901d53-4a25-441f-83ac-aa84067b981f/model.jpg",
+          "sha256": "8bcca354bcef36de3d253e33d64528b3c3ba80dbd48e5d230259df1179178adf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5901d53-4a25-441f-83ac-aa84067b981f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5901d53-4a25-441f-83ac-aa84067b981f/qa.json",
+          "sample": 1747
+        },
+        "size_chart": {
+          "file": "e5901d53-4a25-441f-83ac-aa84067b981f/size-chart.jpg",
+          "sha256": "9c07c10fa8a3aeaed18d117c4e9272c28f4f4f5a535f92370b2602eec4588730",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5901d53-4a25-441f-83ac-aa84067b981f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5901d53-4a25-441f-83ac-aa84067b981f/qa.json",
+          "sample": 1747
+        }
+      },
+      "sample": 1747
+    }
+  ]
+}
