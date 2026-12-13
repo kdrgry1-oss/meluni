@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1768",
+  "created_at": "2026-12-13T05:30:06.426615+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c0318d70-a621-4b11-9f87-97d89e58e5ca",
+      "name": "Uzun Kollu Bisiklet Yakalı Kısa Viskon Ikı Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 42,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192555-1-5a61a3913a.jpg",
+        "https://modayakamoz.com/orj/janes-192555-2-20fcb3311e.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c0318d70-a621-4b11-9f87-97d89e58e5ca/front.jpg",
+          "sha256": "594ddacf1940d004156fe7364902e9a5c4d776cc82f5bb5ad466c14691624c02",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c0318d70-a621-4b11-9f87-97d89e58e5ca/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c0318d70-a621-4b11-9f87-97d89e58e5ca/qa.json",
+          "sample": 1768
+        }
+      },
+      "sample": 1768
+    },
+    {
+      "product_id": "8bae2cce-960b-48ee-b9f4-5a2f51d1217e",
+      "name": "Yarım Balıkçı Yaka Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 3999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY65d49dc3dcfbf65d49dc3dcfc0.webp",
+        "https://modayakamoz.com/orj/TY65d49dc58d9c265d49dc58d9c4.webp",
+        "https://modayakamoz.com/orj/TY65d49dc79a7ea65d49dc79a7ec.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "8bae2cce-960b-48ee-b9f4-5a2f51d1217e/front.jpg",
+          "sha256": "bf5a4a816dfcddb8efa55a0f2b3dad8cc89c5139b86c9dd72eab58fff3bbc30a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8bae2cce-960b-48ee-b9f4-5a2f51d1217e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8bae2cce-960b-48ee-b9f4-5a2f51d1217e/qa.json",
+          "sample": 1768
+        },
+        "fashion_model": {
+          "file": "8bae2cce-960b-48ee-b9f4-5a2f51d1217e/model.jpg",
+          "sha256": "a506c88ab49ed854099f198d37235095827ef4d0209363b8674357e2980275f2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8bae2cce-960b-48ee-b9f4-5a2f51d1217e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8bae2cce-960b-48ee-b9f4-5a2f51d1217e/qa.json",
+          "sample": 1768
+        }
+      },
+      "sample": 1768
+    },
+    {
+      "product_id": "79d7965f-7136-4e30-a462-f0cc7998c533",
+      "name": "Selanik Örgü Bisiklet Yaka Uzun Kollu Regular Fit Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6af5ad35b5aa96af5ad35b5aab.webp",
+        "https://modayakamoz.com/orj/TY6af5ad37911966af5ad3791198.webp",
+        "https://modayakamoz.com/orj/TY6af5ad393994f6af5ad3939951.webp",
+        "https://modayakamoz.com/orj/TY6af5ad3ae41926af5ad3ae4194.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "79d7965f-7136-4e30-a462-f0cc7998c533/front.jpg",
+          "sha256": "753f8cc74b4ff3d3df447abffdd192ced5f8343602acc6c50e5513539d63418e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-79d7965f-7136-4e30-a462-f0cc7998c533/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-79d7965f-7136-4e30-a462-f0cc7998c533/qa.json",
+          "sample": 1768
+        },
+        "back": {
+          "file": "79d7965f-7136-4e30-a462-f0cc7998c533/back.jpg",
+          "sha256": "083b91ea9676bc0ba6e3c250f52444f2e09606a06ed60743895603457a583b43",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-79d7965f-7136-4e30-a462-f0cc7998c533/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-79d7965f-7136-4e30-a462-f0cc7998c533/qa.json",
+          "sample": 1768
+        },
+        "fashion_model": {
+          "file": "79d7965f-7136-4e30-a462-f0cc7998c533/model.jpg",
+          "sha256": "826de72160a2a45027f2144f83da6e104abbb8007a57a7fca401b62b35f4c1b0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-79d7965f-7136-4e30-a462-f0cc7998c533/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-79d7965f-7136-4e30-a462-f0cc7998c533/qa.json",
+          "sample": 1768
+        }
+      },
+      "sample": 1768
+    }
+  ]
+}
