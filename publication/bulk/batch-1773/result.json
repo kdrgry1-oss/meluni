@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1773",
+  "published_at_utc": "2026-12-13T05:57:43.221181+00:00",
+  "products": [
+    {
+      "product_id": "0dabb77e-2283-4435-8e32-0b4f3599ad00",
+      "sample": 1773,
+      "name": "Yarım Balıkçı Yaka Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0dabb77e-2283-4435-8e32-0b4f3599ad00-front-290718f776b4.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "8f6fe3fb-367a-4722-9577-171e6aaad091",
+      "sample": 1773,
+      "name": "Yarım Fermuarlı Selanik Örgü Dik Yaka Dokuma Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8f6fe3fb-367a-4722-9577-171e6aaad091-front-619122118fbb.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8f6fe3fb-367a-4722-9577-171e6aaad091-back-bdc3acb75968.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/8f6fe3fb-367a-4722-9577-171e6aaad091-model-aecd70831f45.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8f6fe3fb-367a-4722-9577-171e6aaad091-size-chart-f38e12e146d3.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "1b9269dc-e37f-4427-9acd-769909f41ebc",
+      "sample": 1773,
+      "name": "Uzun Kollu Kruvaze Yaka Büzgülü Kadife Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1b9269dc-e37f-4427-9acd-769909f41ebc-front-af24590fdc6c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/1b9269dc-e37f-4427-9acd-769909f41ebc-back-c345c0d143ac.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/1b9269dc-e37f-4427-9acd-769909f41ebc-size-chart-e9806b234281.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
