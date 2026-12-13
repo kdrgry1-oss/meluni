@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1834",
+  "created_at": "2026-12-13T23:53:21.402714+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8b4f8604-1623-422d-ab41-78f7a294ce06",
+      "name": "Uzun Kollu Asimetrik Viskon Bluz ve Çatlak Deri Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 607,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/eba8f097bcc9fa1f3967.jpeg",
+        "https://modayakamoz.com/orj/41330b58098170562f2c.jpeg",
+        "https://modayakamoz.com/orj/8b378c6943080e6a86b1.jpeg",
+        "https://modayakamoz.com/orj/78af433c37fca1eaf90c.jpeg",
+        "https://modayakamoz.com/orj/c9e468c6c9aca4793dc2.jpeg",
+        "https://modayakamoz.com/orj/e5a67318e817cc38bc9f.jpeg",
+        "https://modayakamoz.com/orj/f09ab9cd6c9d2ae2b7c8.jpeg",
+        "https://modayakamoz.com/orj/9bca83e5dcc3c239b8e1a44e3ad78659.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/9bca83e5dcc3c239b8e1a44e3ad78659.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "8b4f8604-1623-422d-ab41-78f7a294ce06/front.jpg",
+          "sha256": "f3c6dc43542c833d9a426302dfd2efcf9734776b1542113c97d3067076d0a297",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8b4f8604-1623-422d-ab41-78f7a294ce06/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8b4f8604-1623-422d-ab41-78f7a294ce06/qa.json",
+          "sample": 1834
+        },
+        "fashion_model": {
+          "file": "8b4f8604-1623-422d-ab41-78f7a294ce06/model.jpg",
+          "sha256": "68303d4cd7310df58dab0c7d24f43775c5c954e87d963cb38154c45335559b06",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8b4f8604-1623-422d-ab41-78f7a294ce06/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8b4f8604-1623-422d-ab41-78f7a294ce06/qa.json",
+          "sample": 1834
+        },
+        "size_chart": {
+          "file": "8b4f8604-1623-422d-ab41-78f7a294ce06/size-chart.jpg",
+          "sha256": "f86fe3313453d802c2534de04d3d30d8dcdd557b3824ebbc48298b471baf45c3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8b4f8604-1623-422d-ab41-78f7a294ce06/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8b4f8604-1623-422d-ab41-78f7a294ce06/qa.json",
+          "sample": 1834
+        }
+      },
+      "sample": 1834
+    },
+    {
+      "product_id": "31ca6c14-721c-4961-ac07-af70d8368abb",
+      "name": "Uzun Kollu Asimetrik Yakalı Düğmeli Kiloş Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 31,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193973-1-6ce1255a8a55.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193973-6338332e58f2c2e1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193973-19a32bb350e0edfe.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193973-7909e7539782b2d1.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193973-7909e7539782b2d1.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "31ca6c14-721c-4961-ac07-af70d8368abb/front.jpg",
+          "sha256": "18684ad84bf527775a63a8f4acccb55aa0b4b96070030876aafd566b510aa67d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31ca6c14-721c-4961-ac07-af70d8368abb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31ca6c14-721c-4961-ac07-af70d8368abb/qa.json",
+          "sample": 1834
+        },
+        "back": {
+          "file": "31ca6c14-721c-4961-ac07-af70d8368abb/back.jpg",
+          "sha256": "de1960cc2417415dc4f16b9dcf70126ef6a79e4237f69d331cf570afa7c613d3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31ca6c14-721c-4961-ac07-af70d8368abb/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31ca6c14-721c-4961-ac07-af70d8368abb/qa.json",
+          "sample": 1834
+        },
+        "size_chart": {
+          "file": "31ca6c14-721c-4961-ac07-af70d8368abb/size-chart.jpg",
+          "sha256": "601d325b3167bdcf2cae8ca38d91c5c58cad5dfe85ceb62f54d056a3666ea78d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31ca6c14-721c-4961-ac07-af70d8368abb/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31ca6c14-721c-4961-ac07-af70d8368abb/qa.json",
+          "sample": 1834
+        }
+      },
+      "sample": 1834
+    }
+  ]
+}
