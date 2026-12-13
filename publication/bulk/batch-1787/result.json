@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1787",
+  "published_at_utc": "2026-12-13T09:49:07.724277+00:00",
+  "products": [
+    {
+      "product_id": "235995e9-9ab8-4228-a24e-a5062355dae7",
+      "sample": 1787,
+      "name": "Üç İplik Pamuklu Paçası Lastikli Baskılı Eşofman Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/235995e9-9ab8-4228-a24e-a5062355dae7-front-aabeac31b602.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/235995e9-9ab8-4228-a24e-a5062355dae7-back-6cd2e58078be.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/235995e9-9ab8-4228-a24e-a5062355dae7-model-42ba7f68e37c.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "9b60cd62-db2a-4128-8385-e2b35f8440e8",
+      "sample": 1787,
+      "name": "Üç İplik Pamuklu Baskılı Paçası Lastikli Eşofman Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9b60cd62-db2a-4128-8385-e2b35f8440e8-front-53ebfd383797.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/9b60cd62-db2a-4128-8385-e2b35f8440e8-back-6cd2e58078be.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
