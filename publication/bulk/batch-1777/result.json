@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1777",
+  "published_at_utc": "2026-12-13T07:02:56.995138+00:00",
+  "products": [
+    {
+      "product_id": "66f78305-1ae0-428b-a463-6cac5273d8b1",
+      "sample": 1777,
+      "name": "Uzun Kollu Yuvarlak Yakalı Kemersiz Kısa Triko Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/66f78305-1ae0-428b-a463-6cac5273d8b1-front-28c06cca813c.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/66f78305-1ae0-428b-a463-6cac5273d8b1-size-chart-1f3c23fe5f57.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "ff7f59bb-01bc-4b09-9aec-6ba74d78856d",
+      "sample": 1777,
+      "name": "Kısa Kollu V Yakalı Dantelli Kısa Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ff7f59bb-01bc-4b09-9aec-6ba74d78856d-front-005d10e9fb82.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ff7f59bb-01bc-4b09-9aec-6ba74d78856d-model-7388cc6f208b.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ff7f59bb-01bc-4b09-9aec-6ba74d78856d-size-chart-79ebe3f98ef4.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "2471f6f1-8192-42e4-b4cd-c67003140ede",
+      "sample": 1777,
+      "name": "Uzun Kollu Pulpayet Detaylı Fermuarlı Viskon Iki Iplik Ikili Takım",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/2471f6f1-8192-42e4-b4cd-c67003140ede-size-chart-a055f2215343.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
