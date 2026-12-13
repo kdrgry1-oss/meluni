@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1826",
+  "created_at": "2026-12-13T23:20:56.747139+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad",
+      "name": "Balıkçı Yaka Regular Fit Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aad38ceebed56aad38ceebed7.webp",
+        "https://modayakamoz.com/orj/TY6aad38d0053906aad38d005393.webp",
+        "https://modayakamoz.com/orj/TY6aad38d10a1ce6aad38d10a1d2.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad/front.jpg",
+          "sha256": "0656d66bfa71357492b9e72be8569ef5a98e86ab0ed8db8b721539a40145f3f0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad/qa.json",
+          "sample": 1826
+        },
+        "back": {
+          "file": "e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad/back.jpg",
+          "sha256": "dbea1ca7d2cada63a45001c85aa3dddc0ee8f6993928939f2c9d844c2ea625f1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e5be8f1f-c0f3-4aaa-8d5b-50776b43dcad/qa.json",
+          "sample": 1826
+        }
+      },
+      "sample": 1826
+    },
+    {
+      "product_id": "27374a3c-53f0-434b-bc0f-3eba91b33b97",
+      "name": "Askılı Çiçek Desenli Keten Kumaş Kat Kat Salaş Maxi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 490,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a1f1609eac5e6a1f1609eac61.webp",
+        "https://modayakamoz.com/orj/TY6a1f160b5e90f6a1f160b5e912.webp",
+        "https://modayakamoz.com/orj/TY6a1f160cc368e6a1f160cc3691.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "27374a3c-53f0-434b-bc0f-3eba91b33b97/front.jpg",
+          "sha256": "276bdec00a57c0c6e083a848392763593f7d99e0074d495ba20c46df16e4e1e0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27374a3c-53f0-434b-bc0f-3eba91b33b97/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27374a3c-53f0-434b-bc0f-3eba91b33b97/qa.json",
+          "sample": 1826
+        },
+        "back": {
+          "file": "27374a3c-53f0-434b-bc0f-3eba91b33b97/back.jpg",
+          "sha256": "fb5b883bec7e839bcb9aa44ba080c9ec89d7c1954ba5c6202c1a8a67b83470f3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27374a3c-53f0-434b-bc0f-3eba91b33b97/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27374a3c-53f0-434b-bc0f-3eba91b33b97/qa.json",
+          "sample": 1826
+        }
+      },
+      "sample": 1826
+    },
+    {
+      "product_id": "1a94f870-5bca-40c6-a439-990778663b36",
+      "name": "Uzun Kollu Kare Yakalı Viskon Desenli Kısa Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 354,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193266-1-673ab99f9c5f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193266-66d05052b860af8d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193266-580863f30585b712.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193266-06a4af6e0d399088.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193266-c785948f8b897e2d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193266-734eee9ffb5aa1ae.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193266-734eee9ffb5aa1ae.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1a94f870-5bca-40c6-a439-990778663b36/front.jpg",
+          "sha256": "ea19d92c2880f326e4f7705760b03a250347104feba1126282da897ca7f5a022",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1a94f870-5bca-40c6-a439-990778663b36/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1a94f870-5bca-40c6-a439-990778663b36/qa.json",
+          "sample": 1826
+        },
+        "back": {
+          "file": "1a94f870-5bca-40c6-a439-990778663b36/back.jpg",
+          "sha256": "8fde7fbfe78e52df156f29825a3c6dbab1d7af3df3069461ee55616fd671f545",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1a94f870-5bca-40c6-a439-990778663b36/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1a94f870-5bca-40c6-a439-990778663b36/qa.json",
+          "sample": 1826
+        },
+        "size_chart": {
+          "file": "1a94f870-5bca-40c6-a439-990778663b36/size-chart.jpg",
+          "sha256": "4eab1073dd0b7d44c4c32f8754f9677cf187b07d3f5b50f0e287ab3d7d486856",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1a94f870-5bca-40c6-a439-990778663b36/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1a94f870-5bca-40c6-a439-990778663b36/qa.json",
+          "sample": 1826
+        }
+      },
+      "sample": 1826
+    },
+    {
+      "product_id": "17e62468-c3ed-4582-8713-19a7e0c9932b",
+      "name": "Şişme Kapüşonlu Fermuarlı Su Itici Kapitone Astarlı Cepli Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 4958,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6928c01bcf55f6928c01bcf561.png",
+        "https://modayakamoz.com/orj/TY6928c01d1a64b6928c01d1a64d.png",
+        "https://modayakamoz.com/orj/TY6928c01e511b96928c01e511bb.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "17e62468-c3ed-4582-8713-19a7e0c9932b/front.jpg",
+          "sha256": "93e249925e7c35483a90ad500b7ccbf74c19f248ffda90770b82303fba32fd23",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-17e62468-c3ed-4582-8713-19a7e0c9932b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-17e62468-c3ed-4582-8713-19a7e0c9932b/qa.json",
+          "sample": 1826
+        },
+        "fashion_model": {
+          "file": "17e62468-c3ed-4582-8713-19a7e0c9932b/model.jpg",
+          "sha256": "62c71907437c68acf9abc7c096373605d87a0dddfc92e8b24b5e523c891df71b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-17e62468-c3ed-4582-8713-19a7e0c9932b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-17e62468-c3ed-4582-8713-19a7e0c9932b/qa.json",
+          "sample": 1826
+        }
+      },
+      "sample": 1826
+    }
+  ]
+}
