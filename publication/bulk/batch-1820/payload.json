@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1820",
+  "created_at": "2026-12-13T22:49:29.273931+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fe1ca50e-a992-454c-9f55-15a1a6370067",
+      "name": "Uzun Kollu Bisiklet Yakalı Kol Ağzı Deri Detaylı Krep Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 159,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192327-1-3e40e0d384.jpg",
+        "https://modayakamoz.com/orj/janes-192327-2-c7add30925.jpg",
+        "https://modayakamoz.com/orj/janes-192327-3-077e0ec6bf.jpg",
+        "https://modayakamoz.com/orj/janes-192327-7-38a9923ee2.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192327-7-38a9923ee2.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "fe1ca50e-a992-454c-9f55-15a1a6370067/front.jpg",
+          "sha256": "33dd7ecdeced76b78b21ef710a9db53574a1fb91762e6c21c027753d92f9bff9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe1ca50e-a992-454c-9f55-15a1a6370067/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe1ca50e-a992-454c-9f55-15a1a6370067/qa.json",
+          "sample": 1820
+        },
+        "back": {
+          "file": "fe1ca50e-a992-454c-9f55-15a1a6370067/back.jpg",
+          "sha256": "48d0f5e0fb1b27dda2484c99ca88bff772a111441bfa30c0fc039fec11d6108f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe1ca50e-a992-454c-9f55-15a1a6370067/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe1ca50e-a992-454c-9f55-15a1a6370067/qa.json",
+          "sample": 1820
+        },
+        "size_chart": {
+          "file": "fe1ca50e-a992-454c-9f55-15a1a6370067/size-chart.jpg",
+          "sha256": "601cbbf4018e9321b54a20130a3078170461fc1e00a407362df2e778a04df104",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe1ca50e-a992-454c-9f55-15a1a6370067/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe1ca50e-a992-454c-9f55-15a1a6370067/qa.json",
+          "sample": 1820
+        }
+      },
+      "sample": 1820
+    },
+    {
+      "product_id": "4a0b75e3-8138-4ec8-916f-9d10cd5cb6bc",
+      "name": "Üç İplik Düz Bisiklet Yaka SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5935,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY68b4bc57a326d68b4bc57a326f.png",
+        "https://modayakamoz.com/orj/TY68b4bc58e229c68b4bc58e229f.png",
+        "https://modayakamoz.com/orj/TY68b4bc5a263b568b4bc5a263b7.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4a0b75e3-8138-4ec8-916f-9d10cd5cb6bc/front.jpg",
+          "sha256": "05c354d155394583fa240f4696dbc33f5215a695b1edd40f636cddb3f319beca",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a0b75e3-8138-4ec8-916f-9d10cd5cb6bc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a0b75e3-8138-4ec8-916f-9d10cd5cb6bc/qa.json",
+          "sample": 1820
+        }
+      },
+      "sample": 1820
+    }
+  ]
+}
