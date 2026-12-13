@@ -1,0 +1,48 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1827",
+  "published_at_utc": "2026-12-13T23:26:52.060142+00:00",
+  "products": [
+    {
+      "product_id": "a6da0608-9c0e-4b95-b7da-82961399ad71",
+      "sample": 1827,
+      "name": "Askılı Çiçek Desenli Keten Kumaş Kat Kat Salaş Maxi Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a6da0608-9c0e-4b95-b7da-82961399ad71-front-35fa770f422e.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/a6da0608-9c0e-4b95-b7da-82961399ad71-back-be41886e156e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a6da0608-9c0e-4b95-b7da-82961399ad71-model-3fbeb1aaae07.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "aaccd71f-6641-4607-af23-a90818b6b594",
+      "sample": 1827,
+      "name": "Şişme Kapüşonlu Fermuarlı Su Itici Kapitone Astarlı Cepli Mont",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/aaccd71f-6641-4607-af23-a90818b6b594-front-be843c22354c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/aaccd71f-6641-4607-af23-a90818b6b594-model-03da7db4c325.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "d468c289-c140-4d9a-b29f-44ad432f852f",
+      "sample": 1827,
+      "name": "Astronot Ay Temalı Tişört Kısa Kol Yazlık Bisiklet Yaka T-Shirt",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d468c289-c140-4d9a-b29f-44ad432f852f-model-9aea7e119d01.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "c5600df5-8078-408a-9172-e627229bda9e",
+      "sample": 1827,
+      "name": "Uzun Kollu Kolları Desenli Yırtmaçlı ve Kuşaklı Janjan Krep Elbise",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/c5600df5-8078-408a-9172-e627229bda9e-back-6b727726265d.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c5600df5-8078-408a-9172-e627229bda9e-size-chart-1b4fd7354467.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
