@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1762",
+  "published_at_utc": "2026-12-13T04:23:16.534916+00:00",
+  "products": [
+    {
+      "product_id": "d6a440d5-967d-40e9-86cf-8694e45959df",
+      "sample": 1762,
+      "name": "Uzun Kollu Kapşonlu Bağcıklı Kadife Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/d6a440d5-967d-40e9-86cf-8694e45959df-size-chart-c339cf2053c8.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "ad88be2c-a753-4cac-ab67-29ce6aa72348",
+      "sample": 1762,
+      "name": "Dik Yaka Fermuarlı İki Cepli Regular Fit Polar Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ad88be2c-a753-4cac-ab67-29ce6aa72348-front-8c87df1ce1c9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ad88be2c-a753-4cac-ab67-29ce6aa72348-back-b2092acfde07.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "47928571-70ff-4777-966f-3efc2911779b",
+      "sample": 1762,
+      "name": "Ispanyol Paça Dantel Detay Dalgıç Tayt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/47928571-70ff-4777-966f-3efc2911779b-front-10b751044ac2.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/47928571-70ff-4777-966f-3efc2911779b-size-chart-b6e250313387.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
