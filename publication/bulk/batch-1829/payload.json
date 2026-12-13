@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1829",
+  "created_at": "2026-12-13T23:30:55.326169+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5f103a57-6025-4177-b41f-5093fd221061",
+      "name": "Uzun Kollu Kruvaze Yakalı Büzgülü Desenli Uzun Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 80,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193880-1-4a35b92c0605.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193880-706a6846c1eece49.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193880-e881a1c7e8f73688.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193880-b801f4342566cc9e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193880-b8141aa71839b5f1.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193880-b8141aa71839b5f1.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "5f103a57-6025-4177-b41f-5093fd221061/front.jpg",
+          "sha256": "a3dbfff45759f9d020faa0d2836a9368a957608e62b6b555688f72258df2fb6b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5f103a57-6025-4177-b41f-5093fd221061/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5f103a57-6025-4177-b41f-5093fd221061/qa.json",
+          "sample": 1829
+        },
+        "size_chart": {
+          "file": "5f103a57-6025-4177-b41f-5093fd221061/size-chart.jpg",
+          "sha256": "9003a951112df0d34219bfa8e4f8ff673fe811c47e7fe811ca2d636a24da5ba7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5f103a57-6025-4177-b41f-5093fd221061/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5f103a57-6025-4177-b41f-5093fd221061/qa.json",
+          "sample": 1829
+        }
+      },
+      "sample": 1829
+    },
+    {
+      "product_id": "956339e0-b219-48a1-8351-d2ac66345e55",
+      "name": "Battal Big Size Basic Tişört Bisiklet Yaka T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 2967,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a00c388a00c66a00c388a00c8.webp",
+        "https://modayakamoz.com/orj/TY6a00c38a2f0b16a00c38a2f0b3.webp",
+        "https://modayakamoz.com/orj/TY6a00c38b6e0e76a00c38b6e0eb.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "956339e0-b219-48a1-8351-d2ac66345e55/front.jpg",
+          "sha256": "229d6e0ac12b8adac7508d353495fa520483b712ca593034337ab96ed4d25906",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-956339e0-b219-48a1-8351-d2ac66345e55/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-956339e0-b219-48a1-8351-d2ac66345e55/qa.json",
+          "sample": 1829
+        }
+      },
+      "sample": 1829
+    },
+    {
+      "product_id": "87621c10-09d5-4b8c-bce3-8aff1e74743f",
+      "name": "Dik Yaka Su İtici Şişme Kapitone Üç Cepli Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 3111,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad8a538c83fe6ad8a538c8401.webp",
+        "https://modayakamoz.com/orj/TY6ad8a539d38e16ad8a539d38e4.webp",
+        "https://modayakamoz.com/orj/TY6ad8a53ad40ee6ad8a53ad40f0.webp",
+        "https://modayakamoz.com/orj/TY6ad8a53bde0016ad8a53bde003.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "87621c10-09d5-4b8c-bce3-8aff1e74743f/front.jpg",
+          "sha256": "5c4e8e3214300e96d29e8e6397def1ee549561c9028813a47e14cfad6b28a258",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87621c10-09d5-4b8c-bce3-8aff1e74743f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87621c10-09d5-4b8c-bce3-8aff1e74743f/qa.json",
+          "sample": 1829
+        },
+        "back": {
+          "file": "87621c10-09d5-4b8c-bce3-8aff1e74743f/back.jpg",
+          "sha256": "4850898ac9638226f22e67ea789c76bae11733da688e772b03bc7fd6257b062f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87621c10-09d5-4b8c-bce3-8aff1e74743f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-87621c10-09d5-4b8c-bce3-8aff1e74743f/qa.json",
+          "sample": 1829
+        }
+      },
+      "sample": 1829
+    }
+  ]
+}
