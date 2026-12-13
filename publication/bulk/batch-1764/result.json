@@ -1,0 +1,31 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1764",
+  "published_at_utc": "2026-12-13T05:07:05.452292+00:00",
+  "products": [
+    {
+      "product_id": "8693cabe-7ed7-42ac-aa76-43c056308731",
+      "sample": 1764,
+      "name": "Uzun Kollu Asimetrik Yaka Detaylı Yırtmaçlı Uzun Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8693cabe-7ed7-42ac-aa76-43c056308731-front-6a0f5a62240e.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8693cabe-7ed7-42ac-aa76-43c056308731-back-e67e477bc2aa.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8693cabe-7ed7-42ac-aa76-43c056308731-size-chart-9bae14b2ae26.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "af83497e-61e8-47e3-84d3-a9e0b3478dc2",
+      "sample": 1764,
+      "name": "Madonna Yakalı Dantelli Şardonlu Dalgıç Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/af83497e-61e8-47e3-84d3-a9e0b3478dc2-front-925864419961.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/af83497e-61e8-47e3-84d3-a9e0b3478dc2-back-3a208d4c2509.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/af83497e-61e8-47e3-84d3-a9e0b3478dc2-model-2b90779cd793.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/af83497e-61e8-47e3-84d3-a9e0b3478dc2-size-chart-30e5593ca8ad.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
