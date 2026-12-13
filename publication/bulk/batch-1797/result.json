@@ -1,0 +1,50 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1797",
+  "published_at_utc": "2026-12-13T12:34:51.302222+00:00",
+  "products": [
+    {
+      "product_id": "db874dc0-1d51-4162-a5aa-eeada3554db5",
+      "sample": 1797,
+      "name": "Uzun Kollu Bisiklet Yakalı Desenli Vİskon Iki Iplik Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/db874dc0-1d51-4162-a5aa-eeada3554db5-front-7a46b1108f55.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/db874dc0-1d51-4162-a5aa-eeada3554db5-back-c03d2d8897c9.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/db874dc0-1d51-4162-a5aa-eeada3554db5-size-chart-bb740e954bb4.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "298031e1-ca30-45ea-bf14-316558edd8f0",
+      "sample": 1797,
+      "name": "Uzun Kollu Yuvarlak Yakalı Pulpayet Işlemeli Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/298031e1-ca30-45ea-bf14-316558edd8f0-front-39c923da4c19.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/298031e1-ca30-45ea-bf14-316558edd8f0-back-2d90b2d0c366.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/298031e1-ca30-45ea-bf14-316558edd8f0-size-chart-eb402a5b5bc2.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "67e516b1-7347-4b93-92a1-65cf8b4f7825",
+      "sample": 1797,
+      "name": "Tek Omuzdan Açık Askılı Uzun Kollu Yırtmaçlı Uzun Viskon Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/67e516b1-7347-4b93-92a1-65cf8b4f7825-size-chart-413d7de9e5e4.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "e1753462-ee62-481d-b2a0-5d1ee8bc0fb6",
+      "sample": 1797,
+      "name": "Yüksek Bel Lastikli Kot Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e1753462-ee62-481d-b2a0-5d1ee8bc0fb6-front-5d88dd1d7382.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e1753462-ee62-481d-b2a0-5d1ee8bc0fb6-back-cc8a7c60ad14.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e1753462-ee62-481d-b2a0-5d1ee8bc0fb6-size-chart-9d7ed1d3a655.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
