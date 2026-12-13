@@ -1,0 +1,58 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1799",
+  "published_at_utc": "2026-12-13T12:49:38.358733+00:00",
+  "products": [
+    {
+      "product_id": "13abb557-070d-45db-a45d-4c719a17010b",
+      "sample": 1799,
+      "name": "Süet Penye Yılbaşı Desenli Gömlek Yaka Düğmeli Pijama Takımı",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/13abb557-070d-45db-a45d-4c719a17010b-front-971cbf3ce163.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/13abb557-070d-45db-a45d-4c719a17010b-back-279bc6c0b451.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "20720a1b-5d71-46cf-8036-926733684575",
+      "sample": 1799,
+      "name": "Dik Yaka Fermuarlı İki Cepli Regular Fit Polar Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/20720a1b-5d71-46cf-8036-926733684575-front-171c588a88f4.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "22763c34-532a-4ba5-8998-9ebeb5caf5a8",
+      "sample": 1799,
+      "name": "Uzun Kollu V Yakalı Viskon Desenli Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/22763c34-532a-4ba5-8998-9ebeb5caf5a8-front-b0f674a86842.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/22763c34-532a-4ba5-8998-9ebeb5caf5a8-back-f78678c8d7f1.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "a3d11031-a553-4e52-a0c1-e077a4933f71",
+      "sample": 1799,
+      "name": "Süet Penye Ayıcık Desenli Ekose Gömlek Yaka Düğmeli Pijama Takımı",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a3d11031-a553-4e52-a0c1-e077a4933f71-front-2464a419c058.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a3d11031-a553-4e52-a0c1-e077a4933f71-model-78fffae68781.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "60aa38fb-df3b-4faf-8578-7126701417cd",
+      "sample": 1799,
+      "name": "Yüksek Bel Desenli Dalgıç Tayt Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/60aa38fb-df3b-4faf-8578-7126701417cd-front-979e7fffeba7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/60aa38fb-df3b-4faf-8578-7126701417cd-back-6892e2db1fb2.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/60aa38fb-df3b-4faf-8578-7126701417cd-size-chart-bded69e64cf2.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
