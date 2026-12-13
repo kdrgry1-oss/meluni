@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1790",
+  "created_at": "2026-12-13T10:48:10.794249+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3edcf0b0-8835-479e-8f11-7a689eba186e",
+      "name": "Uzun Kollu Yuvarlak Yakalı Pulpayet Işlemeli Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 235,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-195452-1-f2fe76e08d06.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195452-7014283d44880e2f.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195452-3f82838f8eb6f74c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195452-76217c2a84249d8e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195452-500708d8f63439e0.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195452-d476c4582fee9bb9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195452-7f6620c44dae49d5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-195452-476c3afc2b15a230.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-195452-476c3afc2b15a230.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "3edcf0b0-8835-479e-8f11-7a689eba186e/front.jpg",
+          "sha256": "b3f5819b3ff9cb9a500f080c3b2fdb217493b6664d2b7c7bb92123468216b8ba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3edcf0b0-8835-479e-8f11-7a689eba186e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3edcf0b0-8835-479e-8f11-7a689eba186e/qa.json",
+          "sample": 1790
+        },
+        "back": {
+          "file": "3edcf0b0-8835-479e-8f11-7a689eba186e/back.jpg",
+          "sha256": "49d9ab2ff3437bbc475e6279d4eb6d0094fe7339f3d3cd3e5ed6f745ca60df25",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3edcf0b0-8835-479e-8f11-7a689eba186e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3edcf0b0-8835-479e-8f11-7a689eba186e/qa.json",
+          "sample": 1790
+        },
+        "size_chart": {
+          "file": "3edcf0b0-8835-479e-8f11-7a689eba186e/size-chart.jpg",
+          "sha256": "5e5d617fac30dbc17d726f01eb3a79ecc350f4dc24ef349ee7ddb0b0692247cf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3edcf0b0-8835-479e-8f11-7a689eba186e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3edcf0b0-8835-479e-8f11-7a689eba186e/qa.json",
+          "sample": 1790
+        }
+      },
+      "sample": 1790
+    },
+    {
+      "product_id": "045ce085-8391-46fa-af1b-dc49902b5cd4",
+      "name": "Uzun Kollu Balıçı Yakalı Tül Detaylı Kısa Sandy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 126,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193606-1-52e65af4efba.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193606-44b23e298d692276.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193606-461286286afd9989.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193606-48dfaa69b26962fc.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "045ce085-8391-46fa-af1b-dc49902b5cd4/front.jpg",
+          "sha256": "d0145a1273fedd7abd9589dc383c73e5400e675f052941fbda8ab5ad96092fd7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-045ce085-8391-46fa-af1b-dc49902b5cd4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-045ce085-8391-46fa-af1b-dc49902b5cd4/qa.json",
+          "sample": 1790
+        },
+        "fashion_model": {
+          "file": "045ce085-8391-46fa-af1b-dc49902b5cd4/model.jpg",
+          "sha256": "fa71c04dd5b0cce1dbc1e89f4fe98c3f5be2b5650426de0062c49520dc1eae92",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-045ce085-8391-46fa-af1b-dc49902b5cd4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-045ce085-8391-46fa-af1b-dc49902b5cd4/qa.json",
+          "sample": 1790
+        }
+      },
+      "sample": 1790
+    }
+  ]
+}
