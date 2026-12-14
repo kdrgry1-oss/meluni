@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1861",
+  "created_at": "2026-12-14T01:53:48.459932+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d36f9b93-ebc5-4932-a969-e7714342f5c1",
+      "name": "Sevimli Kedi Cep Baskılı Tişört Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5979,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f498d58acbc69f498d58acbd.webp",
+        "https://modayakamoz.com/orj/TY69f498d6d77cc69f498d6d77ce.webp",
+        "https://modayakamoz.com/orj/TY69f498d81479169f498d814799.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d36f9b93-ebc5-4932-a969-e7714342f5c1/front.jpg",
+          "sha256": "90bb8313d0755e170d15ed31cbdf1e2786697dc0e820d5d73a29e2156e41413e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d36f9b93-ebc5-4932-a969-e7714342f5c1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d36f9b93-ebc5-4932-a969-e7714342f5c1/qa.json",
+          "sample": 1861
+        }
+      },
+      "sample": 1861
+    },
+    {
+      "product_id": "5369d88d-fd52-41c0-9788-e46b381e7393",
+      "name": "T-Shirt Kısa Kol Bisiklet Yaka Ay Yıldız Bayrak Baskılı Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 5832,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69cd27c5e707269cd27c5e7074.webp",
+        "https://modayakamoz.com/orj/TY69cd27c715e8369cd27c715e86.webp",
+        "https://modayakamoz.com/orj/TY69cd27c81d92669cd27c81d928.webp",
+        "https://modayakamoz.com/orj/TY69cd27c92d65169cd27c92d652.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "5369d88d-fd52-41c0-9788-e46b381e7393/front.jpg",
+          "sha256": "6fbb30a3fc752bb52a598d8d13b087f6fe8b9774572319734a1b44a8bf2256c0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5369d88d-fd52-41c0-9788-e46b381e7393/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5369d88d-fd52-41c0-9788-e46b381e7393/qa.json",
+          "sample": 1861
+        }
+      },
+      "sample": 1861
+    }
+  ]
+}
