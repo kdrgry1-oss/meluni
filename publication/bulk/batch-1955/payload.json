@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1955",
+  "created_at": "2026-12-14T07:45:21.828538+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "65c6cb67-971b-4d0a-af0a-8084abc89987",
+      "name": "Baskılı Kapüşonlu Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY65d4b049837c665d4b049837c8.webp",
+        "https://modayakamoz.com/orj/TY65d4b04c0cace65d4b04c0cad1.webp",
+        "https://modayakamoz.com/orj/TY65d4b04d635e865d4b04d635e9.webp",
+        "https://modayakamoz.com/orj/TY65d4b04fe991565d4b04fe9917.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "65c6cb67-971b-4d0a-af0a-8084abc89987/front.jpg",
+          "sha256": "ffb88638386c22a8590d7f29adbdb824862406b120c9c9723b81201538cf7574",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65c6cb67-971b-4d0a-af0a-8084abc89987/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65c6cb67-971b-4d0a-af0a-8084abc89987/qa.json",
+          "sample": 1955
+        },
+        "back": {
+          "file": "65c6cb67-971b-4d0a-af0a-8084abc89987/back.jpg",
+          "sha256": "8500f9ceeff3224f6e8518582bcb461e96a256b0aeea2d3c85eeab5d601dde54",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65c6cb67-971b-4d0a-af0a-8084abc89987/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65c6cb67-971b-4d0a-af0a-8084abc89987/qa.json",
+          "sample": 1955
+        },
+        "fashion_model": {
+          "file": "65c6cb67-971b-4d0a-af0a-8084abc89987/model.jpg",
+          "sha256": "526abee1b8d8b799d76d2599636ed6c3ed4d4e3517d980c4b7ddbebbb70db8d4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65c6cb67-971b-4d0a-af0a-8084abc89987/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-65c6cb67-971b-4d0a-af0a-8084abc89987/qa.json",
+          "sample": 1955
+        }
+      },
+      "sample": 1955
+    }
+  ]
+}
