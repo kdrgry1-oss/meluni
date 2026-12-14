@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2070",
+  "published_at_utc": "2026-12-14T21:53:45.137700+00:00",
+  "products": [
+    {
+      "product_id": "6730c7d1-b3b0-4de5-9b0f-3b1857c27d8c",
+      "sample": 2070,
+      "name": "Askılı V Yakalı Dantel Süprem Mini Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/6730c7d1-b3b0-4de5-9b0f-3b1857c27d8c-size-chart-458f236c4963.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09",
+      "sample": 2070,
+      "name": "Uzun Kollu V Yakalı Kaşkorse Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-size-chart-a2bf9a92cd19.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-front-cf763d96c8ff.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-back-ee3a71a0e996.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-model-b6735c4515f8.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "5b713ccd-0d46-4881-b51f-ea975ce3d094",
+      "sample": 2070,
+      "name": "Uzun Kollu Yuvarlak Yaka Mini Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-front-b21159f743e1.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-back-f85eb8c9496d.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-model-9f2a83c0d681.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-size-chart-146f890e0ac9.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
