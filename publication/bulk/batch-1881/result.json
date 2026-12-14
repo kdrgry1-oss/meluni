@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1881",
+  "published_at_utc": "2026-12-14T03:41:04.320420+00:00",
+  "products": [
+    {
+      "product_id": "b2161358-4e4e-4cdb-b3c9-5c370d5f5e34",
+      "sample": 1881,
+      "name": "Ip Askılı V Yakalı Düğmeli Desenli Kısa Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b2161358-4e4e-4cdb-b3c9-5c370d5f5e34-front-67015e60089e.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b2161358-4e4e-4cdb-b3c9-5c370d5f5e34-back-096beb5d5a9f.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "8c05460d-df4c-490a-842d-fe0c43059384",
+      "sample": 1881,
+      "name": "Polar – Dik Yaka Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8c05460d-df4c-490a-842d-fe0c43059384-front-f23e153452af.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
