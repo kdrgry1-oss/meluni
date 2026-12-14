@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2051",
+  "created_at": "2026-12-14T19:19:40.524610+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2eecbbef-eac4-4085-81e9-3aa777d82506",
+      "name": "Uzun Kollu Nope Baskılı Beli Ribanalı Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 77,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/fd03f0f23ee2e3909dc8.jpeg",
+        "https://modayakamoz.com/orj/e56c6ed9a6715d114950.jpeg",
+        "https://modayakamoz.com/orj/683df59145d58352217b.jpeg",
+        "https://modayakamoz.com/orj/aeca4576f901d60e5a10.jpeg",
+        "https://modayakamoz.com/orj/288193d3b781199d1581.jpeg",
+        {
+          "id": "f0056886-c0cc-43c6-8f84-2285b388666c",
+          "url": "https://cdn.meluni.com.tr/ai-products/6aa9c402-074b-46d6-84b2-427fefcfea5b-olcu-oto-c4682214.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:23:51.499822+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/288193d3b781199d1581.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "2eecbbef-eac4-4085-81e9-3aa777d82506/front.jpg",
+          "sha256": "097dcf713eea4c417981272628d56b91c76bb0e8c69884ea2ad877bb88da377f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2eecbbef-eac4-4085-81e9-3aa777d82506/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2eecbbef-eac4-4085-81e9-3aa777d82506/qa.json",
+          "sample": 2051
+        },
+        "size_chart": {
+          "file": "2eecbbef-eac4-4085-81e9-3aa777d82506/size-chart.jpg",
+          "sha256": "a411fc42fd8c3912ea0219d44391e4a9349d169c12a42e8b0494c6c9059461fc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2eecbbef-eac4-4085-81e9-3aa777d82506/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2eecbbef-eac4-4085-81e9-3aa777d82506/qa.json",
+          "sample": 2051
+        }
+      },
+      "sample": 2051,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "f0056886-c0cc-43c6-8f84-2285b388666c",
+          "url": "https://cdn.meluni.com.tr/ai-products/6aa9c402-074b-46d6-84b2-427fefcfea5b-olcu-oto-c4682214.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:23:51.499822+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "bda2c066-1317-4c22-8b8e-bdfd5f76b2b8",
+      "name": "Ip Askılı V Yakalı Arkadan Çapraz Detaylı Yırtmaçlı Uzun Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 27,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e2965d48d8aa5babf5e0.jpeg",
+        "https://modayakamoz.com/orj/a8adb0a869d0ad9ce902.jpeg",
+        {
+          "id": "b591d843-2726-4568-b55a-46dfb2c672f4",
+          "url": "https://cdn.meluni.com.tr/ai-products/542335a0-a73e-4168-b805-a84c53249bdc-olcu-oto-e33123a8.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:24:06.906044+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "bda2c066-1317-4c22-8b8e-bdfd5f76b2b8/front.jpg",
+          "sha256": "781ee6fba2ba62141de3ad65c0b236cb1bbcaf4598c6bb97da224082714d84a4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bda2c066-1317-4c22-8b8e-bdfd5f76b2b8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bda2c066-1317-4c22-8b8e-bdfd5f76b2b8/qa.json",
+          "sample": 2051
+        }
+      },
+      "sample": 2051,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "b591d843-2726-4568-b55a-46dfb2c672f4",
+        "url": "https://cdn.meluni.com.tr/ai-products/542335a0-a73e-4168-b805-a84c53249bdc-olcu-oto-e33123a8.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-09T05:24:06.906044+00:00"
+      }
+    }
+  ]
+}
