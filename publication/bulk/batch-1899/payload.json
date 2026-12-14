@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1899",
+  "created_at": "2026-12-14T05:01:52.714532+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1c2ebe76-bb45-49f9-ba8f-7ddb9eca9875",
+      "name": "Kışlık Bisiklet Yaka Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 248,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66ff0a7957bce66ff0a7957bd0.png",
+        "https://modayakamoz.com/orj/TY66ff0a7bc9b6366ff0a7bc9b66.png",
+        "https://modayakamoz.com/orj/TY66ff0a7f4cdf866ff0a7f4cdf9.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "back": {
+          "file": "1c2ebe76-bb45-49f9-ba8f-7ddb9eca9875/back.jpg",
+          "sha256": "03686feea4829876f0fa7164da2a93d89724686f9ea32a41f6039ad5bc403c15",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c2ebe76-bb45-49f9-ba8f-7ddb9eca9875/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1c2ebe76-bb45-49f9-ba8f-7ddb9eca9875/qa.json",
+          "sample": 1899
+        }
+      },
+      "sample": 1899
+    }
+  ]
+}
