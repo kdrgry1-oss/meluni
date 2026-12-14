@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1863",
+  "created_at": "2026-12-14T02:03:45.921056+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0",
+      "name": "3 İplik Şardonsuz Cepli Lastikli Bağcıklı Regular Fit Şort",
+      "active_at_poll": true,
+      "stock_at_poll": 4795,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a4fdd8f415796a4fdd8f4157c.webp",
+        "https://modayakamoz.com/orj/TY6a4fdd9093a206a4fdd9093a22.webp",
+        "https://modayakamoz.com/orj/TY6a4fdd9162e986a4fdd9162e9b.webp",
+        "https://modayakamoz.com/orj/TY6a4fdd924942d6a4fdd924942f.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/front.jpg",
+          "sha256": "7ad616cb57b77fe796450be0d57c43adc30930dda6be38510263a963d76aaf22",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/qa.json",
+          "sample": 1863
+        },
+        "back": {
+          "file": "aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/back.jpg",
+          "sha256": "e22dc5a58ff27b305735b54e1ccaf8530d7c09d5acd01db6d0266951e5a9b5c4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/qa.json",
+          "sample": 1863
+        },
+        "fashion_model": {
+          "file": "aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/model.jpg",
+          "sha256": "29c8a9ce5eaa94dc69c6ce3e6ca46cb84603f159d9d86ebbfc8543e762cbc714",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aa2dc5dc-45aa-4ae5-9600-4573bd43b4e0/qa.json",
+          "sample": 1863
+        }
+      },
+      "sample": 1863
+    },
+    {
+      "product_id": "0789d249-daf3-4cd5-ae1d-02e8038d8db6",
+      "name": "Uzun Kollu Fermuarlı Pul Payetli Viskon Iki Iplik Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 78,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6730cb5a54f8e0eb48df.jpeg",
+        "https://modayakamoz.com/orj/4de907f6da8eed9510d0.jpeg",
+        "https://modayakamoz.com/orj/bb7beceb0c0c95fd0232.jpeg",
+        "https://modayakamoz.com/orj/eee3b7930c0f58365425.jpeg",
+        "https://modayakamoz.com/orj/f43f908ce37ea78ed1db.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0789d249-daf3-4cd5-ae1d-02e8038d8db6/front.jpg",
+          "sha256": "f57cf3672b25b4a6434022fd701e3c66528b142c9ef53c68a773cef26eac94fa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0789d249-daf3-4cd5-ae1d-02e8038d8db6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0789d249-daf3-4cd5-ae1d-02e8038d8db6/qa.json",
+          "sample": 1863
+        }
+      },
+      "sample": 1863
+    },
+    {
+      "product_id": "66b9cc82-9ec6-4acb-b966-edbf0eeec6d2",
+      "name": "2li Polo Yaka Pike Düğmeli Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 2976,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a2c4500b32ec6a2c4500b32ee.webp",
+        "https://modayakamoz.com/orj/TY6a2c4502770c56a2c4502770c8.webp",
+        "https://modayakamoz.com/orj/TY6a2c4503c83326a2c4503c8335.webp",
+        "https://modayakamoz.com/orj/TY6a2c450568c1c6a2c450568c1f.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "66b9cc82-9ec6-4acb-b966-edbf0eeec6d2/front.jpg",
+          "sha256": "7bba3c32e2a713fa80d9c051b06413c9f0521398ad6412a09da7031846be828d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66b9cc82-9ec6-4acb-b966-edbf0eeec6d2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66b9cc82-9ec6-4acb-b966-edbf0eeec6d2/qa.json",
+          "sample": 1863
+        },
+        "fashion_model": {
+          "file": "66b9cc82-9ec6-4acb-b966-edbf0eeec6d2/model.jpg",
+          "sha256": "034efd2e870188f108eeddf8bc9944376f137db4005b097cdec2a1424ce5585e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66b9cc82-9ec6-4acb-b966-edbf0eeec6d2/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66b9cc82-9ec6-4acb-b966-edbf0eeec6d2/qa.json",
+          "sample": 1863
+        }
+      },
+      "sample": 1863
+    }
+  ]
+}
