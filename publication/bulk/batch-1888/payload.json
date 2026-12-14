@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1888",
+  "created_at": "2026-12-14T04:12:21.038170+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0df01d55-fdd6-492e-adbd-55252ec28440",
+      "name": "Minimal Geyik Logolu Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f1fcb2a8e5e69f1fcb2a8e60.webp",
+        "https://modayakamoz.com/orj/TY69f1fcb3a584d69f1fcb3a584f.webp",
+        "https://modayakamoz.com/orj/TY69f1fcb48a08f69f1fcb48a093.webp",
+        "https://modayakamoz.com/orj/TY69f1fcb5a2c9569f1fcb5a2c98.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0df01d55-fdd6-492e-adbd-55252ec28440/front.jpg",
+          "sha256": "97634d5d62ee6e335b3427121c2ba01e52e8eb1e8a8b66677f0cfa77625815f8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0df01d55-fdd6-492e-adbd-55252ec28440/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0df01d55-fdd6-492e-adbd-55252ec28440/qa.json",
+          "sample": 1888
+        },
+        "fashion_model": {
+          "file": "0df01d55-fdd6-492e-adbd-55252ec28440/model.jpg",
+          "sha256": "7e29b7d085cb8c75994ccbd018d2daaf3ac1d748a29fd9094d94cc26822161b3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0df01d55-fdd6-492e-adbd-55252ec28440/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0df01d55-fdd6-492e-adbd-55252ec28440/qa.json",
+          "sample": 1888
+        }
+      },
+      "sample": 1888
+    }
+  ]
+}
