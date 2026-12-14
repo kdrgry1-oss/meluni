@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1846",
+  "created_at": "2026-12-14T00:58:27.873974+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b32a86d0-5394-41ce-80f1-11230fad01ef",
+      "name": "Uzun Kollu Madonna Dantel Yaka Yırtmaçlı Midi Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 146,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/172972-2026-01-19-05-33-47.jpg",
+        "https://modayakamoz.com/orj/172972-2025-12-15-11-26-48.jpg",
+        "https://modayakamoz.com/orj/172972-2025-12-15-11-26-39.jpg",
+        "https://modayakamoz.com/orj/172972-2025-12-15-11-26-44.jpg",
+        "https://modayakamoz.com/orj/172972-2025-12-15-11-27-20.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/172972-2025-12-15-11-27-20.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b32a86d0-5394-41ce-80f1-11230fad01ef/front.jpg",
+          "sha256": "3ec2c4fae7a4f1b488359242c6af096dd9070d95a8c1f2a051469e11e99ed89e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b32a86d0-5394-41ce-80f1-11230fad01ef/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b32a86d0-5394-41ce-80f1-11230fad01ef/qa.json",
+          "sample": 1846
+        },
+        "size_chart": {
+          "file": "b32a86d0-5394-41ce-80f1-11230fad01ef/size-chart.jpg",
+          "sha256": "4b2882dea9297185340faeedccae52b2b64944cb77adf6ccd014bf84de441c91",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b32a86d0-5394-41ce-80f1-11230fad01ef/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b32a86d0-5394-41ce-80f1-11230fad01ef/qa.json",
+          "sample": 1846
+        }
+      },
+      "sample": 1846
+    },
+    {
+      "product_id": "c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4",
+      "name": "Kısa Kollu V Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 47,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4-hd0-f903e4bf.jpg",
+        "https://cdn.meluni.com.tr/products/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4-hd1-3dce70a6.jpg",
+        "https://cdn.meluni.com.tr/products/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4-hd2-b516e586.jpg",
+        {
+          "id": "e6ebd5a8-8a29-4ec3-86de-4eac209c8911",
+          "url": "https://cdn.meluni.com.tr/ai-products/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4-olcu-oto-661da200.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:35:04.027522+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/model.jpg",
+          "sha256": "74d1fb0927d78152a752d1a095853e60e5f1e7bfe30875f5918fc3f499a604aa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/qa.json",
+          "sample": 1846
+        },
+        "size_chart": {
+          "file": "c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/size-chart.jpg",
+          "sha256": "8c134d4ba4cb96a6bff6e72beca8849d89e0de580ea28f8c0a0856c01b4e38bf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4/qa.json",
+          "sample": 1846
+        }
+      },
+      "sample": 1846,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "e6ebd5a8-8a29-4ec3-86de-4eac209c8911",
+          "url": "https://cdn.meluni.com.tr/ai-products/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4-olcu-oto-661da200.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:35:04.027522+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
+    }
+  ]
+}
