@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1910",
+  "published_at_utc": "2026-12-14T05:57:42.805543+00:00",
+  "products": [
+    {
+      "product_id": "42056b5c-64e4-4905-a9d0-9080cd9d7248",
+      "sample": 1910,
+      "name": "Üç İplik Doktor Yok Mu Sivrisinek Baskılı Kapüşonlu Cepli Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/42056b5c-64e4-4905-a9d0-9080cd9d7248-front-62f7f522a1ad.jpg"
+      },
+      "gallery_image_count": 2
+    },
+    {
+      "product_id": "eb0625fc-729f-4d7e-a797-4dd3973ae611",
+      "sample": 1910,
+      "name": "Fitilli Kadife Düğmeli Cepli Oversize Gömlek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/eb0625fc-729f-4d7e-a797-4dd3973ae611-front-2021bc871664.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/eb0625fc-729f-4d7e-a797-4dd3973ae611-back-c164f1f14cc2.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/eb0625fc-729f-4d7e-a797-4dd3973ae611-model-fbf70e683e38.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
