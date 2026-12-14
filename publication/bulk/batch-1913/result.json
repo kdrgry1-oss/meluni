@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1913",
+  "published_at_utc": "2026-12-14T06:09:09.490554+00:00",
+  "products": [
+    {
+      "product_id": "5e90468b-be14-4733-980e-556db69ba510",
+      "sample": 1913,
+      "name": "Fitilli Kadife Beli Lastikli Cepli Pantalon Eşofman",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-front-88eea6295ef4.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-back-605b8a8c3e7e.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "5985931a-b736-45cd-a6f1-e4f99464f897",
+      "sample": 1913,
+      "name": "Nihilist Penguen Temalı Oversize Bisiklet Yaka Tişört",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5985931a-b736-45cd-a6f1-e4f99464f897-front-0cef11764244.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5985931a-b736-45cd-a6f1-e4f99464f897-back-a31ddc9aff2e.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
