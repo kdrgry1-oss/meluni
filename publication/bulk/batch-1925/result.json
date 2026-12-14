@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1925",
+  "published_at_utc": "2026-12-14T06:35:55.905120+00:00",
+  "products": [
+    {
+      "product_id": "48e295db-241b-44bc-b0ad-a74c129917fc",
+      "sample": 1925,
+      "name": "Omuzlardan Açık Askılı Yırtmaçlı Desenli Uzun Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/48e295db-241b-44bc-b0ad-a74c129917fc-front-9d46d07daf2c.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/48e295db-241b-44bc-b0ad-a74c129917fc-size-chart-5a9fd2ea3669.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "3fb2b3b1-d3f0-48e5-89cf-4ff73c4e398e",
+      "sample": 1925,
+      "name": "Köpek Figürlü Minimal Baskılı Tişört Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3fb2b3b1-d3f0-48e5-89cf-4ff73c4e398e-front-d2a7bf7e6445.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
