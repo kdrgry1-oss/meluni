@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1990",
+  "published_at_utc": "2026-12-14T09:43:43.511531+00:00",
+  "products": [
+    {
+      "product_id": "c7a64fc3-9de1-41a6-b991-313d16e95115",
+      "sample": 1990,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c7a64fc3-9de1-41a6-b991-313d16e95115-front-78f7b25c65f2.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c7a64fc3-9de1-41a6-b991-313d16e95115-back-53a835b4ff6c.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "8f9fe353-503b-46c4-9166-6042d0054e21",
+      "sample": 1990,
+      "name": "Kısa Kollu V Yakalı Desenli Süprem Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8f9fe353-503b-46c4-9166-6042d0054e21-size-chart-af6f9abbb244.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
