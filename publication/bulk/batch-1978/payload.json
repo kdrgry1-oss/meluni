@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1978",
+  "created_at": "2026-12-14T08:54:44.562811+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b4363c59-b274-4082-805f-c80bdc8bb84f",
+      "name": "Motosiklet Baskılı Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f498af0181c69f498af0181f.webp",
+        "https://modayakamoz.com/orj/TY69f498b07a44569f498b07a447.webp",
+        "https://modayakamoz.com/orj/TY69f498b1f10b169f498b1f10b4.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b4363c59-b274-4082-805f-c80bdc8bb84f/front.jpg",
+          "sha256": "6bdbe16f56797c31482e0ed72c44b421a575dbe61a16d58cc6cceee8fe93920a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4363c59-b274-4082-805f-c80bdc8bb84f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4363c59-b274-4082-805f-c80bdc8bb84f/qa.json",
+          "sample": 1978
+        },
+        "fashion_model": {
+          "file": "b4363c59-b274-4082-805f-c80bdc8bb84f/model.jpg",
+          "sha256": "55a2763d25ab3774f820e4da74aa02e8428c3637c837674ff3a4960b3ebeb569",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4363c59-b274-4082-805f-c80bdc8bb84f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4363c59-b274-4082-805f-c80bdc8bb84f/qa.json",
+          "sample": 1978
+        }
+      },
+      "sample": 1978
+    }
+  ]
+}
