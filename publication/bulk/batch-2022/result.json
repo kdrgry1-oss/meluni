@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2022",
+  "published_at_utc": "2026-12-14T12:45:37.921478+00:00",
+  "products": [
+    {
+      "product_id": "84755990-79df-4e2c-8151-07a7ea0cf872",
+      "sample": 2022,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/84755990-79df-4e2c-8151-07a7ea0cf872-front-5f6a0b6b006b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/84755990-79df-4e2c-8151-07a7ea0cf872-back-14d20a526313.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/84755990-79df-4e2c-8151-07a7ea0cf872-model-38c61a4d3872.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "9ca115bc-24a2-4451-8237-4112282ccf28",
+      "sample": 2022,
+      "name": "Tek Askılı Şerit Detaylı Düğmeli Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9ca115bc-24a2-4451-8237-4112282ccf28-front-0415644ed90b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/9ca115bc-24a2-4451-8237-4112282ccf28-model-8a19ed5c2bc0.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
