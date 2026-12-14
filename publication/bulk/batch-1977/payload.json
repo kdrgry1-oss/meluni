@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1977",
+  "created_at": "2026-12-14T08:48:40.803011+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b36033b9-e3e3-41ca-af5a-6b1d47372911",
+      "name": "Minimal Kedi Çizim Baskılı Tişört Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5982,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f33919858d269f33919858d4.webp",
+        "https://modayakamoz.com/orj/TY69f3391bbfcd969f3391bbfcdb.webp",
+        "https://modayakamoz.com/orj/TY69f3391e7dbef69f3391e7dbf2.webp",
+        "https://modayakamoz.com/orj/TY69f33921176cf69f33921176d1.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b36033b9-e3e3-41ca-af5a-6b1d47372911/front.jpg",
+          "sha256": "52661e24cbeda15ca236e340c7623e62b0a587cb8b2732de9cfccd91fad525cf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b36033b9-e3e3-41ca-af5a-6b1d47372911/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b36033b9-e3e3-41ca-af5a-6b1d47372911/qa.json",
+          "sample": 1977
+        }
+      },
+      "sample": 1977
+    }
+  ]
+}
