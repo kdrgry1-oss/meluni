@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2074",
+  "created_at": "2026-12-14T22:14:30.057754+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b5ea713d-c217-4ed6-903f-5bd6032d6906",
+      "name": "Askılı Kruvaze Yakalı Kemersiz Çizgili Dalgıç Midi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 85,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/27fd72b069ee176b661a.jpeg",
+        "https://modayakamoz.com/orj/684a6f75b481ca9ffd99.jpeg",
+        "https://modayakamoz.com/orj/aa3559b7076bf86c451d.jpeg",
+        "https://modayakamoz.com/orj/10e290374a86414eb817.jpeg",
+        {
+          "id": "89d63bfc-41b1-47c2-952c-43f905a8ddb4",
+          "url": "https://cdn.meluni.com.tr/ai-products/c21f8c55-df28-46d0-86f1-7f4bd0bc6812-olcu-oto-3f8a0ba7.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:24:19.312938+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "b5ea713d-c217-4ed6-903f-5bd6032d6906/size-chart.jpg",
+          "sha256": "8e8bff3ed1cbf2941f8f667aa335f7e355699d83a44bd203ca8cf267cd551cf0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5ea713d-c217-4ed6-903f-5bd6032d6906/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5ea713d-c217-4ed6-903f-5bd6032d6906/qa.json",
+          "sample": 2074
+        }
+      },
+      "sample": 2074,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/10e290374a86414eb817.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "89d63bfc-41b1-47c2-952c-43f905a8ddb4",
+          "url": "https://cdn.meluni.com.tr/ai-products/c21f8c55-df28-46d0-86f1-7f4bd0bc6812-olcu-oto-3f8a0ba7.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:24:19.312938+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
