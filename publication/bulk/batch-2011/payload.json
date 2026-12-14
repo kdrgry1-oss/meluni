@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2011",
+  "created_at": "2026-12-14T11:38:51.394413+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c9c80104-dbbe-49df-af82-4fa7805362ca",
+      "name": "3 İplik Pamuklu Kapüşonlu Baskılı Hoodie SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 388,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69d29144bd46769d29144bd46a.webp",
+        "https://modayakamoz.com/orj/TY69d2914a92db569d2914a92db7.webp",
+        "https://modayakamoz.com/orj/TY69d2914d3cae069d2914d3cae4.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "back": {
+          "file": "c9c80104-dbbe-49df-af82-4fa7805362ca/back.jpg",
+          "sha256": "4b498fcaf95ec12ad17a3e17a4c6087733098803809d5158b11f9faf73c1c2ac",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c9c80104-dbbe-49df-af82-4fa7805362ca/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c9c80104-dbbe-49df-af82-4fa7805362ca/qa.json",
+          "sample": 2011
+        }
+      },
+      "sample": 2011
+    },
+    {
+      "product_id": "6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8",
+      "name": "Kısa Kollu V Yakalı Kısa Puantıyeli Şifon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 23,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/4aa5b5704495c7458232.jpeg",
+        "https://modayakamoz.com/orj/de79a2e1860281dcb588.jpeg",
+        "https://modayakamoz.com/orj/1bb4ac5e0e6aa171934d.jpeg",
+        {
+          "id": "82697c62-3896-48d1-a06b-1da34bee8af1",
+          "url": "https://cdn.meluni.com.tr/ai-products/6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8-olcu-oto-5170b910.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-14T05:20:14.016317+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8/front.jpg",
+          "sha256": "448a3c1f3b75cce2cb39b8125c3197aab89bd274f899029a5c813a66688feecb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8/qa.json",
+          "sample": 2011
+        },
+        "fashion_model": {
+          "file": "6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8/model.jpg",
+          "sha256": "d150d3daebe7a3e191cda94225072bc1b69c15cdebdca7d5f279fcb83c919098",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8/qa.json",
+          "sample": 2011
+        }
+      },
+      "sample": 2011,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "82697c62-3896-48d1-a06b-1da34bee8af1",
+        "url": "https://cdn.meluni.com.tr/ai-products/6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8-olcu-oto-5170b910.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-14T05:20:14.016317+00:00"
+      }
+    },
+    {
+      "product_id": "7341690c-7006-40f7-881b-6c76cbf1033f",
+      "name": "Kısa Kollu V Yakalı Sandy Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 73,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6953c2793e2ab816bf6a.jpeg",
+        "https://modayakamoz.com/orj/189c396d1964b9ac55b0.jpeg",
+        "https://modayakamoz.com/orj/2d8aaf9b3c59e17c234b.jpeg",
+        {
+          "id": "1694a334-3591-4753-8ebf-5c4f35e49ae1",
+          "url": "https://cdn.meluni.com.tr/ai-products/7341690c-7006-40f7-881b-6c76cbf1033f-olcu-oto-17a33944.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:22:09.109060+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "7341690c-7006-40f7-881b-6c76cbf1033f/model.jpg",
+          "sha256": "fe6b3aaf7ec8f2dc6979a5470d5eececcff25b02c1abb0b8280d80e93517c480",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7341690c-7006-40f7-881b-6c76cbf1033f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7341690c-7006-40f7-881b-6c76cbf1033f/qa.json",
+          "sample": 2011
+        }
+      },
+      "sample": 2011,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "1694a334-3591-4753-8ebf-5c4f35e49ae1",
+        "url": "https://cdn.meluni.com.tr/ai-products/7341690c-7006-40f7-881b-6c76cbf1033f-olcu-oto-17a33944.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-31T05:22:09.109060+00:00"
+      }
+    },
+    {
+      "product_id": "7168e46c-893d-42c8-b5e3-e4be6d3c4dc2",
+      "name": "Kısa Kollu Yakalı Düğmeli Bürümcük Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 120,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/7168e46c-893d-42c8-b5e3-e4be6d3c4dc2/7168e46c-893d-42c8-b5e3-e4be6d3c4dc2-hd0-9d41a5ff.jpg",
+        "https://cdn.meluni.com.tr/products/7168e46c-893d-42c8-b5e3-e4be6d3c4dc2/7168e46c-893d-42c8-b5e3-e4be6d3c4dc2-hd1-50abf0dd.jpg",
+        "https://cdn.meluni.com.tr/products/7168e46c-893d-42c8-b5e3-e4be6d3c4dc2/7168e46c-893d-42c8-b5e3-e4be6d3c4dc2-hd2-12eac572.jpg",
+        {
+          "id": "92ec40c0-22fc-43cc-895d-311348a6ac27",
+          "url": "https://cdn.meluni.com.tr/ai-products/b25bdabd-94c3-42a6-96f8-ca7eccba4259-olcu-oto-f5b9d931.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:28:24.831772+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "7168e46c-893d-42c8-b5e3-e4be6d3c4dc2/model.jpg",
+          "sha256": "fd5874ebdf7a234d7f6c3878c18c8ed3d2001de0583a3526799e3bc41792ee8a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7168e46c-893d-42c8-b5e3-e4be6d3c4dc2/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7168e46c-893d-42c8-b5e3-e4be6d3c4dc2/qa.json",
+          "sample": 2011
+        }
+      },
+      "sample": 2011,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "92ec40c0-22fc-43cc-895d-311348a6ac27",
+        "url": "https://cdn.meluni.com.tr/ai-products/b25bdabd-94c3-42a6-96f8-ca7eccba4259-olcu-oto-f5b9d931.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-16T00:28:24.831772+00:00"
+      }
+    },
+    {
+      "product_id": "05aa8b86-cf6b-4c86-aa10-46b5696ba015",
+      "name": "Kısa Kollu Yakalı Düğmeli Midi Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 29,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/b4fde135b4cc3a5845e2.jpeg",
+        "https://modayakamoz.com/orj/ce9ea22ac1da2abf756c.jpeg",
+        "https://modayakamoz.com/orj/cdfe91a8d3c79f652f35.jpeg",
+        {
+          "id": "763b307c-568d-47e3-b0df-a010c16fa1d2",
+          "url": "https://cdn.meluni.com.tr/ai-products/05aa8b86-cf6b-4c86-aa10-46b5696ba015-olcu-oto-bdb2308d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:19:07.144901+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "05aa8b86-cf6b-4c86-aa10-46b5696ba015/front.jpg",
+          "sha256": "6f62975385afbedc43cb9edcd3f981d097c76009b345ba38e13204f7776def87",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05aa8b86-cf6b-4c86-aa10-46b5696ba015/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05aa8b86-cf6b-4c86-aa10-46b5696ba015/qa.json",
+          "sample": 2011
+        },
+        "back": {
+          "file": "05aa8b86-cf6b-4c86-aa10-46b5696ba015/back.jpg",
+          "sha256": "eed562e1bd67b860f2034a89545e831cd7b8965b854af41cd10b734a6a3b8246",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05aa8b86-cf6b-4c86-aa10-46b5696ba015/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05aa8b86-cf6b-4c86-aa10-46b5696ba015/qa.json",
+          "sample": 2011
+        },
+        "fashion_model": {
+          "file": "05aa8b86-cf6b-4c86-aa10-46b5696ba015/model.jpg",
+          "sha256": "e9d2cd58e553681a47b6595b85bafc035096043df4d7d38641d130786da456a9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05aa8b86-cf6b-4c86-aa10-46b5696ba015/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-05aa8b86-cf6b-4c86-aa10-46b5696ba015/qa.json",
+          "sample": 2011
+        }
+      },
+      "sample": 2011,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "763b307c-568d-47e3-b0df-a010c16fa1d2",
+        "url": "https://cdn.meluni.com.tr/ai-products/05aa8b86-cf6b-4c86-aa10-46b5696ba015-olcu-oto-bdb2308d.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-24T05:19:07.144901+00:00"
+      }
+    }
+  ]
+}
