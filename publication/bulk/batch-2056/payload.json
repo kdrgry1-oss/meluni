@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2056",
+  "created_at": "2026-12-14T20:00:05.350862+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7de4fcc4-3e0c-41eb-9f7d-d65c39cf3d41",
+      "name": "Yuvarlak Yakalı Viskon Atlet ve File Detaylı Uzun Kollu Ikilı Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 114,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/7de4fcc4-3e0c-41eb-9f7d-d65c39cf3d41-front-e910cc9d06b8.jpg",
+        "https://cdn.meluni.com.tr/ai-products/7de4fcc4-3e0c-41eb-9f7d-d65c39cf3d41-back-e834ebdc136a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/7de4fcc4-3e0c-41eb-9f7d-d65c39cf3d41-model-faa986ccc832.jpg",
+        "https://modayakamoz.com/orj/janes-192768-1-1bf0191cb7.jpg",
+        "https://modayakamoz.com/orj/janes-192768-2-909a384997.jpg",
+        "https://modayakamoz.com/orj/janes-192768-3-5838c7248c.jpg",
+        "https://modayakamoz.com/orj/janes-192768-4-ed0cb0e3c8.jpg",
+        "https://modayakamoz.com/orj/janes-192768-6-f6ed8bfd0b.jpg",
+        "https://modayakamoz.com/orj/janes-192768-8-d7d6f70c86.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192768-8-d7d6f70c86.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "7de4fcc4-3e0c-41eb-9f7d-d65c39cf3d41/size-chart.jpg",
+          "sha256": "388f1c9c9cfd44f070bb7305a07bcf7b32e63d549a5c30f12fc7a4373918b7ab",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7de4fcc4-3e0c-41eb-9f7d-d65c39cf3d41/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7de4fcc4-3e0c-41eb-9f7d-d65c39cf3d41/qa.json",
+          "sample": 2056
+        }
+      },
+      "sample": 2056
+    }
+  ]
+}
