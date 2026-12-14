@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2021",
+  "published_at_utc": "2026-12-14T12:35:48.063585+00:00",
+  "products": [
+    {
+      "product_id": "2f82e37c-1509-4349-87d2-af8094ff8ae5",
+      "sample": 2021,
+      "name": "Anneler Günü Mom Çiçek Temalı Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/2f82e37c-1509-4349-87d2-af8094ff8ae5-front-232ff7a1314c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/2f82e37c-1509-4349-87d2-af8094ff8ae5-model-ff16cb4e199e.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "a0d4a22b-f02a-4509-9aa1-ae67502d0722",
+      "sample": 2021,
+      "name": "Omuzlardan Açık Daire Yaka Desenli Maxi Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a0d4a22b-f02a-4509-9aa1-ae67502d0722-front-e75081c1d890.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/a0d4a22b-f02a-4509-9aa1-ae67502d0722-back-edebc73fca5d.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a0d4a22b-f02a-4509-9aa1-ae67502d0722-model-4daffc4255ff.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
