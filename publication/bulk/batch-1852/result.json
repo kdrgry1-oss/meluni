@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1852",
+  "published_at_utc": "2026-12-14T01:17:29.433152+00:00",
+  "products": [
+    {
+      "product_id": "c3e769c0-5608-4d3a-94b3-6a24033f12a9",
+      "sample": 1852,
+      "name": "Straplez Mini Etek Görünümlü Şortlu Büzgülü Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c3e769c0-5608-4d3a-94b3-6a24033f12a9-front-7d05b2764a5c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c3e769c0-5608-4d3a-94b3-6a24033f12a9-model-6068ad01e5f8.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "97a23516-2226-4a9f-a86d-4d238878cb5c",
+      "sample": 1852,
+      "name": "Uzun Kollu Yuvarlak Yakalı Etek Ucu Lazer Detaylı Kısa Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/97a23516-2226-4a9f-a86d-4d238878cb5c-front-f8977498c984.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/97a23516-2226-4a9f-a86d-4d238878cb5c-back-72b5d1d3f804.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/97a23516-2226-4a9f-a86d-4d238878cb5c-size-chart-09d01ac3a39b.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
