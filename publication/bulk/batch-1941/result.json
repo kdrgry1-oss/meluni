@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1941",
+  "published_at_utc": "2026-12-14T07:15:01.100346+00:00",
+  "products": [
+    {
+      "product_id": "e01af23f-693b-4c37-b5b8-c3928ee54189",
+      "sample": 1941,
+      "name": "Üç İplik Kapşonlu Baskılı Oversize Beyaz SweatShirt-",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e01af23f-693b-4c37-b5b8-c3928ee54189-front-6376789b4482.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "e83da6cd-4356-443a-9ff8-a820649913f9",
+      "sample": 1941,
+      "name": "Sevgililer Günü Baskılı Oversize Kapüşonlu Hoodie Sweatshirt",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/e83da6cd-4356-443a-9ff8-a820649913f9-back-a4023ee19366.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
