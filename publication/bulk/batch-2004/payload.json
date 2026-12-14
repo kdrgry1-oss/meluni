@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2004",
+  "created_at": "2026-12-14T10:55:05.760099+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "73426927-25da-4ce5-a383-119b6632da9e",
+      "name": "Baskılı Oversize T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4790,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8c91b9f2567bf8c91b9f27.png",
+        "https://modayakamoz.com/orj/TY67bf8c93c8e1e67bf8c93c8e20.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "73426927-25da-4ce5-a383-119b6632da9e/front.jpg",
+          "sha256": "d2263eb194a9aa1705d698c275982081bb8faf0bc25610585168416c70f1cc78",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73426927-25da-4ce5-a383-119b6632da9e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73426927-25da-4ce5-a383-119b6632da9e/qa.json",
+          "sample": 2004
+        },
+        "back": {
+          "file": "73426927-25da-4ce5-a383-119b6632da9e/back.jpg",
+          "sha256": "b153d6e77b820f11fdf01d7428b99c009eaf000acb36124ee879221224fa654a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73426927-25da-4ce5-a383-119b6632da9e/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73426927-25da-4ce5-a383-119b6632da9e/qa.json",
+          "sample": 2004
+        },
+        "fashion_model": {
+          "file": "73426927-25da-4ce5-a383-119b6632da9e/model.jpg",
+          "sha256": "979b64881011b5fe5fb59a32f82ba93a867fe3f0879b4febd232598a4a2d06d4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73426927-25da-4ce5-a383-119b6632da9e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73426927-25da-4ce5-a383-119b6632da9e/qa.json",
+          "sample": 2004
+        }
+      },
+      "sample": 2004
+    },
+    {
+      "product_id": "4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8",
+      "name": "Omuzlardan Açık Ip Askılı V Yakalı Çiçek Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 45,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/d6165cf4e64b9f2b26b3.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8/front.jpg",
+          "sha256": "2b85f541b39083b8b641b98c653120b96f6ee35af597eb4ca7c22223470839e9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8/qa.json",
+          "sample": 2004
+        },
+        "fashion_model": {
+          "file": "4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8/model.jpg",
+          "sha256": "ba432719a4c6b550932cb2bb6163ad6fd0c02579447c66af9636291c01374414",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8/qa.json",
+          "sample": 2004
+        }
+      },
+      "sample": 2004
+    }
+  ]
+}
