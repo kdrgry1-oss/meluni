@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1908",
+  "published_at_utc": "2026-12-14T05:53:12.283866+00:00",
+  "products": [
+    {
+      "product_id": "d461ba0f-148d-48ec-b786-e30d00714ac9",
+      "sample": 1908,
+      "name": "Üç İplik Şardonlu Bisiklet Yaka Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d461ba0f-148d-48ec-b786-e30d00714ac9-front-f18ae0bcad3e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d461ba0f-148d-48ec-b786-e30d00714ac9-model-8841905d94e6.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "d4ae29a2-d197-43f3-a85a-52faaf3967fc",
+      "sample": 1908,
+      "name": "Üç İplik Şardonlu Düz Bisiklet Yaka Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d4ae29a2-d197-43f3-a85a-52faaf3967fc-front-1f5b9b6671bf.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "1e983da2-e6ba-44d5-9fc9-a9c59e324c18",
+      "sample": 1908,
+      "name": "Fitilli Kadife Düğmeli Cepli Oversize Gömlek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1e983da2-e6ba-44d5-9fc9-a9c59e324c18-front-687fbd45df8d.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/1e983da2-e6ba-44d5-9fc9-a9c59e324c18-back-9b678274db58.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
