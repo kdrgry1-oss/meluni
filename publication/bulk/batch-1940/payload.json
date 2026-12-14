@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1940",
+  "created_at": "2026-12-14T07:11:23.816064+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d7ad7eb3-39d0-44db-8849-9fb0cfe587c6",
+      "name": "Sevgililer Günü Baskılı Oversize Bisiklet Yaka Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5988,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a2993fc119a46a2993fc119a6.webp",
+        "https://modayakamoz.com/orj/TY6a2993fee16a26a2993fee16a5.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d7ad7eb3-39d0-44db-8849-9fb0cfe587c6/front.jpg",
+          "sha256": "d3c7980b9954744b260f8e321a15eae7be412308972fe90e5529ea3a09127902",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d7ad7eb3-39d0-44db-8849-9fb0cfe587c6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d7ad7eb3-39d0-44db-8849-9fb0cfe587c6/qa.json",
+          "sample": 1940
+        },
+        "fashion_model": {
+          "file": "d7ad7eb3-39d0-44db-8849-9fb0cfe587c6/model.jpg",
+          "sha256": "0e53123a0ea8f1ad8c56fafd81ecad4816ecf778b76cd1505ffda96e714a4dc9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d7ad7eb3-39d0-44db-8849-9fb0cfe587c6/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d7ad7eb3-39d0-44db-8849-9fb0cfe587c6/qa.json",
+          "sample": 1940
+        }
+      },
+      "sample": 1940
+    }
+  ]
+}
