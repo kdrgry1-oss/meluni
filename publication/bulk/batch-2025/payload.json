@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2025",
+  "created_at": "2026-12-14T12:58:38.171817+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "649f55a5-df5e-43c7-b634-17ecfa9ed763",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4400,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d4dee37c87680d4dee37c8a.png",
+        "https://modayakamoz.com/orj/TY680d4df0a626f680d4df0a6272.png",
+        "https://modayakamoz.com/orj/TY680d4df22e9ff680d4df22ea01.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "649f55a5-df5e-43c7-b634-17ecfa9ed763/front.jpg",
+          "sha256": "83ca1a3e47cb89c283e52eb255e9235897642626c11e40faee3b1633c7e7438b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-649f55a5-df5e-43c7-b634-17ecfa9ed763/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-649f55a5-df5e-43c7-b634-17ecfa9ed763/qa.json",
+          "sample": 2025
+        },
+        "fashion_model": {
+          "file": "649f55a5-df5e-43c7-b634-17ecfa9ed763/model.jpg",
+          "sha256": "42ae4de49e32aff20766acca5cbb6bc1b129249ab28117040b0a1b17779f12c4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-649f55a5-df5e-43c7-b634-17ecfa9ed763/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-649f55a5-df5e-43c7-b634-17ecfa9ed763/qa.json",
+          "sample": 2025
+        }
+      },
+      "sample": 2025
+    },
+    {
+      "product_id": "07eb5b3e-3e5d-451a-b4ff-f8899baefc6c",
+      "name": "Uzun Kollu Düğmeli Kruvaze Yaka Detaylı Midi Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 60,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5379be8a18588cf8a1b5.jpeg",
+        "https://modayakamoz.com/orj/3e399a3c5e3f8da03565.jpeg",
+        "https://modayakamoz.com/orj/3ff0b2191d4dcd1ad3dc.jpeg",
+        "https://modayakamoz.com/orj/108e7add957aa17cebbf.jpeg",
+        {
+          "id": "f9860387-06e5-5989-a56e-23ac73f9d9ee",
+          "url": "https://cdn.meluni.com.tr/ai-products/07eb5b3e-3e5d-451a-b4ff-f8899baefc6c-size-chart-fd7416350d17.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-27T14:08:31.044331+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "07eb5b3e-3e5d-451a-b4ff-f8899baefc6c/front.jpg",
+          "sha256": "6bf42105abb3f2e7316345e128523df1958155badabdeb20d6e223ae2385801e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07eb5b3e-3e5d-451a-b4ff-f8899baefc6c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07eb5b3e-3e5d-451a-b4ff-f8899baefc6c/qa.json",
+          "sample": 2025
+        },
+        "fashion_model": {
+          "file": "07eb5b3e-3e5d-451a-b4ff-f8899baefc6c/model.jpg",
+          "sha256": "70a2530dc0506f4a7572e0bba9afeb8971363c99f4e05ac16c57916a3810bb43",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07eb5b3e-3e5d-451a-b4ff-f8899baefc6c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07eb5b3e-3e5d-451a-b4ff-f8899baefc6c/qa.json",
+          "sample": 2025
+        }
+      },
+      "sample": 2025,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "f9860387-06e5-5989-a56e-23ac73f9d9ee",
+        "url": "https://cdn.meluni.com.tr/ai-products/07eb5b3e-3e5d-451a-b4ff-f8899baefc6c-size-chart-fd7416350d17.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-27T14:08:31.044331+00:00"
+      }
+    }
+  ]
+}
