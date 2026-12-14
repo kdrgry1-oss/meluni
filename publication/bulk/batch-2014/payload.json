@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2014",
+  "created_at": "2026-12-14T11:53:04.394803+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e6ca90f2-46d1-4289-afc9-ba3134115d1a",
+      "name": "8 Mart Dünya Kadınlar Günü Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29941658c566a29941658c57.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e6ca90f2-46d1-4289-afc9-ba3134115d1a/front.jpg",
+          "sha256": "3f705852feb04fa20dd7d89691d3fc24bac583b2f111bf5506a8b023916ee1e2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6ca90f2-46d1-4289-afc9-ba3134115d1a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6ca90f2-46d1-4289-afc9-ba3134115d1a/qa.json",
+          "sample": 2014
+        },
+        "fashion_model": {
+          "file": "e6ca90f2-46d1-4289-afc9-ba3134115d1a/model.jpg",
+          "sha256": "93da4eb9db17e4996d7a3b6a4edc264931ee0f85014f3814d73c4d3be768dc5b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6ca90f2-46d1-4289-afc9-ba3134115d1a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e6ca90f2-46d1-4289-afc9-ba3134115d1a/qa.json",
+          "sample": 2014
+        }
+      },
+      "sample": 2014
+    }
+  ]
+}
