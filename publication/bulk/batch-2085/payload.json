@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2085",
+  "created_at": "2026-12-14T23:02:04.031964+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0e069cfc-b491-46f7-8afe-373ba280cb1f",
+      "name": "Kısa Kollu Yakalı Fermuarlı Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 36,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/0e069cfc-b491-46f7-8afe-373ba280cb1f-front-f009a12358c5.jpg",
+        "https://modayakamoz.com/orj/8309b5c84c707ce96e1a.jpeg",
+        "https://modayakamoz.com/orj/c7c45e377822f907ec67.jpeg",
+        "https://modayakamoz.com/orj/cbdfc884e0c9458fb05f.jpeg",
+        "https://modayakamoz.com/orj/71fdadb332855e87c6f1.jpeg",
+        {
+          "id": "ad41c45c-5523-4488-bc0e-65ce4a360d8b",
+          "url": "https://cdn.meluni.com.tr/ai-products/af39aa9c-d986-47c0-8fb0-11c5953b6e85-olcu-oto-598f42a9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:21:53.370957+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "0e069cfc-b491-46f7-8afe-373ba280cb1f/size-chart.jpg",
+          "sha256": "d8886e36e927b3c17ca600d0a042dbb283e6a43f495b861c546067f019831627",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0e069cfc-b491-46f7-8afe-373ba280cb1f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0e069cfc-b491-46f7-8afe-373ba280cb1f/qa.json",
+          "sample": 2085
+        }
+      },
+      "sample": 2085,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/71fdadb332855e87c6f1.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "ad41c45c-5523-4488-bc0e-65ce4a360d8b",
+          "url": "https://cdn.meluni.com.tr/ai-products/af39aa9c-d986-47c0-8fb0-11c5953b6e85-olcu-oto-598f42a9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:21:53.370957+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
