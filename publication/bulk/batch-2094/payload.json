@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2094",
+  "created_at": "2026-12-14T23:58:46.626234+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "691e33d9-0b4f-4540-9903-02f1223ca500",
+      "name": "Krop Aerobin Bluz ve Çok Parçalı Bağlamalı Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 61,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/691e33d9-0b4f-4540-9903-02f1223ca500/691e33d9-0b4f-4540-9903-02f1223ca500-hd0-7dd2bf41.jpg",
+        "https://cdn.meluni.com.tr/products/691e33d9-0b4f-4540-9903-02f1223ca500/691e33d9-0b4f-4540-9903-02f1223ca500-hd1-f9952424.jpg",
+        "https://cdn.meluni.com.tr/products/691e33d9-0b4f-4540-9903-02f1223ca500/691e33d9-0b4f-4540-9903-02f1223ca500-hd2-2cbbbe16.jpg",
+        {
+          "id": "cb66f09d-593a-4b4b-99c0-609491ecb341",
+          "url": "https://cdn.meluni.com.tr/ai-products/8c0b4803-eaeb-4e74-8b62-2b4641f072b0-olcu-oto-0856431b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:33:38.011898+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "691e33d9-0b4f-4540-9903-02f1223ca500/size-chart.jpg",
+          "sha256": "a91cd978b3ad96d2a297bb3232ba30ba44c7fee65bcd850c54b76b5d2fc295ef",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-691e33d9-0b4f-4540-9903-02f1223ca500/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-691e33d9-0b4f-4540-9903-02f1223ca500/qa.json",
+          "sample": 2094
+        }
+      },
+      "sample": 2094,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "cb66f09d-593a-4b4b-99c0-609491ecb341",
+          "url": "https://cdn.meluni.com.tr/ai-products/8c0b4803-eaeb-4e74-8b62-2b4641f072b0-olcu-oto-0856431b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:33:38.011898+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
