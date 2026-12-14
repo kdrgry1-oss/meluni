@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2027",
+  "created_at": "2026-12-14T13:08:58.766762+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4673,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680c03a1890a5680c03a1890a7.png",
+        "https://modayakamoz.com/orj/TY680c03a27df03680c03a27df06.png",
+        "https://modayakamoz.com/orj/TY680c03a3477b5680c03a3477b8.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/front.jpg",
+          "sha256": "11de80031d206138004f26a89f8b095a01714a02c76a0be4f49011a1c9c6fce4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/qa.json",
+          "sample": 2027
+        },
+        "back": {
+          "file": "aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/back.jpg",
+          "sha256": "2281092caf9fa1f9ba168f4c327a771b1263b9fc904b7cb67256d91e3a91c967",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/qa.json",
+          "sample": 2027
+        },
+        "fashion_model": {
+          "file": "aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/model.jpg",
+          "sha256": "aaa10230314b6bac2d266d56d998334b019effb05db0296dbd93dfeb73d72ac4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1/qa.json",
+          "sample": 2027
+        }
+      },
+      "sample": 2027
+    },
+    {
+      "product_id": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09",
+      "name": "Uzun Kollu V Yakalı Kaşkorse Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 204,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c399278f4ee72f68b681.jpeg",
+        "https://modayakamoz.com/orj/33427e7d8c9e04683c9f.jpeg",
+        "https://modayakamoz.com/orj/237735a67ca2e0ef0a90.jpeg",
+        "https://modayakamoz.com/orj/02c192c75b09cf64eb7a.jpeg",
+        "https://modayakamoz.com/orj/5e66394ec7a322e8af8c.jpeg",
+        "https://modayakamoz.com/orj/8f5c1ffc93d138831b0f.jpeg",
+        {
+          "id": "425aeadd-97af-5a3f-94a9-dfc169778904",
+          "url": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-size-chart-736b77bfc954.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09/front.jpg",
+          "sha256": "cf763d96c8ff0a8bad6243707a4d970bb653c8f3f41c727dc175264bd1178f9d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/qa.json",
+          "sample": 2027
+        },
+        "back": {
+          "file": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09/back.jpg",
+          "sha256": "ee3a71a0e996bfce0fd377d3746d254857d25d2447486e519426862db77c50d2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/qa.json",
+          "sample": 2027
+        },
+        "fashion_model": {
+          "file": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09/model.jpg",
+          "sha256": "b6735c4515f887d905e8101dc7ca05532825dbde3aa5a28761f50fbcdfd76ccb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/qa.json",
+          "sample": 2027
+        }
+      },
+      "sample": 2027,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "425aeadd-97af-5a3f-94a9-dfc169778904",
+        "url": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-size-chart-736b77bfc954.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:20:14.378903+00:00"
+      }
+    }
+  ]
+}
