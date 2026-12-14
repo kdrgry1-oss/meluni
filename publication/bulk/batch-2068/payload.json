@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2068",
+  "created_at": "2026-12-14T21:35:41.059588+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6f04844a-8666-42e5-9275-470c6806f8f6",
+      "name": "Askılı Asimetrik Yaka Detaylı Kısa Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 62,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/151fe4f61737891023c7.jpeg",
+        "https://modayakamoz.com/orj/5bfc0c4bfb95cb2a7dcc.jpeg",
+        "https://modayakamoz.com/orj/887711ce611761083283.jpeg",
+        "https://modayakamoz.com/orj/cf88fdc17903d9ec7b5e.jpeg",
+        "https://modayakamoz.com/orj/83b4fe6531ee354e0a43.jpeg",
+        "https://modayakamoz.com/orj/0699e625a9cfa8726e30.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/6f04844a-8666-42e5-9275-470c6806f8f6/98d39ded0a6594c7.jpg",
+        {
+          "id": "11a08bbe-4c0a-4fc1-a61b-822722aadcc7",
+          "url": "https://cdn.meluni.com.tr/ai-products/bd7d3a72-a3c0-48ba-9554-489ac7df9632-olcu-oto-07c5f2df.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-11T05:22:37.300840+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "6f04844a-8666-42e5-9275-470c6806f8f6/size-chart.jpg",
+          "sha256": "8bcdd19ba21f1d7c7d7335e684ce600b25552d7df601fae1e2d6834754f9c4d3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6f04844a-8666-42e5-9275-470c6806f8f6/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6f04844a-8666-42e5-9275-470c6806f8f6/qa.json",
+          "sample": 2068
+        }
+      },
+      "sample": 2068,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "11a08bbe-4c0a-4fc1-a61b-822722aadcc7",
+          "url": "https://cdn.meluni.com.tr/ai-products/bd7d3a72-a3c0-48ba-9554-489ac7df9632-olcu-oto-07c5f2df.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-11T05:22:37.300840+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/83b4fe6531ee354e0a43.jpeg",
+        "https://modayakamoz.com/orj/0699e625a9cfa8726e30.jpeg"
+      ]
+    },
+    {
+      "product_id": "4f919bd6-021e-4538-bda2-a0069ef134b3",
+      "name": "Uzun Kollu Fermuarlı Incili Kısa Modal Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 78,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/4f919bd6-021e-4538-bda2-a0069ef134b3-front-a38cb2fcf9e8.jpg",
+        "https://cdn.meluni.com.tr/ai-products/4f919bd6-021e-4538-bda2-a0069ef134b3-back-747f9fe70a4c.jpg",
+        "https://cdn.meluni.com.tr/ai-products/4f919bd6-021e-4538-bda2-a0069ef134b3-model-187830ae8bad.jpg",
+        "https://modayakamoz.com/orj/d6636dd8db9c153b09fb.jpeg",
+        "https://modayakamoz.com/orj/a72872dca25d1acf6791.jpeg",
+        "https://modayakamoz.com/orj/4d9d8873755b0bab093f.jpeg",
+        "https://modayakamoz.com/orj/fbcba2b8a483ac983eec.jpeg",
+        "https://modayakamoz.com/orj/5f9d8d05a03009096582.jpeg",
+        {
+          "id": "285f8332-9dc1-53d8-84af-44bd3657993c",
+          "url": "https://cdn.meluni.com.tr/ai-products/4f919bd6-021e-4538-bda2-a0069ef134b3-size-chart-f9de79d4255e.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-17T02:01:06.569447+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "4f919bd6-021e-4538-bda2-a0069ef134b3/size-chart.jpg",
+          "sha256": "d78313e00985899455e41edb030fbe767b72ebd795ec8aeb37c1a5c21dbda4cb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f919bd6/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f919bd6/qa-size-chart-turkish-20261215.json",
+          "sample": 2068
+        }
+      },
+      "sample": 2068,
+      "replace_verified_live_chart_record": {
+        "id": "285f8332-9dc1-53d8-84af-44bd3657993c",
+        "url": "https://cdn.meluni.com.tr/ai-products/4f919bd6-021e-4538-bda2-a0069ef134b3-size-chart-f9de79d4255e.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-17T02:01:06.569447+00:00"
+      }
+    },
+    {
+      "product_id": "1f4ab1f3-6319-4db7-981f-18ba77ad34f7",
+      "name": "Uzun Kollu Balıkçı Yakalı Vatkalı Uzun Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/1f4ab1f3-6319-4db7-981f-18ba77ad34f7-front-c32b532dfd7d.jpg",
+        "https://cdn.meluni.com.tr/ai-products/1f4ab1f3-6319-4db7-981f-18ba77ad34f7-back-c973e3615f5c.jpg",
+        "https://cdn.meluni.com.tr/ai-products/1f4ab1f3-6319-4db7-981f-18ba77ad34f7-model-76d9c7d38945.jpg",
+        "https://modayakamoz.com/orj/janes-192360-1-657ad231a1.jpg",
+        "https://modayakamoz.com/orj/janes-192360-2-a3c580f88a.jpg",
+        "https://modayakamoz.com/orj/janes-192360-3-a008e02022.jpg",
+        {
+          "id": "f51108ac-fb0b-550c-aa7e-8b304420ab1a",
+          "url": "https://cdn.meluni.com.tr/ai-products/1f4ab1f3-6319-4db7-981f-18ba77ad34f7-size-chart-60f06b5fc5e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T09:48:11.852051+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "1f4ab1f3-6319-4db7-981f-18ba77ad34f7/size-chart.jpg",
+          "sha256": "26bc0c6e108abe7dd8d4ca84c4c39490ff806565b98edaa5bcfefd0b2b7d8393",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f4ab1f3-6319-4db7-981f-18ba77ad34f7/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1f4ab1f3-6319-4db7-981f-18ba77ad34f7/size-chart-tr-v1-qa.json",
+          "sample": 2068
+        }
+      },
+      "sample": 2068,
+      "replace_verified_live_chart_record": {
+        "id": "f51108ac-fb0b-550c-aa7e-8b304420ab1a",
+        "url": "https://cdn.meluni.com.tr/ai-products/1f4ab1f3-6319-4db7-981f-18ba77ad34f7-size-chart-60f06b5fc5e9.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-03T09:48:11.852051+00:00"
+      }
+    }
+  ]
+}
