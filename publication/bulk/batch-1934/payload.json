@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1934",
+  "created_at": "2026-12-14T06:56:35.923755+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "92fe37d1-68d1-4db0-8ead-fc42f386199a",
+      "name": "Oversize Pubg Bape X Shark Nakışlı Cepli Şort Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 4993,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a00ca896907c6a00ca896907d.webp",
+        "https://modayakamoz.com/orj/TY6a00ca8a640836a00ca8a64085.webp",
+        "https://modayakamoz.com/orj/TY6a00ca8b5e9146a00ca8b5e917.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "92fe37d1-68d1-4db0-8ead-fc42f386199a/front.jpg",
+          "sha256": "e28c6db30530bf70e7166d1674cdb1018c9bd2066a8ac6dddedc226aa997dded",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92fe37d1-68d1-4db0-8ead-fc42f386199a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92fe37d1-68d1-4db0-8ead-fc42f386199a/qa.json",
+          "sample": 1934
+        },
+        "back": {
+          "file": "92fe37d1-68d1-4db0-8ead-fc42f386199a/back.jpg",
+          "sha256": "418af1cafda017cb537b5442b5b1c05d117b0ef9291535503f640eafc87e2589",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92fe37d1-68d1-4db0-8ead-fc42f386199a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92fe37d1-68d1-4db0-8ead-fc42f386199a/qa.json",
+          "sample": 1934
+        },
+        "fashion_model": {
+          "file": "92fe37d1-68d1-4db0-8ead-fc42f386199a/model.jpg",
+          "sha256": "d9f34f4ab7041d2e8181bf1b652e6e5fc80893ea68d6c04c3159485badbf417f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92fe37d1-68d1-4db0-8ead-fc42f386199a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-92fe37d1-68d1-4db0-8ead-fc42f386199a/qa.json",
+          "sample": 1934
+        }
+      },
+      "sample": 1934
+    }
+  ]
+}
