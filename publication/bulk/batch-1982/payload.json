@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1982",
+  "created_at": "2026-12-14T09:07:58.834609+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ac0d2804-21d2-426e-bd3a-c3594f26df18",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4785,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d54abc40ee680d54abc40f0.png",
+        "https://modayakamoz.com/orj/TY680d54aca4514680d54aca4517.png",
+        "https://modayakamoz.com/orj/TY680d54adbde45680d54adbde48.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ac0d2804-21d2-426e-bd3a-c3594f26df18/front.jpg",
+          "sha256": "07deff01d551749fcc2497cd97ae4c7aa55715281a18d02613b935a7d8da060f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac0d2804-21d2-426e-bd3a-c3594f26df18/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac0d2804-21d2-426e-bd3a-c3594f26df18/qa.json",
+          "sample": 1982
+        },
+        "back": {
+          "file": "ac0d2804-21d2-426e-bd3a-c3594f26df18/back.jpg",
+          "sha256": "8ec5e63b5312577a4c78d9f4588b027c16c882fd436e776ac6be3b263ff50019",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac0d2804-21d2-426e-bd3a-c3594f26df18/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac0d2804-21d2-426e-bd3a-c3594f26df18/qa.json",
+          "sample": 1982
+        }
+      },
+      "sample": 1982
+    },
+    {
+      "product_id": "383013fe-07f9-4f58-aa5d-cafaae1e0891",
+      "name": "Müzik Temalı Baskılı Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f0d56b6b03769f0d56b6b039.webp",
+        "https://modayakamoz.com/orj/TY69f0d56d5dc4869f0d56d5dc4a.webp",
+        "https://modayakamoz.com/orj/TY69f0d56ebd2af69f0d56ebd2b2.webp",
+        "https://modayakamoz.com/orj/TY69f0d5701053269f0d57010536.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "383013fe-07f9-4f58-aa5d-cafaae1e0891/front.jpg",
+          "sha256": "26c6c411c4ce08c513ae3ed55a39e861aa16c449e6c8099d6cb1b6e3981027d9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-383013fe-07f9-4f58-aa5d-cafaae1e0891/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-383013fe-07f9-4f58-aa5d-cafaae1e0891/qa.json",
+          "sample": 1982
+        }
+      },
+      "sample": 1982
+    }
+  ]
+}
