@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1959",
+  "published_at_utc": "2026-12-14T07:58:15.037202+00:00",
+  "products": [
+    {
+      "product_id": "7b1f045e-ba16-4704-acaa-e4cf70016139",
+      "sample": 1959,
+      "name": "Temalı Balık Desenli File Astarlı Deniz Şortu",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7b1f045e-ba16-4704-acaa-e4cf70016139-front-309302332151.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7b1f045e-ba16-4704-acaa-e4cf70016139-model-07c42cda5666.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "f838f671-a55a-4049-b42a-cefc741f700d",
+      "sample": 1959,
+      "name": "Uzun Kollu Yarı Balıkçı Yaka Omuzlardan Kat Detaylı Sandy Bluz",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/f838f671-a55a-4049-b42a-cefc741f700d-back-ddad8c2ab897.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
