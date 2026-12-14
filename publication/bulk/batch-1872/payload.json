@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1872",
+  "created_at": "2026-12-14T02:49:47.117296+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8be7415e-8709-473f-b774-7f2556e31dbc",
+      "name": "Askılı Krinkıl Mini Boy Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 23,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/87a39463e055ae623633.jpeg",
+        "https://modayakamoz.com/orj/1efa314ea484c4b2164d.jpeg",
+        "https://modayakamoz.com/orj/fbf804e257339e2097d0.jpeg",
+        "https://modayakamoz.com/orj/8922c9bd83ebdddd5eda.jpeg",
+        "https://modayakamoz.com/orj/f5c98ff9b9d325a4612a.jpeg",
+        "https://modayakamoz.com/orj/6f96b63f2860aabfcb22.jpeg",
+        "https://modayakamoz.com/orj/6618b58aa03380e6494e.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "8be7415e-8709-473f-b774-7f2556e31dbc/front.jpg",
+          "sha256": "f9e7368a9af6daa102b8441b65b84319fd4423acc958bc6dd5c1157261ba07a0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8be7415e-8709-473f-b774-7f2556e31dbc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8be7415e-8709-473f-b774-7f2556e31dbc/qa.json",
+          "sample": 1872
+        },
+        "back": {
+          "file": "8be7415e-8709-473f-b774-7f2556e31dbc/back.jpg",
+          "sha256": "1f060fb2fac6e8ffeb8878d533896c068f90dd81a6a0ab7a6bad32b9b67c2ced",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8be7415e-8709-473f-b774-7f2556e31dbc/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8be7415e-8709-473f-b774-7f2556e31dbc/qa.json",
+          "sample": 1872
+        },
+        "fashion_model": {
+          "file": "8be7415e-8709-473f-b774-7f2556e31dbc/model.jpg",
+          "sha256": "42dde964d1cc2948616b627b5198b2f19629fa760061e84041f7bba1ec1889ee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8be7415e-8709-473f-b774-7f2556e31dbc/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8be7415e-8709-473f-b774-7f2556e31dbc/qa.json",
+          "sample": 1872
+        }
+      },
+      "sample": 1872
+    }
+  ]
+}
