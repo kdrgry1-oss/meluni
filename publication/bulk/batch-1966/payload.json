@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1966",
+  "created_at": "2026-12-14T08:15:39.871196+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "834a9f8e-af85-438b-8178-365c1c8d08ea",
+      "name": "Minimal Kalp İşaret Baskılı Tişört Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5982,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f498cb0988d69f498cb09890.webp",
+        "https://modayakamoz.com/orj/TY69f498cc5c77869f498cc5c77a.webp",
+        "https://modayakamoz.com/orj/TY69f498cda4b8269f498cda4b84.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "834a9f8e-af85-438b-8178-365c1c8d08ea/front.jpg",
+          "sha256": "4f2746ccd9f4cf025be9d6884908c1db645600ad6aa95932a788a0f7561bb67a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-834a9f8e-af85-438b-8178-365c1c8d08ea/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-834a9f8e-af85-438b-8178-365c1c8d08ea/qa.json",
+          "sample": 1966
+        }
+      },
+      "sample": 1966
+    },
+    {
+      "product_id": "8a6b7c32-9a2b-4d63-84be-c0a0405f26cb",
+      "name": "Uzun Kollu Bot Yaka Yanı Taş Detaylı Midi Kadife Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 59,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-extra-194737-07efc66e38239bce.jpg",
+        "https://modayakamoz.com/orj/janes-194737-1-11c9bd3397c9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194737-678885e163e7a826.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194737-4af4c5236409a75c.jpg",
+        {
+          "id": "8f40260e-329a-4298-9306-51e2f41382f4",
+          "url": "https://cdn.meluni.com.tr/ai-products/b8cd9ba9-cd7f-456a-bd6d-11c8596d929d-olcu-oto-5e2a6817.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:28:38.855712+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "8a6b7c32-9a2b-4d63-84be-c0a0405f26cb/front.jpg",
+          "sha256": "aee02f5aef0ed326523a0aded9eb5402b635aa204242dde97259bb88c8289be9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8a6b7c32-9a2b-4d63-84be-c0a0405f26cb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8a6b7c32-9a2b-4d63-84be-c0a0405f26cb/qa.json",
+          "sample": 1966
+        }
+      },
+      "sample": 1966
+    }
+  ]
+}
