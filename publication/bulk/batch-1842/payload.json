@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1842",
+  "created_at": "2026-12-14T00:37:17.983251+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "425d5c36-f093-400b-abe8-eacad80d29f7",
+      "name": "Uzun Kollu V Yakalı Kuşaklı Midi Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 92,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192614-1-e2c57802dd.jpg",
+        "https://modayakamoz.com/orj/janes-192614-2-56b0d6b1ca.jpg",
+        "https://modayakamoz.com/orj/janes-192614-3-00f3f6d089.jpg",
+        "https://modayakamoz.com/orj/janes-192614-6-c719446b37.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192614-6-c719446b37.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "425d5c36-f093-400b-abe8-eacad80d29f7/front.jpg",
+          "sha256": "4de4b540841a21958a788a024d9617d587495216d0cc78fd1c2defbc8faa8a18",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-425d5c36-f093-400b-abe8-eacad80d29f7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-425d5c36-f093-400b-abe8-eacad80d29f7/qa.json",
+          "sample": 1842
+        },
+        "fashion_model": {
+          "file": "425d5c36-f093-400b-abe8-eacad80d29f7/model.jpg",
+          "sha256": "7cfe20aaf1ebd4129e6c86e68112b206e2be6c8f35c1a7f517a43c73f049bc13",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-425d5c36-f093-400b-abe8-eacad80d29f7/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-425d5c36-f093-400b-abe8-eacad80d29f7/qa.json",
+          "sample": 1842
+        },
+        "size_chart": {
+          "file": "425d5c36-f093-400b-abe8-eacad80d29f7/size-chart.jpg",
+          "sha256": "65d1becf97f6e3e038a03bf85a2192e361ac89da31133a736e7c1f996849d342",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-425d5c36-f093-400b-abe8-eacad80d29f7/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-425d5c36-f093-400b-abe8-eacad80d29f7/qa.json",
+          "sample": 1842
+        }
+      },
+      "sample": 1842
+    },
+    {
+      "product_id": "7979511d-6fe3-4cff-81a4-70598f3a5b5d",
+      "name": "Uzun Kollu V Yakalı Kurdela Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 60,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193610-1-bb05cc277247.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193610-395b166e996f0174.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193610-e34bad2c1a0bc4d1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193610-921c4372ec0eeb05.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193610-ff0f4c4cefcde96a.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-193610-ff0f4c4cefcde96a.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "7979511d-6fe3-4cff-81a4-70598f3a5b5d/front.jpg",
+          "sha256": "d238a74cdc4582660fc8f5cfb98285010bb6b61ce7eeb6450801594bfc6c76db",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7979511d-6fe3-4cff-81a4-70598f3a5b5d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7979511d-6fe3-4cff-81a4-70598f3a5b5d/qa.json",
+          "sample": 1842
+        },
+        "back": {
+          "file": "7979511d-6fe3-4cff-81a4-70598f3a5b5d/back.jpg",
+          "sha256": "351203dc82964694616659ecda0e336502bee5b292958a5c2a59afb0da095d90",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7979511d-6fe3-4cff-81a4-70598f3a5b5d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7979511d-6fe3-4cff-81a4-70598f3a5b5d/qa.json",
+          "sample": 1842
+        },
+        "size_chart": {
+          "file": "7979511d-6fe3-4cff-81a4-70598f3a5b5d/size-chart.jpg",
+          "sha256": "ccb502ba66c5613f83aeaf08729b1c6cf2c3de98f539f4f515702c8ef9d2046a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7979511d-6fe3-4cff-81a4-70598f3a5b5d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7979511d-6fe3-4cff-81a4-70598f3a5b5d/qa.json",
+          "sample": 1842
+        }
+      },
+      "sample": 1842
+    }
+  ]
+}
