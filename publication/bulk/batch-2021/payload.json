@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2021",
+  "created_at": "2026-12-14T12:33:41.821508+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2f82e37c-1509-4349-87d2-af8094ff8ae5",
+      "name": "Anneler Günü Mom Çiçek Temalı Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 3999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29a2c9a14066a29a2c9a1409.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "2f82e37c-1509-4349-87d2-af8094ff8ae5/front.jpg",
+          "sha256": "232ff7a1314cedbb673266dc8707e4f6807c58e789aa942dabf4951a76c72a94",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2f82e37c-1509-4349-87d2-af8094ff8ae5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2f82e37c-1509-4349-87d2-af8094ff8ae5/qa.json",
+          "sample": 2021
+        },
+        "fashion_model": {
+          "file": "2f82e37c-1509-4349-87d2-af8094ff8ae5/model.jpg",
+          "sha256": "ff16cb4e199e9dafbe2716957f2d9f0d493261e5d0eb903ad26569a6ccac5f4a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2f82e37c-1509-4349-87d2-af8094ff8ae5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2f82e37c-1509-4349-87d2-af8094ff8ae5/qa.json",
+          "sample": 2021
+        }
+      },
+      "sample": 2021
+    },
+    {
+      "product_id": "a0d4a22b-f02a-4509-9aa1-ae67502d0722",
+      "name": "Omuzlardan Açık Daire Yaka Desenli Maxi Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 181,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7724aecd9a320419a685.jpeg",
+        "https://modayakamoz.com/orj/3eb2bcdbfecbf1d1de1d.jpeg",
+        "https://modayakamoz.com/orj/0cedada39c777d692955.jpeg",
+        {
+          "id": "892ab911-67cc-4eec-af60-96bd1545116a",
+          "url": "https://cdn.meluni.com.tr/ai-products/a0d4a22b-f02a-4509-9aa1-ae67502d0722-olcu-oto-ee04873f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:18:53.298676+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a0d4a22b-f02a-4509-9aa1-ae67502d0722/front.jpg",
+          "sha256": "e75081c1d8907074a4df8e670c128f91f127097af5fe23d87fb252a641d40ff9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0d4a22b-f02a-4509-9aa1-ae67502d0722/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0d4a22b-f02a-4509-9aa1-ae67502d0722/qa.json",
+          "sample": 2021
+        },
+        "back": {
+          "file": "a0d4a22b-f02a-4509-9aa1-ae67502d0722/back.jpg",
+          "sha256": "edebc73fca5d87369b3b19db505b0f057aeb8ec1f24beac4f3d5a6adfa22c191",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0d4a22b-f02a-4509-9aa1-ae67502d0722/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0d4a22b-f02a-4509-9aa1-ae67502d0722/qa.json",
+          "sample": 2021
+        },
+        "fashion_model": {
+          "file": "a0d4a22b-f02a-4509-9aa1-ae67502d0722/model.jpg",
+          "sha256": "4daffc4255ff1a345d83805e2848afe1452e26de926006381cb70e71507cd91b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0d4a22b-f02a-4509-9aa1-ae67502d0722/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0d4a22b-f02a-4509-9aa1-ae67502d0722/qa.json",
+          "sample": 2021
+        }
+      },
+      "sample": 2021,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "892ab911-67cc-4eec-af60-96bd1545116a",
+        "url": "https://cdn.meluni.com.tr/ai-products/a0d4a22b-f02a-4509-9aa1-ae67502d0722-olcu-oto-ee04873f.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-26T05:18:53.298676+00:00"
+      }
+    }
+  ]
+}
