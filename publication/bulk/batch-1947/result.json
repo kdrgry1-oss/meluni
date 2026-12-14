@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1947",
+  "published_at_utc": "2026-12-14T07:28:40.586157+00:00",
+  "products": [
+    {
+      "product_id": "031cbdd2-bc3b-42b6-bf75-d27648581d8f",
+      "sample": 1947,
+      "name": "Üç İplik Kapşonlu Baskılı Oversize Siyah SweatShirt-",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/031cbdd2-bc3b-42b6-bf75-d27648581d8f-front-ec810f60bf04.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/031cbdd2-bc3b-42b6-bf75-d27648581d8f-back-b82d9eee433e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/031cbdd2-bc3b-42b6-bf75-d27648581d8f-model-9ba50b455eff.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "4aa73559-8f0d-4eae-bcc1-7a00ba8deb7e",
+      "sample": 1947,
+      "name": "Thousand Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4aa73559-8f0d-4eae-bcc1-7a00ba8deb7e-front-54fd4243ccb8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/4aa73559-8f0d-4eae-bcc1-7a00ba8deb7e-back-450e886886ec.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
