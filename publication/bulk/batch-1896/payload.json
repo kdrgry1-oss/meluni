@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1896",
+  "created_at": "2026-12-14T04:46:49.465894+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fac6dee1-dcb8-49a0-81d5-f4228c80e8e5",
+      "name": "Mikro Su İtici Kapitone Baskılı Astarlı Fermuarlı Bomber Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 486,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY697648094b3c3697648094b3c4.webp",
+        "https://modayakamoz.com/orj/TY6976480adc2066976480adc209.webp",
+        "https://modayakamoz.com/orj/TY6976480c3ca316976480c3ca34.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/front.jpg",
+          "sha256": "4b027308c4fc01baca9551828325b21f3ce65d8b9b8570ad80c7fce2b9372727",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/qa.json",
+          "sample": 1896
+        },
+        "back": {
+          "file": "fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/back.jpg",
+          "sha256": "7e7c6f216be97d5acee8b3ae47bcc4c78024fc8c64fb17f0651f40fa995f1cb4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/qa.json",
+          "sample": 1896
+        },
+        "fashion_model": {
+          "file": "fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/model.jpg",
+          "sha256": "dc0084ad9603d71041252ac23f9e70d39ca17cb3a9273a8c6963f9de0421b8cb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fac6dee1-dcb8-49a0-81d5-f4228c80e8e5/qa.json",
+          "sample": 1896
+        }
+      },
+      "sample": 1896
+    }
+  ]
+}
