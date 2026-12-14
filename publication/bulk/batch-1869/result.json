@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1869",
+  "published_at_utc": "2026-12-14T02:35:23.928943+00:00",
+  "products": [
+    {
+      "product_id": "c14cf44a-b63e-4e93-8d42-b22fb18c7643",
+      "sample": 1869,
+      "name": "Akılı V Dantel Yakalı Geniş Detaylı Viskon Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c14cf44a-b63e-4e93-8d42-b22fb18c7643-front-053d949cc25d.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "240989b8-a603-4e82-8ddf-f2d8c7516395",
+      "sample": 1869,
+      "name": "Dik Yaka Yarım Fermuarlı Çizgili Selanik Örgü Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/240989b8-a603-4e82-8ddf-f2d8c7516395-front-28fc48b31349.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/240989b8-a603-4e82-8ddf-f2d8c7516395-back-88539896020c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/240989b8-a603-4e82-8ddf-f2d8c7516395-model-c45ede391d0a.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "a2bbbfd6-d157-4134-86b4-4f8ea82f4ca3",
+      "sample": 1869,
+      "name": "Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a2bbbfd6-d157-4134-86b4-4f8ea82f4ca3-front-eb61bc0a9464.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
