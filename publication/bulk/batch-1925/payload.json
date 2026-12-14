@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1925",
+  "created_at": "2026-12-14T06:34:44.786021+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "48e295db-241b-44bc-b0ad-a74c129917fc",
+      "name": "Omuzlardan Açık Askılı Yırtmaçlı Desenli Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 44,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ec9254c7921592fae2a2.jpeg",
+        "https://modayakamoz.com/orj/0108a55de803a10b4ae5.jpeg",
+        "https://modayakamoz.com/orj/895a8e16b57adb4ae764.jpeg",
+        "https://modayakamoz.com/orj/e2318ee472853462876a.jpeg",
+        "https://modayakamoz.com/orj/6cae01068e72ad411394.jpeg",
+        "https://modayakamoz.com/orj/0acf67a62cab96eea892.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/0acf67a62cab96eea892.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "48e295db-241b-44bc-b0ad-a74c129917fc/front.jpg",
+          "sha256": "9d46d07daf2ca5635471a7c8b2a92be3ec54b772720a26a7d0e7a2cf54aa760e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-48e295db-241b-44bc-b0ad-a74c129917fc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-48e295db-241b-44bc-b0ad-a74c129917fc/qa.json",
+          "sample": 1925
+        },
+        "size_chart": {
+          "file": "48e295db-241b-44bc-b0ad-a74c129917fc/size-chart.jpg",
+          "sha256": "5a9fd2ea3669929ba90300aab39979be353feadf5f3dccd4cd9d8b50d0ddf002",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-48e295db-241b-44bc-b0ad-a74c129917fc/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-48e295db-241b-44bc-b0ad-a74c129917fc/qa.json",
+          "sample": 1925
+        }
+      },
+      "sample": 1925
+    },
+    {
+      "product_id": "3fb2b3b1-d3f0-48e5-89cf-4ff73c4e398e",
+      "name": "Köpek Figürlü Minimal Baskılı Tişört Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f3321db401769f3321db4019.webp",
+        "https://modayakamoz.com/orj/TY69f3321ed6a4869f3321ed6a4b.webp",
+        "https://modayakamoz.com/orj/TY69f3322060a7a69f3322060a7d.webp",
+        "https://modayakamoz.com/orj/TY69f33221e2cd069f33221e2cd2.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "3fb2b3b1-d3f0-48e5-89cf-4ff73c4e398e/front.jpg",
+          "sha256": "d2a7bf7e644582b5ed65e65f201519d05f869f33746af16bd5ab43164775ab46",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3fb2b3b1-d3f0-48e5-89cf-4ff73c4e398e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3fb2b3b1-d3f0-48e5-89cf-4ff73c4e398e/qa.json",
+          "sample": 1925
+        }
+      },
+      "sample": 1925
+    }
+  ]
+}
