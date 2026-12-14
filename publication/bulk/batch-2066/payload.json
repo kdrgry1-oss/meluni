@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2066",
+  "created_at": "2026-12-14T21:24:34.471967+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb",
+      "name": "Tek Omuzdan Büzgü Detaylı Geniş Paçalı Uzun Sandy Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 40,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb-front-937558bf9d3a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb-back-5cf3fc2de6c1.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb-model-f254f446c0e8.jpg",
+        "https://modayakamoz.com/orj/f6a5d855ef5ae4776b25.jpeg",
+        "https://modayakamoz.com/orj/e7df0d0545ea59a95977.jpeg",
+        "https://modayakamoz.com/orj/183f54c8360d9e5d9865.jpeg",
+        {
+          "id": "ef9feb3a-03cb-5e0a-8139-79fc36f8bfdb",
+          "url": "https://cdn.meluni.com.tr/ai-products/bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb-size-chart-df24a8e75e75.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-22T10:18:38.548204+00:00"
+        }
+      ],
+      "replace_verified_live_chart_record": {
+        "id": "ef9feb3a-03cb-5e0a-8139-79fc36f8bfdb",
+        "url": "https://cdn.meluni.com.tr/ai-products/bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb-size-chart-df24a8e75e75.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-22T10:18:38.548204+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb/size-chart.jpg",
+          "sha256": "fd0081408de3e995ffe2ed9d1960b0cf5f877471a67ff76e54b3b3efdca5db54",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bfd0f02a-ae94-43e7-9b8f-fa37cbd756fb/qa.json",
+          "sample": 2066
+        }
+      },
+      "sample": 2066
+    },
+    {
+      "product_id": "811ef59b-4da6-436a-aece-8c021b4b38cd",
+      "name": "Uzun Kollu Bisiklet Yakalı Tül Detaylı Viskon Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 162,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/811ef59b-4da6-436a-aece-8c021b4b38cd-front-a1e6e817a1eb.jpg",
+        "https://cdn.meluni.com.tr/ai-products/811ef59b-4da6-436a-aece-8c021b4b38cd-back-913461ce6983.jpg",
+        "https://cdn.meluni.com.tr/ai-products/811ef59b-4da6-436a-aece-8c021b4b38cd-model-a11e5cf532f6.jpg",
+        "https://modayakamoz.com/orj/janes-192583-1-39cb12315e.jpg",
+        "https://modayakamoz.com/orj/janes-192583-2-ce269c4431.jpg",
+        "https://modayakamoz.com/orj/janes-192583-3-28bd37ac16.jpg",
+        "https://modayakamoz.com/orj/janes-192583-4-c544a2aec4.jpg",
+        {
+          "id": "7e1233d4-c712-5651-b04f-344d136eeb15",
+          "url": "https://cdn.meluni.com.tr/ai-products/811ef59b-4da6-436a-aece-8c021b4b38cd-size-chart-6066d8148f7c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-16T23:39:12.522798+00:00"
+        }
+      ],
+      "replace_verified_live_chart_record": {
+        "id": "7e1233d4-c712-5651-b04f-344d136eeb15",
+        "url": "https://cdn.meluni.com.tr/ai-products/811ef59b-4da6-436a-aece-8c021b4b38cd-size-chart-6066d8148f7c.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-16T23:39:12.522798+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "811ef59b-4da6-436a-aece-8c021b4b38cd/size-chart.jpg",
+          "sha256": "2080d8daec548cb71e9671919acc37beb068e3eab3f0d1034979c287708ff5a2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-811ef59b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-811ef59b/qa-size-chart-turkish-20261215.json",
+          "sample": 2066
+        }
+      },
+      "sample": 2066
+    },
+    {
+      "product_id": "538dcc96-1e72-422f-9306-9a8a421f14c9",
+      "name": "Uzun Kollu Dantelli Kapşonlu Viskon Iki Iplik Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 248,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/538dcc96-1e72-422f-9306-9a8a421f14c9-front-9189fdef1ba0.jpg",
+        "https://cdn.meluni.com.tr/ai-products/538dcc96-1e72-422f-9306-9a8a421f14c9-back-335a96997ae3.jpg",
+        "https://cdn.meluni.com.tr/ai-products/538dcc96-1e72-422f-9306-9a8a421f14c9-model-bf5c2d892a22.jpg",
+        "https://modayakamoz.com/orj/cb69731bdb77fa8252c1.jpeg",
+        "https://modayakamoz.com/orj/8f5e566a8c3e28271539.jpeg",
+        "https://modayakamoz.com/orj/ddb4721b7750b83f1d66.jpeg",
+        "https://modayakamoz.com/orj/ab76a428585c6d1b7478.jpeg",
+        "https://modayakamoz.com/orj/eb4232eb2e5852f34d50.jpeg",
+        {
+          "id": "21811eb0-4ce8-5b6e-bce4-ab992b22c6f8",
+          "url": "https://cdn.meluni.com.tr/ai-products/538dcc96-1e72-422f-9306-9a8a421f14c9-size-chart-2b22821e85ff.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-17T00:09:57.562011+00:00"
+        }
+      ],
+      "replace_verified_live_chart_record": {
+        "id": "21811eb0-4ce8-5b6e-bce4-ab992b22c6f8",
+        "url": "https://cdn.meluni.com.tr/ai-products/538dcc96-1e72-422f-9306-9a8a421f14c9-size-chart-2b22821e85ff.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-17T00:09:57.562011+00:00"
+      },
+      "assets": {
+        "size_chart": {
+          "file": "538dcc96-1e72-422f-9306-9a8a421f14c9/size-chart.jpg",
+          "sha256": "a16918f7c7221efbaa7b6c1ca9007962585fb10017e8b0c799889ce861a22851",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-538dcc96/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-538dcc96/size-chart-tr-v1-qa.json",
+          "sample": 2066
+        }
+      },
+      "sample": 2066
+    }
+  ]
+}
