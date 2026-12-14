@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2083",
+  "created_at": "2026-12-14T22:53:34.573513+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4e465b56-5063-4f8b-a3e2-b12096842f43",
+      "name": "Kısa Kollu Yakalı Fermuarlı Süs Cep Detaylı Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 39,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/4e465b56-5063-4f8b-a3e2-b12096842f43-front-e510ded92c9a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/4e465b56-5063-4f8b-a3e2-b12096842f43-back-d283eeeed0a7.jpg",
+        "https://modayakamoz.com/orj/7aa3751f13702623baa5.jpeg",
+        "https://modayakamoz.com/orj/f9c478107848ab44860e.jpeg",
+        "https://modayakamoz.com/orj/4f3a29ebbc8fa0a968d1.jpeg",
+        "https://modayakamoz.com/orj/7ec64fa84d18d9930b86.jpeg",
+        "https://modayakamoz.com/orj/2632698b2600788218a3.jpeg",
+        "https://modayakamoz.com/orj/da1be70dd5f12cb83c43.jpeg",
+        "https://modayakamoz.com/orj/19ee483f07cb1e94ed84.jpeg",
+        {
+          "id": "fcd97508-f391-4bf2-8251-31cfcc363992",
+          "url": "https://cdn.meluni.com.tr/ai-products/c59ef655-3852-4c20-9c2f-71b005271ebb-olcu-oto-1024141a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-13T05:22:43.586366+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "4e465b56-5063-4f8b-a3e2-b12096842f43/size-chart.jpg",
+          "sha256": "a09b949f9d126833386ffb9c417b671e65d3aab7f8d51c142de7d4f90d84f0ac",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4e465b56-5063-4f8b-a3e2-b12096842f43/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4e465b56-5063-4f8b-a3e2-b12096842f43/qa.json",
+          "sample": 2083
+        }
+      },
+      "sample": 2083,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/19ee483f07cb1e94ed84.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "fcd97508-f391-4bf2-8251-31cfcc363992",
+          "url": "https://cdn.meluni.com.tr/ai-products/c59ef655-3852-4c20-9c2f-71b005271ebb-olcu-oto-1024141a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-13T05:22:43.586366+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "72713973-321e-424a-abcd-7aea884b2cb9",
+      "name": "Kolsuz Yaka Onu Düğmeli Kuşaklı Uzun Trikoton Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 108,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/72713973-321e-424a-abcd-7aea884b2cb9-front-20f0b8b299fb.jpg",
+        "https://cdn.meluni.com.tr/ai-products/72713973-321e-424a-abcd-7aea884b2cb9-back-f073ef24f6db.jpg",
+        "https://cdn.meluni.com.tr/ai-products/72713973-321e-424a-abcd-7aea884b2cb9-model-bd081fbad322.jpg",
+        "https://modayakamoz.com/orj/9b8e7827d2c22193434e.jpeg",
+        "https://modayakamoz.com/orj/6e903d1ee0daaabd1b43.jpeg",
+        "https://modayakamoz.com/orj/9888a082ae32031d06d8.jpeg",
+        {
+          "id": "6dbecd28-70f2-4226-8f21-841a86e3e4f8",
+          "url": "https://cdn.meluni.com.tr/ai-products/72713973-321e-424a-abcd-7aea884b2cb9-olcu-oto-64aa56c9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:16:41.352597+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "72713973-321e-424a-abcd-7aea884b2cb9/size-chart.jpg",
+          "sha256": "f9facfb1b5e39b0f318a102e56d4deb924c2109f22bfb097d4668e6bacaeb61d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-72713973-321e-424a-abcd-7aea884b2cb9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-72713973-321e-424a-abcd-7aea884b2cb9/qa.json",
+          "sample": 2083
+        }
+      },
+      "sample": 2083,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "6dbecd28-70f2-4226-8f21-841a86e3e4f8",
+          "url": "https://cdn.meluni.com.tr/ai-products/72713973-321e-424a-abcd-7aea884b2cb9-olcu-oto-64aa56c9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:16:41.352597+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
