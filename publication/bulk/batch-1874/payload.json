@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1874",
+  "created_at": "2026-12-14T03:00:46.963465+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fa90f8d5-847b-49f5-833e-d348c4d0f933",
+      "name": "Askılı V Yakalı Viskon Bluz ve Short Gecelik Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 170,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/008ac9bf05343a0823dd.jpeg",
+        "https://modayakamoz.com/orj/be096af0801bf9474e92.jpeg",
+        "https://modayakamoz.com/orj/29946ce6930d4f064557.jpeg",
+        "https://modayakamoz.com/orj/b2d36c33589836c7b708.jpeg",
+        "https://modayakamoz.com/orj/6f6f75e71963d9708968.jpeg",
+        "https://modayakamoz.com/orj/1afe1babd24d6c7de82f.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/1afe1babd24d6c7de82f.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "fa90f8d5-847b-49f5-833e-d348c4d0f933/front.jpg",
+          "sha256": "294748572d4befa7e29010fe6866ba200ffe844893c85f142e7112c63c4ff5d9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa90f8d5-847b-49f5-833e-d348c4d0f933/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa90f8d5-847b-49f5-833e-d348c4d0f933/qa.json",
+          "sample": 1874
+        },
+        "back": {
+          "file": "fa90f8d5-847b-49f5-833e-d348c4d0f933/back.jpg",
+          "sha256": "66d11dc153ec6ca8f738bf23fb04bf2344c4f080ce3350a7ba7bb188a1d1ba53",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa90f8d5-847b-49f5-833e-d348c4d0f933/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa90f8d5-847b-49f5-833e-d348c4d0f933/qa.json",
+          "sample": 1874
+        },
+        "size_chart": {
+          "file": "fa90f8d5-847b-49f5-833e-d348c4d0f933/size-chart.jpg",
+          "sha256": "94d1408198ad6083252c6ca746ac6d10515a0710d4f5f527abbf0b6b0686c4f0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa90f8d5-847b-49f5-833e-d348c4d0f933/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fa90f8d5-847b-49f5-833e-d348c4d0f933/qa.json",
+          "sample": 1874
+        }
+      },
+      "sample": 1874
+    }
+  ]
+}
