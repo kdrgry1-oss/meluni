@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1859",
+  "created_at": "2026-12-14T01:43:12.866840+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1ef38a26-3d4b-4d80-aa84-6bea45f852b5",
+      "name": "Uzun Kollu Balıkçı Yakalı Desenli Modal Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 38,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192816-1-6fdb82ef4c.jpg",
+        "https://modayakamoz.com/orj/janes-192816-2-a0052995ce.jpg",
+        "https://modayakamoz.com/orj/janes-192816-3-dfe5962942.jpg",
+        "https://modayakamoz.com/orj/janes-192816-6-63f96b0f2b.jpg",
+        "https://modayakamoz.com/orj/janes-192816-8-b0e6734452.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192816-8-b0e6734452.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "1ef38a26-3d4b-4d80-aa84-6bea45f852b5/front.jpg",
+          "sha256": "5c944679a121d2f9f317b5e41320c5738a3a96743e8503750f436d61a128b491",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/qa.json",
+          "sample": 1859
+        },
+        "back": {
+          "file": "1ef38a26-3d4b-4d80-aa84-6bea45f852b5/back.jpg",
+          "sha256": "bf838d133095fd752e15c24cb5faea862d18b00787652ca91329804d9bbc9b4b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/qa.json",
+          "sample": 1859
+        },
+        "fashion_model": {
+          "file": "1ef38a26-3d4b-4d80-aa84-6bea45f852b5/model.jpg",
+          "sha256": "63b962782636805c3e26b6e8bab47cb4d8355b89f309e9358bbce2f1187e3634",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/qa.json",
+          "sample": 1859
+        },
+        "size_chart": {
+          "file": "1ef38a26-3d4b-4d80-aa84-6bea45f852b5/size-chart.jpg",
+          "sha256": "6a6592e355ac610a30aee0173f221a3a513301fae8a34d58e319e2c42129896f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1ef38a26-3d4b-4d80-aa84-6bea45f852b5/qa.json",
+          "sample": 1859
+        }
+      },
+      "sample": 1859
+    }
+  ]
+}
