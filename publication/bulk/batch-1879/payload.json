@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1879",
+  "created_at": "2026-12-14T03:29:20.344247+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "46ff4206-ec0a-4389-864c-1fca6e24b328",
+      "name": "Halter Yakalı Omuzlardan Açık Kuşaklı Maksi Boy Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 126,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5286af04c5884c88784166e7a48e1d6e.jpeg",
+        "https://modayakamoz.com/orj/a7147a2781ee6a748a80.jpeg",
+        "https://modayakamoz.com/orj/a22031365dae29fb558c.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a22031365dae29fb558c.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "46ff4206-ec0a-4389-864c-1fca6e24b328/front.jpg",
+          "sha256": "c02ec4fac1857fb48934647d0cdb2e802e9cf6114f2b762a83e83dec822a99da",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-46ff4206-ec0a-4389-864c-1fca6e24b328/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-46ff4206-ec0a-4389-864c-1fca6e24b328/qa.json",
+          "sample": 1879
+        },
+        "back": {
+          "file": "46ff4206-ec0a-4389-864c-1fca6e24b328/back.jpg",
+          "sha256": "646022432ec5b87090af7a0e1baf0086f10228932f3d4dbdd38c00cc9c167a12",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-46ff4206-ec0a-4389-864c-1fca6e24b328/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-46ff4206-ec0a-4389-864c-1fca6e24b328/qa.json",
+          "sample": 1879
+        },
+        "size_chart": {
+          "file": "46ff4206-ec0a-4389-864c-1fca6e24b328/size-chart.jpg",
+          "sha256": "98c425b68b716f193050a108aad87d9945158c5f9cd7fad653462f9c4426ad5a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-46ff4206-ec0a-4389-864c-1fca6e24b328/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-46ff4206-ec0a-4389-864c-1fca6e24b328/qa.json",
+          "sample": 1879
+        }
+      },
+      "sample": 1879
+    }
+  ]
+}
