@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1900",
+  "created_at": "2026-12-14T05:06:53.915895+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5e276452-a8c0-4d31-9ae8-d5bcbab5b8b2",
+      "name": "Minimal Gitar Baskılı Tişört Kısa Kol Bisiklet Yaka T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5993,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f0d5795fa8f69f0d5795fa92.webp",
+        "https://modayakamoz.com/orj/TY69f0d57af3c0d69f0d57af3c0f.webp",
+        "https://modayakamoz.com/orj/TY69f0d57cd7d0569f0d57cd7d06.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "5e276452-a8c0-4d31-9ae8-d5bcbab5b8b2/front.jpg",
+          "sha256": "2e046b5e43356be8f098e0dbbe4aff9eab9ebd762d84068dddd4fa0da998f87c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e276452-a8c0-4d31-9ae8-d5bcbab5b8b2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e276452-a8c0-4d31-9ae8-d5bcbab5b8b2/qa.json",
+          "sample": 1900
+        },
+        "fashion_model": {
+          "file": "5e276452-a8c0-4d31-9ae8-d5bcbab5b8b2/model.jpg",
+          "sha256": "721dc83e22c831d85d4e0c9fa4e2cdde6c4046e52189e90d9f207f5e618210a1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e276452-a8c0-4d31-9ae8-d5bcbab5b8b2/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e276452-a8c0-4d31-9ae8-d5bcbab5b8b2/qa.json",
+          "sample": 1900
+        }
+      },
+      "sample": 1900
+    }
+  ]
+}
