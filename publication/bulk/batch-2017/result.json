@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2017",
+  "published_at_utc": "2026-12-14T12:11:20.124894+00:00",
+  "products": [
+    {
+      "product_id": "0ceee8aa-a506-47fe-a1ff-d3db69b0bd78",
+      "sample": 2017,
+      "name": "Anneler Günü Hediye MOM Kalp Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0ceee8aa-a506-47fe-a1ff-d3db69b0bd78-front-01e6ef35d8ee.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0ceee8aa-a506-47fe-a1ff-d3db69b0bd78-model-ec167694d6ae.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "f1c6d049-fd4c-4cd5-a463-9d7896770047",
+      "sample": 2017,
+      "name": "Madonna Yaka Lastikli Yırtmaçlı Uzun Desenli Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f1c6d049-fd4c-4cd5-a463-9d7896770047-front-d694b22cd55c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f1c6d049-fd4c-4cd5-a463-9d7896770047-model-efe9e6808b0a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/f1c6d049-fd4c-4cd5-a463-9d7896770047-size-chart-9c5e89e70957.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "1e194b71-c174-41f0-8980-bb927cbbdc7d",
+      "sample": 2017,
+      "name": "Omuz Dekolteli Halter Yaka Desenli Maxi Süprem Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/1e194b71-c174-41f0-8980-bb927cbbdc7d-size-chart-b89f559ac999.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
