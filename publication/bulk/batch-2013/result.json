@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2013",
+  "published_at_utc": "2026-12-14T11:50:30.080589+00:00",
+  "products": [
+    {
+      "product_id": "5629b1fb-a0e3-499e-bfc3-2f83468bcbea",
+      "sample": 2013,
+      "name": "8 Mart Dünya Kadınlar Günü Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5629b1fb-a0e3-499e-bfc3-2f83468bcbea-front-af8695f97782.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/5629b1fb-a0e3-499e-bfc3-2f83468bcbea-model-a42d905082ae.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "eda67b7f-e65e-4ec0-adea-4501d748155e",
+      "sample": 2013,
+      "name": "Kısa Kollu Yakası Fırfırlı Bağcıklı Janjan Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/eda67b7f-e65e-4ec0-adea-4501d748155e-front-0fc20faa0eb8.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
