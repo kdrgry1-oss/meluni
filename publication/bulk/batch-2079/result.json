@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2079",
+  "published_at_utc": "2026-12-14T22:35:26.978373+00:00",
+  "products": [
+    {
+      "product_id": "b2aab4a8-f663-486e-bb8a-3b86069726b4",
+      "sample": 2079,
+      "name": "Kısa Kollu Yakalı Düğmeli Gömlek",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-back-bcb895227990.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-front-801bca8a1cf1.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "7822b6c5-3a28-4fdd-94d6-5c6eeabf655a",
+      "sample": 2079,
+      "name": "Askılı V Yakalı Renkli Triko Kısa Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/7822b6c5-3a28-4fdd-94d6-5c6eeabf655a-size-chart-157976e7c304.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
