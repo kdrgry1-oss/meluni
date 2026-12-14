@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2088",
+  "created_at": "2026-12-14T23:10:36.458763+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6dc0aea5-b4bb-4add-81da-a77ff6c6b802",
+      "name": "Kısa Kollu Yakalı Fermuarlı Uzun Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 58,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/6dc0aea5-b4bb-4add-81da-a77ff6c6b802-front-f8548d68a8da.jpg",
+        "https://modayakamoz.com/orj/b51df533cbbf5c81170d.jpeg",
+        "https://modayakamoz.com/orj/548793a8945d820845c8.jpeg",
+        "https://modayakamoz.com/orj/31cfb86f21a60536be06.jpeg",
+        {
+          "id": "acbcfc48-d531-5dc6-81c3-47bb2490b662",
+          "url": "https://cdn.meluni.com.tr/ai-products/6dc0aea5-b4bb-4add-81da-a77ff6c6b802-size-chart-d8886e36e927.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-14T23:10:01.059282+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "6dc0aea5-b4bb-4add-81da-a77ff6c6b802/model.jpg",
+          "sha256": "ee6d1d820c07856dc898aa8c1fec1751bd839cea2f3bf0e271702f4416d633c8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6dc0aea5-b4bb-4add-81da-a77ff6c6b802/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6dc0aea5-b4bb-4add-81da-a77ff6c6b802/qa.json",
+          "sample": 2088
+        }
+      },
+      "sample": 2088,
+      "preserve_leading_existing_count": 1,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "acbcfc48-d531-5dc6-81c3-47bb2490b662",
+        "url": "https://cdn.meluni.com.tr/ai-products/6dc0aea5-b4bb-4add-81da-a77ff6c6b802-size-chart-d8886e36e927.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-14T23:10:01.059282+00:00"
+      }
+    }
+  ]
+}
