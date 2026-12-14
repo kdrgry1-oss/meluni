@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1999",
+  "published_at_utc": "2026-12-14T10:30:31.957378+00:00",
+  "products": [
+    {
+      "product_id": "cf39e6c9-f5c9-460d-8779-246fd2865944",
+      "sample": 1999,
+      "name": "Baskılı Oversize T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/cf39e6c9-f5c9-460d-8779-246fd2865944-front-8254171c579e.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/cf39e6c9-f5c9-460d-8779-246fd2865944-back-74aeb08315ed.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/cf39e6c9-f5c9-460d-8779-246fd2865944-model-e808a543db9e.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "dc2e876d-62f7-4be6-b88c-2b9e79ce941c",
+      "sample": 1999,
+      "name": "Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/dc2e876d-62f7-4be6-b88c-2b9e79ce941c-front-3b3ed72d500b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/dc2e876d-62f7-4be6-b88c-2b9e79ce941c-model-d2d1e5015adf.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
