@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1953",
+  "created_at": "2026-12-14T07:41:03.406446+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "935e0c0f-0647-4137-a28b-7218a78d246f",
+      "name": "Baskılı Kapüşonlu Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 995,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY65d4b052cc09865d4b052cc09a.webp",
+        "https://modayakamoz.com/orj/TY65d4b0552d82965d4b0552d82a.webp",
+        "https://modayakamoz.com/orj/TY65d4b0575b54165d4b0575b542.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "935e0c0f-0647-4137-a28b-7218a78d246f/front.jpg",
+          "sha256": "42f00f5e1e681e45adaa0026140f228c752b1e70e1de908564b53ea99814cbf6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-935e0c0f-0647-4137-a28b-7218a78d246f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-935e0c0f-0647-4137-a28b-7218a78d246f/qa.json",
+          "sample": 1953
+        },
+        "back": {
+          "file": "935e0c0f-0647-4137-a28b-7218a78d246f/back.jpg",
+          "sha256": "cfb23b94703603668dd56ec52daf5bb598075409cd49f628c2eaa542d227a5a6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-935e0c0f-0647-4137-a28b-7218a78d246f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-935e0c0f-0647-4137-a28b-7218a78d246f/qa.json",
+          "sample": 1953
+        },
+        "fashion_model": {
+          "file": "935e0c0f-0647-4137-a28b-7218a78d246f/model.jpg",
+          "sha256": "1ed125227be6f4c5efd712a763371ba5a8576c153dc0554b2329643e4c844808",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-935e0c0f-0647-4137-a28b-7218a78d246f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-935e0c0f-0647-4137-a28b-7218a78d246f/qa.json",
+          "sample": 1953
+        }
+      },
+      "sample": 1953
+    },
+    {
+      "product_id": "f7d03a51-d017-4a50-a200-f277924dc4dd",
+      "name": "Üç İplik Penye Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 700,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fdb8d379f4e66fdb8d379f50.png",
+        "https://modayakamoz.com/orj/TY66fdb8d673c7866fdb8d673c7a.png",
+        "https://modayakamoz.com/orj/TY66fdb8d9270b066fdb8d9270b2.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f7d03a51-d017-4a50-a200-f277924dc4dd/front.jpg",
+          "sha256": "199678fe353ae872eb9b4b432090bb77513c24fb63085f49dc6a81b6c4ad7d16",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7d03a51-d017-4a50-a200-f277924dc4dd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7d03a51-d017-4a50-a200-f277924dc4dd/qa.json",
+          "sample": 1953
+        }
+      },
+      "sample": 1953
+    }
+  ]
+}
