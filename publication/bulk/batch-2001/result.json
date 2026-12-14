@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2001",
+  "published_at_utc": "2026-12-14T10:39:24.312934+00:00",
+  "products": [
+    {
+      "product_id": "b2f59ca0-3dce-41bd-a5c1-03539faf0de8",
+      "sample": 2001,
+      "name": "Baskılı Oversize T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b2f59ca0-3dce-41bd-a5c1-03539faf0de8-front-b5e2fba0a69f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b2f59ca0-3dce-41bd-a5c1-03539faf0de8-model-201fb2e5203f.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "15bd50c2-5e1a-441f-aa41-63cc99008713",
+      "sample": 2001,
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/15bd50c2-5e1a-441f-aa41-63cc99008713-front-d3e728ef0b17.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/15bd50c2-5e1a-441f-aa41-63cc99008713-model-6ab7e785536c.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
