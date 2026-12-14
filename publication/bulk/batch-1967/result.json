@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1967",
+  "published_at_utc": "2026-12-14T08:20:17.525530+00:00",
+  "products": [
+    {
+      "product_id": "5b466c45-be42-42a8-b227-055102560268",
+      "sample": 1967,
+      "name": "File Astarlı Hızlı Kuruyan Deniz Şortu",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5b466c45-be42-42a8-b227-055102560268-front-56e859a7bb44.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5b466c45-be42-42a8-b227-055102560268-back-a0475e90be5b.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "1e6b3fb5-5cc1-4700-aebe-8be6623e1e1f",
+      "sample": 1967,
+      "name": "File Astarlı Hızlı Kuruyan Deniz Şortu",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1e6b3fb5-5cc1-4700-aebe-8be6623e1e1f-front-bff0b28b9bf8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/1e6b3fb5-5cc1-4700-aebe-8be6623e1e1f-back-257f18124792.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/1e6b3fb5-5cc1-4700-aebe-8be6623e1e1f-model-575d64015f80.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
