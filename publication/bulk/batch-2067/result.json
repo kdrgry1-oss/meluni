@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2067",
+  "published_at_utc": "2026-12-14T21:32:59.292138+00:00",
+  "products": [
+    {
+      "product_id": "5c89e987-32d6-4fc9-9618-aaee6062ad42",
+      "sample": 2067,
+      "name": "Askılı Arkadan Fiyonk Leopar Bağcıklı Dokuma Viskon Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/5c89e987-32d6-4fc9-9618-aaee6062ad42-size-chart-8f671b48abce.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "78971e1c-9887-4f8e-a536-82d727312700",
+      "sample": 2067,
+      "name": "Uzun Kollu Balıkçı Yakalı Vatkalı Uzun Dalgıç Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/78971e1c-9887-4f8e-a536-82d727312700-front-8a4097fdc553.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/78971e1c-9887-4f8e-a536-82d727312700-back-389c213de09b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/78971e1c-9887-4f8e-a536-82d727312700-model-d761a96db8e7.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/78971e1c-9887-4f8e-a536-82d727312700-size-chart-26bc0c6e108a.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "e2d810d2-d36b-4b81-9132-b35388ba5e3a",
+      "sample": 2067,
+      "name": "Uzun Kollu Fermuarlı Incili Kısa Modal Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e2d810d2-d36b-4b81-9132-b35388ba5e3a-front-a38cb2fcf9e8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e2d810d2-d36b-4b81-9132-b35388ba5e3a-back-747f9fe70a4c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e2d810d2-d36b-4b81-9132-b35388ba5e3a-model-187830ae8bad.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e2d810d2-d36b-4b81-9132-b35388ba5e3a-size-chart-d78313e00985.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
