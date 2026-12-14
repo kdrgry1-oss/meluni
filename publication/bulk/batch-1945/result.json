@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1945",
+  "published_at_utc": "2026-12-14T07:24:02.547031+00:00",
+  "products": [
+    {
+      "product_id": "9aa50434-78ed-49df-8431-b3cd0e920937",
+      "sample": 1945,
+      "name": "Üç İplik Kapşonlu Baskılı Oversize Siyah SweatShirt-",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9aa50434-78ed-49df-8431-b3cd0e920937-front-e844a8a8ee48.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/9aa50434-78ed-49df-8431-b3cd0e920937-model-9f2f45457ea1.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "84e30b73-3b19-4675-be2f-5ef7c156d64a",
+      "sample": 1945,
+      "name": "T-Shirt Kısa Kol Bisiklet Yaka Ay Yıldız Bayrak Baskılı Tişört",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/84e30b73-3b19-4675-be2f-5ef7c156d64a-front-e6dd49b741ea.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/84e30b73-3b19-4675-be2f-5ef7c156d64a-model-bce83de86c65.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
