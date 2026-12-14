@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1854",
+  "created_at": "2026-12-14T01:25:45.310659+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2b2ec703-d5bf-4418-a5db-dc873da5b0bd",
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad8a54d59b546ad8a54d59b57.webp",
+        "https://modayakamoz.com/orj/TY6ad8a54e469156ad8a54e46917.webp",
+        "https://modayakamoz.com/orj/TY6ad8a54f2eaed6ad8a54f2eaef.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5502ec176ad8a5502ec19.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "2b2ec703-d5bf-4418-a5db-dc873da5b0bd/front.jpg",
+          "sha256": "d3fed42a1b25fde36e13d90d4463d3beb1e2b3cef7a34fa9fde514a990adfc6a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2b2ec703-d5bf-4418-a5db-dc873da5b0bd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2b2ec703-d5bf-4418-a5db-dc873da5b0bd/qa.json",
+          "sample": 1854
+        }
+      },
+      "sample": 1854
+    }
+  ]
+}
