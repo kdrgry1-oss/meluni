@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1944",
+  "created_at": "2026-12-14T07:19:55.746146+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4a2ee02b-41d0-4065-8d14-ac717c5ddcee",
+      "name": "Baskılı - Siyah T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4766,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8c22646dc67bf8c22646dd.png",
+        "https://modayakamoz.com/orj/TY67bf8c29acf2467bf8c29acf26.png",
+        "https://modayakamoz.com/orj/TY67bf8c2be983167bf8c2be9834.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4a2ee02b-41d0-4065-8d14-ac717c5ddcee/front.jpg",
+          "sha256": "749a4978e24c65f02eb554fd55fd510ab5b2c46168dd0da91bcd8f8f9764f93d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a2ee02b-41d0-4065-8d14-ac717c5ddcee/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a2ee02b-41d0-4065-8d14-ac717c5ddcee/qa.json",
+          "sample": 1944
+        },
+        "back": {
+          "file": "4a2ee02b-41d0-4065-8d14-ac717c5ddcee/back.jpg",
+          "sha256": "bdbf188d0910a48f2747934ac162b3e10bbf430d8d9fe8964294f8def04c78bd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a2ee02b-41d0-4065-8d14-ac717c5ddcee/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4a2ee02b-41d0-4065-8d14-ac717c5ddcee/qa.json",
+          "sample": 1944
+        }
+      },
+      "sample": 1944
+    }
+  ]
+}
