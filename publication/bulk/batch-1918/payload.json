@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1918",
+  "created_at": "2026-12-14T06:18:39.116711+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "be0efe4e-d588-4983-9775-65a294562e7d",
+      "name": "Nihilist Penguen Özel Tasarım Oversize Bisiklet Yaka Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 500,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY697b8e01b0743697b8e01b0744.webp",
+        "https://modayakamoz.com/orj/TY697b8e035764c697b8e035764e.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "be0efe4e-d588-4983-9775-65a294562e7d/front.jpg",
+          "sha256": "c1d3b9affd599c79b25b49ace5ebf62571e45037077aa324b1c3766fabc2dbae",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be0efe4e-d588-4983-9775-65a294562e7d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be0efe4e-d588-4983-9775-65a294562e7d/qa.json",
+          "sample": 1918
+        },
+        "back": {
+          "file": "be0efe4e-d588-4983-9775-65a294562e7d/back.jpg",
+          "sha256": "82129841976e215dc99bbcce158eb28fd4e4c827834c92449009eac46615e8c9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be0efe4e-d588-4983-9775-65a294562e7d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be0efe4e-d588-4983-9775-65a294562e7d/qa.json",
+          "sample": 1918
+        },
+        "fashion_model": {
+          "file": "be0efe4e-d588-4983-9775-65a294562e7d/model.jpg",
+          "sha256": "feac6e915debcb2589933251611243a95e44e7f8699c6257983df8dcc59b6265",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be0efe4e-d588-4983-9775-65a294562e7d/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-be0efe4e-d588-4983-9775-65a294562e7d/qa.json",
+          "sample": 1918
+        }
+      },
+      "sample": 1918
+    },
+    {
+      "product_id": "d11222da-9de3-4de4-9c65-4b7c179037c3",
+      "name": "Çizgili Oversize Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4923,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a00ca98725566a00ca9872557.webp",
+        "https://modayakamoz.com/orj/TY6a00ca99ef53a6a00ca99ef53e.webp",
+        "https://modayakamoz.com/orj/TY6a00ca9b955546a00ca9b95558.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d11222da-9de3-4de4-9c65-4b7c179037c3/front.jpg",
+          "sha256": "d32ce4f7d7254622243879b6e720ffbbaba0d636b7a9e09c3428e3731f6d3620",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d11222da-9de3-4de4-9c65-4b7c179037c3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d11222da-9de3-4de4-9c65-4b7c179037c3/qa.json",
+          "sample": 1918
+        },
+        "back": {
+          "file": "d11222da-9de3-4de4-9c65-4b7c179037c3/back.jpg",
+          "sha256": "75854ad4a90497e035138b1c29e4ef0bfe64e592480455c5a5c69cebe669eb1e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d11222da-9de3-4de4-9c65-4b7c179037c3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d11222da-9de3-4de4-9c65-4b7c179037c3/qa.json",
+          "sample": 1918
+        }
+      },
+      "sample": 1918
+    }
+  ]
+}
