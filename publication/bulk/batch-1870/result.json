@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1870",
+  "published_at_utc": "2026-12-14T02:40:14.855635+00:00",
+  "products": [
+    {
+      "product_id": "e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d",
+      "sample": 1870,
+      "name": "Askılı Boyundan Çapraz Detaylı Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d-front-f9bdc93cdb8a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d-back-bb045147bf66.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "3472fc54-206a-4fcc-90e2-4f80bd3c677e",
+      "sample": 1870,
+      "name": "Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3472fc54-206a-4fcc-90e2-4f80bd3c677e-front-d14bfe70d42a.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
