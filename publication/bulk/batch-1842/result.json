@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1842",
+  "published_at_utc": "2026-12-14T00:40:07.343957+00:00",
+  "products": [
+    {
+      "product_id": "425d5c36-f093-400b-abe8-eacad80d29f7",
+      "sample": 1842,
+      "name": "Uzun Kollu V Yakalı Kuşaklı Midi Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/425d5c36-f093-400b-abe8-eacad80d29f7-front-4de4b540841a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/425d5c36-f093-400b-abe8-eacad80d29f7-model-7cfe20aaf1eb.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/425d5c36-f093-400b-abe8-eacad80d29f7-size-chart-65d1becf97f6.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "7979511d-6fe3-4cff-81a4-70598f3a5b5d",
+      "sample": 1842,
+      "name": "Uzun Kollu V Yakalı Kurdela Desenli Süprem Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7979511d-6fe3-4cff-81a4-70598f3a5b5d-front-d238a74cdc45.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/7979511d-6fe3-4cff-81a4-70598f3a5b5d-back-351203dc8296.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/7979511d-6fe3-4cff-81a4-70598f3a5b5d-size-chart-ccb502ba66c5.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
