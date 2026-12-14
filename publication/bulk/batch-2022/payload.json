@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2022",
+  "created_at": "2026-12-14T12:43:27.275606+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "84755990-79df-4e2c-8151-07a7ea0cf872",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4781,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d54b0617af680d54b0617b1.png",
+        "https://modayakamoz.com/orj/TY680d54b129c8f680d54b129c92.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "84755990-79df-4e2c-8151-07a7ea0cf872/front.jpg",
+          "sha256": "5f6a0b6b006bcbef48f526387f90ec4abf497ebec50fa6c48b388651247c85c2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84755990-79df-4e2c-8151-07a7ea0cf872/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84755990-79df-4e2c-8151-07a7ea0cf872/qa.json",
+          "sample": 2022
+        },
+        "back": {
+          "file": "84755990-79df-4e2c-8151-07a7ea0cf872/back.jpg",
+          "sha256": "14d20a526313b75f1b809ee8ab75ac581a07abe67c1016329b73031845dd9eb1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84755990-79df-4e2c-8151-07a7ea0cf872/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84755990-79df-4e2c-8151-07a7ea0cf872/qa.json",
+          "sample": 2022
+        },
+        "fashion_model": {
+          "file": "84755990-79df-4e2c-8151-07a7ea0cf872/model.jpg",
+          "sha256": "38c61a4d3872a712de7252e3ebd638b752c4712afe7fdc0f6891c41b6aab1428",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84755990-79df-4e2c-8151-07a7ea0cf872/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84755990-79df-4e2c-8151-07a7ea0cf872/qa.json",
+          "sample": 2022
+        }
+      },
+      "sample": 2022
+    },
+    {
+      "product_id": "9ca115bc-24a2-4451-8237-4112282ccf28",
+      "name": "Tek Askılı Şerit Detaylı Düğmeli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 104,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/cdf74322a080b15f5cb3.jpeg",
+        "https://modayakamoz.com/orj/c4f75d2a0981520d17ff.jpeg",
+        "https://modayakamoz.com/orj/5f030133c87bd35ce3ca.jpeg",
+        {
+          "id": "b2b6d846-b04a-437c-9613-04971b10a2ee",
+          "url": "https://cdn.meluni.com.tr/ai-products/9ca115bc-24a2-4451-8237-4112282ccf28-olcu-oto-f2faad51.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:22:26.254525+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "9ca115bc-24a2-4451-8237-4112282ccf28/front.jpg",
+          "sha256": "0415644ed90ba2cd86e2f70d47e8d15c82f8d70d61ed95a813a724fe8766dc1f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ca115bc-24a2-4451-8237-4112282ccf28/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ca115bc-24a2-4451-8237-4112282ccf28/qa.json",
+          "sample": 2022
+        },
+        "fashion_model": {
+          "file": "9ca115bc-24a2-4451-8237-4112282ccf28/model.jpg",
+          "sha256": "8a19ed5c2bc04afb9b49663e40637fce65d4b6d63ce7b67220b53316e5517f59",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ca115bc-24a2-4451-8237-4112282ccf28/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ca115bc-24a2-4451-8237-4112282ccf28/qa.json",
+          "sample": 2022
+        }
+      },
+      "sample": 2022,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "b2b6d846-b04a-437c-9613-04971b10a2ee",
+        "url": "https://cdn.meluni.com.tr/ai-products/9ca115bc-24a2-4451-8237-4112282ccf28-olcu-oto-f2faad51.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-26T05:22:26.254525+00:00"
+      }
+    }
+  ]
+}
