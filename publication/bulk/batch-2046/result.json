@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2046",
+  "published_at_utc": "2026-12-14T18:22:01.247528+00:00",
+  "products": [
+    {
+      "product_id": "6a5e12db-d1f7-4486-80ea-eb7e6a43e42a",
+      "sample": 2046,
+      "name": "Askılı V Dantel Yakalı Bağcıklı Sandy Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/6a5e12db-d1f7-4486-80ea-eb7e6a43e42a-front-556a91134b1d.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/6a5e12db-d1f7-4486-80ea-eb7e6a43e42a-model-8ad967813bdc.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/6a5e12db-d1f7-4486-80ea-eb7e6a43e42a-size-chart-4f6d4667c0b0.jpg"
+      },
+      "gallery_image_count": 11
+    },
+    {
+      "product_id": "c2a858d2-dcce-4e14-accb-763bcea129ad",
+      "sample": 2046,
+      "name": "Kısa Kollu V Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-front-30799f82ca22.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-back-881803dc0004.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-model-3625ce0f79e5.jpg"
+      },
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "c47f7e2d-d1a0-481d-8b30-39e4f5d35993",
+      "sample": 2046,
+      "name": "Askılı Bisiklet Yaka Yandan Açık Mini Aerobin Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c47f7e2d-d1a0-481d-8b30-39e4f5d35993-front-4fa2d0e76daf.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c47f7e2d-d1a0-481d-8b30-39e4f5d35993-back-9a380cb39618.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c47f7e2d-d1a0-481d-8b30-39e4f5d35993-model-9751b607ec1b.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
