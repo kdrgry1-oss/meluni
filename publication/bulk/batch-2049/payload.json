@@ -58,7 +58,8 @@
         }
       ],
       "remove_original_size_chart_urls": [
-        "https://modayakamoz.com/orj/9a51819428b3d6d10ffa.jpeg"
+        "https://modayakamoz.com/orj/9a51819428b3d6d10ffa.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/9ff6ee41-4151-4a0f-8315-778024c8e1a4/af306ac98f373529.jpg"
       ],
       "assets": {
         "front": {
@@ -76,16 +77,27 @@
           "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/back-1200x1800.jpg",
           "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/qa.json",
           "sample": 2049
+        },
+        "size_chart": {
+          "file": "9ff6ee41-4151-4a0f-8315-778024c8e1a4/size-chart.jpg",
+          "sha256": "af306ac98f3735299960d48d2b3ac18b7bf83c5dddbc4a09c7a5e8a0a4658736",
+          "qa_status": "passed_existing_live_source_verified",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/size-chart-reused-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/qa.json",
+          "sample": 2049
         }
       },
       "sample": 2049,
-      "preserve_existing_ai_size_chart_record": {
-        "id": "88792196-bbb8-49bd-a47c-d4e7dd7d4cc0",
-        "url": "https://cdn.meluni.com.tr/ai-products/af33d30e-0a08-40bc-8e2c-b616e57d1067-olcu-oto-d6c1f654.jpg",
-        "is_size_table": true,
-        "alt": "Ölçü Tablosu",
-        "created_at": "2026-08-25T05:24:24.332506+00:00"
-      }
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "88792196-bbb8-49bd-a47c-d4e7dd7d4cc0",
+          "url": "https://cdn.meluni.com.tr/ai-products/af33d30e-0a08-40bc-8e2c-b616e57d1067-olcu-oto-d6c1f654.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:24:24.332506+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
     }
   ]
 }
