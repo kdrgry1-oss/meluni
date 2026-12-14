@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1915",
+  "published_at_utc": "2026-12-14T06:13:27.405934+00:00",
+  "products": [
+    {
+      "product_id": "5a382b4b-f1ed-48c1-a07e-57fbd3bf42df",
+      "sample": 1915,
+      "name": "Nihilist Penguen Temalı Oversize Kapüşonlu Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5a382b4b-f1ed-48c1-a07e-57fbd3bf42df-front-90809767c2e7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5a382b4b-f1ed-48c1-a07e-57fbd3bf42df-back-e54b3a32bd76.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "eb6b77c1-beb4-4576-abab-830a61087c70",
+      "sample": 1915,
+      "name": "Kuğu Figürlü Soru İşareti Baskılı Tişört Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/eb6b77c1-beb4-4576-abab-830a61087c70-front-ac4571b5e25e.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
