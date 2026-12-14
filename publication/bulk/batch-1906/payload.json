@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1906",
+  "created_at": "2026-12-14T05:46:54.352244+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f86a6c28-6f16-408f-ae02-657e0bed859f",
+      "name": "Üç İplik Şardonlu Bisiklet Yaka Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1ea82901bb16b1ea82901bb4.webp",
+        "https://modayakamoz.com/orj/TY6b1ea82a150e76b1ea82a150ee.webp",
+        "https://modayakamoz.com/orj/TY6b1ea82b163606b1ea82b16363.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f86a6c28-6f16-408f-ae02-657e0bed859f/front.jpg",
+          "sha256": "2ac077440831047636b8c3d988c395b7afd34ae46262f89bea3ec811fb068878",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f86a6c28-6f16-408f-ae02-657e0bed859f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f86a6c28-6f16-408f-ae02-657e0bed859f/qa.json",
+          "sample": 1906
+        },
+        "fashion_model": {
+          "file": "f86a6c28-6f16-408f-ae02-657e0bed859f/model.jpg",
+          "sha256": "851fcac6dd85bbefe5587a3790fb3634a8bcbe7c6d71342764875f01e1e856e6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f86a6c28-6f16-408f-ae02-657e0bed859f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f86a6c28-6f16-408f-ae02-657e0bed859f/qa.json",
+          "sample": 1906
+        }
+      },
+      "sample": 1906
+    },
+    {
+      "product_id": "6a06d93c-841a-4c5e-95fe-2a7785250701",
+      "name": "Polar Dik Yaka Fermuarlı 3 Cepli Sweatshirt Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1f347d229366b1f347d22938.webp",
+        "https://modayakamoz.com/orj/TY6b1f347de6fa56b1f347de6fa9.webp",
+        "https://modayakamoz.com/orj/TY6b1f347eb65076b1f347eb6509.webp",
+        "https://modayakamoz.com/orj/TY6b1f347fabef36b1f347fabef5.webp",
+        "https://modayakamoz.com/orj/TY6b1f34808469f6b1f3480846a1.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "6a06d93c-841a-4c5e-95fe-2a7785250701/front.jpg",
+          "sha256": "80e68df2ee152f590df3b2cd4beed18cac7b11bff78f13fb7dfb4df052ab3ad4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a06d93c-841a-4c5e-95fe-2a7785250701/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a06d93c-841a-4c5e-95fe-2a7785250701/qa.json",
+          "sample": 1906
+        },
+        "back": {
+          "file": "6a06d93c-841a-4c5e-95fe-2a7785250701/back.jpg",
+          "sha256": "85198b7c8cc9183a328ac352b8a7f38694bd9f0f9640bb35b67e0ce1ec485f2b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a06d93c-841a-4c5e-95fe-2a7785250701/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a06d93c-841a-4c5e-95fe-2a7785250701/qa.json",
+          "sample": 1906
+        },
+        "fashion_model": {
+          "file": "6a06d93c-841a-4c5e-95fe-2a7785250701/model.jpg",
+          "sha256": "55cf5cc68f0c87491f9e907c4c1cd16ca22d8ef742a7d4bac9cffec999e03ba4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a06d93c-841a-4c5e-95fe-2a7785250701/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a06d93c-841a-4c5e-95fe-2a7785250701/qa.json",
+          "sample": 1906
+        }
+      },
+      "sample": 1906
+    }
+  ]
+}
