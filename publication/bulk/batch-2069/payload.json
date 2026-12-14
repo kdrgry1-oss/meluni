@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2069",
+  "created_at": "2026-12-14T21:44:22.153466+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4faf4958-cb42-4d16-899a-28c96be2fae0",
+      "name": "Askılı Derin Göğüs Dekolteli Yırtmaçlı Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/4faf4958-cb42-4d16-899a-28c96be2fae0/e80ba9875ac7d968.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/4faf4958-cb42-4d16-899a-28c96be2fae0/c79ee292c3316911.jpg",
+        "https://modayakamoz.com/orj/1b963b55fbdc32c6526c.jpeg",
+        "https://modayakamoz.com/orj/e3b5eba212a3e03bfe59.jpeg",
+        "https://modayakamoz.com/orj/d34a634ed4630dab1f7a.jpeg",
+        "https://modayakamoz.com/orj/308111d469f64e8325a6.jpeg",
+        "https://modayakamoz.com/orj/f76195dbb7416ff21acb.jpeg",
+        "https://modayakamoz.com/orj/e0749a6a4e173c262cb9.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/4faf4958-cb42-4d16-899a-28c96be2fae0/06a6ff7e01f5adb2.jpg",
+        {
+          "id": "0e8c4fc2-db1c-4960-b072-a0dd71e177ad",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7df810b-aabf-488c-bfee-8d70546fb771-olcu-oto-13fbf40e.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:25:34.950922+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "4faf4958-cb42-4d16-899a-28c96be2fae0/size-chart.jpg",
+          "sha256": "80129edd08ae4750dc91ab07c755940131d54be64e6c959324089374e44ece73",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4faf4958-cb42-4d16-899a-28c96be2fae0/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4faf4958-cb42-4d16-899a-28c96be2fae0/qa.json",
+          "sample": 2069
+        }
+      },
+      "sample": 2069,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "0e8c4fc2-db1c-4960-b072-a0dd71e177ad",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7df810b-aabf-488c-bfee-8d70546fb771-olcu-oto-13fbf40e.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-09T05:25:34.950922+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/e0749a6a4e173c262cb9.jpeg"
+      ]
+    },
+    {
+      "product_id": "de2d5aa9-b03e-4635-9b59-56a48f00987b",
+      "name": "Uzun Kollu Balıkçı Yakalı Vatkalı Uzun Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 109,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-front-0903619dcd4b.jpg",
+        "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-back-821f73b88263.jpg",
+        "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-model-119771f1b05e.jpg",
+        "https://modayakamoz.com/orj/janes-192361-1-ed454eca1b.jpg",
+        "https://modayakamoz.com/orj/janes-192361-2-58bf5f1cd2.jpg",
+        "https://modayakamoz.com/orj/janes-192361-3-1712724f34.jpg",
+        {
+          "id": "0a9732b3-f3e4-5452-9c03-9f331edee08f",
+          "url": "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-size-chart-60f06b5fc5e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T09:58:41.023909+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "de2d5aa9-b03e-4635-9b59-56a48f00987b/size-chart.jpg",
+          "sha256": "26bc0c6e108abe7dd8d4ca84c4c39490ff806565b98edaa5bcfefd0b2b7d8393",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-de2d5aa9-b03e-4635-9b59-56a48f00987b/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-de2d5aa9-b03e-4635-9b59-56a48f00987b/size-chart-tr-v1-qa.json",
+          "sample": 2069
+        }
+      },
+      "sample": 2069,
+      "replace_verified_live_chart_record": {
+        "id": "0a9732b3-f3e4-5452-9c03-9f331edee08f",
+        "url": "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-size-chart-60f06b5fc5e9.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-03T09:58:41.023909+00:00"
+      }
+    }
+  ]
+}
