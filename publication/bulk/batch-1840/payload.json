@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1840",
+  "created_at": "2026-12-14T00:23:16.015409+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d6e83f66-0afd-4135-9b85-5d83cd11426e",
+      "name": "Çan Dokuma Kumaş V Yaka Asimetrik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 53,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/160617-2025-05-21-07-34-52.jpeg",
+        "https://modayakamoz.com/orj/160617-2025-05-21-07-34-44.jpeg",
+        "https://modayakamoz.com/orj/4ac0a363b7b6d100427538e8292863ec.jpeg",
+        "https://modayakamoz.com/orj/3f9762e3f3f32ca77f3e9101b62fced9.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d6e83f66-0afd-4135-9b85-5d83cd11426e/front.jpg",
+          "sha256": "514071661adcfcbfd7f6bc72bc82730d8afcf134fccca67cf378720313158fb4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6e83f66-0afd-4135-9b85-5d83cd11426e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6e83f66-0afd-4135-9b85-5d83cd11426e/qa.json",
+          "sample": 1840
+        },
+        "fashion_model": {
+          "file": "d6e83f66-0afd-4135-9b85-5d83cd11426e/model.jpg",
+          "sha256": "1502542db16311ebb92a12b817f4706c0b7c20d8f2c0aa0aadea75fb4e74b53f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6e83f66-0afd-4135-9b85-5d83cd11426e/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6e83f66-0afd-4135-9b85-5d83cd11426e/qa.json",
+          "sample": 1840
+        }
+      },
+      "sample": 1840
+    },
+    {
+      "product_id": "25cae609-7ad9-4a87-bd73-788facd17702",
+      "name": "Su Geçirmez Softshell İçi Polar Çıkarılabilir Kapüşonlu 4 Cepli Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade2a70ea74c6ade2a70ea74d.webp",
+        "https://modayakamoz.com/orj/TY6ade2a72636df6ade2a72636e1.webp",
+        "https://modayakamoz.com/orj/TY6ade2a740d4c86ade2a740d4cb.webp",
+        "https://modayakamoz.com/orj/TY6ade2a75a29916ade2a75a2993.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "25cae609-7ad9-4a87-bd73-788facd17702/front.jpg",
+          "sha256": "182731b49bd9f4d8afcd04bb42bae04f8904dbebb455afbdc4ccf398593a4fc3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25cae609-7ad9-4a87-bd73-788facd17702/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25cae609-7ad9-4a87-bd73-788facd17702/qa.json",
+          "sample": 1840
+        },
+        "back": {
+          "file": "25cae609-7ad9-4a87-bd73-788facd17702/back.jpg",
+          "sha256": "78c03b28adc2938c8470f68bbe2bb3613a42efe0da424cb22c88dc9835e587f1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25cae609-7ad9-4a87-bd73-788facd17702/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25cae609-7ad9-4a87-bd73-788facd17702/qa.json",
+          "sample": 1840
+        }
+      },
+      "sample": 1840
+    },
+    {
+      "product_id": "7cec3117-1509-4ce7-9b2a-022cc8a9ddb8",
+      "name": "Wafıl Kumaş Tişört Regular Bisiklet Yaka Baskılı T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5696,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY699c19fc8613e699c19fc86140.webp",
+        "https://modayakamoz.com/orj/TY699c19fde856b699c19fde856e.webp",
+        "https://modayakamoz.com/orj/TY699c19ffed1f0699c19ffed1f2.webp",
+        "https://modayakamoz.com/orj/TY699c1a0192754699c1a0192755.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "7cec3117-1509-4ce7-9b2a-022cc8a9ddb8/front.jpg",
+          "sha256": "d8449f117c2857d67d361a00e4c4d88c989c29fc3faf96ea04d5d531699bd4d7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7cec3117-1509-4ce7-9b2a-022cc8a9ddb8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7cec3117-1509-4ce7-9b2a-022cc8a9ddb8/qa.json",
+          "sample": 1840
+        }
+      },
+      "sample": 1840
+    }
+  ]
+}
