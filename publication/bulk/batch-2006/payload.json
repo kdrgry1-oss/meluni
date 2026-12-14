@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2006",
+  "created_at": "2026-12-14T11:07:52.852415+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ecfe0e4e-4065-4435-b443-92bd42999af4",
+      "name": "14 Şubat Sevgililer Günü Love Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a2994387e12a6a2994387e12c.webp",
+        "https://modayakamoz.com/orj/TY6a299439bcc6c6a299439bcc6f.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ecfe0e4e-4065-4435-b443-92bd42999af4/front.jpg",
+          "sha256": "65b90ab582fd48c56f81eb5156df1b2477c8930c87a8feb44a89e8ba80d28186",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecfe0e4e-4065-4435-b443-92bd42999af4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecfe0e4e-4065-4435-b443-92bd42999af4/qa.json",
+          "sample": 2006
+        },
+        "fashion_model": {
+          "file": "ecfe0e4e-4065-4435-b443-92bd42999af4/model.jpg",
+          "sha256": "0cfbdf4291a306bebb418730b20e6249c1db251c548b51354f4e658ed6c111f0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecfe0e4e-4065-4435-b443-92bd42999af4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ecfe0e4e-4065-4435-b443-92bd42999af4/qa.json",
+          "sample": 2006
+        }
+      },
+      "sample": 2006
+    }
+  ]
+}
