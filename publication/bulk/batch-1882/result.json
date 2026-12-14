@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1882",
+  "published_at_utc": "2026-12-14T03:45:35.992748+00:00",
+  "products": [
+    {
+      "product_id": "dee922fb-00f7-45b8-b1e7-5c17b947c348",
+      "sample": 1882,
+      "name": "Uzun Kol Düğmeli Klasik Yaka Gömlek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/dee922fb-00f7-45b8-b1e7-5c17b947c348-front-1fec00d90ead.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "e14f5f2a-ead6-4ab0-8dea-78575e77706d",
+      "sample": 1882,
+      "name": "Ip Askılı V Yakalı Düğmeli Desenli Kısa Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e14f5f2a-ead6-4ab0-8dea-78575e77706d-front-da9613039920.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e14f5f2a-ead6-4ab0-8dea-78575e77706d-back-515757ab3037.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e14f5f2a-ead6-4ab0-8dea-78575e77706d-model-af0954234245.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
