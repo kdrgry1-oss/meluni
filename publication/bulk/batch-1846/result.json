@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1846",
+  "published_at_utc": "2026-12-14T00:59:43.173675+00:00",
+  "products": [
+    {
+      "product_id": "b32a86d0-5394-41ce-80f1-11230fad01ef",
+      "sample": 1846,
+      "name": "Uzun Kollu Madonna Dantel Yaka Yırtmaçlı Midi Dalgıç Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b32a86d0-5394-41ce-80f1-11230fad01ef-front-3ec2c4fae7a4.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b32a86d0-5394-41ce-80f1-11230fad01ef-size-chart-4b2882dea929.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4",
+      "sample": 1846,
+      "name": "Kısa Kollu V Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4-model-74d1fb0927d7.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c0f3d2c3-1cc3-4901-aa7a-fa86d4c324d4-size-chart-8c134d4ba4cb.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
