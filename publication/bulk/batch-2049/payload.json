@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2049",
+  "created_at": "2026-12-14T18:54:39.716057+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f53ac3cf-0a09-4956-ab37-5ceaaa623a1f",
+      "name": "Su Yolu Çizgili Kolay Kombinle Ne Bilir Cepli Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 278,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/f53ac3cf-0a09-4956-ab37-5ceaaa623a1f-hd0-aa563b8a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/f53ac3cf-0a09-4956-ab37-5ceaaa623a1f-hd1-c530626a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/f53ac3cf-0a09-4956-ab37-5ceaaa623a1f-hd2-f73885b6.jpg",
+        "https://cdn.meluni.com.tr/ai-products/f53ac3cf-0a09-4956-ab37-5ceaaa623a1f-hd3-ab72a4dd.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f53ac3cf-0a09-4956-ab37-5ceaaa623a1f/front.jpg",
+          "sha256": "170b21e792da4fe6a9fafb1b43c064e07c8ad8a8e850e7ce74ca1d3990d0b7fc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f53ac3cf-0a09-4956-ab37-5ceaaa623a1f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f53ac3cf-0a09-4956-ab37-5ceaaa623a1f/qa.json",
+          "sample": 2049
+        },
+        "fashion_model": {
+          "file": "f53ac3cf-0a09-4956-ab37-5ceaaa623a1f/model.jpg",
+          "sha256": "8c0bd8ffb26b6d6e0e9dae114b8fbf7882bb3b14e4da875b67510c3e0c026445",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f53ac3cf-0a09-4956-ab37-5ceaaa623a1f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f53ac3cf-0a09-4956-ab37-5ceaaa623a1f/qa.json",
+          "sample": 2049
+        }
+      },
+      "sample": 2049
+    },
+    {
+      "product_id": "9ff6ee41-4151-4a0f-8315-778024c8e1a4",
+      "name": "Askılı Kare Yakalı Yırtmaçlı Kısa Dalgıç Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 37,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/732302ef1d58aebca90d.jpeg",
+        "https://modayakamoz.com/orj/952b320b5b9f2025e466.jpeg",
+        "https://modayakamoz.com/orj/d798ecd0c5d8b8542a0d.jpeg",
+        "https://modayakamoz.com/orj/1be35137d7180ad99b2d.jpeg",
+        "https://modayakamoz.com/orj/1b25ecc54af4b733acea.jpeg",
+        "https://modayakamoz.com/orj/9a51819428b3d6d10ffa.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/9ff6ee41-4151-4a0f-8315-778024c8e1a4/af306ac98f373529.jpg",
+        {
+          "id": "88792196-bbb8-49bd-a47c-d4e7dd7d4cc0",
+          "url": "https://cdn.meluni.com.tr/ai-products/af33d30e-0a08-40bc-8e2c-b616e57d1067-olcu-oto-d6c1f654.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:24:24.332506+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/9a51819428b3d6d10ffa.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "9ff6ee41-4151-4a0f-8315-778024c8e1a4/front.jpg",
+          "sha256": "4ac5837b31c8bee1755dcfa4493cdef82497bfa87e47dac110d696f46c3c4341",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/qa.json",
+          "sample": 2049
+        },
+        "back": {
+          "file": "9ff6ee41-4151-4a0f-8315-778024c8e1a4/back.jpg",
+          "sha256": "350d998d0af06465c2ddf4478f586b94a6d9a17f9920dffea4d5e8eb467286bf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9ff6ee41-4151-4a0f-8315-778024c8e1a4/qa.json",
+          "sample": 2049
+        }
+      },
+      "sample": 2049,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "88792196-bbb8-49bd-a47c-d4e7dd7d4cc0",
+        "url": "https://cdn.meluni.com.tr/ai-products/af33d30e-0a08-40bc-8e2c-b616e57d1067-olcu-oto-d6c1f654.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-25T05:24:24.332506+00:00"
+      }
+    }
+  ]
+}
