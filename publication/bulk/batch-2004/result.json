@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2004",
+  "published_at_utc": "2026-12-14T10:56:41.439546+00:00",
+  "products": [
+    {
+      "product_id": "73426927-25da-4ce5-a383-119b6632da9e",
+      "sample": 2004,
+      "name": "Baskılı Oversize T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/73426927-25da-4ce5-a383-119b6632da9e-front-d2263eb194a9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/73426927-25da-4ce5-a383-119b6632da9e-back-b153d6e77b82.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/73426927-25da-4ce5-a383-119b6632da9e-model-979b64881011.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8",
+      "sample": 2004,
+      "name": "Omuzlardan Açık Ip Askılı V Yakalı Çiçek Desenli Süprem Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8-front-2b85f541b390.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4f9bfc3f-d544-49dd-a4b5-6ec3de48ebf8-model-ba432719a4c6.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
