@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1905",
+  "created_at": "2026-12-14T05:42:32.239855+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bed47345-23d0-4748-b171-4290ddd5946b",
+      "name": "Uzun Kollu Bisiklet Yaka Volanlı Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 180,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/11abc615915f4c3e812a.jpeg",
+        "https://modayakamoz.com/orj/842d376d448a673eaf45.jpeg",
+        "https://modayakamoz.com/orj/a36f7854415b34ff442e.jpeg",
+        "https://modayakamoz.com/orj/64c8861bc15b2d2e2d9d.jpeg",
+        "https://modayakamoz.com/orj/8a7d93b617667ec7adf0.jpeg",
+        "https://modayakamoz.com/orj/a5059dde7b86974ef95f.jpeg",
+        "https://modayakamoz.com/orj/1bf3d78e3ef2344ccee3.jpeg",
+        "https://modayakamoz.com/orj/e3a7dcba00b7007b92c0.jpeg",
+        "https://modayakamoz.com/orj/f1df376ddf8d824abd66.jpeg",
+        "https://modayakamoz.com/orj/7515b55a771c601b80f1.jpeg",
+        "https://modayakamoz.com/orj/122b55362c2ef1bf3e51.jpeg",
+        "https://modayakamoz.com/orj/f0598ca425223b59dab5.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a5059dde7b86974ef95f.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "bed47345-23d0-4748-b171-4290ddd5946b/front.jpg",
+          "sha256": "b8b05aa472c2f746512ef1ffdd7f37183a949fe995300a3b1b42f4f4aaeee9bf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/qa.json",
+          "sample": 1905
+        },
+        "back": {
+          "file": "bed47345-23d0-4748-b171-4290ddd5946b/back.jpg",
+          "sha256": "219dd7acc6c249d73545e01e334ccc921ec160c5142410d00f792a516b45dcb6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/qa.json",
+          "sample": 1905
+        },
+        "fashion_model": {
+          "file": "bed47345-23d0-4748-b171-4290ddd5946b/model.jpg",
+          "sha256": "c30aab89d9cec9bfb4604a750dc840419ff2327060c1f05a943c5664191118af",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/qa.json",
+          "sample": 1905
+        },
+        "size_chart": {
+          "file": "bed47345-23d0-4748-b171-4290ddd5946b/size-chart.jpg",
+          "sha256": "b5806976b208ce7cc6e4c0572bd32290f104b1a6eb19e0421b8c4367db702092",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bed47345-23d0-4748-b171-4290ddd5946b/qa.json",
+          "sample": 1905
+        }
+      },
+      "sample": 1905
+    },
+    {
+      "product_id": "7222fa3d-769f-40a3-a450-543b6239d76e",
+      "name": "Üç İplik Şardonlu Bisiklet Yaka Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1ea823d153b6b1ea823d153e.webp",
+        "https://modayakamoz.com/orj/TY6b1ea824d12e76b1ea824d12ea.webp",
+        "https://modayakamoz.com/orj/TY6b1ea825c32446b1ea825c3249.webp",
+        "https://modayakamoz.com/orj/TY6b1ea826b25e16b1ea826b25e3.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "7222fa3d-769f-40a3-a450-543b6239d76e/front.jpg",
+          "sha256": "4dbaceda8e02e11820ab7c3a5a5674ab6086e17f79fc03aa5fae0ed8620fae5b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7222fa3d-769f-40a3-a450-543b6239d76e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7222fa3d-769f-40a3-a450-543b6239d76e/qa.json",
+          "sample": 1905
+        }
+      },
+      "sample": 1905
+    }
+  ]
+}
