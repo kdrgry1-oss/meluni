@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2009",
+  "created_at": "2026-12-14T11:28:28.168920+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "471dc68f-183c-45ca-8fe1-8c72e7e673b0",
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 82,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a16a09dc70b7dfe45058.jpeg",
+        "https://modayakamoz.com/orj/bfa6a3b5e37b4b72030e.jpeg",
+        "https://modayakamoz.com/orj/332cb4b9c4902b2dcfe9.jpeg",
+        "https://modayakamoz.com/orj/dce6495170939b431d14.jpeg",
+        "https://modayakamoz.com/orj/501b43691339be493801.jpeg",
+        "https://modayakamoz.com/orj/ea2e967785de0d9d32e1.jpeg",
+        "https://modayakamoz.com/orj/1b8d6ef9379c7823e15458b218f6f394.jpg",
+        "https://modayakamoz.com/orj/207c05d9dab3ffc8cc2ea6c54c318b44.jpg",
+        "https://modayakamoz.com/orj/21d35b603558a307e49c109f4034ee36.jpg",
+        "https://modayakamoz.com/orj/047222930a6ef7e6bddfa6094169e96c.jpg",
+        {
+          "id": "9bfebe91-9f49-4546-b5aa-036226044ed7",
+          "url": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-olcu-oto-50772186.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:24:50.437998+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "471dc68f-183c-45ca-8fe1-8c72e7e673b0/front.jpg",
+          "sha256": "b52ebf443cf2da92cae76fcafd9e2caa1a109fc0f3ac8b3a85bb8da6ea3d7414",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/qa.json",
+          "sample": 2009
+        },
+        "back": {
+          "file": "471dc68f-183c-45ca-8fe1-8c72e7e673b0/back.jpg",
+          "sha256": "fbe9762cde9f5a0f07348a94718ae92540e34841833b092863f9f53cc9e50ca6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/qa.json",
+          "sample": 2009
+        },
+        "fashion_model": {
+          "file": "471dc68f-183c-45ca-8fe1-8c72e7e673b0/model.jpg",
+          "sha256": "a5fb02cc1a25864435403579de3e09ab6318151b08576027bf792da9ad4282a9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/qa.json",
+          "sample": 2009
+        },
+        "size_chart": {
+          "file": "471dc68f-183c-45ca-8fe1-8c72e7e673b0/size-chart.jpg",
+          "sha256": "4a20c995ee205406681a4325e96b5d0c3955d7a256d0a79203ac27bb2979b699",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-471dc68f-183c-45ca-8fe1-8c72e7e673b0/qa.json",
+          "sample": 2009
+        }
+      },
+      "sample": 2009,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "9bfebe91-9f49-4546-b5aa-036226044ed7",
+          "url": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-olcu-oto-50772186.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:24:50.437998+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "ad10e7c5-ebe3-4f52-b6be-c4faa8b19455",
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 116,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1fc65126ebf38f73e7d7.jpeg",
+        "https://modayakamoz.com/orj/c5e79fb7a79803f16520.jpeg",
+        "https://modayakamoz.com/orj/f269cf5547f85e880287.jpeg",
+        "https://modayakamoz.com/orj/3052cd02f8a42b13271c.jpeg",
+        {
+          "id": "8c85af78-f3f5-4543-9a01-c901e99d3312",
+          "url": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-olcu-oto-50772186.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:24:50.683974+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/3052cd02f8a42b13271c.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/front.jpg",
+          "sha256": "71cade321b0c2ec6c992572d8171a17b20dc24bf335cfb610afb2e0a28d74ba1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/qa.json",
+          "sample": 2009
+        },
+        "back": {
+          "file": "ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/back.jpg",
+          "sha256": "42fdf2c47510d452aa3d2fd74743beb08463e36a109ff3b949ba2da4348625f5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/qa.json",
+          "sample": 2009
+        },
+        "fashion_model": {
+          "file": "ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/model.jpg",
+          "sha256": "69fadcd8d96a58e3e056bb9e68d1cdaca1febfcf26dee003bfb1203f38da5fef",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/qa.json",
+          "sample": 2009
+        },
+        "size_chart": {
+          "file": "ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/size-chart.jpg",
+          "sha256": "4a20c995ee205406681a4325e96b5d0c3955d7a256d0a79203ac27bb2979b699",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e7c5-ebe3-4f52-b6be-c4faa8b19455/qa.json",
+          "sample": 2009
+        }
+      },
+      "sample": 2009,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "8c85af78-f3f5-4543-9a01-c901e99d3312",
+          "url": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-olcu-oto-50772186.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:24:50.683974+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
