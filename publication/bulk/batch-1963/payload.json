@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1963",
+  "created_at": "2026-12-14T08:07:38.107970+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a2681a72-5341-4189-b7eb-9234120090b7",
+      "name": "Minimal Gülümseyen Yüz Baskılı Tişört Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5990,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f48a9a06b2b69f48a9a06b2e.webp",
+        "https://modayakamoz.com/orj/TY69f48a9c581eb69f48a9c581ed.webp",
+        "https://modayakamoz.com/orj/TY69f48a9e4d98069f48a9e4d984.webp",
+        "https://modayakamoz.com/orj/TY69f48aa0daa9769f48aa0daa9a.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a2681a72-5341-4189-b7eb-9234120090b7/front.jpg",
+          "sha256": "bc1fa0f989df1794c61af2b5b12ccab95b45c9414b1471480e3b77e8f05e353b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a2681a72-5341-4189-b7eb-9234120090b7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a2681a72-5341-4189-b7eb-9234120090b7/qa.json",
+          "sample": 1963
+        },
+        "fashion_model": {
+          "file": "a2681a72-5341-4189-b7eb-9234120090b7/model.jpg",
+          "sha256": "5fb4e18b3f5a017426443d0e0089cc756b6565e09d2a7253dad850c68e09f8fb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a2681a72-5341-4189-b7eb-9234120090b7/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a2681a72-5341-4189-b7eb-9234120090b7/qa.json",
+          "sample": 1963
+        }
+      },
+      "sample": 1963
+    }
+  ]
+}
