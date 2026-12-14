@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1906",
+  "published_at_utc": "2026-12-14T05:48:05.339300+00:00",
+  "products": [
+    {
+      "product_id": "f86a6c28-6f16-408f-ae02-657e0bed859f",
+      "sample": 1906,
+      "name": "Üç İplik Şardonlu Bisiklet Yaka Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f86a6c28-6f16-408f-ae02-657e0bed859f-front-2ac077440831.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f86a6c28-6f16-408f-ae02-657e0bed859f-model-851fcac6dd85.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "6a06d93c-841a-4c5e-95fe-2a7785250701",
+      "sample": 1906,
+      "name": "Polar Dik Yaka Fermuarlı 3 Cepli Sweatshirt Hırka",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/6a06d93c-841a-4c5e-95fe-2a7785250701-front-80e68df2ee15.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/6a06d93c-841a-4c5e-95fe-2a7785250701-back-85198b7c8cc9.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/6a06d93c-841a-4c5e-95fe-2a7785250701-model-55cf5cc68f0c.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
