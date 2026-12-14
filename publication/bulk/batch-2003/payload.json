@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2003",
+  "created_at": "2026-12-14T10:47:39.526713+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5a10ae5c-ee07-4dff-a607-7278bc318f83",
+      "name": "Baskılı Oversize T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4400,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8c9d0beac67bf8c9d0beae.png",
+        "https://modayakamoz.com/orj/TY67bf8c9e7caf667bf8c9e7caf8.png",
+        "https://modayakamoz.com/orj/TY67bf8c9feff5367bf8c9feff55.png",
+        "https://modayakamoz.com/orj/TY67bf8ca18a76367bf8ca18a765.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "5a10ae5c-ee07-4dff-a607-7278bc318f83/front.jpg",
+          "sha256": "340c695f09e42b23a8ca112171e44df9f6e409ad08447954de7c1cbd648eab8d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a10ae5c-ee07-4dff-a607-7278bc318f83/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a10ae5c-ee07-4dff-a607-7278bc318f83/qa.json",
+          "sample": 2003
+        },
+        "back": {
+          "file": "5a10ae5c-ee07-4dff-a607-7278bc318f83/back.jpg",
+          "sha256": "7337642c91b8e82fa4aa7885587a05b978d0a90eb3662a8a1cef342ee55ed129",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a10ae5c-ee07-4dff-a607-7278bc318f83/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a10ae5c-ee07-4dff-a607-7278bc318f83/qa.json",
+          "sample": 2003
+        }
+      },
+      "sample": 2003
+    },
+    {
+      "product_id": "c06f4ad1-a6d3-4e0e-b3eb-dad57bfa1c83",
+      "name": "Omuzlardan Açık Ip Askılı V Yakalı Çiçek Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 44,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e6011340e5ce5d60fd3d.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c06f4ad1-a6d3-4e0e-b3eb-dad57bfa1c83/front.jpg",
+          "sha256": "e05dc2d6eaefba5858ab001166bf0460943cd2342f6c9a0d19a17beefe6b0e03",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c06f4ad1-a6d3-4e0e-b3eb-dad57bfa1c83/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c06f4ad1-a6d3-4e0e-b3eb-dad57bfa1c83/qa.json",
+          "sample": 2003
+        },
+        "fashion_model": {
+          "file": "c06f4ad1-a6d3-4e0e-b3eb-dad57bfa1c83/model.jpg",
+          "sha256": "9a868a40652ade1793a65223990c82429d641ccfd54f8a4721d248f51536eb1c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c06f4ad1-a6d3-4e0e-b3eb-dad57bfa1c83/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c06f4ad1-a6d3-4e0e-b3eb-dad57bfa1c83/qa.json",
+          "sample": 2003
+        }
+      },
+      "sample": 2003
+    },
+    {
+      "product_id": "ac012fcc-5503-4329-8174-a0c2619452cd",
+      "name": "Baskılı Oversize T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4696,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8c97b9cb867bf8c97b9cbb.png",
+        "https://modayakamoz.com/orj/TY67bf8c9a0178467bf8c9a01788.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ac012fcc-5503-4329-8174-a0c2619452cd/front.jpg",
+          "sha256": "c5ebeb45a8fbe46c73d8a3538fd71d12e865c8f48de06ba1c8702fb455ada4c7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac012fcc-5503-4329-8174-a0c2619452cd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac012fcc-5503-4329-8174-a0c2619452cd/qa.json",
+          "sample": 2003
+        }
+      },
+      "sample": 2003
+    }
+  ]
+}
