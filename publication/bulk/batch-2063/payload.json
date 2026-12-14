@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2063",
+  "created_at": "2026-12-14T20:45:20.857948+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9f555179-79fc-4879-a8a4-827841f3b404",
+      "name": "Uzun Kollu V Büzgü Yakalı Beli Deridetaylı Uzun Janjan Krep Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 44,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194647-1-a7cb9bf05fe5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194647-770261ae583f614a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194647-a0894858b78f9bc4.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194647-6fa531f538fe482c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194647-6cbe647772ce745f.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194647-6cbe647772ce745f.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "9f555179-79fc-4879-a8a4-827841f3b404/size-chart.jpg",
+          "sha256": "697364da8b3ea94bf5cfda0f67dee26d3ab9a7d35e4d084b54f3000b808bb7f9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9f555179-79fc-4879-a8a4-827841f3b404/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9f555179-79fc-4879-a8a4-827841f3b404/qa.json",
+          "sample": 2063
+        }
+      },
+      "sample": 2063
+    },
+    {
+      "product_id": "7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc",
+      "name": "3 Iplik Pamuklu Yıldırım Baskılı Bisiklet Yaka Oversize SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1244,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aee0a6e3f3476aee0a6e3f348.webp",
+        "https://modayakamoz.com/orj/TY6aee0a705f77f6aee0a705f781.webp"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6aee0a705f77f6aee0a705f781.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/front.jpg",
+          "sha256": "1685f6e77c67449bb66db4dba0d9d13c36b5cab274786c07ae0685b22fe2d298",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/source-and-qa-audit.json",
+          "sample": 2063
+        },
+        "fashion_model": {
+          "file": "7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/model.jpg",
+          "sha256": "73237f1b0490607bf5d979e3fb7ddc17b94dd33b4e3bda5ce2f599076aa78a91",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/source-and-qa-audit.json",
+          "sample": 2063
+        },
+        "size_chart": {
+          "file": "7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/size-chart.jpg",
+          "sha256": "091459de6eab1b48b4496864194123c74db770d0be967f471176b91c565ecf4d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7dc4c65f-5ab3-4aa5-b802-8688f2fa9ffc/source-and-qa-audit.json",
+          "sample": 2063
+        }
+      },
+      "sample": 2063
+    }
+  ]
+}
