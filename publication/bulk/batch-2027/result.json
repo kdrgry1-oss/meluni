@@ -1,0 +1,31 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2027",
+  "published_at_utc": "2026-12-14T13:11:53.953716+00:00",
+  "products": [
+    {
+      "product_id": "aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1",
+      "sample": 2027,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1-front-11de80031d20.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1-back-2281092caf9f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/aafda3bb-48ed-438c-9ec5-6f6ea5e9efb1-model-aaa10230314b.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09",
+      "sample": 2027,
+      "name": "Uzun Kollu V Yakalı Kaşkorse Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-size-chart-736b77bfc954.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-front-cf763d96c8ff.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-back-ee3a71a0e996.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-model-b6735c4515f8.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
