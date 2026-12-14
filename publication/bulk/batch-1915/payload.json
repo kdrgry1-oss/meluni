@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1915",
+  "created_at": "2026-12-14T06:12:07.247600+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5a382b4b-f1ed-48c1-a07e-57fbd3bf42df",
+      "name": "Nihilist Penguen Temalı Oversize Kapüşonlu Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 588,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY697b71d8f00ad697b71d8f00b0.webp",
+        "https://modayakamoz.com/orj/TY697b71d9dae1e697b71d9dae21.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "5a382b4b-f1ed-48c1-a07e-57fbd3bf42df/front.jpg",
+          "sha256": "90809767c2e74bf1c09b60824f520239fc5a66cb3eb2e4cba70472dc36430365",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a382b4b-f1ed-48c1-a07e-57fbd3bf42df/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a382b4b-f1ed-48c1-a07e-57fbd3bf42df/qa.json",
+          "sample": 1915
+        },
+        "back": {
+          "file": "5a382b4b-f1ed-48c1-a07e-57fbd3bf42df/back.jpg",
+          "sha256": "e54b3a32bd76153f5541ba502e9c2356e356045703226f559614422a894f4ad0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a382b4b-f1ed-48c1-a07e-57fbd3bf42df/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5a382b4b-f1ed-48c1-a07e-57fbd3bf42df/qa.json",
+          "sample": 1915
+        }
+      },
+      "sample": 1915
+    },
+    {
+      "product_id": "eb6b77c1-beb4-4576-abab-830a61087c70",
+      "name": "Kuğu Figürlü Soru İşareti Baskılı Tişört Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f498ba741d269f498ba741d3.webp",
+        "https://modayakamoz.com/orj/TY69f498bbd46e469f498bbd46e7.webp",
+        "https://modayakamoz.com/orj/TY69f498bd2d00b69f498bd2d00d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "eb6b77c1-beb4-4576-abab-830a61087c70/front.jpg",
+          "sha256": "ac4571b5e25e249e546df4dc6f12d2c0eb061c2dd2a0a06ac2ecc58c73dba2f5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb6b77c1-beb4-4576-abab-830a61087c70/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb6b77c1-beb4-4576-abab-830a61087c70/qa.json",
+          "sample": 1915
+        }
+      },
+      "sample": 1915
+    }
+  ]
+}
