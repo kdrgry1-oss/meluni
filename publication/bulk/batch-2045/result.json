@@ -1,0 +1,25 @@
+{
+  "status": "duplicate_ai_size_charts_removed_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2045",
+  "verified_at_utc": "2026-12-14T18:11:41.923999+00:00",
+  "products": [
+    {
+      "product_id": "2a01b171-a838-42cf-9338-68ed20bf9d14",
+      "removed_url": "https://cdn.meluni.com.tr/ai-products/63bd861d-8ce5-437d-841e-c43605f9e5f2-olcu-oto-f4a20c23.jpg",
+      "kept_url": "https://cdn.meluni.com.tr/ai-products/2a01b171-a838-42cf-9338-68ed20bf9d14-size-chart-0a4abb18dd57.jpg",
+      "gallery_image_count": 8
+    },
+    {
+      "product_id": "9c8c7557-c505-47bf-881f-5b14406785c6",
+      "removed_url": "https://cdn.meluni.com.tr/ai-products/8e5a5b78-2752-4b3d-8327-1af024638ea0-olcu-oto-ad203574.jpg",
+      "kept_url": "https://cdn.meluni.com.tr/ai-products/9c8c7557-c505-47bf-881f-5b14406785c6-size-chart-044e49a4919e.jpg",
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "6400453e-f507-49dc-89bc-063dce0f5954",
+      "removed_url": "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-olcu-oto-99f26c03.jpg",
+      "kept_url": "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-size-chart-1cb0c49f27d3.jpg",
+      "gallery_image_count": 9
+    }
+  ]
+}
