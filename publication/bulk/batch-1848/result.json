@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1848",
+  "published_at_utc": "2026-12-14T01:07:36.160666+00:00",
+  "products": [
+    {
+      "product_id": "80f2a562-b80b-489e-ae11-e8025c67b2c5",
+      "sample": 1848,
+      "name": "Kısa Kollu V Yakalı Yanları Şerit Detaylı Viskon Iki Iplik Midi Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/80f2a562-b80b-489e-ae11-e8025c67b2c5-model-be22f19302e8.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "b7638562-c11e-4a1b-8812-95474f0e0503",
+      "sample": 1848,
+      "name": "Kısa Kollu V Yakalı Önden Büzgüü Uzun Krep Elbise",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/b7638562-c11e-4a1b-8812-95474f0e0503-back-79dd249057dc.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b7638562-c11e-4a1b-8812-95474f0e0503-model-77e823300e43.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
