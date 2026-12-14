@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2026",
+  "created_at": "2026-12-14T13:04:26.159958+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "631453a4-67ec-4746-b690-6f0f010b6619",
+      "name": "Uzun Kollu Kare Kalp Yakalı Mini Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 63,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c4bdb1af47845fdbf2605596a8bf843b.png",
+        "https://modayakamoz.com/orj/1e039bed68ca108ea4a97cd630573058.png",
+        "https://modayakamoz.com/orj/90b8025f7e19830e91f2eed6a51bd8b4.png",
+        "https://modayakamoz.com/orj/aaf9a654d9d869daa5940b2ce11a6f42.png",
+        "https://modayakamoz.com/orj/40c0673b38a85a9cfaa6b2bc12f5f665.png",
+        "https://modayakamoz.com/orj/6f05dd6b607f3807710b0092d16b0f65.png",
+        "https://modayakamoz.com/orj/eea469f971e6380905f023895f8aba44.png",
+        "https://modayakamoz.com/orj/75f93284a29bdb6812f013c3ba6f818b.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "631453a4-67ec-4746-b690-6f0f010b6619/front.jpg",
+          "sha256": "3c766a6f93560430d6d48c70f1a2a3bf461cf9677e1ee96facd941df11259d25",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-631453a4-67ec-4746-b690-6f0f010b6619/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-631453a4-67ec-4746-b690-6f0f010b6619/qa.json",
+          "sample": 2026
+        },
+        "back": {
+          "file": "631453a4-67ec-4746-b690-6f0f010b6619/back.jpg",
+          "sha256": "d372560434a408993a65668ad51126ca371c99f7a3ad29fb3a3fdaeebb903636",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-631453a4-67ec-4746-b690-6f0f010b6619/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-631453a4-67ec-4746-b690-6f0f010b6619/qa.json",
+          "sample": 2026
+        }
+      },
+      "sample": 2026
+    }
+  ]
+}
