@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1966",
+  "published_at_utc": "2026-12-14T08:17:14.575516+00:00",
+  "products": [
+    {
+      "product_id": "834a9f8e-af85-438b-8178-365c1c8d08ea",
+      "sample": 1966,
+      "name": "Minimal Kalp İşaret Baskılı Tişört Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/834a9f8e-af85-438b-8178-365c1c8d08ea-front-4f2746ccd9f4.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "8a6b7c32-9a2b-4d63-84be-c0a0405f26cb",
+      "sample": 1966,
+      "name": "Uzun Kollu Bot Yaka Yanı Taş Detaylı Midi Kadife Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8a6b7c32-9a2b-4d63-84be-c0a0405f26cb-front-aee02f5aef0e.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
