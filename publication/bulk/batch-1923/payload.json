@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1923",
+  "created_at": "2026-12-14T06:29:53.587401+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "038be0e8-5944-48dd-993f-c239ed93c9e4",
+      "name": "Çizgili File Astarlı Hızlı Kuruyan Bağcıklı Deniz Şortu",
+      "active_at_poll": true,
+      "stock_at_poll": 4992,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a6b70f94c45e6a6b70f94c45f.webp",
+        "https://modayakamoz.com/orj/TY6a6b70feb012f6a6b70feb0132.webp",
+        "https://modayakamoz.com/orj/TY6a6b7100e26096a6b7100e260b.webp",
+        "https://modayakamoz.com/orj/TY6a6b71031fdb96a6b71031fdbb.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "038be0e8-5944-48dd-993f-c239ed93c9e4/front.jpg",
+          "sha256": "02d02137f3be22ca7a17ef1fe67192b709e40090b5d13e6ff4b1d9a41428eeb1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-038be0e8-5944-48dd-993f-c239ed93c9e4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-038be0e8-5944-48dd-993f-c239ed93c9e4/qa.json",
+          "sample": 1923
+        },
+        "back": {
+          "file": "038be0e8-5944-48dd-993f-c239ed93c9e4/back.jpg",
+          "sha256": "743dba46f1d0aaea57af2b89418aafb3c3c6c2357f97317dac8c2e5791e0f492",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-038be0e8-5944-48dd-993f-c239ed93c9e4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-038be0e8-5944-48dd-993f-c239ed93c9e4/qa.json",
+          "sample": 1923
+        },
+        "fashion_model": {
+          "file": "038be0e8-5944-48dd-993f-c239ed93c9e4/model.jpg",
+          "sha256": "c696ba21effb2ac6d849cceb4b8d68a48ee15e21668a66c04233fb452bbab6ba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-038be0e8-5944-48dd-993f-c239ed93c9e4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-038be0e8-5944-48dd-993f-c239ed93c9e4/qa.json",
+          "sample": 1923
+        }
+      },
+      "sample": 1923
+    }
+  ]
+}
