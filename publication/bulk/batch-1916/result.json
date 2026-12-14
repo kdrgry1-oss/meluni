@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1916",
+  "published_at_utc": "2026-12-14T06:15:36.699459+00:00",
+  "products": [
+    {
+      "product_id": "e198c67d-6464-4bf6-8f47-ed52ae64d0dc",
+      "sample": 1916,
+      "name": "Çizgili Oversize Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e198c67d-6464-4bf6-8f47-ed52ae64d0dc-front-dcdd279e4f15.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/e198c67d-6464-4bf6-8f47-ed52ae64d0dc-back-9aed0e6b44c2.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "fd80a0a3-5b3e-4309-a252-c4b869425a72",
+      "sample": 1916,
+      "name": "Nihilist Penguen Temalı Oversize Kapüşonlu Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fd80a0a3-5b3e-4309-a252-c4b869425a72-front-1cac80cd5bac.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/fd80a0a3-5b3e-4309-a252-c4b869425a72-back-4220ad6ea90c.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
