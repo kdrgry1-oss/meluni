@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1861",
+  "published_at_utc": "2026-12-14T01:55:21.051479+00:00",
+  "products": [
+    {
+      "product_id": "d36f9b93-ebc5-4932-a969-e7714342f5c1",
+      "sample": 1861,
+      "name": "Sevimli Kedi Cep Baskılı Tişört Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d36f9b93-ebc5-4932-a969-e7714342f5c1-front-90bb8313d075.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "5369d88d-fd52-41c0-9788-e46b381e7393",
+      "sample": 1861,
+      "name": "T-Shirt Kısa Kol Bisiklet Yaka Ay Yıldız Bayrak Baskılı Tişört",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5369d88d-fd52-41c0-9788-e46b381e7393-front-6fbb30a3fc75.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
