@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1983",
+  "published_at_utc": "2026-12-14T09:13:32.393427+00:00",
+  "products": [
+    {
+      "product_id": "3cb9c02d-2514-47f6-a485-0323ad47cf09",
+      "sample": 1983,
+      "name": "Müzik Temalı Baskılı Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3cb9c02d-2514-47f6-a485-0323ad47cf09-front-202507fbcdf4.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "08f35db5-12e9-4f38-b132-1e91061c8c0d",
+      "sample": 1983,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/08f35db5-12e9-4f38-b132-1e91061c8c0d-front-7e54aa122616.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/08f35db5-12e9-4f38-b132-1e91061c8c0d-back-43b94ebe3cdd.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
