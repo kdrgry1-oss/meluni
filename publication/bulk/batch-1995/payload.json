@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1995",
+  "created_at": "2026-12-14T10:07:46.054732+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "954827e3-8abf-490b-922a-0a4a46a5d618",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4593,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680c03526e183680c03526e185.png",
+        "https://modayakamoz.com/orj/TY680c03544d7a0680c03544d7a3.png",
+        "https://modayakamoz.com/orj/TY680c03554da14680c03554da17.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "954827e3-8abf-490b-922a-0a4a46a5d618/front.jpg",
+          "sha256": "0fbb8d6487cd1f45237913e4f4575ab266e9811b94fb6b59cc456d7b3abe09fd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-954827e3-8abf-490b-922a-0a4a46a5d618/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-954827e3-8abf-490b-922a-0a4a46a5d618/qa.json",
+          "sample": 1995
+        },
+        "back": {
+          "file": "954827e3-8abf-490b-922a-0a4a46a5d618/back.jpg",
+          "sha256": "d8f76302319702c8b608f0d205d8548491325d0d4303038db5efd4671f45f386",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-954827e3-8abf-490b-922a-0a4a46a5d618/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-954827e3-8abf-490b-922a-0a4a46a5d618/qa.json",
+          "sample": 1995
+        },
+        "fashion_model": {
+          "file": "954827e3-8abf-490b-922a-0a4a46a5d618/model.jpg",
+          "sha256": "00d67caf0dd282904af49193dfc53f017ea5472d279dc56d5744076dd7cf1cd6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-954827e3-8abf-490b-922a-0a4a46a5d618/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-954827e3-8abf-490b-922a-0a4a46a5d618/qa.json",
+          "sample": 1995
+        }
+      },
+      "sample": 1995
+    },
+    {
+      "product_id": "63563cd5-6c9b-445b-8c7d-0213e82d88ae",
+      "name": "Kışlık Bisiklet Yaka Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 248,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66ff0a6f0569166ff0a6f05693.png",
+        "https://modayakamoz.com/orj/TY66ff0a732046a66ff0a732046c.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "63563cd5-6c9b-445b-8c7d-0213e82d88ae/front.jpg",
+          "sha256": "7541005070f0761de30c2d14affa34469af5b6df2eeba72f37ef7378d9adc49c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63563cd5-6c9b-445b-8c7d-0213e82d88ae/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63563cd5-6c9b-445b-8c7d-0213e82d88ae/qa.json",
+          "sample": 1995
+        },
+        "back": {
+          "file": "63563cd5-6c9b-445b-8c7d-0213e82d88ae/back.jpg",
+          "sha256": "9378dc51010264591e8fd2fdef32e17e31aaa28ef52f03a4722e70f4ba6ec3a0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63563cd5-6c9b-445b-8c7d-0213e82d88ae/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63563cd5-6c9b-445b-8c7d-0213e82d88ae/qa.json",
+          "sample": 1995
+        },
+        "fashion_model": {
+          "file": "63563cd5-6c9b-445b-8c7d-0213e82d88ae/model.jpg",
+          "sha256": "13d7924d5cc11cdef4d792f074956ea6e20631b28658aacb14267485a137955b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63563cd5-6c9b-445b-8c7d-0213e82d88ae/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-63563cd5-6c9b-445b-8c7d-0213e82d88ae/qa.json",
+          "sample": 1995
+        }
+      },
+      "sample": 1995
+    },
+    {
+      "product_id": "b5deccea-62d2-4a4d-b20f-d03e8397a9ca",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4710,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680c034856743680c034856745.png",
+        "https://modayakamoz.com/orj/TY680c0349335b3680c0349335b7.png",
+        "https://modayakamoz.com/orj/TY680c034a0ad55680c034a0ad58.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b5deccea-62d2-4a4d-b20f-d03e8397a9ca/front.jpg",
+          "sha256": "18c9139d3e9e67f9197c52c7d7a431fa7231382afc2ec6d4285d16b6782d045a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5deccea-62d2-4a4d-b20f-d03e8397a9ca/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5deccea-62d2-4a4d-b20f-d03e8397a9ca/qa.json",
+          "sample": 1995
+        },
+        "fashion_model": {
+          "file": "b5deccea-62d2-4a4d-b20f-d03e8397a9ca/model.jpg",
+          "sha256": "266a0a87a167364401b11fb60b369f1357e2fc99e0bc1846a67f7e648e3e6272",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5deccea-62d2-4a4d-b20f-d03e8397a9ca/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b5deccea-62d2-4a4d-b20f-d03e8397a9ca/qa.json",
+          "sample": 1995
+        }
+      },
+      "sample": 1995
+    }
+  ]
+}
