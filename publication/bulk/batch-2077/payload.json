@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2077",
+  "created_at": "2026-12-14T22:25:31.050960+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5d9ca270-304f-446a-9971-9544321ecdfd",
+      "name": "Kısa Kollu Yakalı Düğmeli Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 144,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-front-8d6bd6fa5c19.jpg",
+        "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-back-4b2afc48f711.jpg",
+        "https://modayakamoz.com/orj/0a3c3a995e0242f7e786.jpeg",
+        "https://modayakamoz.com/orj/b72ec85f11c5d30690f8.jpeg",
+        "https://modayakamoz.com/orj/214469a472c37995673a.jpeg",
+        "https://modayakamoz.com/orj/f7129d35183215d242cc.jpeg",
+        "https://modayakamoz.com/orj/f27c32ac562e5d702ff1.jpeg",
+        {
+          "id": "0abe419e-67de-4500-9ef2-a8bb17644658",
+          "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:16:53.400935+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "5d9ca270-304f-446a-9971-9544321ecdfd/model.jpg",
+          "sha256": "c2a26307875d84563ba565f69184ba74a8265dc1bd577c87f7799e0df7141c67",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5d9ca270-304f-446a-9971-9544321ecdfd/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5d9ca270-304f-446a-9971-9544321ecdfd/qa.json",
+          "sample": 2077
+        }
+      },
+      "sample": 2077,
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "0abe419e-67de-4500-9ef2-a8bb17644658",
+        "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-24T05:16:53.400935+00:00"
+      }
+    }
+  ]
+}
