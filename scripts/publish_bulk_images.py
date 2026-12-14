@@ -206,6 +206,20 @@ async def main(payload_file, assets_root, result_file):
                 'size_chart' in assets or set(previous)-allowed_previous or
                 previous.get('size_chart') not in (None,preserved_chart.get('url'))):
                 skipped[pid]='existing_chart_changed';continue
+        preserved_charts=p.get('preserve_existing_ai_size_chart_records')
+        if preserved_charts is not None:
+            old=doc.get('images') or []
+            previous=doc.get('ai_images_published_assets') or {}
+            if (set(views)!={'fashion_model'} or p.get('preserve_leading_existing_count')!=1 or
+                not isinstance(preserved_charts,list) or len(preserved_charts)!=2 or
+                not all(isinstance(x,dict) and x.get('is_size_table') is True and old.count(x)==1 for x in preserved_charts) or
+                not old or not isinstance(old[0],str) or not old[0].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-front-') or
+                '-olcu-oto-' not in str(preserved_charts[0].get('url','')) or
+                not str(preserved_charts[1].get('url','')).startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-') or
+                set(previous)-{'front','size_chart'} or
+                previous.get('front') not in (None,old[0]) or
+                previous.get('size_chart') not in (None,preserved_charts[1]['url'])):
+                skipped[pid]='existing_chart_gallery_changed';continue
         existing_garments=p.get('preserve_existing_ai_garment_prefix_for_chart')
         if existing_garments is not None:
             old=doc.get('images') or []
@@ -328,6 +342,8 @@ async def main(payload_file, assets_root, result_file):
                     public_urls={v:urls[v] for v in VIEWS if v in urls}
                     if p.get('preserve_existing_ai_size_chart_record') is not None:
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
+                    if p.get('preserve_existing_ai_size_chart_records') is not None:
+                        public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     if p.get('preserve_existing_ai_garment_prefix_for_chart') is not None:
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     if (obsolete or p.get('replace_existing_size_chart') is not None) and set(public_urls)=={'size_chart'}:
@@ -343,7 +359,7 @@ async def main(payload_file, assets_root, result_file):
         pid=p['product_id']
         if pid in skipped:continue
         doc=await db.products.find_one({'id':pid},{'_id':0,'images':1,'ai_images_publication_id':1,'ai_images_published_assets':1})
-        expected=already.get(pid) or ({**(eligible[pid].get('ai_images_published_assets') or {}),**{v:staged[pid][v] for v in VIEWS if v in staged[pid]}} if ((p.get('remove_original_size_chart_urls') or p.get('replace_existing_size_chart') is not None) and set(p['assets'])=={'size_chart'}) or p.get('preserve_existing_ai_size_chart_record') is not None or p.get('preserve_existing_ai_garment_prefix_for_chart') is not None else {v:staged[pid][v] for v in VIEWS if v in staged[pid]})
+        expected=already.get(pid) or ({**(eligible[pid].get('ai_images_published_assets') or {}),**{v:staged[pid][v] for v in VIEWS if v in staged[pid]}} if ((p.get('remove_original_size_chart_urls') or p.get('replace_existing_size_chart') is not None) and set(p['assets'])=={'size_chart'}) or p.get('preserve_existing_ai_size_chart_record') is not None or p.get('preserve_existing_ai_size_chart_records') is not None or p.get('preserve_existing_ai_garment_prefix_for_chart') is not None else {v:staged[pid][v] for v in VIEWS if v in staged[pid]})
         if not doc or doc.get('ai_images_publication_id')!=pub or doc.get('ai_images_published_assets')!=expected:
             raise RuntimeError(f'post-write verification failed: {pid}')
         done.append({'product_id':pid,'sample':p['sample'],'name':p['name'],'urls':expected,'gallery_image_count':len(doc.get('images') or [])})

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2042",
+  "created_at": "2026-12-14T17:17:03.348814+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d66d3ec8-6460-4950-bac6-2f2c3547df84",
+      "name": "Tek Askılı Şerit Detaylı Düğmeli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 49,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/d66d3ec8-6460-4950-bac6-2f2c3547df84-front-a7034f7fcb8b.jpg",
+        "https://modayakamoz.com/orj/8db85b4c26d2d23b2442.jpeg",
+        "https://modayakamoz.com/orj/e940f2fe4b62b64d449f.jpeg",
+        "https://modayakamoz.com/orj/efef783cdd4667394ab5.jpeg",
+        {
+          "id": "c1c16f59-9f7d-41c9-9749-99ef5015dacb",
+          "url": "https://cdn.meluni.com.tr/ai-products/9ca115bc-24a2-4451-8237-4112282ccf28-olcu-oto-f2faad51.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:16:48.137741+00:00"
+        },
+        {
+          "id": "aa740235-01f2-57c6-ab7a-1767aceff731",
+          "url": "https://cdn.meluni.com.tr/ai-products/d66d3ec8-6460-4950-bac6-2f2c3547df84-size-chart-5f8a3135b2bb.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-27T06:27:06.742298+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "d66d3ec8-6460-4950-bac6-2f2c3547df84/model.jpg",
+          "sha256": "e1f2ef3515cec74142aa5f5f6a63483844e038866b6e5b7cf5ecf7138d46f4d7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d66d3ec8-6460-4950-bac6-2f2c3547df84/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d66d3ec8-6460-4950-bac6-2f2c3547df84/qa.json",
+          "sample": 2042
+        }
+      },
+      "sample": 2042,
+      "preserve_leading_existing_count": 1,
+      "preserve_existing_ai_size_chart_records": [
+        {
+          "id": "c1c16f59-9f7d-41c9-9749-99ef5015dacb",
+          "url": "https://cdn.meluni.com.tr/ai-products/9ca115bc-24a2-4451-8237-4112282ccf28-olcu-oto-f2faad51.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:16:48.137741+00:00"
+        },
+        {
+          "id": "aa740235-01f2-57c6-ab7a-1767aceff731",
+          "url": "https://cdn.meluni.com.tr/ai-products/d66d3ec8-6460-4950-bac6-2f2c3547df84-size-chart-5f8a3135b2bb.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-27T06:27:06.742298+00:00"
+        }
+      ]
+    }
+  ]
+}
