@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2089",
+  "created_at": "2026-12-14T23:15:06.161849+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d6676ed0-ff2e-42a1-a220-22d21cc194ac",
+      "name": "Uzun Kollu Bisiklet Yaka Midi Kadife Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 92,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8f6f82cadadeaa40d4f1.jpeg",
+        "https://modayakamoz.com/orj/ae995c74992093436dc0.jpeg",
+        "https://modayakamoz.com/orj/13f5dacc169db695b954.jpeg",
+        "https://modayakamoz.com/orj/9d32ff267d39f19b2b65.jpeg",
+        "https://modayakamoz.com/orj/8bf31a2875964748ed5f.jpeg",
+        "https://modayakamoz.com/orj/9cdf1f76d83c3b15b9b0.jpeg",
+        "https://modayakamoz.com/orj/901179ea9de347ab1ee4.jpeg",
+        {
+          "id": "66cf1a25-73c7-4839-a3d0-26923652603c",
+          "url": "https://cdn.meluni.com.tr/ai-products/460bcd21-0873-4886-9370-0c18e24d7e26-olcu-oto-e54dc05a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:24:23.786307+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "d6676ed0-ff2e-42a1-a220-22d21cc194ac/front.jpg",
+          "sha256": "18de379cd595913087d9f6a07d136dcc4bc950e03c925d3b6a47ee31619eaa5b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/worker-status.json",
+          "sample": 2089
+        },
+        "back": {
+          "file": "d6676ed0-ff2e-42a1-a220-22d21cc194ac/back.jpg",
+          "sha256": "e552d1f739621d337645e0f6c46bdc0f1ded543922dd06c6b5893d0f4d742011",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/worker-status.json",
+          "sample": 2089
+        },
+        "fashion_model": {
+          "file": "d6676ed0-ff2e-42a1-a220-22d21cc194ac/model.jpg",
+          "sha256": "903681d516b88b81d5ec5b79bd89cc7941b6ef8cf236f95c0752b648dbf887c5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/worker-status.json",
+          "sample": 2089
+        },
+        "size_chart": {
+          "file": "d6676ed0-ff2e-42a1-a220-22d21cc194ac/size-chart.jpg",
+          "sha256": "765dac183ae34edebc2041d2b90b6724df972d0d6e9e756f3c2c6be1ca823ee2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d6676ed0-ff2e-42a1-a220-22d21cc194ac/worker-status.json",
+          "sample": 2089
+        }
+      },
+      "sample": 2089,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/901179ea9de347ab1ee4.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "66cf1a25-73c7-4839-a3d0-26923652603c",
+          "url": "https://cdn.meluni.com.tr/ai-products/460bcd21-0873-4886-9370-0c18e24d7e26-olcu-oto-e54dc05a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:24:23.786307+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
