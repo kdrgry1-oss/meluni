@@ -1,4 +1,5 @@
 """N11 order preview/import endpoints for the Meluni OMS."""
+import os
 from datetime import datetime, timezone
 from time import perf_counter
 from typing import List
@@ -11,6 +12,20 @@ from .deps import db, generate_id, require_permission
 from .integrations_common import log_integration_event
 
 router = APIRouter()
+
+# n11 entegratör kaydı: n11 ayrı bir başvuru süreci istemiyor; servislere
+# "integrator" parametresinde entegratör firma adı gönderilince kayıt oluşuyor
+# (n11 entegrasyon ekibi, 11.12.2026). Resmî dokümanda POST gövdesinde
+# payload.integrator olarak geçiyor; gövdesiz GET çağrılarında query + header
+# olarak iletilir. Tüm gönderimlerde aynı isim kullanılmalı.
+N11_INTEGRATOR = (os.environ.get("N11_INTEGRATOR_NAME") or "Rooftr").strip() or "Rooftr"
+
+
+def _n11_headers(app_key: str, app_secret: str) -> dict:
+    return {
+        "appKey": app_key, "appSecret": app_secret,
+        "integrator": N11_INTEGRATOR, "Accept": "application/json",
+    }
 
 
 class N11OrderImportRequest(BaseModel):
@@ -64,8 +79,8 @@ async def preview_n11_orders(
         async with httpx.AsyncClient(timeout=30.0) as client:
             response = await client.get(
                 "https://api.n11.com/rest/delivery/v1/shipmentPackages",
-                params={"page": page, "size": size},
-                headers={"appKey": app_key, "appSecret": app_secret, "Accept": "application/json"},
+                params={"page": page, "size": size, "integrator": N11_INTEGRATOR},
+                headers=_n11_headers(app_key, app_secret),
             )
         response.raise_for_status()
         data = response.json()
