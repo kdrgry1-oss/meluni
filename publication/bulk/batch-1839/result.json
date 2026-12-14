@@ -1,0 +1,47 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1839",
+  "published_at_utc": "2026-12-14T00:20:15.340624+00:00",
+  "products": [
+    {
+      "product_id": "b039f0dd-fe1e-42b2-bb71-e4adfe373a1c",
+      "sample": 1839,
+      "name": "Uzun Kollu Asimetrik Yaka Detaylı Çift Renklı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b039f0dd-fe1e-42b2-bb71-e4adfe373a1c-front-181c5e4985b1.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b039f0dd-fe1e-42b2-bb71-e4adfe373a1c-size-chart-76483c51969f.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "6ae99006-48d4-40b8-90eb-b589ddc4c7f8",
+      "sample": 1839,
+      "name": "V Yaka Basic Tişört Kısa Kol Regular Fit T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/6ae99006-48d4-40b8-90eb-b589ddc4c7f8-front-0bf5b5dede6e.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "561baf73-b296-4214-ac62-e5306b8280bc",
+      "sample": 1839,
+      "name": "Kısa Kollu Hakim V Yakalı Dokuma Viskon Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/561baf73-b296-4214-ac62-e5306b8280bc-size-chart-3d31ffd899e5.jpg"
+      },
+      "gallery_image_count": 2
+    },
+    {
+      "product_id": "07e3740d-4ca2-4774-90a9-64d17d63794c",
+      "sample": 1839,
+      "name": "Su Geçirmez Softshell İçi Polar Çıkarılabilir Kapüşonlu 4 Cepli Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/07e3740d-4ca2-4774-90a9-64d17d63794c-front-a4236b54baa7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/07e3740d-4ca2-4774-90a9-64d17d63794c-back-87ace8ac3abc.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/07e3740d-4ca2-4774-90a9-64d17d63794c-model-dec0e3b6a83f.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
