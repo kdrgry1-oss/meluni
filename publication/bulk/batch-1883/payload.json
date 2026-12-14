@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1883",
+  "created_at": "2026-12-14T03:49:23.860258+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b34f26e1-1a43-44fc-9137-40d1cfc648b9",
+      "name": "Ip Askılı V Yakalı Kuşaklı Uzun Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 188,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1f3a2ff6b6ab5345f3ed.jpeg",
+        "https://modayakamoz.com/orj/04568f3d13c3f3c05a7e.jpeg",
+        "https://modayakamoz.com/orj/868194d5ed047e2c5033.jpeg",
+        "https://modayakamoz.com/orj/14a5b67ba7030cf71c07.jpeg",
+        "https://modayakamoz.com/orj/52b237215089f6d3cf61.jpeg",
+        "https://modayakamoz.com/orj/681a9bff16baca748f8f.jpeg",
+        "https://modayakamoz.com/orj/fa6990a02c4cb116f980.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/fa6990a02c4cb116f980.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b34f26e1-1a43-44fc-9137-40d1cfc648b9/front.jpg",
+          "sha256": "d3744807c142396c7771bcfc1056804d97229d69b9a950ff9365be7d08dfb42b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/qa.json",
+          "sample": 1883
+        },
+        "back": {
+          "file": "b34f26e1-1a43-44fc-9137-40d1cfc648b9/back.jpg",
+          "sha256": "1dbd9110ae9cc37e7df22f4eac90f0569ee3723e8d6c3b76da2e9a8337509c57",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/qa.json",
+          "sample": 1883
+        },
+        "fashion_model": {
+          "file": "b34f26e1-1a43-44fc-9137-40d1cfc648b9/model.jpg",
+          "sha256": "9e619f93a1e7b9be9b3c004dfa6cdb442d0674a4b43673b745ca15eb0818f7cd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/qa.json",
+          "sample": 1883
+        },
+        "size_chart": {
+          "file": "b34f26e1-1a43-44fc-9137-40d1cfc648b9/size-chart.jpg",
+          "sha256": "f6422bd74dc0d44db1746ac56aeb72df974a2fb0d5a02fc873809cbc3b25f1f5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b34f26e1-1a43-44fc-9137-40d1cfc648b9/qa.json",
+          "sample": 1883
+        }
+      },
+      "sample": 1883
+    },
+    {
+      "product_id": "0f92d7f5-ed1e-47c1-b086-c61014c07932",
+      "name": "Pike Düğmeli Yaka Regular Kısa Kol Tişört T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5848,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6968a889e23fe6968a889e2400.webp",
+        "https://modayakamoz.com/orj/TY6968a88bd84206968a88bd8422.webp",
+        "https://modayakamoz.com/orj/TY6968a88d003196968a88d0031c.webp",
+        "https://modayakamoz.com/orj/TY6968a88e699116968a88e69914.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0f92d7f5-ed1e-47c1-b086-c61014c07932/front.jpg",
+          "sha256": "c40b1c9d3941171138d1cb50a52ad1f4f0b661af723c2355953cbb829b24c0a2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f92d7f5-ed1e-47c1-b086-c61014c07932/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f92d7f5-ed1e-47c1-b086-c61014c07932/qa.json",
+          "sample": 1883
+        },
+        "fashion_model": {
+          "file": "0f92d7f5-ed1e-47c1-b086-c61014c07932/model.jpg",
+          "sha256": "684f6fdd80365c33fd753fae74a480b04443276328a53fc14f49206fa7f07dde",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f92d7f5-ed1e-47c1-b086-c61014c07932/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0f92d7f5-ed1e-47c1-b086-c61014c07932/qa.json",
+          "sample": 1883
+        }
+      },
+      "sample": 1883
+    }
+  ]
+}
