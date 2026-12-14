@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1974",
+  "published_at_utc": "2026-12-14T08:40:21.702520+00:00",
+  "products": [
+    {
+      "product_id": "e48ab8f8-18f9-42b7-88a5-31ebeaa125a2",
+      "sample": 1974,
+      "name": "Omuz Dekolteli Halter Yaka Desenli Maxi Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e48ab8f8-18f9-42b7-88a5-31ebeaa125a2-front-d90d62446e7e.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e48ab8f8-18f9-42b7-88a5-31ebeaa125a2-size-chart-91a9286cc6c1.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "8679d63f-a9ad-479f-b63f-273a084c7a0d",
+      "sample": 1974,
+      "name": "Fitilli Sıfır Yaka Slim Fit Baskılı Spor Atlet",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8679d63f-a9ad-479f-b63f-273a084c7a0d-front-50dd1febd060.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8679d63f-a9ad-479f-b63f-273a084c7a0d-back-0c52b546634f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/8679d63f-a9ad-479f-b63f-273a084c7a0d-model-adb1bd0f74e0.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
