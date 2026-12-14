@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2060",
+  "created_at": "2026-12-14T20:36:01.602797+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8e1d99be-3834-48d7-aebe-885c5748d3b8",
+      "name": "Kısa Kollu V Yakalı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 64,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/58d08cd2eb31430914de.jpeg",
+        "https://modayakamoz.com/orj/1da2966afa71dcbc837e.jpeg",
+        "https://modayakamoz.com/orj/000f3b7d4ddb71b894bf.jpeg",
+        "https://modayakamoz.com/orj/fcbfd92bc82b529c7a42.jpeg",
+        {
+          "id": "218bc30f-8fe0-4e42-9f35-87dc4eec7ebd",
+          "url": "https://cdn.meluni.com.tr/ai-products/a45e2cb6-9303-45c3-83ae-f8c2b6a4da53-olcu-oto-4d11390c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:17:14.317776+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/fcbfd92bc82b529c7a42.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "218bc30f-8fe0-4e42-9f35-87dc4eec7ebd",
+          "url": "https://cdn.meluni.com.tr/ai-products/a45e2cb6-9303-45c3-83ae-f8c2b6a4da53-olcu-oto-4d11390c.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:17:14.317776+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "assets": {
+        "size_chart": {
+          "file": "8e1d99be-3834-48d7-aebe-885c5748d3b8/size-chart.jpg",
+          "sha256": "6115124e08f1ce59575d6ae6096f28fa8ee2b52c50d7beaa737e795c3435170a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8e1d99be-3834-48d7-aebe-885c5748d3b8/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8e1d99be-3834-48d7-aebe-885c5748d3b8/qa.json",
+          "sample": 2060
+        }
+      },
+      "sample": 2060
+    },
+    {
+      "product_id": "48e6d275-66f5-40dd-9a35-33e4be54e1d7",
+      "name": "Kısa Kollu V Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 144,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/48e6d275-66f5-40dd-9a35-33e4be54e1d7-front-3203669777b2.jpg",
+        "https://cdn.meluni.com.tr/products/48e6d275-66f5-40dd-9a35-33e4be54e1d7/48e6d275-66f5-40dd-9a35-33e4be54e1d7-hd0-a1bf1750.jpg",
+        "https://cdn.meluni.com.tr/products/48e6d275-66f5-40dd-9a35-33e4be54e1d7/48e6d275-66f5-40dd-9a35-33e4be54e1d7-hd1-877a7049.jpg",
+        "https://cdn.meluni.com.tr/products/48e6d275-66f5-40dd-9a35-33e4be54e1d7/48e6d275-66f5-40dd-9a35-33e4be54e1d7-hd2-e727d421.jpg",
+        "https://cdn.meluni.com.tr/products/48e6d275-66f5-40dd-9a35-33e4be54e1d7/48e6d275-66f5-40dd-9a35-33e4be54e1d7-hd3-6bbd17a7.jpg",
+        {
+          "id": "5ac1bee3-d19f-4917-b16d-d955f7bf92f0",
+          "url": "https://cdn.meluni.com.tr/ai-products/a83a5a24-6ce0-4fa7-b519-fcf41c045245-olcu-oto-6b9fe6c0.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:29.639731+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/products/48e6d275-66f5-40dd-9a35-33e4be54e1d7/48e6d275-66f5-40dd-9a35-33e4be54e1d7-hd3-6bbd17a7.jpg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "5ac1bee3-d19f-4917-b16d-d955f7bf92f0",
+          "url": "https://cdn.meluni.com.tr/ai-products/a83a5a24-6ce0-4fa7-b519-fcf41c045245-olcu-oto-6b9fe6c0.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:29.639731+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "assets": {
+        "size_chart": {
+          "file": "48e6d275-66f5-40dd-9a35-33e4be54e1d7/size-chart.jpg",
+          "sha256": "68c5331d453eca5aba2af761be49e079a3b7a2c51dcd4cafc64db0a8cad29d1d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-48e6d275-66f5-40dd-9a35-33e4be54e1d7/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-48e6d275-66f5-40dd-9a35-33e4be54e1d7/qa.json",
+          "sample": 2060
+        }
+      },
+      "sample": 2060
+    },
+    {
+      "product_id": "a83a5a24-6ce0-4fa7-b519-fcf41c045245",
+      "name": "Kısa Kollu V Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 45,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/a83a5a24-6ce0-4fa7-b519-fcf41c045245-front-d828b9707782.jpg",
+        "https://cdn.meluni.com.tr/products/a83a5a24-6ce0-4fa7-b519-fcf41c045245/a83a5a24-6ce0-4fa7-b519-fcf41c045245-hd0-98ed8851.jpg",
+        "https://cdn.meluni.com.tr/products/a83a5a24-6ce0-4fa7-b519-fcf41c045245/a83a5a24-6ce0-4fa7-b519-fcf41c045245-hd1-f9e1051d.jpg",
+        "https://cdn.meluni.com.tr/products/a83a5a24-6ce0-4fa7-b519-fcf41c045245/a83a5a24-6ce0-4fa7-b519-fcf41c045245-hd2-b6887eb4.jpg",
+        "https://cdn.meluni.com.tr/products/a83a5a24-6ce0-4fa7-b519-fcf41c045245/a83a5a24-6ce0-4fa7-b519-fcf41c045245-hd3-0bf9612d.jpg",
+        {
+          "id": "ecc9cb34-d608-4186-af1a-374bc8d0d5d8",
+          "url": "https://cdn.meluni.com.tr/ai-products/a83a5a24-6ce0-4fa7-b519-fcf41c045245-olcu-oto-6b9fe6c0.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:29.439834+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/products/a83a5a24-6ce0-4fa7-b519-fcf41c045245/a83a5a24-6ce0-4fa7-b519-fcf41c045245-hd3-0bf9612d.jpg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "ecc9cb34-d608-4186-af1a-374bc8d0d5d8",
+          "url": "https://cdn.meluni.com.tr/ai-products/a83a5a24-6ce0-4fa7-b519-fcf41c045245-olcu-oto-6b9fe6c0.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:34:29.439834+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "assets": {
+        "size_chart": {
+          "file": "a83a5a24-6ce0-4fa7-b519-fcf41c045245/size-chart.jpg",
+          "sha256": "68c5331d453eca5aba2af761be49e079a3b7a2c51dcd4cafc64db0a8cad29d1d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a83a5a24-6ce0-4fa7-b519-fcf41c045245/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a83a5a24-6ce0-4fa7-b519-fcf41c045245/qa.json",
+          "sample": 2060
+        }
+      },
+      "sample": 2060
+    }
+  ]
+}
