@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2018",
+  "created_at": "2026-12-14T12:13:16.641753+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1cbb8e4e-d938-48d0-8747-6a86ca7214ec",
+      "name": "Omuzlardan Açık Balıkçı Yaka Beli Lastikli Ekose Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 80,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e4e0ccf7d039b64d1392.jpeg",
+        "https://modayakamoz.com/orj/ed4ad1fe0549ebf4d2bd.jpeg",
+        "https://modayakamoz.com/orj/76849d7b1288d5e2fb50.jpeg",
+        {
+          "id": "d0d97019-b092-4039-b43b-fba42fdbdf64",
+          "url": "https://cdn.meluni.com.tr/ai-products/1cbb8e4e-d938-48d0-8747-6a86ca7214ec-olcu-oto-c7dd198a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:23:46.538268+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "1cbb8e4e-d938-48d0-8747-6a86ca7214ec/front.jpg",
+          "sha256": "64414ffef40ddbc65b1a06e0325b1109f376a5d341852ece6a586eb2992417db",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cbb8e4e-d938-48d0-8747-6a86ca7214ec/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cbb8e4e-d938-48d0-8747-6a86ca7214ec/qa.json",
+          "sample": 2018
+        },
+        "fashion_model": {
+          "file": "1cbb8e4e-d938-48d0-8747-6a86ca7214ec/model.jpg",
+          "sha256": "e02fb373e9d5f9d0e4e9c2af75348bb94bd98cee08e15175583aa05476b5bd0a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cbb8e4e-d938-48d0-8747-6a86ca7214ec/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1cbb8e4e-d938-48d0-8747-6a86ca7214ec/qa.json",
+          "sample": 2018
+        }
+      },
+      "sample": 2018,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "d0d97019-b092-4039-b43b-fba42fdbdf64",
+        "url": "https://cdn.meluni.com.tr/ai-products/1cbb8e4e-d938-48d0-8747-6a86ca7214ec-olcu-oto-c7dd198a.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-31T05:23:46.538268+00:00"
+      }
+    }
+  ]
+}
