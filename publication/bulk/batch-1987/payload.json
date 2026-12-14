@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1987",
+  "created_at": "2026-12-14T09:26:26.699424+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 44259,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d4e0f0a9fe680d4e0f0aa00.png",
+        "https://modayakamoz.com/orj/TY680d4e101efcf680d4e101efd2.png",
+        "https://modayakamoz.com/orj/TY680d4e11c29fd680d4e11c29ff.png",
+        "https://modayakamoz.com/orj/TY680d4e13cf370680d4e13cf372.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/front.jpg",
+          "sha256": "955bb831971d00e23571cadba7d1c228fd44bbd549ea1e686575c537ecc2ace7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/qa.json",
+          "sample": 1987
+        },
+        "back": {
+          "file": "ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/back.jpg",
+          "sha256": "275b788d645bc1086b827b1b3153a2170998c3ac077ab1587d7a8af951db4b24",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/qa.json",
+          "sample": 1987
+        },
+        "fashion_model": {
+          "file": "ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/model.jpg",
+          "sha256": "f02132d87cc6f4574970f0c861f92d295117d5dac9048b377b71c6d18e9df8a5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb/qa.json",
+          "sample": 1987
+        }
+      },
+      "sample": 1987
+    }
+  ]
+}
