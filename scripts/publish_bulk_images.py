@@ -233,6 +233,22 @@ async def main(payload_file, assets_root, result_file):
                 not str(preserved_charts[1].get('url','')).startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-') or
                 previous.get('size_chart') not in (None,preserved_charts[1]['url'])):
                 skipped[pid]='existing_chart_gallery_changed';continue
+        existing_front_back=p.get('preserve_existing_front_back_for_model_and_chart')
+        if existing_front_back is not None:
+            old=doc.get('images') or []
+            previous=doc.get('ai_images_published_assets') or {}
+            if (set(views)!={'fashion_model','size_chart'} or
+                p.get('preserve_leading_existing_count')!=2 or
+                not isinstance(existing_front_back,dict) or
+                set(existing_front_back)!={'front','back'} or
+                len(old)<2 or old[:2]!=[existing_front_back['front'],existing_front_back['back']] or
+                not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/uploads/') for x in old[:2]) or
+                set(previous)-{'front','back','size_chart'} or
+                previous.get('front') not in (None,old[0]) or
+                previous.get('back') not in (None,old[1]) or
+                previous.get('size_chart') not in (None,(p.get('remove_verified_legacy_size_chart_records') or [{}])[0].get('url'),
+                                                   *((p.get('remove_original_size_chart_urls') or [])))):
+                skipped[pid]='existing_front_back_gallery_changed';continue
         existing_garments=p.get('preserve_existing_ai_garment_prefix_for_chart')
         if existing_garments is not None:
             old=doc.get('images') or []
@@ -291,7 +307,7 @@ async def main(payload_file, assets_root, result_file):
                         new=[urls[v] for v in ('front','back','fashion_model')]+old[3:]
                     elif prefix_count:
                         incoming={v for v in VIEWS if v in urls}
-                        if prefix_count not in (1,2) or incoming not in ({'fashion_model'},{'back','fashion_model'},{'back','fashion_model_back'}) or (incoming=={'back','fashion_model_back'} and prefix_count!=1) or len(old)<prefix_count or not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/') for x in old[:prefix_count]):
+                        if prefix_count not in (1,2) or incoming not in ({'fashion_model'},{'back','fashion_model'},{'back','fashion_model_back'},{'fashion_model','size_chart'}) or (incoming=={'back','fashion_model_back'} and prefix_count!=1) or (incoming=={'fashion_model','size_chart'} and (prefix_count!=2 or existing_front_back is None)) or len(old)<prefix_count or not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/') for x in old[:prefix_count]):
                             raise RuntimeError(f'invalid preserved gallery prefix: {pid}')
                         new=old[:prefix_count]+[urls[v] for v in VIEWS if v in urls]+old[prefix_count:]
                     else:
@@ -356,6 +372,8 @@ async def main(payload_file, assets_root, result_file):
                     if p.get('preserve_existing_ai_size_chart_record') is not None:
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     if p.get('preserve_existing_ai_size_chart_records') is not None:
+                        public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
+                    if p.get('preserve_existing_front_back_for_model_and_chart') is not None:
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     if p.get('preserve_existing_ai_garment_prefix_for_chart') is not None:
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}

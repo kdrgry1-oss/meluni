@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2050",
+  "created_at": "2026-12-14T19:04:29.170434+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7a6f28c8-4fad-4449-8c55-00656d69e394",
+      "name": "Kısa Kollu Kapşonlu Bağcıklı Cep Detaylı Kısa Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 86,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/7a6f28c8-4fad-4449-8c55-00656d69e394/70ff7ce9f003d4a2.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/7a6f28c8-4fad-4449-8c55-00656d69e394/91c85eac89185759.jpg",
+        "https://modayakamoz.com/orj/c73ad51a8c7e346567e4.jpeg",
+        "https://modayakamoz.com/orj/064a98a33fa4702d1f69.jpeg",
+        "https://modayakamoz.com/orj/e999b75bfba9d4679e54.jpeg",
+        "https://modayakamoz.com/orj/b7a1d97e785c60866715.jpeg",
+        "https://modayakamoz.com/orj/2966b5b0686de4af5ee9.jpeg",
+        "https://modayakamoz.com/orj/f5d9c76c51b0a462e6fc.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/7a6f28c8-4fad-4449-8c55-00656d69e394/0e5f403f0a936628.jpg",
+        {
+          "id": "40b8e255-e699-4578-a8da-37430a14fd0a",
+          "url": "https://cdn.meluni.com.tr/ai-products/87c243c5-ca0b-40c7-9cfb-827225ed520a-olcu-oto-2aac9e98.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-10-09T05:31:40.014212+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/f5d9c76c51b0a462e6fc.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/7a6f28c8-4fad-4449-8c55-00656d69e394/0e5f403f0a936628.jpg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "40b8e255-e699-4578-a8da-37430a14fd0a",
+          "url": "https://cdn.meluni.com.tr/ai-products/87c243c5-ca0b-40c7-9cfb-827225ed520a-olcu-oto-2aac9e98.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-10-09T05:31:40.014212+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_front_back_for_model_and_chart": {
+        "front": "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/7a6f28c8-4fad-4449-8c55-00656d69e394/70ff7ce9f003d4a2.jpg",
+        "back": "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/7a6f28c8-4fad-4449-8c55-00656d69e394/91c85eac89185759.jpg"
+      },
+      "assets": {
+        "fashion_model": {
+          "file": "7a6f28c8-4fad-4449-8c55-00656d69e394/model.jpg",
+          "sha256": "f90444823aea709524ab48c8e2f5325b7558f61eb42ab0aaa0faa21775fd7af0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a6f28c8-4fad-4449-8c55-00656d69e394/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a6f28c8-4fad-4449-8c55-00656d69e394/qa.json",
+          "sample": 2050
+        },
+        "size_chart": {
+          "file": "7a6f28c8-4fad-4449-8c55-00656d69e394/size-chart.jpg",
+          "sha256": "860574d023c51e19c4f7caec5ff1097c39aa29ec080f8bbb879402d41a157089",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a6f28c8-4fad-4449-8c55-00656d69e394/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7a6f28c8-4fad-4449-8c55-00656d69e394/qa.json",
+          "sample": 2050
+        }
+      },
+      "sample": 2050
+    }
+  ]
+}
