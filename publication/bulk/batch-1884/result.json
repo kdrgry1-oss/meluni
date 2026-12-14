@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1884",
+  "published_at_utc": "2026-12-14T03:55:50.736324+00:00",
+  "products": [
+    {
+      "product_id": "ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d",
+      "sample": 1884,
+      "name": "Ip Askılı Yuvarlak Yakalı Desenli Büzgülü Midi Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d-front-5bb7c8755924.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d-back-13facd76aa4c.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "a12de15c-8764-4275-a6f4-1cc0d1fdf459",
+      "sample": 1884,
+      "name": "Pike Düğmeli Yaka Regular Kısa Kol Tişört T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a12de15c-8764-4275-a6f4-1cc0d1fdf459-front-65fa552aeebb.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a12de15c-8764-4275-a6f4-1cc0d1fdf459-model-4266f74ef292.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
