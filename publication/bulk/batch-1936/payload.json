@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1936",
+  "created_at": "2026-12-14T07:00:32.510088+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32",
+      "name": "Baskılı - Siyah T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4595,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8c4758f7f67bf8c4758f81.png",
+        "https://modayakamoz.com/orj/TY67bf8c495e97e67bf8c495e980.png",
+        "https://modayakamoz.com/orj/TY67bf8c4ba170767bf8c4ba170b.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32/front.jpg",
+          "sha256": "eeab1941d7e86a6d0237249fa19586372680ed0fc2f0df40a932337afa191895",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32/qa.json",
+          "sample": 1936
+        },
+        "fashion_model": {
+          "file": "c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32/model.jpg",
+          "sha256": "a36ff37f7497fb9360aab0c84e02109bfd0b3ccbc3c41bf11a9a826ed8a51f9b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32/qa.json",
+          "sample": 1936
+        }
+      },
+      "sample": 1936
+    },
+    {
+      "product_id": "c493d272-4693-49c8-9d77-810c7fa0f62a",
+      "name": "Pötikare Desen Nakışlı Kolej Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8e30098475713acc97ac5f5b10a07eb5.webp",
+        "https://modayakamoz.com/orj/5c1b99364ed28671f3740abbf3117d31.webp",
+        "https://modayakamoz.com/orj/920ea9d5f0fd187839e8890481b23520.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c493d272-4693-49c8-9d77-810c7fa0f62a/front.jpg",
+          "sha256": "d66e8ca550ee8aac468f14a83179db2f23d56d2603ad295c8f08103286a71cf3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c493d272-4693-49c8-9d77-810c7fa0f62a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c493d272-4693-49c8-9d77-810c7fa0f62a/qa.json",
+          "sample": 1936
+        },
+        "fashion_model": {
+          "file": "c493d272-4693-49c8-9d77-810c7fa0f62a/model.jpg",
+          "sha256": "3000ebed3b46c499da27b9201a2b7ff1f97e4afd0c5c433f4766af410d42abff",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c493d272-4693-49c8-9d77-810c7fa0f62a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c493d272-4693-49c8-9d77-810c7fa0f62a/qa.json",
+          "sample": 1936
+        }
+      },
+      "sample": 1936
+    }
+  ]
+}
