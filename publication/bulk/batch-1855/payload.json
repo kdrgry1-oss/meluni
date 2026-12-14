@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1855",
+  "created_at": "2026-12-14T01:31:03.988241+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e0bf4998-62f7-4f1b-bb35-628fb2e6db61",
+      "name": "Uzun Kollu Bisiklet Yakalı Arkadan Fiyonklu Iki Iplik Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 191,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192391-1-8ac6228277.jpg",
+        "https://modayakamoz.com/orj/janes-192391-2-6c9b2b5248.jpg",
+        "https://modayakamoz.com/orj/janes-192391-3-abfd320d34.jpg",
+        "https://modayakamoz.com/orj/janes-192391-4-8ede7b8247.jpg",
+        "https://modayakamoz.com/orj/janes-192391-7-1812a14d4d.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192391-7-1812a14d4d.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e0bf4998-62f7-4f1b-bb35-628fb2e6db61/front.jpg",
+          "sha256": "48c3ef9f9c56fbd21478b08a2b42b24a9c7af0a2006f58949d21e0a11dfc0a34",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/qa.json",
+          "sample": 1855
+        },
+        "back": {
+          "file": "e0bf4998-62f7-4f1b-bb35-628fb2e6db61/back.jpg",
+          "sha256": "2ab884be29ba31ce5cdfdfb2c92b8c025043b84a204166e2d2392f50985bb772",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/qa.json",
+          "sample": 1855
+        },
+        "fashion_model": {
+          "file": "e0bf4998-62f7-4f1b-bb35-628fb2e6db61/model.jpg",
+          "sha256": "2a266039b301b030bf3e151cff8592c4aeb432d94c9350c05bbd4d60ac0d4283",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/qa.json",
+          "sample": 1855
+        },
+        "size_chart": {
+          "file": "e0bf4998-62f7-4f1b-bb35-628fb2e6db61/size-chart.jpg",
+          "sha256": "b67a9b15d32bf839942aee0cf0ef188211ecae8ba7cba16ea59bee4b045d73c4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0bf4998-62f7-4f1b-bb35-628fb2e6db61/qa.json",
+          "sample": 1855
+        }
+      },
+      "sample": 1855
+    }
+  ]
+}
