@@ -341,7 +341,7 @@ async def main(payload_file, assets_root, result_file):
                         new=[urls[v] for v in ('front','back','fashion_model')]+old[3:]
                     elif prefix_count:
                         incoming={v for v in VIEWS if v in urls}
-                        if prefix_count not in (1,2) or incoming not in ({'back'},{'fashion_model'},{'back','fashion_model'},{'back','fashion_model_back'},{'fashion_model','size_chart'}) or (incoming=={'back'} and prefix_count!=1) or (incoming=={'back','fashion_model_back'} and prefix_count!=1) or (incoming=={'fashion_model','size_chart'} and (prefix_count!=2 or existing_front_back is None)) or len(old)<prefix_count or not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/') for x in old[:prefix_count]):
+                        if prefix_count not in (1,2) or incoming not in ({'back'},{'fashion_model'},{'back','fashion_model'},{'back','fashion_model_back'},{'fashion_model','size_chart'}) or (incoming=={'back'} and prefix_count!=1) or (incoming=={'back','fashion_model_back'} and prefix_count!=1) or (incoming=={'fashion_model','size_chart'} and (prefix_count!=2 or p.get('preserve_existing_front_back_for_model_and_chart') is None)) or len(old)<prefix_count or not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/') for x in old[:prefix_count]):
                             raise RuntimeError(f'invalid preserved gallery prefix: {pid}')
                         new=old[:prefix_count]+[urls[v] for v in VIEWS if v in urls]+old[prefix_count:]
                     else:
