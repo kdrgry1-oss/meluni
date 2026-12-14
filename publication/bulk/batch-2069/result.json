@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2069",
+  "published_at_utc": "2026-12-14T21:46:34.153797+00:00",
+  "products": [
+    {
+      "product_id": "4faf4958-cb42-4d16-899a-28c96be2fae0",
+      "sample": 2069,
+      "name": "Askılı Derin Göğüs Dekolteli Yırtmaçlı Uzun Janjan Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/4faf4958-cb42-4d16-899a-28c96be2fae0-size-chart-80129edd08ae.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "de2d5aa9-b03e-4635-9b59-56a48f00987b",
+      "sample": 2069,
+      "name": "Uzun Kollu Balıkçı Yakalı Vatkalı Uzun Dalgıç Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-front-0903619dcd4b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-back-821f73b88263.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-model-119771f1b05e.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/de2d5aa9-b03e-4635-9b59-56a48f00987b-size-chart-26bc0c6e108a.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
