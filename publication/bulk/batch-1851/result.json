@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1851",
+  "published_at_utc": "2026-12-14T01:14:05.325480+00:00",
+  "products": [
+    {
+      "product_id": "4f278df5-3583-45c8-9b23-a679fd38d4fd",
+      "sample": 1851,
+      "name": "Sandy Büzgülü İspanyol Kol Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4f278df5-3583-45c8-9b23-a679fd38d4fd-front-77b8b8d7662e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4f278df5-3583-45c8-9b23-a679fd38d4fd-model-7289ce3b016d.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "38ddc2a7-723a-441c-bbcd-6fe044558dcf",
+      "sample": 1851,
+      "name": "Su Geçirmez Kumaşlı İçi Polar Astarlı Çıkarılabilir Kapüşonlu Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/38ddc2a7-723a-441c-bbcd-6fe044558dcf-front-75a0d31ae8f7.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/38ddc2a7-723a-441c-bbcd-6fe044558dcf-back-dd63a8733ac9.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/38ddc2a7-723a-441c-bbcd-6fe044558dcf-model-f5ebc90f9c7c.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
