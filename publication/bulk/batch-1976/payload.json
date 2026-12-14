@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1976",
+  "created_at": "2026-12-14T08:44:47.670879+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1fc8aba5-980f-4ecc-97ab-e7ddb63ae265",
+      "name": "Metallica İki İplik Kapüşonlu Ön ve Baskılı Hoodie",
+      "active_at_poll": true,
+      "stock_at_poll": 300,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY689e529ddea70689e529ddea73.png",
+        "https://modayakamoz.com/orj/TY689e529eefed9689e529eefedc.png",
+        "https://modayakamoz.com/orj/TY689e529fe7047689e529fe704a.png",
+        "https://modayakamoz.com/orj/TY689e52a10f6d8689e52a10f6db.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/front.jpg",
+          "sha256": "b951a8dc8ae1d136d02abb5cf8e1eb452511b0a7cbe84f6b76b0cd69db0f7883",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/qa.json",
+          "sample": 1976
+        },
+        "back": {
+          "file": "1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/back.jpg",
+          "sha256": "6487ff37a96660cc4b19d59ff6a22852314e3ba110a9958e9af90987b4108cbe",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/qa.json",
+          "sample": 1976
+        },
+        "fashion_model": {
+          "file": "1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/model.jpg",
+          "sha256": "1cef91ab2ef5a7e5dfe1d35ae4ed9154bb39cc54876da022001a25a984972821",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1fc8aba5-980f-4ecc-97ab-e7ddb63ae265/qa.json",
+          "sample": 1976
+        }
+      },
+      "sample": 1976
+    }
+  ]
+}
