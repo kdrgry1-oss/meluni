@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1836",
+  "published_at_utc": "2026-12-14T00:05:07.641472+00:00",
+  "products": [
+    {
+      "product_id": "214961ea-3f04-4b9c-b4d5-19f549e31cb2",
+      "sample": 1836,
+      "name": "Uzun Kollu V Yakalı Viskon Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/214961ea-3f04-4b9c-b4d5-19f549e31cb2-front-81ae8a455c4a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/214961ea-3f04-4b9c-b4d5-19f549e31cb2-size-chart-d08e6bf84413.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "83fd0c3e-c2d6-43fe-93bb-996805e20279",
+      "sample": 1836,
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/83fd0c3e-c2d6-43fe-93bb-996805e20279-front-9a6176b8d109.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/83fd0c3e-c2d6-43fe-93bb-996805e20279-model-09e5be026c98.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "0c9c7f2c-c89c-46bc-aa39-ce075981ddd7",
+      "sample": 1836,
+      "name": "Kolsuz Fermuarlı Cepli Peluş Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0c9c7f2c-c89c-46bc-aa39-ce075981ddd7-front-926de993237c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/0c9c7f2c-c89c-46bc-aa39-ce075981ddd7-back-7421f19a3611.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0c9c7f2c-c89c-46bc-aa39-ce075981ddd7-model-c5813a4b765a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/0c9c7f2c-c89c-46bc-aa39-ce075981ddd7-size-chart-bd49d49969ec.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
