@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1918",
+  "published_at_utc": "2026-12-14T06:19:58.230570+00:00",
+  "products": [
+    {
+      "product_id": "be0efe4e-d588-4983-9775-65a294562e7d",
+      "sample": 1918,
+      "name": "Nihilist Penguen Özel Tasarım Oversize Bisiklet Yaka Tişört",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/be0efe4e-d588-4983-9775-65a294562e7d-front-c1d3b9affd59.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/be0efe4e-d588-4983-9775-65a294562e7d-back-82129841976e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/be0efe4e-d588-4983-9775-65a294562e7d-model-feac6e915deb.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "d11222da-9de3-4de4-9c65-4b7c179037c3",
+      "sample": 1918,
+      "name": "Çizgili Oversize Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d11222da-9de3-4de4-9c65-4b7c179037c3-front-d32ce4f7d725.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/d11222da-9de3-4de4-9c65-4b7c179037c3-back-75854ad4a904.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
