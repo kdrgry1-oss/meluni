@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1933",
+  "published_at_utc": "2026-12-14T06:54:12.091650+00:00",
+  "products": [
+    {
+      "product_id": "fbb0bb12-afb4-4a9d-9490-a0810c76ff5b",
+      "sample": 1933,
+      "name": "Baskılı - Siyah T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fbb0bb12-afb4-4a9d-9490-a0810c76ff5b-front-f57ace72a5f9.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "cf7a07c0-5019-495e-9583-a89133ed56ee",
+      "sample": 1933,
+      "name": "Oversize Pubg Bape X Shark Nakışlı Cepli Şort Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/cf7a07c0-5019-495e-9583-a89133ed56ee-front-17fc0f467d6c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/cf7a07c0-5019-495e-9583-a89133ed56ee-back-92453cac618d.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "d3c5be48-5730-4b50-95db-54a158819d29",
+      "sample": 1933,
+      "name": "Üç İplik Baskılı Fermuarlı Kapşonlu Hırka",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d3c5be48-5730-4b50-95db-54a158819d29-front-b7c71a3de30e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d3c5be48-5730-4b50-95db-54a158819d29-model-9b047700530d.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
