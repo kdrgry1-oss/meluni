@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1908",
+  "created_at": "2026-12-14T05:51:57.640120+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d461ba0f-148d-48ec-b786-e30d00714ac9",
+      "name": "Üç İplik Şardonlu Bisiklet Yaka Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1ea82fede446b1ea82fede46.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d461ba0f-148d-48ec-b786-e30d00714ac9/front.jpg",
+          "sha256": "f18ae0bcad3eb2f2658852102520c0d7d0ca858f4225674f64cd8bc5b4be9ebf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d461ba0f-148d-48ec-b786-e30d00714ac9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d461ba0f-148d-48ec-b786-e30d00714ac9/qa.json",
+          "sample": 1908
+        },
+        "fashion_model": {
+          "file": "d461ba0f-148d-48ec-b786-e30d00714ac9/model.jpg",
+          "sha256": "8841905d94e64bc2565e1d38111b664a6816a05e033dbf3bb5a21eb9c0ee5462",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d461ba0f-148d-48ec-b786-e30d00714ac9/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d461ba0f-148d-48ec-b786-e30d00714ac9/qa.json",
+          "sample": 1908
+        }
+      },
+      "sample": 1908
+    },
+    {
+      "product_id": "d4ae29a2-d197-43f3-a85a-52faaf3967fc",
+      "name": "Üç İplik Şardonlu Düz Bisiklet Yaka Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1ea80558e0f6b1ea80558e12.webp",
+        "https://modayakamoz.com/orj/TY6b1ea8063835d6b1ea80638360.webp",
+        "https://modayakamoz.com/orj/TY6b1ea806efed06b1ea806efed2.webp",
+        "https://modayakamoz.com/orj/TY6b1ea807ce2426b1ea807ce244.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d4ae29a2-d197-43f3-a85a-52faaf3967fc/front.jpg",
+          "sha256": "1f5b9b6671bf7f53f9dfe902a3558adbbfd17f5768b205cc7671d10fd71efd45",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d4ae29a2-d197-43f3-a85a-52faaf3967fc/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d4ae29a2-d197-43f3-a85a-52faaf3967fc/qa.json",
+          "sample": 1908
+        }
+      },
+      "sample": 1908
+    },
+    {
+      "product_id": "1e983da2-e6ba-44d5-9fc9-a9c59e324c18",
+      "name": "Fitilli Kadife Düğmeli Cepli Oversize Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1f349c7bd556b1f349c7bd57.webp",
+        "https://modayakamoz.com/orj/TY6b1f349d833236b1f349d83325.webp",
+        "https://modayakamoz.com/orj/TY6b1f349e91adc6b1f349e91ade.webp",
+        "https://modayakamoz.com/orj/TY6b1f34a0142cb6b1f34a0142cd.webp",
+        "https://modayakamoz.com/orj/TY6b1f34a11b00e6b1f34a11b011.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "1e983da2-e6ba-44d5-9fc9-a9c59e324c18/front.jpg",
+          "sha256": "687fbd45df8ddfb51ece2512bfec22109be4493c91e67ed5ea9cf59b4f6a8e4f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e983da2-e6ba-44d5-9fc9-a9c59e324c18/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e983da2-e6ba-44d5-9fc9-a9c59e324c18/qa.json",
+          "sample": 1908
+        },
+        "back": {
+          "file": "1e983da2-e6ba-44d5-9fc9-a9c59e324c18/back.jpg",
+          "sha256": "9b678274db58e8955406deb8ef44174d54dff0928553cb40e1e6c0dc93449b9c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e983da2-e6ba-44d5-9fc9-a9c59e324c18/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1e983da2-e6ba-44d5-9fc9-a9c59e324c18/qa.json",
+          "sample": 1908
+        }
+      },
+      "sample": 1908
+    }
+  ]
+}
