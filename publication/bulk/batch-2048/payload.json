@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2048",
+  "created_at": "2026-12-14T18:45:31.370296+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4860a9d5-75ca-4afb-92ed-5c593be6a384",
+      "name": "Kısa Kollu Bisiklet Yaka Cepli Kısa Keten Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 142,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/4860a9d5-75ca-4afb-92ed-5c593be6a384/2de522d8a3a20d51.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/4860a9d5-75ca-4afb-92ed-5c593be6a384/22b6ad42dbec128a.jpg",
+        "https://modayakamoz.com/orj/411d9d324c58973fbb7d.jpeg",
+        "https://modayakamoz.com/orj/155e4e4de9a830302441.jpeg",
+        "https://modayakamoz.com/orj/9a66f274901f434a06a5.jpeg",
+        "https://modayakamoz.com/orj/21d1209f3fbb2b9feb49.jpeg",
+        "https://modayakamoz.com/orj/067c9fb2c2443f702961.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/4860a9d5-75ca-4afb-92ed-5c593be6a384/074e1238582330fc.jpg",
+        {
+          "id": "a280cfa0-70e0-4651-839c-1b626524cdc7",
+          "url": "https://cdn.meluni.com.tr/ai-products/24c15a7a-9507-4307-933c-d32af9934475-olcu-oto-0ad36705.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:17:40.085802+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "4860a9d5-75ca-4afb-92ed-5c593be6a384/model.jpg",
+          "sha256": "7cf60f30301fe2229264e48dddb7de126eb81615a19beba0ae43ea6779a4ed44",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4860a9d5-75ca-4afb-92ed-5c593be6a384/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4860a9d5-75ca-4afb-92ed-5c593be6a384/qa.json",
+          "sample": 2048
+        }
+      },
+      "sample": 2048,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "a280cfa0-70e0-4651-839c-1b626524cdc7",
+        "url": "https://cdn.meluni.com.tr/ai-products/24c15a7a-9507-4307-933c-d32af9934475-olcu-oto-0ad36705.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-03T05:17:40.085802+00:00"
+      },
+      "preserve_leading_existing_count": 2
+    },
+    {
+      "product_id": "e80a5841-bcb3-4492-ac32-2dd6470dbe7f",
+      "name": "Askılı Kare Yakalı Kısa Modal Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/253dea1a6f58332740f6.jpeg",
+        "https://modayakamoz.com/orj/b6c0beb056bae18964ac.jpeg",
+        "https://modayakamoz.com/orj/c79d78773e700ed3a90b.jpeg",
+        {
+          "id": "d9b23514-87c9-4cd0-9b64-c649ff220397",
+          "url": "https://cdn.meluni.com.tr/ai-products/e80a5841-bcb3-4492-ac32-2dd6470dbe7f-olcu-oto-cda48a9b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:19:17.715543+00:00"
+        },
+        {
+          "id": "a0506b3b-8a59-5644-8d13-0cf51d5e4f0c",
+          "url": "https://cdn.meluni.com.tr/ai-products/e80a5841-bcb3-4492-ac32-2dd6470dbe7f-size-chart-055f5e54ac93.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e80a5841-bcb3-4492-ac32-2dd6470dbe7f/front.jpg",
+          "sha256": "0501cadc875e650d7f078e18db53d75fd59aea8932d528bf1039ff871e96796a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e80a5841-bcb3-4492-ac32-2dd6470dbe7f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e80a5841-bcb3-4492-ac32-2dd6470dbe7f/qa.json",
+          "sample": 2048
+        },
+        "fashion_model": {
+          "file": "e80a5841-bcb3-4492-ac32-2dd6470dbe7f/model.jpg",
+          "sha256": "ecb26f8c67cd419b7e22c80e5f773c1837f5a2c19bcf27bd7ded18f70ec39eba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e80a5841-bcb3-4492-ac32-2dd6470dbe7f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e80a5841-bcb3-4492-ac32-2dd6470dbe7f/qa.json",
+          "sample": 2048
+        }
+      },
+      "sample": 2048,
+      "preserve_existing_ai_size_chart_records": [
+        {
+          "id": "d9b23514-87c9-4cd0-9b64-c649ff220397",
+          "url": "https://cdn.meluni.com.tr/ai-products/e80a5841-bcb3-4492-ac32-2dd6470dbe7f-olcu-oto-cda48a9b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:19:17.715543+00:00"
+        },
+        {
+          "id": "a0506b3b-8a59-5644-8d13-0cf51d5e4f0c",
+          "url": "https://cdn.meluni.com.tr/ai-products/e80a5841-bcb3-4492-ac32-2dd6470dbe7f-size-chart-055f5e54ac93.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ]
+    }
+  ]
+}

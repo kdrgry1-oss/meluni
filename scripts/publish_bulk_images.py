@@ -195,9 +195,13 @@ async def main(payload_file, assets_root, result_file):
             if (incoming=={'fashion_model'} and p.get('preserve_leading_existing_count')==1 and
                 old and previous.get('front')==old[0]):
                 preserved_garment='front'
+            elif (incoming=={'fashion_model'} and p.get('preserve_leading_existing_count')==2 and
+                  len(old)>=2 and all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/') for x in old[:2]) and
+                  previous.get('front') in (None,old[0]) and previous.get('back') in (None,old[1])):
+                preserved_garment='front_back'
             elif (incoming=={'front'} and old and previous.get('back')==old[0]):
                 preserved_garment='back'
-            allowed_previous={'size_chart'} | ({preserved_garment} if preserved_garment else set())
+            allowed_previous={'size_chart'} | ({'front','back'} if preserved_garment=='front_back' else ({preserved_garment} if preserved_garment else set()))
             if (not isinstance(preserved_chart,dict) or preserved_chart.get('is_size_table') is not True or
                 (p.get('require_existing_ai_garment_role') and p['require_existing_ai_garment_role']!=preserved_garment) or
                 not str(preserved_chart.get('url','')).startswith('https://cdn.meluni.com.tr/ai-products/') or
@@ -210,14 +214,23 @@ async def main(payload_file, assets_root, result_file):
         if preserved_charts is not None:
             old=doc.get('images') or []
             previous=doc.get('ai_images_published_assets') or {}
-            if (set(views)!={'fashion_model'} or p.get('preserve_leading_existing_count')!=1 or
+            preserving_existing_front=(set(views)=={'fashion_model'} and
+                                       p.get('preserve_leading_existing_count')==1 and
+                                       old and isinstance(old[0],str) and
+                                       old[0].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-front-') and
+                                       set(previous)<={'front','size_chart'} and
+                                       previous.get('front') in (None,old[0]))
+            adding_front_and_model=(set(views)=={'front','fashion_model'} and
+                                    not p.get('preserve_leading_existing_count') and
+                                    old and isinstance(old[0],str) and
+                                    not old[0].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-front-') and
+                                    set(previous)<={'size_chart'})
+            if (not (preserving_existing_front or adding_front_and_model) or
                 not isinstance(preserved_charts,list) or len(preserved_charts)!=2 or
                 not all(isinstance(x,dict) and x.get('is_size_table') is True and old.count(x)==1 for x in preserved_charts) or
-                not old or not isinstance(old[0],str) or not old[0].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-front-') or
+                sum(isinstance(x,dict) and x.get('is_size_table') is True for x in old)!=2 or
                 '-olcu-oto-' not in str(preserved_charts[0].get('url','')) or
                 not str(preserved_charts[1].get('url','')).startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-') or
-                set(previous)-{'front','size_chart'} or
-                previous.get('front') not in (None,old[0]) or
                 previous.get('size_chart') not in (None,preserved_charts[1]['url'])):
                 skipped[pid]='existing_chart_gallery_changed';continue
         existing_garments=p.get('preserve_existing_ai_garment_prefix_for_chart')
