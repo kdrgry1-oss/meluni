@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2009",
+  "published_at_utc": "2026-12-14T11:30:43.496544+00:00",
+  "products": [
+    {
+      "product_id": "471dc68f-183c-45ca-8fe1-8c72e7e673b0",
+      "sample": 2009,
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-front-b52ebf443cf2.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-back-fbe9762cde9f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-model-a5fb02cc1a25.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-size-chart-4a20c995ee20.jpg"
+      },
+      "gallery_image_count": 14
+    },
+    {
+      "product_id": "ad10e7c5-ebe3-4f52-b6be-c4faa8b19455",
+      "sample": 2009,
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ad10e7c5-ebe3-4f52-b6be-c4faa8b19455-front-71cade321b0c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ad10e7c5-ebe3-4f52-b6be-c4faa8b19455-back-42fdf2c47510.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ad10e7c5-ebe3-4f52-b6be-c4faa8b19455-model-69fadcd8d96a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/ad10e7c5-ebe3-4f52-b6be-c4faa8b19455-size-chart-4a20c995ee20.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
