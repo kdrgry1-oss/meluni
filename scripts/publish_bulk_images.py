@@ -403,7 +403,7 @@ async def main(payload_file, assets_root, result_file):
         pid=p['product_id']
         if pid in skipped:continue
         doc=await db.products.find_one({'id':pid},{'_id':0,'images':1,'ai_images_publication_id':1,'ai_images_published_assets':1})
-        expected=already.get(pid) or ({**(eligible[pid].get('ai_images_published_assets') or {}),**{v:staged[pid][v] for v in VIEWS if v in staged[pid]}} if ((p.get('remove_original_size_chart_urls') or p.get('replace_existing_size_chart') is not None) and set(p['assets'])=={'size_chart'}) or p.get('preserve_existing_ai_size_chart_record') is not None or p.get('preserve_existing_ai_size_chart_records') is not None or p.get('preserve_existing_ai_garment_prefix_for_chart') is not None else {v:staged[pid][v] for v in VIEWS if v in staged[pid]})
+        expected=already.get(pid) or ({**(eligible[pid].get('ai_images_published_assets') or {}),**{v:staged[pid][v] for v in VIEWS if v in staged[pid]}} if ((p.get('remove_original_size_chart_urls') or p.get('replace_existing_size_chart') is not None) and set(p['assets'])=={'size_chart'}) or p.get('preserve_existing_ai_size_chart_record') is not None or p.get('preserve_existing_ai_size_chart_records') is not None or p.get('preserve_existing_ai_garment_prefix_for_chart') is not None or p.get('preserve_existing_front_back_for_model_and_chart') is not None else {v:staged[pid][v] for v in VIEWS if v in staged[pid]})
         if not doc or doc.get('ai_images_publication_id')!=pub or doc.get('ai_images_published_assets')!=expected:
             raise RuntimeError(f'post-write verification failed: {pid}')
         done.append({'product_id':pid,'sample':p['sample'],'name':p['name'],'urls':expected,'gallery_image_count':len(doc.get('images') or [])})
