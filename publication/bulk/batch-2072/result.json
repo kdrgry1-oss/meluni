@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2072",
+  "published_at_utc": "2026-12-14T22:07:54.265101+00:00",
+  "products": [
+    {
+      "product_id": "9fe003b6-332b-4252-9348-e719bd3bc31b",
+      "sample": 2072,
+      "name": "Askılı Düğmeli Atlas Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/9fe003b6-332b-4252-9348-e719bd3bc31b-size-chart-b7741787b69e.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "bb9a7015-47c4-4ea2-85c6-058105be67aa",
+      "sample": 2072,
+      "name": "Kısa Kollu V Yakalı Pileli Kısa Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/bb9a7015-47c4-4ea2-85c6-058105be67aa-size-chart-3b3c26a863e5.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
