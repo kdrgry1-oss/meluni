@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1927",
+  "created_at": "2026-12-14T06:38:54.060378+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8a9f0e3a-61cb-4f10-9387-79305d12b399",
+      "name": "Üç İplik Bisiklet Yaka Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 250,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fc67d3477e766fc67d3477e9.png",
+        "https://modayakamoz.com/orj/TY66fc67d5b985566fc67d5b9857.png",
+        "https://modayakamoz.com/orj/TY66fc67d75551866fc67d75551a.png"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY66fc67d5b985566fc67d5b9857.png"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "8a9f0e3a-61cb-4f10-9387-79305d12b399/size-chart.jpg",
+          "sha256": "fe16d3fe76cd8a73af3837c34259afb48620366c96eb42c0ee864c796f8a426a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8a9f0e3a-61cb-4f10-9387-79305d12b399/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8a9f0e3a-61cb-4f10-9387-79305d12b399/qa.json",
+          "sample": 1927
+        }
+      },
+      "sample": 1927
+    }
+  ]
+}
