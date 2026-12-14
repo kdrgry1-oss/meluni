@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1904",
+  "created_at": "2026-12-14T05:37:48.361753+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4d7e474d-0003-46b7-9905-eef4c00a9eaf",
+      "name": "Uzun Kollu Yakalı Düğmeli Wellsoft Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/359092f24bd44b5014ba34fb92df9310.jpg",
+        "https://modayakamoz.com/orj/6017190c581b74ef8f1c3819d2edf7dc.jpg",
+        "https://modayakamoz.com/orj/03e86a7d70a6cd6e437883fbc6ce1120.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4d7e474d-0003-46b7-9905-eef4c00a9eaf/front.jpg",
+          "sha256": "b29890bd632098859f6fefd1751caa2bc42c7591236553eb7066f68bbd93d1ee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d7e474d-0003-46b7-9905-eef4c00a9eaf/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d7e474d-0003-46b7-9905-eef4c00a9eaf/qa.json",
+          "sample": 1904
+        },
+        "back": {
+          "file": "4d7e474d-0003-46b7-9905-eef4c00a9eaf/back.jpg",
+          "sha256": "fb10105cfeac18154a6f668903e2d1d17ffcd2cb84f1afa80de0c6ff446c92a2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d7e474d-0003-46b7-9905-eef4c00a9eaf/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d7e474d-0003-46b7-9905-eef4c00a9eaf/qa.json",
+          "sample": 1904
+        },
+        "fashion_model": {
+          "file": "4d7e474d-0003-46b7-9905-eef4c00a9eaf/model.jpg",
+          "sha256": "03ecb29e6a9acf44375c28abfe8b0f9669d415848be756541b70f920c12727ae",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d7e474d-0003-46b7-9905-eef4c00a9eaf/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4d7e474d-0003-46b7-9905-eef4c00a9eaf/qa.json",
+          "sample": 1904
+        }
+      },
+      "sample": 1904
+    }
+  ]
+}
