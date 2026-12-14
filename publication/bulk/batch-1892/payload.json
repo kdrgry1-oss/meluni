@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1892",
+  "created_at": "2026-12-14T04:26:54.848270+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "62b92486-d901-4a1d-a1a7-d6c3c68d0d2f",
+      "name": "Askılı Yuvarlak Yakalı Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 63,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5961c0109f52aaa81c5c.jpeg",
+        "https://modayakamoz.com/orj/3311a733f40aea8557f3.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/3311a733f40aea8557f3.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "62b92486-d901-4a1d-a1a7-d6c3c68d0d2f/front.jpg",
+          "sha256": "869fe4d93a6fa228158d8767c137dc63cd486b1dc8b1c32bbf6eef3f97849f35",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-62b92486-d901-4a1d-a1a7-d6c3c68d0d2f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-62b92486-d901-4a1d-a1a7-d6c3c68d0d2f/qa.json",
+          "sample": 1892
+        },
+        "size_chart": {
+          "file": "62b92486-d901-4a1d-a1a7-d6c3c68d0d2f/size-chart.jpg",
+          "sha256": "7e6f13db2e8db5725ce7d46e97ac48f9232f7f28e338cdd304021bdc2168df4c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-62b92486-d901-4a1d-a1a7-d6c3c68d0d2f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-62b92486-d901-4a1d-a1a7-d6c3c68d0d2f/qa.json",
+          "sample": 1892
+        }
+      },
+      "sample": 1892
+    },
+    {
+      "product_id": "274c9e55-19e9-4c00-875e-05ad26241ea8",
+      "name": "Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a299426c601c6a299426c601f.webp",
+        "https://modayakamoz.com/orj/TY6a299427b94a86a299427b94aa.webp",
+        "https://modayakamoz.com/orj/TY6a299428a88aa6a299428a88ad.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "274c9e55-19e9-4c00-875e-05ad26241ea8/front.jpg",
+          "sha256": "2f595e853bc0e5db8e716e328102978686b078b568b848034bca4446f73ddc5b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-274c9e55-19e9-4c00-875e-05ad26241ea8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-274c9e55-19e9-4c00-875e-05ad26241ea8/qa.json",
+          "sample": 1892
+        }
+      },
+      "sample": 1892
+    }
+  ]
+}
