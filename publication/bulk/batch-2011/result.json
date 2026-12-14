@@ -1,0 +1,56 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2011",
+  "published_at_utc": "2026-12-14T11:40:43.158006+00:00",
+  "products": [
+    {
+      "product_id": "c9c80104-dbbe-49df-af82-4fa7805362ca",
+      "sample": 2011,
+      "name": "3 İplik Pamuklu Kapüşonlu Baskılı Hoodie SweatShirt",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/c9c80104-dbbe-49df-af82-4fa7805362ca-back-4b498fcaf95e.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8",
+      "sample": 2011,
+      "name": "Kısa Kollu V Yakalı Kısa Puantıyeli Şifon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8-front-448a3c1f3b75.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/6de3c85d-e56f-48d0-89b3-b0cfc9f55cb8-model-d150d3daebe7.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "7341690c-7006-40f7-881b-6c76cbf1033f",
+      "sample": 2011,
+      "name": "Kısa Kollu V Yakalı Sandy Bluz",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7341690c-7006-40f7-881b-6c76cbf1033f-model-fe6b3aaf7ec8.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "7168e46c-893d-42c8-b5e3-e4be6d3c4dc2",
+      "sample": 2011,
+      "name": "Kısa Kollu Yakalı Düğmeli Bürümcük Bluz ve Pantolon Ikili Takım",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7168e46c-893d-42c8-b5e3-e4be6d3c4dc2-model-fd5874ebdf7a.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "05aa8b86-cf6b-4c86-aa10-46b5696ba015",
+      "sample": 2011,
+      "name": "Kısa Kollu Yakalı Düğmeli Midi Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/05aa8b86-cf6b-4c86-aa10-46b5696ba015-front-6f62975385af.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/05aa8b86-cf6b-4c86-aa10-46b5696ba015-back-eed562e1bd67.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/05aa8b86-cf6b-4c86-aa10-46b5696ba015-model-e9d2cd58e553.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
