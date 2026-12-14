@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2080",
+  "created_at": "2026-12-14T22:36:45.253799+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2aab4a8-f663-486e-bb8a-3b86069726b4",
+      "name": "Kısa Kollu Yakalı Düğmeli Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 41,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-front-801bca8a1cf1.jpg",
+        "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-back-bcb895227990.jpg",
+        "https://modayakamoz.com/orj/56bb5363f8309d3cc031.jpeg",
+        "https://modayakamoz.com/orj/84501c44cd0ec0a023bd.jpeg",
+        "https://modayakamoz.com/orj/1677bd609ff1d89da1a9.jpeg",
+        "https://modayakamoz.com/orj/c1cbc34dcced809d52b7.jpeg",
+        "https://modayakamoz.com/orj/60d966a66192fe9ecd60.jpeg",
+        "https://modayakamoz.com/orj/08f557730baeb0920964.jpeg",
+        {
+          "id": "d66cc5ee-c05b-4bf0-8dfe-db1ff1309581",
+          "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:16:53.595698+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "b2aab4a8-f663-486e-bb8a-3b86069726b4/model.jpg",
+          "sha256": "ef7bc0b742c8dbe927dade82ea1277159be94178c78ab1b00d45a1c6d9f7a8ee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aab4a8-f663-486e-bb8a-3b86069726b4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aab4a8-f663-486e-bb8a-3b86069726b4/qa.json",
+          "sample": 2080
+        },
+        "size_chart": {
+          "file": "b2aab4a8-f663-486e-bb8a-3b86069726b4/size-chart.jpg",
+          "sha256": "53149ddb53da92527f982218651b72a347039939937dd6e63c9a3d7f9f89d77e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aab4a8-f663-486e-bb8a-3b86069726b4/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aab4a8-f663-486e-bb8a-3b86069726b4/qa.json",
+          "sample": 2080
+        }
+      },
+      "sample": 2080,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/08f557730baeb0920964.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "d66cc5ee-c05b-4bf0-8dfe-db1ff1309581",
+          "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:16:53.595698+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_front_back_for_model_and_chart": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-front-801bca8a1cf1.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-back-bcb895227990.jpg"
+      }
+    },
+    {
+      "product_id": "f6898f8e-dee9-4b28-add2-c7116138c417",
+      "name": "Askılı V Yakalı Çift Renkli Krep Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1be081abfb3cdd1cf434.jpeg",
+        "https://modayakamoz.com/orj/6bf6587a50204ea3d23d.jpeg",
+        "https://modayakamoz.com/orj/17a744a9e3c3b657e4bd.jpeg",
+        "https://modayakamoz.com/orj/a4a13d2a958045334553.jpeg",
+        {
+          "id": "ce6420e3-c652-4182-b010-1750cec3cc87",
+          "url": "https://cdn.meluni.com.tr/ai-products/b126e2d5-6762-41d4-934f-12e6f69f31ab-olcu-oto-2da17a0f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:24:11.769579+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "f6898f8e-dee9-4b28-add2-c7116138c417/size-chart.jpg",
+          "sha256": "e35a1a247c05ed02b2920ccf3bab055352e66f8238c1211eff9c191e6fdbd543",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6898f8e-dee9-4b28-add2-c7116138c417/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6898f8e-dee9-4b28-add2-c7116138c417/qa.json",
+          "sample": 2080
+        }
+      },
+      "sample": 2080,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a4a13d2a958045334553.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "ce6420e3-c652-4182-b010-1750cec3cc87",
+          "url": "https://cdn.meluni.com.tr/ai-products/b126e2d5-6762-41d4-934f-12e6f69f31ab-olcu-oto-2da17a0f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:24:11.769579+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "c67b656c-e1f5-479a-8e73-11746a3a478a",
+      "name": "Kısa Kollu Yakalı Beli Kuşaklı Janjan Krep Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 95,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/c67b656c-e1f5-479a-8e73-11746a3a478a-front-b62460756628.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c67b656c-e1f5-479a-8e73-11746a3a478a-back-a762aa0ff155.jpg",
+        "https://modayakamoz.com/orj/1a299f414cae139cfe2a.jpeg",
+        "https://modayakamoz.com/orj/19e1c2c5406c4f5f3cff.jpeg",
+        "https://modayakamoz.com/orj/de6eaf0cdd0dfe1acf8a.jpeg",
+        "https://modayakamoz.com/orj/954606327df14869bd0f.jpeg",
+        "https://modayakamoz.com/orj/996cae6b4d0781abb8a0.jpeg",
+        {
+          "id": "39942344-ea7c-4ce3-80c9-8e894a1224a6",
+          "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-olcu-oto-d2862604.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:03.557155+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "c67b656c-e1f5-479a-8e73-11746a3a478a/size-chart.jpg",
+          "sha256": "a3f53eeadadc453850f90e7fd16b6ce51a2a159ee6dcc9ccef2bf6513f7249f3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c67b656c-e1f5-479a-8e73-11746a3a478a/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c67b656c-e1f5-479a-8e73-11746a3a478a/qa-size-chart-turkish-20261215.json",
+          "sample": 2080
+        }
+      },
+      "sample": 2080,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/996cae6b4d0781abb8a0.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "39942344-ea7c-4ce3-80c9-8e894a1224a6",
+          "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-olcu-oto-d2862604.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:03.557155+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
