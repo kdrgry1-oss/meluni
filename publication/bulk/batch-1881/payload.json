@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1881",
+  "created_at": "2026-12-14T03:39:37.343136+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2161358-4e4e-4cdb-b3c9-5c370d5f5e34",
+      "name": "Ip Askılı V Yakalı Düğmeli Desenli Kısa Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 108,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/955b8a5007cb7edd39ff642c5ed8bac1.png",
+        "https://modayakamoz.com/orj/18ac9bc0cf9a410531859cc60f25356f.png",
+        "https://modayakamoz.com/orj/2e792d2b4bb8a3cb34e2bae68520532a.png",
+        "https://modayakamoz.com/orj/f89da881b8c4aae81a94bd144d4ac214.png",
+        "https://modayakamoz.com/orj/fec425168786e0ef20d6cdcfb078d046.png",
+        "https://modayakamoz.com/orj/2ca98b7a6613dace20eb1c2c2efd5965.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b2161358-4e4e-4cdb-b3c9-5c370d5f5e34/front.jpg",
+          "sha256": "67015e60089e5fbda29f9265ea0fce5bef5b0a1f2cce7ff355c51b9a9305723b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2161358-4e4e-4cdb-b3c9-5c370d5f5e34/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2161358-4e4e-4cdb-b3c9-5c370d5f5e34/qa.json",
+          "sample": 1881
+        },
+        "back": {
+          "file": "b2161358-4e4e-4cdb-b3c9-5c370d5f5e34/back.jpg",
+          "sha256": "096beb5d5a9fbfa7423facc63fa7c0a8b0d59bcc148489e9bad24db661cf7cec",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2161358-4e4e-4cdb-b3c9-5c370d5f5e34/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2161358-4e4e-4cdb-b3c9-5c370d5f5e34/qa.json",
+          "sample": 1881
+        }
+      },
+      "sample": 1881
+    },
+    {
+      "product_id": "8c05460d-df4c-490a-842d-fe0c43059384",
+      "name": "Polar – Dik Yaka Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4973,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY68ed73a1e0ae868ed73a1e0aea.png",
+        "https://modayakamoz.com/orj/TY68ed73a33535768ed73a33535a.png",
+        "https://modayakamoz.com/orj/TY68ed73a436c9e68ed73a436ca0.png",
+        "https://modayakamoz.com/orj/TY68ed73a558fd168ed73a558fd3.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "8c05460d-df4c-490a-842d-fe0c43059384/front.jpg",
+          "sha256": "f23e153452af4d15efd83addd176fda5a3ac12ea0bcbd832c7230a3ed2b562f6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c05460d-df4c-490a-842d-fe0c43059384/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c05460d-df4c-490a-842d-fe0c43059384/qa.json",
+          "sample": 1881
+        }
+      },
+      "sample": 1881
+    }
+  ]
+}
