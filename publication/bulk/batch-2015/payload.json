@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2015",
+  "created_at": "2026-12-14T11:58:52.713641+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bf9f5a36-cdb4-4f6d-895c-20b9269833c7",
+      "name": "8 Mart Dünya Kadınlar Günü Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29941352bd56a29941352bd6.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "bf9f5a36-cdb4-4f6d-895c-20b9269833c7/front.jpg",
+          "sha256": "6132dc5a6fb25dda518f8ce88631a0447546268bd358c75dc98fc00fc9bf5399",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf9f5a36-cdb4-4f6d-895c-20b9269833c7/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf9f5a36-cdb4-4f6d-895c-20b9269833c7/qa.json",
+          "sample": 2015
+        },
+        "fashion_model": {
+          "file": "bf9f5a36-cdb4-4f6d-895c-20b9269833c7/model.jpg",
+          "sha256": "1d8eb873f29cdd3cf9663a7a532d3087e63190b48b91bf980e990624279e3ca8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf9f5a36-cdb4-4f6d-895c-20b9269833c7/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bf9f5a36-cdb4-4f6d-895c-20b9269833c7/qa.json",
+          "sample": 2015
+        }
+      },
+      "sample": 2015
+    },
+    {
+      "product_id": "31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4",
+      "name": "Madonna Yaka Lastikli Yırtmaçlı Uzun Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 191,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/172ad03b1e2aeffc5706.jpeg",
+        "https://modayakamoz.com/orj/b20ac873ffd9a9f1f13e.jpeg",
+        "https://modayakamoz.com/orj/8e716443e0bb65c14b56.jpeg",
+        "https://modayakamoz.com/orj/3e9b2440d94806d5d024.jpeg",
+        {
+          "id": "0e9140d1-d79e-41dd-9525-5fa6eeaaaeaf",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7735350-fad9-469c-b15d-3e376bac07d9-olcu-oto-b5b49a37.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:22:15.623679+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/3e9b2440d94806d5d024.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/front.jpg",
+          "sha256": "c1dffa73731b5464d465474ffe7381de5b02699b7edb7ed0a99ba5b2217efde6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/qa.json",
+          "sample": 2015
+        },
+        "back": {
+          "file": "31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/back.jpg",
+          "sha256": "3c30e55bf6efc4dae051771b452b298d467d1c0ef6dcc721747c7a868aac4281",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/qa.json",
+          "sample": 2015
+        },
+        "fashion_model": {
+          "file": "31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/model.jpg",
+          "sha256": "f944584be010bec3ae794aa2ab7ac8def82d98f54bb9a8ca73e194a233163986",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/qa.json",
+          "sample": 2015
+        },
+        "size_chart": {
+          "file": "31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/size-chart.jpg",
+          "sha256": "9c5e89e709572076f3f2f32f78adfb2d319bff20d709ad7036223f06bb4f4176",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4/qa.json",
+          "sample": 2015
+        }
+      },
+      "sample": 2015,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "0e9140d1-d79e-41dd-9525-5fa6eeaaaeaf",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7735350-fad9-469c-b15d-3e376bac07d9-olcu-oto-b5b49a37.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:22:15.623679+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
