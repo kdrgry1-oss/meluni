@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1950",
+  "created_at": "2026-12-14T07:34:03.264700+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "8c4c79f2-aed8-4e5a-b22a-42b7693d7d54",
+      "name": "Üç İplik Penye Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 220,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fdb8dda0ef166fdb8dda0ef3.png",
+        "https://modayakamoz.com/orj/TY66fdb8e0b295666fdb8e0b2959.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "8c4c79f2-aed8-4e5a-b22a-42b7693d7d54/front.jpg",
+          "sha256": "c36a4fcf152bc328af1cd81ce4f9928a56cd02913e1266b7ab073d839e067ce7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c4c79f2-aed8-4e5a-b22a-42b7693d7d54/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8c4c79f2-aed8-4e5a-b22a-42b7693d7d54/qa.json",
+          "sample": 1950
+        }
+      },
+      "sample": 1950
+    },
+    {
+      "product_id": "e0c68eb7-0d0a-409a-a49e-93f31e51d560",
+      "name": "TÜRKİYE Ay Yıldız Baskılı 10 Numara Forma Tişört Taraftar T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5990,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69d29f90b4aa569d29f90b4aa7.webp",
+        "https://modayakamoz.com/orj/TY69d29f9b2a98e69d29f9b2a991.webp",
+        "https://modayakamoz.com/orj/TY69d29fa19896869d29fa19896c.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e0c68eb7-0d0a-409a-a49e-93f31e51d560/front.jpg",
+          "sha256": "b9cc26f7d12dd3e6f38ecd280c2113a9c92817679ece2b63ee31aee1bc635a10",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0c68eb7-0d0a-409a-a49e-93f31e51d560/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e0c68eb7-0d0a-409a-a49e-93f31e51d560/qa.json",
+          "sample": 1950
+        }
+      },
+      "sample": 1950
+    }
+  ]
+}
