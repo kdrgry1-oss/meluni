@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1885",
+  "created_at": "2026-12-14T03:59:31.008480+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "64ad1473-9c5c-4c98-a37c-aa463124ad22",
+      "name": "Kolsuz Bisiklet Yaka Beli Lastikli Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 76,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8024a09a878d9e47c7a7.jpeg",
+        "https://modayakamoz.com/orj/4a05d5cee7ded03a9374.jpeg",
+        "https://modayakamoz.com/orj/11aa5e05c5d7d4776140.jpeg",
+        "https://modayakamoz.com/orj/f358ffade3f36d3ffd39.jpeg",
+        "https://modayakamoz.com/orj/8c93c64a3899926868ad.jpeg",
+        "https://modayakamoz.com/orj/59e901eae5e62fbb2742.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/59e901eae5e62fbb2742.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "64ad1473-9c5c-4c98-a37c-aa463124ad22/front.jpg",
+          "sha256": "b0760f906a3675686b682502169616c896f4252ac5ffd1f10d9241456a16089d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/qa.json",
+          "sample": 1885
+        },
+        "back": {
+          "file": "64ad1473-9c5c-4c98-a37c-aa463124ad22/back.jpg",
+          "sha256": "648110b217938a06aa4f8a47dabfd6822b5cbfe7a76b0a7a9bb41638b0fba2a0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/qa.json",
+          "sample": 1885
+        },
+        "fashion_model": {
+          "file": "64ad1473-9c5c-4c98-a37c-aa463124ad22/model.jpg",
+          "sha256": "0ce03012ee2d8918bc59a861861c3818fd8369f777dcdff7d0f7c40ec79d2701",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/qa.json",
+          "sample": 1885
+        },
+        "size_chart": {
+          "file": "64ad1473-9c5c-4c98-a37c-aa463124ad22/size-chart.jpg",
+          "sha256": "360933fb6b00f555b9d261904409862354dc875d415890045229dcd1a83fae62",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-64ad1473-9c5c-4c98-a37c-aa463124ad22/qa.json",
+          "sample": 1885
+        }
+      },
+      "sample": 1885
+    }
+  ]
+}
