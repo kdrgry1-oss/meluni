@@ -1,0 +1,46 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1837",
+  "published_at_utc": "2026-12-14T00:09:49.239922+00:00",
+  "products": [
+    {
+      "product_id": "7d1724ac-aab7-4ef8-a5ea-bef1ac976729",
+      "sample": 1837,
+      "name": "Uzun Kollu Yakalı Yakası, Kol Ağzı Trikoton Uzun Kaşkorse Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7d1724ac-aab7-4ef8-a5ea-bef1ac976729-front-72074585e422.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "d0bf9f06-169e-4835-9934-9e09018d16db",
+      "sample": 1837,
+      "name": "Kısa Kollu Bisiklet Yaka Viskon Krop Bluz ve Uzun Etek Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d0bf9f06-169e-4835-9934-9e09018d16db-front-b6a326479605.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d0bf9f06-169e-4835-9934-9e09018d16db-model-3a537b36be8f.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/d0bf9f06-169e-4835-9934-9e09018d16db-size-chart-dc57ddbb5547.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "f5b80348-36b9-4ba4-8119-b43ffeb4fe9f",
+      "sample": 1837,
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f5b80348-36b9-4ba4-8119-b43ffeb4fe9f-front-c8d6b2a930d6.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "3c6e67fe-98d2-4cd1-869c-7328979e8675",
+      "sample": 1837,
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3c6e67fe-98d2-4cd1-869c-7328979e8675-front-bcd6522ad34d.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
