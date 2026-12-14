@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2015",
+  "published_at_utc": "2026-12-14T12:00:29.121554+00:00",
+  "products": [
+    {
+      "product_id": "bf9f5a36-cdb4-4f6d-895c-20b9269833c7",
+      "sample": 2015,
+      "name": "8 Mart Dünya Kadınlar Günü Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/bf9f5a36-cdb4-4f6d-895c-20b9269833c7-front-6132dc5a6fb2.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/bf9f5a36-cdb4-4f6d-895c-20b9269833c7-model-1d8eb873f29c.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4",
+      "sample": 2015,
+      "name": "Madonna Yaka Lastikli Yırtmaçlı Uzun Desenli Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4-front-c1dffa73731b.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4-back-3c30e55bf6ef.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4-model-f944584be010.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/31e19d5c-b2a7-43b1-9c29-d3a5a63bc7c4-size-chart-9c5e89e70957.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
