@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1928",
+  "created_at": "2026-12-14T06:40:49.737344+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "21ddc341-c08e-43a3-8b1c-a78695a440d6",
+      "name": "Oversize Hoodie Baskılı Survivor Penguin Temalı",
+      "active_at_poll": true,
+      "stock_at_poll": 600,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY697b63c0a77ef697b63c0a77f1.webp",
+        "https://modayakamoz.com/orj/TY697b63c2acc09697b63c2acc0b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "21ddc341-c08e-43a3-8b1c-a78695a440d6/front.jpg",
+          "sha256": "4ae22a2023c7c5f016c299f987178eafdf27ae39986f4221f07b11bcc259bf76",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-21ddc341-c08e-43a3-8b1c-a78695a440d6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-21ddc341-c08e-43a3-8b1c-a78695a440d6/qa.json",
+          "sample": 1928
+        },
+        "back": {
+          "file": "21ddc341-c08e-43a3-8b1c-a78695a440d6/back.jpg",
+          "sha256": "e20d8c7b174f70eeab99edff50471180bb6bd6613a691ec9280a30ccdaa30f03",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-21ddc341-c08e-43a3-8b1c-a78695a440d6/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-21ddc341-c08e-43a3-8b1c-a78695a440d6/qa.json",
+          "sample": 1928
+        }
+      },
+      "sample": 1928
+    }
+  ]
+}
