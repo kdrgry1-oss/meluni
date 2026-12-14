@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1984",
+  "created_at": "2026-12-14T09:14:52.420207+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "73122c40-4e83-4d3f-80d5-6860d7f8d8fa",
+      "name": "New York Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4590,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d4de224b89680d4de224b8c.png",
+        "https://modayakamoz.com/orj/TY680d4de3736a8680d4de3736ab.png",
+        "https://modayakamoz.com/orj/TY680d4de484338680d4de48433a.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "73122c40-4e83-4d3f-80d5-6860d7f8d8fa/front.jpg",
+          "sha256": "b46d24431518e3b90af8789fefce67eaaf6670d0953004b992a6bfc91538c018",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73122c40-4e83-4d3f-80d5-6860d7f8d8fa/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73122c40-4e83-4d3f-80d5-6860d7f8d8fa/qa.json",
+          "sample": 1984
+        },
+        "back": {
+          "file": "73122c40-4e83-4d3f-80d5-6860d7f8d8fa/back.jpg",
+          "sha256": "bd481fea1cbe3361ba185c236e91c520d674cd17e91b9a46045d7a1f68accc1b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73122c40-4e83-4d3f-80d5-6860d7f8d8fa/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73122c40-4e83-4d3f-80d5-6860d7f8d8fa/qa.json",
+          "sample": 1984
+        }
+      },
+      "sample": 1984
+    },
+    {
+      "product_id": "ffccc2b0-ac74-478d-8cb8-24f90a501230",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4592,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d4eda470b7680d4eda470b9.png",
+        "https://modayakamoz.com/orj/TY680d4edb5b041680d4edb5b043.png",
+        "https://modayakamoz.com/orj/TY680d4edc5aa13680d4edc5aa15.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ffccc2b0-ac74-478d-8cb8-24f90a501230/front.jpg",
+          "sha256": "eac8d0fdea872939b9cf1955ab45ae7773f1011239ff544689fbe04067478646",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ffccc2b0-ac74-478d-8cb8-24f90a501230/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ffccc2b0-ac74-478d-8cb8-24f90a501230/qa.json",
+          "sample": 1984
+        },
+        "back": {
+          "file": "ffccc2b0-ac74-478d-8cb8-24f90a501230/back.jpg",
+          "sha256": "feac4fdb2d628ca62905467c5af03cc12c2aa133847759806f1895864abe7fc7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ffccc2b0-ac74-478d-8cb8-24f90a501230/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ffccc2b0-ac74-478d-8cb8-24f90a501230/qa.json",
+          "sample": 1984
+        },
+        "fashion_model": {
+          "file": "ffccc2b0-ac74-478d-8cb8-24f90a501230/model.jpg",
+          "sha256": "c1cf4baed03050df09469ea93c65fb213dc76f07051a8a9f8de088818384049e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ffccc2b0-ac74-478d-8cb8-24f90a501230/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ffccc2b0-ac74-478d-8cb8-24f90a501230/qa.json",
+          "sample": 1984
+        }
+      },
+      "sample": 1984
+    }
+  ]
+}
