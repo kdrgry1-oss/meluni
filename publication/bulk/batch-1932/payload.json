@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1932",
+  "created_at": "2026-12-14T06:50:32.816171+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f4d4ef83-23d7-4672-bff5-c6834c9d913d",
+      "name": "Üç İplik Baskılı Fermuarlı Kapşonlu Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 5742,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6712d0ae843b66712d0ae843b9.png",
+        "https://modayakamoz.com/orj/TY6712d0b1b5c7e6712d0b1b5c7f.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f4d4ef83-23d7-4672-bff5-c6834c9d913d/front.jpg",
+          "sha256": "440d789fcb202fca24d044c9ecba996ef7fad31955a3e084f51679869ea686f6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f4d4ef83-23d7-4672-bff5-c6834c9d913d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f4d4ef83-23d7-4672-bff5-c6834c9d913d/qa.json",
+          "sample": 1932
+        },
+        "fashion_model": {
+          "file": "f4d4ef83-23d7-4672-bff5-c6834c9d913d/model.jpg",
+          "sha256": "722f36ed2b1b12f58797a6d8d8b5e2db37332df0c3cbe84f896d3bd4ef486f83",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f4d4ef83-23d7-4672-bff5-c6834c9d913d/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f4d4ef83-23d7-4672-bff5-c6834c9d913d/qa.json",
+          "sample": 1932
+        }
+      },
+      "sample": 1932
+    }
+  ]
+}
