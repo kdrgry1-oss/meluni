@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1886",
+  "published_at_utc": "2026-12-14T04:06:19.039262+00:00",
+  "products": [
+    {
+      "product_id": "19a860bd-d8f3-4251-9727-1a4c345fa4f4",
+      "sample": 1886,
+      "name": "Kolsuz Bisiklet Yaka Beli Lastikli Desenli Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/19a860bd-d8f3-4251-9727-1a4c345fa4f4-front-df3267b8dfc2.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/19a860bd-d8f3-4251-9727-1a4c345fa4f4-back-ca5eca58a8b5.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/19a860bd-d8f3-4251-9727-1a4c345fa4f4-size-chart-360933fb6b00.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "b3c58002-f649-4950-8b2a-1690a9663c1b",
+      "sample": 1886,
+      "name": "Pike Düğmeli Yaka Battal Büyük Beden Kısa Kol Tişört T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b3c58002-f649-4950-8b2a-1690a9663c1b-front-a657b7c031d7.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
