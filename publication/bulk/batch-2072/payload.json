@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2072",
+  "created_at": "2026-12-14T22:05:32.928161+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9fe003b6-332b-4252-9348-e719bd3bc31b",
+      "name": "Askılı Düğmeli Atlas Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 46,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/9fe003b6-332b-4252-9348-e719bd3bc31b/59ff696937277305.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/9fe003b6-332b-4252-9348-e719bd3bc31b/324c226700ab727a.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/9fe003b6-332b-4252-9348-e719bd3bc31b/c38cf9d920d358f8.jpg",
+        "https://modayakamoz.com/orj/c77cb606f2d58a6fa17e.jpeg",
+        "https://modayakamoz.com/orj/caf387d28d139621b853.jpeg",
+        "https://modayakamoz.com/orj/6af50ca32c51af9c9ae4.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/9fe003b6-332b-4252-9348-e719bd3bc31b/e717ad017d34c4a8.jpg",
+        {
+          "id": "8175b7e3-6933-47ef-8c2b-6ac2afc1fcfe",
+          "url": "https://cdn.meluni.com.tr/ai-products/9fe003b6-332b-4252-9348-e719bd3bc31b-olcu-oto-da30caee.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:22:13.773362+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "9fe003b6-332b-4252-9348-e719bd3bc31b/size-chart.jpg",
+          "sha256": "b7741787b69ec3ac31007d9ddb49d738d2624789d9886e8b26cbff9a8dfdb09c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fe003b6-332b-4252-9348-e719bd3bc31b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9fe003b6-332b-4252-9348-e719bd3bc31b/qa.json",
+          "sample": 2072
+        }
+      },
+      "sample": 2072,
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/9fe003b6-332b-4252-9348-e719bd3bc31b/e717ad017d34c4a8.jpg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "8175b7e3-6933-47ef-8c2b-6ac2afc1fcfe",
+          "url": "https://cdn.meluni.com.tr/ai-products/9fe003b6-332b-4252-9348-e719bd3bc31b-olcu-oto-da30caee.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:22:13.773362+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "bb9a7015-47c4-4ea2-85c6-058105be67aa",
+      "name": "Kısa Kollu V Yakalı Pileli Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 44,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/bb9a7015-47c4-4ea2-85c6-058105be67aa/5f925e4d525498db.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/bb9a7015-47c4-4ea2-85c6-058105be67aa/50e3859efc998151.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/bb9a7015-47c4-4ea2-85c6-058105be67aa/17898c37497ab084.jpg",
+        "https://modayakamoz.com/orj/c5676927b9a437dd1238.jpeg",
+        "https://modayakamoz.com/orj/2c08501697018246d491.jpeg",
+        "https://modayakamoz.com/orj/461d9b8f93ecbd859481.jpeg",
+        "https://modayakamoz.com/orj/4a1456f7939aee681a72.jpeg",
+        "https://modayakamoz.com/orj/f4502bcb030d1ccb07b9.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/bb9a7015-47c4-4ea2-85c6-058105be67aa/84de778cd6dbfceb.jpg",
+        {
+          "id": "7e4e41da-27ca-4cff-b309-37e5659251e8",
+          "url": "https://cdn.meluni.com.tr/ai-products/71f673da-f21b-4f34-959f-67064dc92fa8-olcu-oto-5ceb5044.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:20:39.984769+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "bb9a7015-47c4-4ea2-85c6-058105be67aa/size-chart.jpg",
+          "sha256": "3b3c26a863e570ba518bee9da1c2feebb82251d90b5996772a58b3f6bc527245",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb9a7015-47c4-4ea2-85c6-058105be67aa/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-bb9a7015-47c4-4ea2-85c6-058105be67aa/qa-size-chart-turkish-20261215.json",
+          "sample": 2072
+        }
+      },
+      "sample": 2072,
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/bb9a7015-47c4-4ea2-85c6-058105be67aa/84de778cd6dbfceb.jpg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "7e4e41da-27ca-4cff-b309-37e5659251e8",
+          "url": "https://cdn.meluni.com.tr/ai-products/71f673da-f21b-4f34-959f-67064dc92fa8-olcu-oto-5ceb5044.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:20:39.984769+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
