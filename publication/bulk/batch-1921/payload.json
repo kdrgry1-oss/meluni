@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1921",
+  "created_at": "2026-12-14T06:25:20.950707+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "60ec2e3f-a834-4da5-a6e3-2a3d8b873409",
+      "name": "Üç İplik Bisiklet Yaka Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 244,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fc67db5734866fc67db5734b.png",
+        "https://modayakamoz.com/orj/TY66fc67de17d5566fc67de17d56.png",
+        "https://modayakamoz.com/orj/TY66fc67dfa05bf66fc67dfa05c1.png",
+        "https://modayakamoz.com/orj/TY66fc67e26821f66fc67e268221.png"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY66fc67de17d5566fc67de17d56.png"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "60ec2e3f-a834-4da5-a6e3-2a3d8b873409/size-chart.jpg",
+          "sha256": "fe16d3fe76cd8a73af3837c34259afb48620366c96eb42c0ee864c796f8a426a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60ec2e3f-a834-4da5-a6e3-2a3d8b873409/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-60ec2e3f-a834-4da5-a6e3-2a3d8b873409/qa.json",
+          "sample": 1921
+        }
+      },
+      "sample": 1921
+    },
+    {
+      "product_id": "ccfcea2b-de55-4a0e-ba00-e13258062551",
+      "name": "Kısa Kol Baskılı T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4691,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67dc86209aff167dc86209aff2.png",
+        "https://modayakamoz.com/orj/TY67dc8621e88ef67dc8621e88fe.png",
+        "https://modayakamoz.com/orj/TY67dc862335f4e67dc862335f51.png",
+        "https://modayakamoz.com/orj/TY67dc86248f66e67dc86248f671.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ccfcea2b-de55-4a0e-ba00-e13258062551/front.jpg",
+          "sha256": "184b5561f76f24f96209269b4dc11d618791d2228345227e697a250a921695fa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ccfcea2b-de55-4a0e-ba00-e13258062551/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ccfcea2b-de55-4a0e-ba00-e13258062551/qa.json",
+          "sample": 1921
+        }
+      },
+      "sample": 1921
+    }
+  ]
+}
