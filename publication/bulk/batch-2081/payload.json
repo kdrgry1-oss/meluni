@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2081",
+  "created_at": "2026-12-14T22:44:01.125407+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "092e5b15-0dc2-4724-b083-cf785e73aadd",
+      "name": "Askılı V Yakalı Renkli Triko Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 105,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/cb81ca038b515234619b.jpeg",
+        "https://modayakamoz.com/orj/0285c879051254d4a442.jpeg",
+        "https://modayakamoz.com/orj/ac06ac0b8181c6b2e458.jpeg",
+        "https://modayakamoz.com/orj/a777f391d6f6ac3f39c2.jpeg",
+        {
+          "id": "7063dc42-7484-4557-94b9-a830eadb3a0d",
+          "url": "https://cdn.meluni.com.tr/ai-products/c79873b2-f625-4325-bee4-4c1caadfe5bb-olcu-oto-43539589.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:24:44.957248+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "092e5b15-0dc2-4724-b083-cf785e73aadd/size-chart.jpg",
+          "sha256": "157976e7c304b28cd19f3c08da0c69dc0590f0c7bfac9bd23628037e242ac373",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-092e5b15-0dc2-4724-b083-cf785e73aadd/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-092e5b15-0dc2-4724-b083-cf785e73aadd/qa.json",
+          "sample": 2081
+        }
+      },
+      "sample": 2081,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a777f391d6f6ac3f39c2.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "7063dc42-7484-4557-94b9-a830eadb3a0d",
+          "url": "https://cdn.meluni.com.tr/ai-products/c79873b2-f625-4325-bee4-4c1caadfe5bb-olcu-oto-43539589.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:24:44.957248+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
