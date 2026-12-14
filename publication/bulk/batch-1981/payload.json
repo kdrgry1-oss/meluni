@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1981",
+  "created_at": "2026-12-14T09:03:34.005309+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ac52cfda-e303-4818-b387-f8d2c59ae7be",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4701,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d54b4852fb680d54b4852fe.png",
+        "https://modayakamoz.com/orj/TY680d54b5a97c9680d54b5a97cb.png",
+        "https://modayakamoz.com/orj/TY680d54b673c7b680d54b673c7d.png",
+        "https://modayakamoz.com/orj/TY680d54b6e3934680d54b6e3936.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ac52cfda-e303-4818-b387-f8d2c59ae7be/front.jpg",
+          "sha256": "156db21e5abd21994b539a7e16d9c857b7f907a46dd970618d36f71a8877b9b5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac52cfda-e303-4818-b387-f8d2c59ae7be/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac52cfda-e303-4818-b387-f8d2c59ae7be/qa.json",
+          "sample": 1981
+        },
+        "back": {
+          "file": "ac52cfda-e303-4818-b387-f8d2c59ae7be/back.jpg",
+          "sha256": "5205524ba57bbc2fd36d46d27a52c556e7032a1f98eddadbd84f4324304b98bf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac52cfda-e303-4818-b387-f8d2c59ae7be/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ac52cfda-e303-4818-b387-f8d2c59ae7be/qa.json",
+          "sample": 1981
+        }
+      },
+      "sample": 1981
+    },
+    {
+      "product_id": "a27f082e-c7ef-420a-9388-324f87db46dd",
+      "name": "Nakışlı Tişört Şort Oversize İkili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 2987,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69d29151067bf69d29151067c1.webp",
+        "https://modayakamoz.com/orj/TY69d29152edf4569d29152edf48.webp",
+        "https://modayakamoz.com/orj/TY69d2915609e5d69d2915609e61.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "back": {
+          "file": "a27f082e-c7ef-420a-9388-324f87db46dd/back.jpg",
+          "sha256": "ef49c88636d509764bf044b4fd265188e64677b16ff01ec8b5401588a45c299c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a27f082e-c7ef-420a-9388-324f87db46dd/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a27f082e-c7ef-420a-9388-324f87db46dd/qa.json",
+          "sample": 1981
+        }
+      },
+      "sample": 1981
+    }
+  ]
+}
