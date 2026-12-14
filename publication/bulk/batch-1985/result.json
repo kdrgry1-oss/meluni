@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1985",
+  "published_at_utc": "2026-12-14T09:20:51.242645+00:00",
+  "products": [
+    {
+      "product_id": "c913f39f-4b78-47ac-89e4-84129157ed2b",
+      "sample": 1985,
+      "name": "New York Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c913f39f-4b78-47ac-89e4-84129157ed2b-front-4eff65d492e1.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c913f39f-4b78-47ac-89e4-84129157ed2b-back-acc20555d150.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "32d64ec3-1993-4489-bb5b-cca05430c735",
+      "sample": 1985,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/32d64ec3-1993-4489-bb5b-cca05430c735-front-0aebd4047357.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/32d64ec3-1993-4489-bb5b-cca05430c735-back-e1c20443ec6f.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
