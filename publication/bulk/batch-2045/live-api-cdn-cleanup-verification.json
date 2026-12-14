@@ -1,0 +1,23 @@
+{
+  "batch": 2045,
+  "checked": 3,
+  "passed": 3,
+  "failed": [],
+  "products": [
+    {
+      "product_id": "2a01b171-a838-42cf-9338-68ed20bf9d14",
+      "ok": true,
+      "sha256": "0a4abb18dd574d08ad6e22b6ac65662167046dadb08fd89e9b7b5fbdad8be174"
+    },
+    {
+      "product_id": "9c8c7557-c505-47bf-881f-5b14406785c6",
+      "ok": true,
+      "sha256": "044e49a4919e76ad3dc071d201eacdebd12548f75a6b9ed17a1338b9f9395282"
+    },
+    {
+      "product_id": "6400453e-f507-49dc-89bc-063dce0f5954",
+      "ok": true,
+      "sha256": "1cb0c49f27d3aae36dc074781979bd088e82b74ebd3c5b7b79a37a89189070c7"
+    }
+  ]
+}
