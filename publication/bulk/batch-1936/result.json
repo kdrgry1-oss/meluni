@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1936",
+  "published_at_utc": "2026-12-14T07:02:32.902101+00:00",
+  "products": [
+    {
+      "product_id": "c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32",
+      "sample": 1936,
+      "name": "Baskılı - Siyah T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32-front-eeab1941d7e8.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c6e5bfb3-0e96-4b6a-b4aa-29308aa8db32-model-a36ff37f7497.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "c493d272-4693-49c8-9d77-810c7fa0f62a",
+      "sample": 1936,
+      "name": "Pötikare Desen Nakışlı Kolej Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c493d272-4693-49c8-9d77-810c7fa0f62a-front-d66e8ca550ee.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/c493d272-4693-49c8-9d77-810c7fa0f62a-model-3000ebed3b46.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
