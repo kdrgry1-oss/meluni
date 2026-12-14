@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1968",
+  "published_at_utc": "2026-12-14T08:22:50.462412+00:00",
+  "products": [
+    {
+      "product_id": "d2e20e56-27c9-42d3-aef5-329b163f0c2c",
+      "sample": 1968,
+      "name": "Kısa Kollu V Yakalı Desenli Süprem Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/d2e20e56-27c9-42d3-aef5-329b163f0c2c-size-chart-87a7765da999.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "1dd8f55a-e45c-4220-b87d-b636811301c7",
+      "sample": 1968,
+      "name": "Kısa Kollu V Yakalı Desenli Viskon Bluz",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/1dd8f55a-e45c-4220-b87d-b636811301c7-back-b94d83a01b2c.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/1dd8f55a-e45c-4220-b87d-b636811301c7-size-chart-b76b80178f58.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "ebf2f674-6c33-4a9c-a1e4-144059d2de95",
+      "sample": 1968,
+      "name": "File Astarlı Hızlı Kuruyan Deniz Şortu",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ebf2f674-6c33-4a9c-a1e4-144059d2de95-front-02497d63b6bc.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ebf2f674-6c33-4a9c-a1e4-144059d2de95-back-bac6d87f8643.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ebf2f674-6c33-4a9c-a1e4-144059d2de95-model-6c9fad5275ef.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
