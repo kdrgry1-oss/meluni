@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2049",
+  "published_at_utc": "2026-12-14T19:01:51.369640+00:00",
+  "products": [
+    {
+      "product_id": "f53ac3cf-0a09-4956-ab37-5ceaaa623a1f",
+      "sample": 2049,
+      "name": "Su Yolu Çizgili Kolay Kombinle Ne Bilir Cepli Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f53ac3cf-0a09-4956-ab37-5ceaaa623a1f-front-170b21e792da.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f53ac3cf-0a09-4956-ab37-5ceaaa623a1f-model-8c0bd8ffb26b.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "9ff6ee41-4151-4a0f-8315-778024c8e1a4",
+      "sample": 2049,
+      "name": "Askılı Kare Yakalı Yırtmaçlı Kısa Dalgıç Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9ff6ee41-4151-4a0f-8315-778024c8e1a4-front-4ac5837b31c8.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/9ff6ee41-4151-4a0f-8315-778024c8e1a4-back-350d998d0af0.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/9ff6ee41-4151-4a0f-8315-778024c8e1a4-size-chart-af306ac98f37.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
