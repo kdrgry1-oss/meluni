@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1866",
+  "published_at_utc": "2026-12-14T02:19:56.138174+00:00",
+  "products": [
+    {
+      "product_id": "96df47b6-b992-4703-a5a1-1c9b0fefca06",
+      "sample": 1866,
+      "name": "3’lü Kolsuz Seti Yazlık Bisiklet Yaka Sporcu Atlet",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/96df47b6-b992-4703-a5a1-1c9b0fefca06-front-088af553c49a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/96df47b6-b992-4703-a5a1-1c9b0fefca06-model-7b0927118426.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "4ffabe52-47ab-4cc3-aad5-7a4799f7d132",
+      "sample": 1866,
+      "name": "Dik Yaka Yarım Fermuarlı Çizgili Selanik Örgü Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4ffabe52-47ab-4cc3-aad5-7a4799f7d132-front-f025b6ad572c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/4ffabe52-47ab-4cc3-aad5-7a4799f7d132-back-2db231a63c28.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
