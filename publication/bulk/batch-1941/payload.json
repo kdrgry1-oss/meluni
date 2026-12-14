@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1941",
+  "created_at": "2026-12-14T07:13:27.731537+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e01af23f-693b-4c37-b5b8-c3928ee54189",
+      "name": "Üç İplik Kapşonlu Baskılı Oversize Beyaz SweatShirt-",
+      "active_at_poll": true,
+      "stock_at_poll": 1248,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67102dfc9505d67102dfc9505f.png",
+        "https://modayakamoz.com/orj/TY67102dff59fc967102dff59fcb.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e01af23f-693b-4c37-b5b8-c3928ee54189/front.jpg",
+          "sha256": "6376789b4482351f8e81a7d71ffbb05d3312456ace639e4a70a3b0fe11071b2c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e01af23f-693b-4c37-b5b8-c3928ee54189/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e01af23f-693b-4c37-b5b8-c3928ee54189/qa.json",
+          "sample": 1941
+        }
+      },
+      "sample": 1941
+    },
+    {
+      "product_id": "e83da6cd-4356-443a-9ff8-a820649913f9",
+      "name": "Sevgililer Günü Baskılı Oversize Kapüşonlu Hoodie Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6534,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29a2e5b17366a29a2e5b1737.webp",
+        "https://modayakamoz.com/orj/TY6a29a2e6584cc6a29a2e6584ce.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "back": {
+          "file": "e83da6cd-4356-443a-9ff8-a820649913f9/back.jpg",
+          "sha256": "a4023ee19366d3916c6f31cdc217345051013da9b3246dcaedec5ba36be188a1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e83da6cd-4356-443a-9ff8-a820649913f9/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e83da6cd-4356-443a-9ff8-a820649913f9/qa.json",
+          "sample": 1941
+        }
+      },
+      "sample": 1941
+    }
+  ]
+}
