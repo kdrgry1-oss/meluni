@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1964",
+  "created_at": "2026-12-14T08:09:47.283289+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "16671646-cafa-4b1a-a3a6-d4d00ef5f355",
+      "name": "Kapüşonlu Fermuarlı 4 Cepli Regular Fit Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6af18070cd4c86af18070cd4ca.webp",
+        "https://modayakamoz.com/orj/TY6af1807a7da8e6af1807a7da91.webp",
+        "https://modayakamoz.com/orj/TY6af1807c028956af1807c02897.webp",
+        "https://modayakamoz.com/orj/TY6af1807e2e6b96af1807e2e6bb.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "16671646-cafa-4b1a-a3a6-d4d00ef5f355/front.jpg",
+          "sha256": "c4ac8df03c33d26be773954abdc82200810c07f24b05c08d28eeea9483f59fba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16671646-cafa-4b1a-a3a6-d4d00ef5f355/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16671646-cafa-4b1a-a3a6-d4d00ef5f355/qa.json",
+          "sample": 1964
+        },
+        "fashion_model": {
+          "file": "16671646-cafa-4b1a-a3a6-d4d00ef5f355/model.jpg",
+          "sha256": "1eb36b2ea3e46d4a974f86c8a41b4a7c7e4f6e71a4d1a6cc9e9ed1fc72858836",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16671646-cafa-4b1a-a3a6-d4d00ef5f355/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-16671646-cafa-4b1a-a3a6-d4d00ef5f355/qa.json",
+          "sample": 1964
+        }
+      },
+      "sample": 1964
+    }
+  ]
+}
