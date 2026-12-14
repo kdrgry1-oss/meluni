@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1950",
+  "published_at_utc": "2026-12-14T07:35:20.783989+00:00",
+  "products": [
+    {
+      "product_id": "8c4c79f2-aed8-4e5a-b22a-42b7693d7d54",
+      "sample": 1950,
+      "name": "Üç İplik Penye Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8c4c79f2-aed8-4e5a-b22a-42b7693d7d54-front-c36a4fcf152b.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "e0c68eb7-0d0a-409a-a49e-93f31e51d560",
+      "sample": 1950,
+      "name": "TÜRKİYE Ay Yıldız Baskılı 10 Numara Forma Tişört Taraftar T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/e0c68eb7-0d0a-409a-a49e-93f31e51d560-front-b9cc26f7d12d.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
