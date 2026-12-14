@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2025",
+  "published_at_utc": "2026-12-14T13:00:36.698395+00:00",
+  "products": [
+    {
+      "product_id": "649f55a5-df5e-43c7-b634-17ecfa9ed763",
+      "sample": 2025,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/649f55a5-df5e-43c7-b634-17ecfa9ed763-front-83ca1a3e47cb.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/649f55a5-df5e-43c7-b634-17ecfa9ed763-model-42ae4de49e32.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "07eb5b3e-3e5d-451a-b4ff-f8899baefc6c",
+      "sample": 2025,
+      "name": "Uzun Kollu Düğmeli Kruvaze Yaka Detaylı Midi Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/07eb5b3e-3e5d-451a-b4ff-f8899baefc6c-size-chart-fd7416350d17.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/07eb5b3e-3e5d-451a-b4ff-f8899baefc6c-front-6bf42105abb3.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/07eb5b3e-3e5d-451a-b4ff-f8899baefc6c-model-70a2530dc050.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
