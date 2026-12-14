@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1847",
+  "created_at": "2026-12-14T01:02:58.529605+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b623ce3b-d370-4b10-9f1d-f2f1d94ba67a",
+      "name": "Modanna Yaka Sırttan V Yakalı Beli Lastikli Viskon 2 Iplik Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193292-1-106d129e950e.jpg",
+        "https://modayakamoz.com/orj/janes-193292-2-f009585cb585.jpg",
+        "https://modayakamoz.com/orj/janes-193292-3-0ee1b1ea599d.jpg",
+        "https://modayakamoz.com/orj/janes-193292-4-e414619c6cdc.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b623ce3b-d370-4b10-9f1d-f2f1d94ba67a/front.jpg",
+          "sha256": "b5b5cacc6f860781070e601a4ef02253c98fe96930af0ccc7cab5ebf524c1ac9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b623ce3b-d370-4b10-9f1d-f2f1d94ba67a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b623ce3b-d370-4b10-9f1d-f2f1d94ba67a/qa.json",
+          "sample": 1847
+        },
+        "back": {
+          "file": "b623ce3b-d370-4b10-9f1d-f2f1d94ba67a/back.jpg",
+          "sha256": "8ac4fb6974992b5563e35b8ff4af178d978d68f9a114f3ea99e6d594dfcffe0e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b623ce3b-d370-4b10-9f1d-f2f1d94ba67a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b623ce3b-d370-4b10-9f1d-f2f1d94ba67a/qa.json",
+          "sample": 1847
+        }
+      },
+      "sample": 1847
+    },
+    {
+      "product_id": "77093bad-af8a-4988-bf5c-c1461fd0740d",
+      "name": "Madonna Yakalı Desenli Kol Ağzı Balon Triko Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 102,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194451-1-06e11c666e15.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194451-08c268069217f3f9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194451-8f91b8d43a55084c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194451-9cdf6f5667c39a8c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194451-c8760af5457571ac.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194451-63fe0d1b7069944a.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194451-63fe0d1b7069944a.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "77093bad-af8a-4988-bf5c-c1461fd0740d/size-chart.jpg",
+          "sha256": "7cbd37c0f53550d3a2d614592216483150a893698305a4b2d8058abcd7963aa7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-77093bad-af8a-4988-bf5c-c1461fd0740d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-77093bad-af8a-4988-bf5c-c1461fd0740d/qa.json",
+          "sample": 1847
+        }
+      },
+      "sample": 1847
+    },
+    {
+      "product_id": "a8849b71-1936-4874-95ff-5593ea8bd768",
+      "name": "Kısa Kollu V Yakalı Yırtmaçlı Midi Boy Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 43,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/a8849b71-1936-4874-95ff-5593ea8bd768-front-33800dd406f9.jpg",
+        "https://modayakamoz.com/orj/ae8b598a99a1ccbf55ad930da3b1379a.jpeg",
+        "https://modayakamoz.com/orj/c0a534dedab2644086e3.jpeg",
+        "https://modayakamoz.com/orj/dd95a1710e7d5c40380e.jpeg",
+        "https://modayakamoz.com/orj/90d1b812e695fc7a1711.jpeg",
+        {
+          "id": "0714af17-65df-4839-bfd2-3267a6864486",
+          "url": "https://cdn.meluni.com.tr/ai-products/a8849b71-1936-4874-95ff-5593ea8bd768-olcu-oto-91458d11.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:18:42.996118+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "size_chart": {
+          "file": "a8849b71-1936-4874-95ff-5593ea8bd768/size-chart.jpg",
+          "sha256": "4a33425d6df38162a08ccc10e1583efa79e59f78d5ab8758937b53cdb3d41d01",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8849b71-1936-4874-95ff-5593ea8bd768/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8849b71-1936-4874-95ff-5593ea8bd768/qa.json",
+          "sample": 1847
+        }
+      },
+      "sample": 1847,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "0714af17-65df-4839-bfd2-3267a6864486",
+          "url": "https://cdn.meluni.com.tr/ai-products/a8849b71-1936-4874-95ff-5593ea8bd768-olcu-oto-91458d11.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:18:42.996118+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
+    },
+    {
+      "product_id": "80f2a562-b80b-489e-ae11-e8025c67b2c5",
+      "name": "Kısa Kollu V Yakalı Yanları Şerit Detaylı Viskon Iki Iplik Midi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 40,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/80f2a562-b80b-489e-ae11-e8025c67b2c5-front-cd6ee58113e0.jpg",
+        "https://modayakamoz.com/orj/44a23de52432570f355c.jpeg",
+        "https://modayakamoz.com/orj/e3b1897c83d266422a51.jpeg",
+        "https://modayakamoz.com/orj/0703cc3937eb00e8e815.jpeg",
+        "https://modayakamoz.com/orj/29e680da7cdadae0e004.jpeg",
+        {
+          "id": "0e33c2f8-a9e3-41e2-b69f-3342d0e4b002",
+          "url": "https://cdn.meluni.com.tr/ai-products/1fbb28c3-3818-4d39-940c-782cd2c75832-olcu-oto-d65af478.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:26:05.084356+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "size_chart": {
+          "file": "80f2a562-b80b-489e-ae11-e8025c67b2c5/size-chart.jpg",
+          "sha256": "a02c6f3ecd9b2dd621e243ccb4c8ef6ea3feb3c674c919bf9471f11963623a1f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80f2a562-b80b-489e-ae11-e8025c67b2c5/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80f2a562-b80b-489e-ae11-e8025c67b2c5/qa.json",
+          "sample": 1847
+        }
+      },
+      "sample": 1847,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "0e33c2f8-a9e3-41e2-b69f-3342d0e4b002",
+          "url": "https://cdn.meluni.com.tr/ai-products/1fbb28c3-3818-4d39-940c-782cd2c75832-olcu-oto-d65af478.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:26:05.084356+00:00"
+        }
+      ],
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
+    }
+  ]
+}
