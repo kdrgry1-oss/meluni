@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1981",
+  "published_at_utc": "2026-12-14T09:06:00.997575+00:00",
+  "products": [
+    {
+      "product_id": "ac52cfda-e303-4818-b387-f8d2c59ae7be",
+      "sample": 1981,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ac52cfda-e303-4818-b387-f8d2c59ae7be-front-156db21e5abd.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ac52cfda-e303-4818-b387-f8d2c59ae7be-back-5205524ba57b.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "a27f082e-c7ef-420a-9388-324f87db46dd",
+      "sample": 1981,
+      "name": "Nakışlı Tişört Şort Oversize İkili Takım",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/a27f082e-c7ef-420a-9388-324f87db46dd-back-ef49c88636d5.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
