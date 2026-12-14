@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2016",
+  "created_at": "2026-12-14T12:03:40.111292+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "02cf6ea6-ce34-4aa3-9693-cc1edcea8a46",
+      "name": "8 Mart Dünya Kadınlar Günü Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 3999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a2994111cb946a2994111cb96.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "02cf6ea6-ce34-4aa3-9693-cc1edcea8a46/front.jpg",
+          "sha256": "4ac1d0aa1250c6fb26e60f65ee0d0b1f29bfd116b9c25c0ad8a5a1015cfa0de2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-02cf6ea6-ce34-4aa3-9693-cc1edcea8a46/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-02cf6ea6-ce34-4aa3-9693-cc1edcea8a46/qa.json",
+          "sample": 2016
+        }
+      },
+      "sample": 2016
+    },
+    {
+      "product_id": "f7735350-fad9-469c-b15d-3e376bac07d9",
+      "name": "Madonna Yaka Lastikli Yırtmaçlı Uzun Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 182,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/b8901ed496b3a1e5b155.jpeg",
+        "https://modayakamoz.com/orj/260cbaeae17ae938dded.jpeg",
+        "https://modayakamoz.com/orj/e724fb1fca936f680798.jpeg",
+        {
+          "id": "5501019c-363b-476a-a049-100558113b7f",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7735350-fad9-469c-b15d-3e376bac07d9-olcu-oto-b5b49a37.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:22:15.484130+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f7735350-fad9-469c-b15d-3e376bac07d9/front.jpg",
+          "sha256": "0262c6f3fc7957732ae90f7cc4d26fad501994dba29fa963f2b0978ffc951745",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/qa.json",
+          "sample": 2016
+        },
+        "back": {
+          "file": "f7735350-fad9-469c-b15d-3e376bac07d9/back.jpg",
+          "sha256": "f0997a0395a62b878faadc3f9cf198ded12b1dd451c8a5cfa27d6078d506cf91",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/qa.json",
+          "sample": 2016
+        },
+        "fashion_model": {
+          "file": "f7735350-fad9-469c-b15d-3e376bac07d9/model.jpg",
+          "sha256": "8fd564d86fb9df25361e2a5c9efa5adf47cea437d2b39aa6ee98433173238440",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/qa.json",
+          "sample": 2016
+        },
+        "size_chart": {
+          "file": "f7735350-fad9-469c-b15d-3e376bac07d9/size-chart.jpg",
+          "sha256": "9c5e89e709572076f3f2f32f78adfb2d319bff20d709ad7036223f06bb4f4176",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7735350-fad9-469c-b15d-3e376bac07d9/qa.json",
+          "sample": 2016
+        }
+      },
+      "sample": 2016,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "5501019c-363b-476a-a049-100558113b7f",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7735350-fad9-469c-b15d-3e376bac07d9-olcu-oto-b5b49a37.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-26T05:22:15.484130+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
