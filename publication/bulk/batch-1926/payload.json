@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1926",
+  "created_at": "2026-12-14T06:36:58.907209+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a8ad946c-9849-448f-b8fe-7d5809880e3c",
+      "name": "Oversize Baskılı Survivor Penguin Temalı Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 500,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY697b63ce0ce38697b63ce0ce3a.webp",
+        "https://modayakamoz.com/orj/TY697b63d093b4c697b63d093b4f.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a8ad946c-9849-448f-b8fe-7d5809880e3c/front.jpg",
+          "sha256": "12a7f3d347dc1d103229777a4e977b8f17d5080f8b7e81045a5a5e9bdc21bd27",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8ad946c-9849-448f-b8fe-7d5809880e3c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8ad946c-9849-448f-b8fe-7d5809880e3c/qa.json",
+          "sample": 1926
+        },
+        "back": {
+          "file": "a8ad946c-9849-448f-b8fe-7d5809880e3c/back.jpg",
+          "sha256": "61268e95458850318af9d251a04f9775130cabd9e57be6cb3e30174dc31c565e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8ad946c-9849-448f-b8fe-7d5809880e3c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a8ad946c-9849-448f-b8fe-7d5809880e3c/qa.json",
+          "sample": 1926
+        }
+      },
+      "sample": 1926
+    }
+  ]
+}
