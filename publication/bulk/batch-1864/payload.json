@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1864",
+  "created_at": "2026-12-14T02:08:43.211584+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "70661183-fedb-4f8e-8117-0ae48b913515",
+      "name": "3’lü Kolsuz Seti Yazlık Bisiklet Yaka Sporcu Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 4908,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a0df2a8a7b016a0df2a8a7b03.webp",
+        "https://modayakamoz.com/orj/TY6a0df2aad500b6a0df2aad500d.webp",
+        "https://modayakamoz.com/orj/TY6a0df2abf33886a0df2abf338b.webp",
+        "https://modayakamoz.com/orj/TY6a0df2ad219f16a0df2ad219f4.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "70661183-fedb-4f8e-8117-0ae48b913515/front.jpg",
+          "sha256": "e3a65b2b8a2a6c7760895e281fb4230e2c1ed17a25d88a6cc51c5e40d61b1c55",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-70661183-fedb-4f8e-8117-0ae48b913515/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-70661183-fedb-4f8e-8117-0ae48b913515/qa.json",
+          "sample": 1864
+        },
+        "fashion_model": {
+          "file": "70661183-fedb-4f8e-8117-0ae48b913515/model.jpg",
+          "sha256": "f0179c2bac376aa2dd06e39afc9a1c730675a6b029f1c5ed4c8cb004956eca1d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-70661183-fedb-4f8e-8117-0ae48b913515/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-70661183-fedb-4f8e-8117-0ae48b913515/qa.json",
+          "sample": 1864
+        }
+      },
+      "sample": 1864
+    }
+  ]
+}
