@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1870",
+  "created_at": "2026-12-14T02:39:06.639319+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d",
+      "name": "Askılı Boyundan Çapraz Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 242,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8be7bc2e852849dc6cb0.jpeg",
+        "https://modayakamoz.com/orj/24395d83574635d6e1de.jpeg",
+        "https://modayakamoz.com/orj/56376549e0e7fbb23d74.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d/front.jpg",
+          "sha256": "f9bdc93cdb8ad341e5d38e2870fa9bb63422ab1cc46e03c0424ec4e76dafeaf4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d/qa.json",
+          "sample": 1870
+        },
+        "back": {
+          "file": "e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d/back.jpg",
+          "sha256": "bb045147bf66cda8b6d9ea9f7eed54fa8d2d3230ac59af6ff36b2fb6b3af36e9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1fbed4c-a68b-494f-b5ae-c2e95b8b4a2d/qa.json",
+          "sample": 1870
+        }
+      },
+      "sample": 1870
+    },
+    {
+      "product_id": "3472fc54-206a-4fcc-90e2-4f80bd3c677e",
+      "name": "Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 230,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66ff0aa2459cd66ff0aa2459cf.png",
+        "https://modayakamoz.com/orj/TY66ff0aa4aa9bc66ff0aa4aa9be.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "3472fc54-206a-4fcc-90e2-4f80bd3c677e/front.jpg",
+          "sha256": "d14bfe70d42a1d625aaa7e88ebee3274dd7b7d3840369ce6256e160cfdb55aa7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3472fc54-206a-4fcc-90e2-4f80bd3c677e/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3472fc54-206a-4fcc-90e2-4f80bd3c677e/qa.json",
+          "sample": 1870
+        }
+      },
+      "sample": 1870
+    }
+  ]
+}
