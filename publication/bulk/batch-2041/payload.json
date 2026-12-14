@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2041",
+  "created_at": "2026-12-14T17:10:28.055403+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6a2f4b14-81cc-4b14-bed6-896c642aa591",
+      "name": "Kısa Kollu V Yaka Düğmeli Desenli Atlas Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 89,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192863-1-94daab72ec.png",
+        "https://modayakamoz.com/orj/janes-192863-2-9e9edeae29.png",
+        "https://modayakamoz.com/orj/janes-192863-3-9726788aeb.png",
+        "https://modayakamoz.com/orj/janes-192863-7-d23eb33d17.png"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192863-7-d23eb33d17.png"
+      ],
+      "assets": {
+        "back": {
+          "file": "6a2f4b14-81cc-4b14-bed6-896c642aa591/back.jpg",
+          "sha256": "b603e568252ac8acd18d69ec072cacd5af634407d35b4531ae24fc1a817b535c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a2f4b14-81cc-4b14-bed6-896c642aa591/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a2f4b14-81cc-4b14-bed6-896c642aa591/qa.json",
+          "sample": 2041
+        },
+        "size_chart": {
+          "file": "6a2f4b14-81cc-4b14-bed6-896c642aa591/size-chart.jpg",
+          "sha256": "19973253940f8f7c73ea539e3f87ed677b4b7cbbbc7ed7085471477d4a83f14e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a2f4b14-81cc-4b14-bed6-896c642aa591/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a2f4b14-81cc-4b14-bed6-896c642aa591/qa.json",
+          "sample": 2041
+        }
+      },
+      "sample": 2041
+    }
+  ]
+}
