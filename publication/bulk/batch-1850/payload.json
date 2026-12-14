@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1850",
+  "created_at": "2026-12-14T01:10:41.565058+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "75421867-a04e-4a67-aacf-396e48bbd3c8",
+      "name": "Su Geçirmez Kumaşlı İçi Polar Astarlı Çıkarılabilir Kapüşonlu Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4942,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade317d818286ade317d8182a.webp",
+        "https://modayakamoz.com/orj/TY6ade317f27e5f6ade317f27e61.webp",
+        "https://modayakamoz.com/orj/TY6ade31805397e6ade318053981.webp",
+        "https://modayakamoz.com/orj/TY6ade3181c85036ade3181c8505.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "75421867-a04e-4a67-aacf-396e48bbd3c8/front.jpg",
+          "sha256": "b2bb286a14a6c39cb10e66c29613313fdef99c993ad492c4bda4b2fa2ad8a2b0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75421867-a04e-4a67-aacf-396e48bbd3c8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75421867-a04e-4a67-aacf-396e48bbd3c8/qa.json",
+          "sample": 1850
+        },
+        "back": {
+          "file": "75421867-a04e-4a67-aacf-396e48bbd3c8/back.jpg",
+          "sha256": "785a5d1979d70a67a45b9868bab5f946897636d08d5dc21501532ecdc942d3aa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75421867-a04e-4a67-aacf-396e48bbd3c8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75421867-a04e-4a67-aacf-396e48bbd3c8/qa.json",
+          "sample": 1850
+        },
+        "fashion_model": {
+          "file": "75421867-a04e-4a67-aacf-396e48bbd3c8/model.jpg",
+          "sha256": "73e6b36b0fbc9734c2a89a30d0fda0e67bda73abd15cc8be645e6c5dbebd8b3f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75421867-a04e-4a67-aacf-396e48bbd3c8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-75421867-a04e-4a67-aacf-396e48bbd3c8/qa.json",
+          "sample": 1850
+        }
+      },
+      "sample": 1850
+    }
+  ]
+}
