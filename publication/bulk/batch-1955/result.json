@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1955",
+  "published_at_utc": "2026-12-14T07:46:42.517159+00:00",
+  "products": [
+    {
+      "product_id": "65c6cb67-971b-4d0a-af0a-8084abc89987",
+      "sample": 1955,
+      "name": "Baskılı Kapüşonlu Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/65c6cb67-971b-4d0a-af0a-8084abc89987-front-ffb88638386c.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/65c6cb67-971b-4d0a-af0a-8084abc89987-back-8500f9ceeff3.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/65c6cb67-971b-4d0a-af0a-8084abc89987-model-526abee1b8d8.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
