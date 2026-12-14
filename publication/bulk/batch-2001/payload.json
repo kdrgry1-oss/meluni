@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2001",
+  "created_at": "2026-12-14T10:37:37.789481+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2f59ca0-3dce-41bd-a5c1-03539faf0de8",
+      "name": "Baskılı Oversize T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4400,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8ca4b69c867bf8ca4b69ca.png",
+        "https://modayakamoz.com/orj/TY67bf8ca61d53167bf8ca61d534.png",
+        "https://modayakamoz.com/orj/TY67bf8ca7790b667bf8ca7790b8.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b2f59ca0-3dce-41bd-a5c1-03539faf0de8/front.jpg",
+          "sha256": "b5e2fba0a69fabe83f5a0b82eab496e84b2e499b3148dcc72243eb42767fbd72",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f59ca0-3dce-41bd-a5c1-03539faf0de8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f59ca0-3dce-41bd-a5c1-03539faf0de8/qa.json",
+          "sample": 2001
+        },
+        "fashion_model": {
+          "file": "b2f59ca0-3dce-41bd-a5c1-03539faf0de8/model.jpg",
+          "sha256": "201fb2e5203f241fca3c1efddd61ac96fd91e77b02fd68059853888800714385",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f59ca0-3dce-41bd-a5c1-03539faf0de8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2f59ca0-3dce-41bd-a5c1-03539faf0de8/qa.json",
+          "sample": 2001
+        }
+      },
+      "sample": 2001
+    },
+    {
+      "product_id": "15bd50c2-5e1a-441f-aa41-63cc99008713",
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 111,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/320c56d18be766a6932cf18513ac5637.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "15bd50c2-5e1a-441f-aa41-63cc99008713/front.jpg",
+          "sha256": "d3e728ef0b17df654aa4646da73f8c361abebc04e83e4d8d538385ec83c7a722",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15bd50c2-5e1a-441f-aa41-63cc99008713/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15bd50c2-5e1a-441f-aa41-63cc99008713/qa.json",
+          "sample": 2001
+        },
+        "fashion_model": {
+          "file": "15bd50c2-5e1a-441f-aa41-63cc99008713/model.jpg",
+          "sha256": "6ab7e785536cbb2224c41cbc5635e1e6b479cf6ec4308572dd81383502c2e9a7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15bd50c2-5e1a-441f-aa41-63cc99008713/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-15bd50c2-5e1a-441f-aa41-63cc99008713/qa.json",
+          "sample": 2001
+        }
+      },
+      "sample": 2001
+    }
+  ]
+}
