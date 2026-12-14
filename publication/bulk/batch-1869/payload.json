@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1869",
+  "created_at": "2026-12-14T02:34:03.885231+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c14cf44a-b63e-4e93-8d42-b22fb18c7643",
+      "name": "Akılı V Dantel Yakalı Geniş Detaylı Viskon Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 41,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/916243fd12d2e23ad8ec.jpeg",
+        "https://modayakamoz.com/orj/733ce3831722eab7ecf6.jpeg",
+        "https://modayakamoz.com/orj/1e718d3cf8930a69b2f1.jpeg",
+        "https://modayakamoz.com/orj/cda95166367dbd785f3c.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c14cf44a-b63e-4e93-8d42-b22fb18c7643/front.jpg",
+          "sha256": "053d949cc25d3408c7eb640698e015e1721d6f6858026a03f00761a66a5058ea",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c14cf44a-b63e-4e93-8d42-b22fb18c7643/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c14cf44a-b63e-4e93-8d42-b22fb18c7643/qa.json",
+          "sample": 1869
+        }
+      },
+      "sample": 1869
+    },
+    {
+      "product_id": "240989b8-a603-4e82-8ddf-f2d8c7516395",
+      "name": "Dik Yaka Yarım Fermuarlı Çizgili Selanik Örgü Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4944,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6accf90b421436accf90b42145.webp",
+        "https://modayakamoz.com/orj/TY6accf90ce2f456accf90ce2f47.webp",
+        "https://modayakamoz.com/orj/TY6accf90ede88e6accf90ede891.webp",
+        "https://modayakamoz.com/orj/TY6accf911462b96accf911462bc.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "240989b8-a603-4e82-8ddf-f2d8c7516395/front.jpg",
+          "sha256": "28fc48b31349ecbe8b6c4705b6a2f0e901e7a5a57acdd7bcd02865beb1af9579",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-240989b8-a603-4e82-8ddf-f2d8c7516395/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-240989b8-a603-4e82-8ddf-f2d8c7516395/qa.json",
+          "sample": 1869
+        },
+        "back": {
+          "file": "240989b8-a603-4e82-8ddf-f2d8c7516395/back.jpg",
+          "sha256": "88539896020c8ab877b0408ebacc35513e6d7b8cad622f9f72370075091f0b29",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-240989b8-a603-4e82-8ddf-f2d8c7516395/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-240989b8-a603-4e82-8ddf-f2d8c7516395/qa.json",
+          "sample": 1869
+        },
+        "fashion_model": {
+          "file": "240989b8-a603-4e82-8ddf-f2d8c7516395/model.jpg",
+          "sha256": "c45ede391d0a2a1addc34ec9d35ed9e1130d5b4816b7dc33cfcf0737a8bb02e8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-240989b8-a603-4e82-8ddf-f2d8c7516395/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-240989b8-a603-4e82-8ddf-f2d8c7516395/qa.json",
+          "sample": 1869
+        }
+      },
+      "sample": 1869
+    },
+    {
+      "product_id": "a2bbbfd6-d157-4134-86b4-4f8ea82f4ca3",
+      "name": "Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 210,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66ff0aa899df366ff0aa899df6.png",
+        "https://modayakamoz.com/orj/TY66ff0aab5cc7966ff0aab5cc7b.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a2bbbfd6-d157-4134-86b4-4f8ea82f4ca3/front.jpg",
+          "sha256": "eb61bc0a9464058b52914e95887e448141e500301534dcc5e11443ab4e70bc1b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a2bbbfd6-d157-4134-86b4-4f8ea82f4ca3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a2bbbfd6-d157-4134-86b4-4f8ea82f4ca3/qa.json",
+          "sample": 1869
+        }
+      },
+      "sample": 1869
+    }
+  ]
+}
