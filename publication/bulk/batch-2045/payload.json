@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "mode": "cleanup_duplicate_ai_size_charts",
+  "publication_id": "meluni-images-20261110-v3-2045",
+  "created_at": "2026-12-14T18:10:10.699000+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2a01b171-a838-42cf-9338-68ed20bf9d14",
+      "name": "Kısa Kollu Bısıklet Yakalı Dantel Detaylı Vıskon Ikı Iplık Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 62,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/2a01b171-a838-42cf-9338-68ed20bf9d14-front-82f38103b590.jpg",
+        "https://cdn.meluni.com.tr/ai-products/2a01b171-a838-42cf-9338-68ed20bf9d14-model-3e4dbc46a09d.jpg",
+        "https://modayakamoz.com/orj/bb328793776bd71ad5cf.jpeg",
+        "https://modayakamoz.com/orj/03f9136360aaadf3b07f.jpeg",
+        "https://modayakamoz.com/orj/b224b113d726a5c1bee6.jpeg",
+        "https://modayakamoz.com/orj/4adc45f1cc4af3820e7a.jpeg",
+        "https://modayakamoz.com/orj/c0c56b764defd5b4f62d.jpeg",
+        {
+          "id": "4b6572ab-9c0f-427b-84a6-deabfefcc35d",
+          "url": "https://cdn.meluni.com.tr/ai-products/63bd861d-8ce5-437d-841e-c43605f9e5f2-olcu-oto-f4a20c23.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:18:44.439799+00:00"
+        },
+        {
+          "id": "7159d5c3-6b36-5d53-b39f-5ac5c5c98b77",
+          "url": "https://cdn.meluni.com.tr/ai-products/2a01b171-a838-42cf-9338-68ed20bf9d14-size-chart-0a4abb18dd57.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-26T13:06:37.095298+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "4b6572ab-9c0f-427b-84a6-deabfefcc35d",
+        "url": "https://cdn.meluni.com.tr/ai-products/63bd861d-8ce5-437d-841e-c43605f9e5f2-olcu-oto-f4a20c23.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-24T05:18:44.439799+00:00"
+      },
+      "new_record": {
+        "id": "7159d5c3-6b36-5d53-b39f-5ac5c5c98b77",
+        "url": "https://cdn.meluni.com.tr/ai-products/2a01b171-a838-42cf-9338-68ed20bf9d14-size-chart-0a4abb18dd57.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-26T13:06:37.095298+00:00"
+      },
+      "new_master_sha256": "0a4abb18dd574d08ad6e22b6ac65662167046dadb08fd89e9b7b5fbdad8be174",
+      "numeric_check": "old table numeric cells all matched new table numeric cells; checked visually/with OCR; QA source values approved"
+    },
+    {
+      "product_id": "9c8c7557-c505-47bf-881f-5b14406785c6",
+      "name": "Kısa Kollu Kruvaze Yakalı Ön Asimetrik Volanlı Uzun Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 90,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/9c8c7557-c505-47bf-881f-5b14406785c6-model-aaa0544a08a4.jpg",
+        "https://modayakamoz.com/orj/682ab92cda60db946c19.jpeg",
+        "https://modayakamoz.com/orj/d2d078b33611aa363797.jpeg",
+        "https://modayakamoz.com/orj/2e3e79eb7be6dc15dd72.jpeg",
+        "https://modayakamoz.com/orj/fb3614bc375cb95af01e.jpeg",
+        {
+          "id": "44bb0aa4-5e28-4c70-a3ee-2687d78dcfa5",
+          "url": "https://cdn.meluni.com.tr/ai-products/8e5a5b78-2752-4b3d-8327-1af024638ea0-olcu-oto-ad203574.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-15T05:22:04.437985+00:00"
+        },
+        {
+          "id": "021abecd-4721-5c86-9d9e-4bc70d039d7a",
+          "url": "https://cdn.meluni.com.tr/ai-products/9c8c7557-c505-47bf-881f-5b14406785c6-size-chart-044e49a4919e.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-26T00:58:22.979716+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "44bb0aa4-5e28-4c70-a3ee-2687d78dcfa5",
+        "url": "https://cdn.meluni.com.tr/ai-products/8e5a5b78-2752-4b3d-8327-1af024638ea0-olcu-oto-ad203574.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-15T05:22:04.437985+00:00"
+      },
+      "new_record": {
+        "id": "021abecd-4721-5c86-9d9e-4bc70d039d7a",
+        "url": "https://cdn.meluni.com.tr/ai-products/9c8c7557-c505-47bf-881f-5b14406785c6-size-chart-044e49a4919e.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-26T00:58:22.979716+00:00"
+      },
+      "new_master_sha256": "044e49a4919e76ad3dc071d201eacdebd12548f75a6b9ed17a1338b9f9395282",
+      "numeric_check": "old table numeric cells all matched new table numeric cells; checked visually/with OCR; QA source values approved"
+    },
+    {
+      "product_id": "6400453e-f507-49dc-89bc-063dce0f5954",
+      "name": "Yüksek Omuzlu Yuvarlak Yakalı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 58,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-front-7da464a90044.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-back-8a180f6e075e.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-model-3dd64eb45a81.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-model-back-598fd05f8b4b.jpg",
+        "https://modayakamoz.com/orj/c22c5438f716d8917d4a.jpeg",
+        "https://modayakamoz.com/orj/f0be21540861c96e67e0.jpeg",
+        "https://modayakamoz.com/orj/e30b6b5e52e03fee6fcc.jpeg",
+        "https://modayakamoz.com/orj/c12ddeca94550bca66e3.jpeg",
+        {
+          "id": "4b3033ca-e423-46ed-bdcf-8653e232993f",
+          "url": "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-olcu-oto-99f26c03.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-13T05:19:54.670381+00:00"
+        },
+        {
+          "id": "f06f1ab3-95b7-5a91-a993-465864cbc70d",
+          "url": "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-size-chart-1cb0c49f27d3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-26T18:22:26.728846+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "4b3033ca-e423-46ed-bdcf-8653e232993f",
+        "url": "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-olcu-oto-99f26c03.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-13T05:19:54.670381+00:00"
+      },
+      "new_record": {
+        "id": "f06f1ab3-95b7-5a91-a993-465864cbc70d",
+        "url": "https://cdn.meluni.com.tr/ai-products/6400453e-f507-49dc-89bc-063dce0f5954-size-chart-1cb0c49f27d3.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-26T18:22:26.728846+00:00"
+      },
+      "new_master_sha256": "1cb0c49f27d3aae36dc074781979bd088e82b74ebd3c5b7b79a37a89189070c7",
+      "numeric_check": "old table numeric cells all matched new table numeric cells; checked visually/with OCR; QA source values approved"
+    }
+  ]
+}
