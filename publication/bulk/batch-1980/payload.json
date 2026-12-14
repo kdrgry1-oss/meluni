@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1980",
+  "created_at": "2026-12-14T09:00:12.306319+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "880e5d95-89ee-4571-8dc1-3842fa329175",
+      "name": "Motosiklet Baskılı Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f498a7a147d69f498a7a147e.webp",
+        "https://modayakamoz.com/orj/TY69f498a92f42769f498a92f428.webp",
+        "https://modayakamoz.com/orj/TY69f498aaae51369f498aaae517.webp",
+        "https://modayakamoz.com/orj/TY69f498ac5017b69f498ac5017e.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "880e5d95-89ee-4571-8dc1-3842fa329175/front.jpg",
+          "sha256": "b768549cd4f6f6a014c7511f5850c5900a1ed0df4218b96a4c0e24b23d9b39b3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-880e5d95-89ee-4571-8dc1-3842fa329175/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-880e5d95-89ee-4571-8dc1-3842fa329175/qa.json",
+          "sample": 1980
+        }
+      },
+      "sample": 1980
+    },
+    {
+      "product_id": "73848f89-611f-4b30-8601-e860975d415f",
+      "name": "3’lü Kolsuz Seti Yazlık Bisiklet Yakalı Sporcu Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 4952,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a27f529a5ac36a27f529a5ac7.webp",
+        "https://modayakamoz.com/orj/TY6a27f52b81e726a27f52b81e75.webp",
+        "https://modayakamoz.com/orj/TY6a27f52cd4a976a27f52cd4a9b.webp",
+        "https://modayakamoz.com/orj/TY6a27f52e4ee876a27f52e4ee8a.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "73848f89-611f-4b30-8601-e860975d415f/front.jpg",
+          "sha256": "7d02fc6130b027d43004c6378fde83455c46964abcfc1f429598a1cbd06179ca",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73848f89-611f-4b30-8601-e860975d415f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73848f89-611f-4b30-8601-e860975d415f/qa.json",
+          "sample": 1980
+        },
+        "fashion_model": {
+          "file": "73848f89-611f-4b30-8601-e860975d415f/model.jpg",
+          "sha256": "e6e8914e20230aee44599e29ac1dcf5676497553a9b57738312eab0a2547b9fa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73848f89-611f-4b30-8601-e860975d415f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-73848f89-611f-4b30-8601-e860975d415f/qa.json",
+          "sample": 1980
+        }
+      },
+      "sample": 1980
+    }
+  ]
+}
