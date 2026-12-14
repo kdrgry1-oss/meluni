@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2090",
+  "published_at_utc": "2026-12-14T23:28:26.164048+00:00",
+  "products": [
+    {
+      "product_id": "e14fc8c7-4d44-4bc1-abed-8252bb49c9d8",
+      "sample": 2090,
+      "name": "Kolsuz Yakalı Önden Tek Düğmeli Atlas Ceket",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e14fc8c7-4d44-4bc1-abed-8252bb49c9d8-size-chart-2d302fd941c8.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "3125f33e-c690-4ca3-9c1d-061ed51c2401",
+      "sample": 2090,
+      "name": "Kısa Kollu Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/3125f33e-c690-4ca3-9c1d-061ed51c2401-back-36794468077d.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/3125f33e-c690-4ca3-9c1d-061ed51c2401-model-433f6af26fe9.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3125f33e-c690-4ca3-9c1d-061ed51c2401-size-chart-b9b3b9b6ed77.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
