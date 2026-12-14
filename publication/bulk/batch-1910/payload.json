@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1910",
+  "created_at": "2026-12-14T05:56:08.768421+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "42056b5c-64e4-4905-a9d0-9080cd9d7248",
+      "name": "Üç İplik Doktor Yok Mu Sivrisinek Baskılı Kapüşonlu Cepli Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1ea834cdb886b1ea834cdb8a.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "42056b5c-64e4-4905-a9d0-9080cd9d7248/front.jpg",
+          "sha256": "62f7f522a1adf65e6990c99196385d1cf97589282c371db74206c8f6dd889f81",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-42056b5c-64e4-4905-a9d0-9080cd9d7248/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-42056b5c-64e4-4905-a9d0-9080cd9d7248/qa.json",
+          "sample": 1910
+        }
+      },
+      "sample": 1910
+    },
+    {
+      "product_id": "eb0625fc-729f-4d7e-a797-4dd3973ae611",
+      "name": "Fitilli Kadife Düğmeli Cepli Oversize Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1f34a3a4c106b1f34a3a4c11.webp",
+        "https://modayakamoz.com/orj/TY6b1f34a49a9886b1f34a49a98a.webp",
+        "https://modayakamoz.com/orj/TY6b1f34a5ae41a6b1f34a5ae41c.webp",
+        "https://modayakamoz.com/orj/TY6b1f34a75e4976b1f34a75e499.webp",
+        "https://modayakamoz.com/orj/TY6b1f34a87206b6b1f34a87206d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "eb0625fc-729f-4d7e-a797-4dd3973ae611/front.jpg",
+          "sha256": "2021bc871664cee0407496f01a9808f30e790a1d314e2609308d3571e418f132",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0625fc-729f-4d7e-a797-4dd3973ae611/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0625fc-729f-4d7e-a797-4dd3973ae611/qa.json",
+          "sample": 1910
+        },
+        "back": {
+          "file": "eb0625fc-729f-4d7e-a797-4dd3973ae611/back.jpg",
+          "sha256": "c164f1f14cc26dbcf9615a83b4f4bcb02b6e784b0eaa4f8a27177fd21cfd282f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0625fc-729f-4d7e-a797-4dd3973ae611/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0625fc-729f-4d7e-a797-4dd3973ae611/qa.json",
+          "sample": 1910
+        },
+        "fashion_model": {
+          "file": "eb0625fc-729f-4d7e-a797-4dd3973ae611/model.jpg",
+          "sha256": "fbf70e683e38c2aed669d6bc748ad6b98a127c94db02ad098054bf8678924199",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0625fc-729f-4d7e-a797-4dd3973ae611/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eb0625fc-729f-4d7e-a797-4dd3973ae611/qa.json",
+          "sample": 1910
+        }
+      },
+      "sample": 1910
+    }
+  ]
+}
