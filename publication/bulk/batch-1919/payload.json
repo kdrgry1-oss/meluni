@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1919",
+  "created_at": "2026-12-14T06:20:57.490553+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "cd1d28c1-fd2e-4a67-95b1-193cc9aebed6",
+      "name": "Nihilist Penguen Özel Tasarım Oversize Bisiklet Yaka Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 500,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY697b8dfec751b697b8dfec751d.webp",
+        "https://modayakamoz.com/orj/TY697b8dff9aa67697b8dff9aa69.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "cd1d28c1-fd2e-4a67-95b1-193cc9aebed6/front.jpg",
+          "sha256": "78f910d73c7c49eb001b3626a613a4bc5d7630237d49765417e6e9910a9adf44",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cd1d28c1-fd2e-4a67-95b1-193cc9aebed6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cd1d28c1-fd2e-4a67-95b1-193cc9aebed6/qa.json",
+          "sample": 1919
+        },
+        "back": {
+          "file": "cd1d28c1-fd2e-4a67-95b1-193cc9aebed6/back.jpg",
+          "sha256": "588cdffac4fcf3933e13896227227b80927699f17d9598490bd467891b98e8ba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cd1d28c1-fd2e-4a67-95b1-193cc9aebed6/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cd1d28c1-fd2e-4a67-95b1-193cc9aebed6/qa.json",
+          "sample": 1919
+        }
+      },
+      "sample": 1919
+    },
+    {
+      "product_id": "0ad4ba0a-1d85-4366-bbdb-5cf3d6e42150",
+      "name": "Kısa Kol Baskılı T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4776,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67dc86191943f67dc861919442.png",
+        "https://modayakamoz.com/orj/TY67dc861aa198a67dc861aa198c.png",
+        "https://modayakamoz.com/orj/TY67dc861c3762e67dc861c37631.png",
+        "https://modayakamoz.com/orj/TY67dc861db26fa67dc861db26fd.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0ad4ba0a-1d85-4366-bbdb-5cf3d6e42150/front.jpg",
+          "sha256": "2321bb62ca0b6c8e8135970ee98765a8723fdd7c2e000921374e0ed07810a8ed",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0ad4ba0a-1d85-4366-bbdb-5cf3d6e42150/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0ad4ba0a-1d85-4366-bbdb-5cf3d6e42150/qa.json",
+          "sample": 1919
+        },
+        "fashion_model": {
+          "file": "0ad4ba0a-1d85-4366-bbdb-5cf3d6e42150/model.jpg",
+          "sha256": "9445218b18df2fa46af47066c5b308dbb5782c02aa0b69cb5f9b4c61d6a5c63d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0ad4ba0a-1d85-4366-bbdb-5cf3d6e42150/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0ad4ba0a-1d85-4366-bbdb-5cf3d6e42150/qa.json",
+          "sample": 1919
+        }
+      },
+      "sample": 1919
+    }
+  ]
+}
