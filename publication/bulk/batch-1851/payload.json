@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1851",
+  "created_at": "2026-12-14T01:12:42.885673+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4f278df5-3583-45c8-9b23-a679fd38d4fd",
+      "name": "Sandy Büzgülü İspanyol Kol Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 48,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/039f9c31a49272e78ff9f2b9b2255d28.jpg",
+        "https://modayakamoz.com/orj/a61b8dfedf622637169ffba79fc27f02.jpg",
+        "https://modayakamoz.com/orj/56432082503ec8fbd3ad270e5ebbda9e.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4f278df5-3583-45c8-9b23-a679fd38d4fd/front.jpg",
+          "sha256": "77b8b8d7662e3bc0950a62aa6ae68ddf7ee56a93c86fc086660a64e3d427296e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f278df5-3583-45c8-9b23-a679fd38d4fd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f278df5-3583-45c8-9b23-a679fd38d4fd/qa.json",
+          "sample": 1851
+        },
+        "fashion_model": {
+          "file": "4f278df5-3583-45c8-9b23-a679fd38d4fd/model.jpg",
+          "sha256": "7289ce3b016d134682cfbadafb400ad22745532f27bbc8e5b6ba860960c515b1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f278df5-3583-45c8-9b23-a679fd38d4fd/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f278df5-3583-45c8-9b23-a679fd38d4fd/qa.json",
+          "sample": 1851
+        }
+      },
+      "sample": 1851
+    },
+    {
+      "product_id": "38ddc2a7-723a-441c-bbcd-6fe044558dcf",
+      "name": "Su Geçirmez Kumaşlı İçi Polar Astarlı Çıkarılabilir Kapüşonlu Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4987,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade31849d2756ade31849d277.webp",
+        "https://modayakamoz.com/orj/TY6ade3185c81306ade3185c8131.webp",
+        "https://modayakamoz.com/orj/TY6ade318746ac96ade318746acc.webp",
+        "https://modayakamoz.com/orj/TY6ade3188f20cb6ade3188f20cd.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "38ddc2a7-723a-441c-bbcd-6fe044558dcf/front.jpg",
+          "sha256": "75a0d31ae8f7dc95f4b71b058fd7472839b5776b359bb1488b4bed739b3cf439",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38ddc2a7-723a-441c-bbcd-6fe044558dcf/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38ddc2a7-723a-441c-bbcd-6fe044558dcf/qa.json",
+          "sample": 1851
+        },
+        "back": {
+          "file": "38ddc2a7-723a-441c-bbcd-6fe044558dcf/back.jpg",
+          "sha256": "dd63a8733ac95ed377713e68e1db43e66366324b5588e314e109af444384606a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38ddc2a7-723a-441c-bbcd-6fe044558dcf/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38ddc2a7-723a-441c-bbcd-6fe044558dcf/qa.json",
+          "sample": 1851
+        },
+        "fashion_model": {
+          "file": "38ddc2a7-723a-441c-bbcd-6fe044558dcf/model.jpg",
+          "sha256": "f5ebc90f9c7cf2e1f76321b25f26ce21e37c5d8acf0090dd7876689198ee0bec",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38ddc2a7-723a-441c-bbcd-6fe044558dcf/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-38ddc2a7-723a-441c-bbcd-6fe044558dcf/qa.json",
+          "sample": 1851
+        }
+      },
+      "sample": 1851
+    }
+  ]
+}
