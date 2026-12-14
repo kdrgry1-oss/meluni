@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2092",
+  "created_at": "2026-12-14T23:39:55.101960+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "62305c97-b657-405e-9ae7-9a7c24e8fd5e",
+      "name": "Kolsuz Yuvarlak Yakalı Desenli Bluz ve Şort Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 27,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/62305c97-b657-405e-9ae7-9a7c24e8fd5e/62305c97-b657-405e-9ae7-9a7c24e8fd5e-hd0-b8b1ec63.jpg",
+        "https://cdn.meluni.com.tr/products/62305c97-b657-405e-9ae7-9a7c24e8fd5e/62305c97-b657-405e-9ae7-9a7c24e8fd5e-hd1-6548f487.jpg",
+        "https://cdn.meluni.com.tr/products/62305c97-b657-405e-9ae7-9a7c24e8fd5e/62305c97-b657-405e-9ae7-9a7c24e8fd5e-hd2-103728bd.jpg",
+        {
+          "id": "3562582f-b150-4902-a032-a2c3fdc37740",
+          "url": "https://cdn.meluni.com.tr/ai-products/62305c97-b657-405e-9ae7-9a7c24e8fd5e-olcu-oto-eb0a803b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:31:47.564994+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "62305c97-b657-405e-9ae7-9a7c24e8fd5e/size-chart.jpg",
+          "sha256": "0d1ea495bb9a11e25107239385e01c7e65a2f7ea72898af823109ea9f672b000",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-62305c97-b657-405e-9ae7-9a7c24e8fd5e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-62305c97-b657-405e-9ae7-9a7c24e8fd5e/qa.json",
+          "sample": 2092
+        }
+      },
+      "sample": 2092,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "3562582f-b150-4902-a032-a2c3fdc37740",
+          "url": "https://cdn.meluni.com.tr/ai-products/62305c97-b657-405e-9ae7-9a7c24e8fd5e-olcu-oto-eb0a803b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:31:47.564994+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
