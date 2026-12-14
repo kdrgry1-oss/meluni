@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1844",
+  "published_at_utc": "2026-12-14T00:48:13.138633+00:00",
+  "products": [
+    {
+      "product_id": "46f76620-6136-4c7d-9bb2-37efb30e7410",
+      "sample": 1844,
+      "name": "Uzun Kollu Yuvarlak Taşlı Yaka ve Damla Detaylı Kaşkorse Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/46f76620-6136-4c7d-9bb2-37efb30e7410-front-96a59e0a09f6.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/46f76620-6136-4c7d-9bb2-37efb30e7410-size-chart-238ad464edd5.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "f5cae182-a49e-4dc6-80d7-24293411b0da",
+      "sample": 1844,
+      "name": "Şişme Fermuarlı Dış Cep İç Cepli Elyaf Dolgulu Astarlı Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f5cae182-a49e-4dc6-80d7-24293411b0da-front-6db87d771436.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f5cae182-a49e-4dc6-80d7-24293411b0da-back-e9652649db1b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f5cae182-a49e-4dc6-80d7-24293411b0da-model-4a8a67f2b111.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "b0e204c9-c1ba-4fea-8457-06483469f329",
+      "sample": 1844,
+      "name": "Uzun Kollu Pul Payetli Kruvaze Yaka Düğmeli Kısa Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b0e204c9-c1ba-4fea-8457-06483469f329-size-chart-a1e74d6eec24.jpg"
+      },
+      "gallery_image_count": 3
+    }
+  ],
+  "skipped": []
+}
