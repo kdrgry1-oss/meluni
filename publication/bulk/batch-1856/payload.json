@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1856",
+  "created_at": "2026-12-14T01:35:43.997879+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c810188d-24b2-4fd3-a0d9-1b657730c427",
+      "name": "Uzun Kollu V Yakalı Desenli Dubai Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 137,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192363-1-1ab792a1fb.jpg",
+        "https://modayakamoz.com/orj/janes-192363-2-93ec57d1e7.jpg",
+        "https://modayakamoz.com/orj/janes-192363-3-5e182ad557.jpg",
+        "https://modayakamoz.com/orj/janes-192363-4-8e0d4c4a7f.jpg",
+        "https://modayakamoz.com/orj/janes-192363-8-ba527e6064.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192363-8-ba527e6064.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "c810188d-24b2-4fd3-a0d9-1b657730c427/size-chart.jpg",
+          "sha256": "058bae478e0af793783bc3b25b512a1e1e5316250972ea7a2e50cab685e30774",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c810188d-24b2-4fd3-a0d9-1b657730c427/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c810188d-24b2-4fd3-a0d9-1b657730c427/qa.json",
+          "sample": 1856
+        }
+      },
+      "sample": 1856
+    }
+  ]
+}
