@@ -1,0 +1,143 @@
+{
+  "batch": 2043,
+  "checked": 27,
+  "passed": 27,
+  "failed": [],
+  "products": [
+    {
+      "product_id": "0054f417-9dd2-4ca8-b357-3e8cdec526c6",
+      "ok": true,
+      "sha256": "682b375fbddd08fdc562a337fcc5471a630e8e72a0e4525948e701880b2b5893"
+    },
+    {
+      "product_id": "7d38380d-5772-4646-8470-12d3f038f464",
+      "ok": true,
+      "sha256": "74a0772574df15cfd4d1136aefbf6fa1be2483928d2d90edf9cd5b4a53777699"
+    },
+    {
+      "product_id": "834cfcf3-fe1a-42eb-9bd1-dd34dd3e222b",
+      "ok": true,
+      "sha256": "74a0772574df15cfd4d1136aefbf6fa1be2483928d2d90edf9cd5b4a53777699"
+    },
+    {
+      "product_id": "17406a6f-f5c4-441f-a61a-e1216718d830",
+      "ok": true,
+      "sha256": "dcc35d1864a4f06abe7378e89a1775a1da59c1c1369a39573b699d63ab83391b"
+    },
+    {
+      "product_id": "84b2208c-aa01-4ac7-a3f1-bd633debcbf3",
+      "ok": true,
+      "sha256": "9cb1ca782bb484cbd7d8ccbd689acd5d30c2878c204ce321ba6455cf4da4b921"
+    },
+    {
+      "product_id": "34eee3c7-dd1e-4895-946f-62a09236c9ad",
+      "ok": true,
+      "sha256": "533d14a3f40a363f0a560295e2765d01ee250063cf1a03db2736272b58ce6912"
+    },
+    {
+      "product_id": "b54fc6dc-99e0-4b43-beb6-32b463d03423",
+      "ok": true,
+      "sha256": "5a7b5a547de840e7735f0cfc0c09e42d692a6b482b483afd4dad46d9d3da1c13"
+    },
+    {
+      "product_id": "b2c6165d-382b-499d-8a39-fe77e4f4a8e8",
+      "ok": true,
+      "sha256": "682b375fbddd08fdc562a337fcc5471a630e8e72a0e4525948e701880b2b5893"
+    },
+    {
+      "product_id": "064514f0-624b-447a-905b-400d4bdb7435",
+      "ok": true,
+      "sha256": "0774e980a08a0bf22a69545ea1bfd65cc4c395de994395cfa3935463fa78db30"
+    },
+    {
+      "product_id": "9e9cfe53-4c29-45f8-ac0e-ef3900694fd7",
+      "ok": true,
+      "sha256": "878caaff857f1b2e965cb42ee0d40e895cee2aa8a87ed47cc21cf5dc03c1c043"
+    },
+    {
+      "product_id": "c0480838-13db-4ae4-9f38-2476795ecc20",
+      "ok": true,
+      "sha256": "878caaff857f1b2e965cb42ee0d40e895cee2aa8a87ed47cc21cf5dc03c1c043"
+    },
+    {
+      "product_id": "532512ce-1f88-48f0-ada0-4d228847a793",
+      "ok": true,
+      "sha256": "2df822a71c1127c83d3e730e071b19276ab5e02123b8fca5f3c3cda15f8072cb"
+    },
+    {
+      "product_id": "19c8e77c-4831-4bf4-80b7-71e740d8508a",
+      "ok": true,
+      "sha256": "c5addb75d89e37acda19f58ef519322b4bb71afda2f945916302b8734dd55afc"
+    },
+    {
+      "product_id": "3231cfe2-776e-4f3a-916a-af633e577291",
+      "ok": true,
+      "sha256": "015f5fc231805f059206d47916797469938076ac240c588805f5c28ba6c59770"
+    },
+    {
+      "product_id": "220d7443-6c77-435b-8891-132e7e94d422",
+      "ok": true,
+      "sha256": "015f5fc231805f059206d47916797469938076ac240c588805f5c28ba6c59770"
+    },
+    {
+      "product_id": "a07f8f4c-be6a-4ffd-9862-7ceeff6f862b",
+      "ok": true,
+      "sha256": "7cb944706c4b30f48c33586c4cc0e8ed041e2e3fffaf19616700ac18b2087e91"
+    },
+    {
+      "product_id": "5ac9abf9-cde8-42fb-96fb-2ae4a57d42ad",
+      "ok": true,
+      "sha256": "8acb7a1f9ebbf0f649b2c1aa7cc77111d405224799ea0c94d203f3ae77e951cb"
+    },
+    {
+      "product_id": "3fffd5a4-90bb-4303-aa00-6eacb27293e5",
+      "ok": true,
+      "sha256": "6dff1ce00eecb76d04ea728406b4c8f3b2be0e2124f7857e69458aa1ab079df0"
+    },
+    {
+      "product_id": "f0f59a39-0316-42d3-9f6b-e6602c4bb412",
+      "ok": true,
+      "sha256": "533d14a3f40a363f0a560295e2765d01ee250063cf1a03db2736272b58ce6912"
+    },
+    {
+      "product_id": "d3c5336f-0d61-41a8-8ce8-5078cbffb5ca",
+      "ok": true,
+      "sha256": "54de263f9ca5fcccf5add678bbae22a16aa91ba42ffc731e5e48714c3c495aa1"
+    },
+    {
+      "product_id": "212fa059-ee57-430a-80c9-496b3ea35568",
+      "ok": true,
+      "sha256": "81cf96a7433f5c2829e2f1e38f7e5f711626f53b79d041bfb1b517532ab013d1"
+    },
+    {
+      "product_id": "2f0024cd-3ac7-4108-a8b4-befe8a57c71a",
+      "ok": true,
+      "sha256": "756bf9d428eee7168457d9919c89b08aa3c5b039769e8ffdd917d4352e6ff6da"
+    },
+    {
+      "product_id": "ffb978a3-fd7d-4292-b958-f0f1aba20a0b",
+      "ok": true,
+      "sha256": "625eb5d86e01ce66413c14a23bfd2932d36e35cfeb808b1ae4ffa3ac544b229c"
+    },
+    {
+      "product_id": "a1c1f8d4-e6e5-4420-86f5-1db55fcd84e3",
+      "ok": true,
+      "sha256": "50c85f70ed91e9fd92ccf4274596ff17b2c1cba9c069b56792f7b2bf4fbee01b"
+    },
+    {
+      "product_id": "9640155c-75e7-440e-86d2-f209ae1ab4c0",
+      "ok": true,
+      "sha256": "50c85f70ed91e9fd92ccf4274596ff17b2c1cba9c069b56792f7b2bf4fbee01b"
+    },
+    {
+      "product_id": "01186b02-377c-4fcc-94e6-f40e6b4bf7ad",
+      "ok": true,
+      "sha256": "d5e9c6a4952e6ff72aea0ffe1eb3466b56ab8cafe002839155b1b59a8f40aa53"
+    },
+    {
+      "product_id": "d7c1b905-071a-4be2-98fd-eaabd750c3be",
+      "ok": true,
+      "sha256": "bbf40cf93fbb336cc2d4a7e6577d5797086b7241125b50cd63b377d3b5ffe3e7"
+    }
+  ]
+}
