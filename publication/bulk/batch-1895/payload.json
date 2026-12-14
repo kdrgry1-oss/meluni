@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1895",
+  "created_at": "2026-12-14T04:42:14.335468+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e1af51c8-a651-4e7d-a032-5fd1c374aade",
+      "name": "Mikro Su İtici Kapitone Baskılı Astarlı Fermuarlı Bomber Mont",
+      "active_at_poll": true,
+      "stock_at_poll": 576,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69764803a5b9a69764803a5b9b.webp",
+        "https://modayakamoz.com/orj/TY697648050aa83697648050aa85.webp",
+        "https://modayakamoz.com/orj/TY697648069920a697648069920d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e1af51c8-a651-4e7d-a032-5fd1c374aade/front.jpg",
+          "sha256": "07f48b60ef2e089f55dacdbfaeff9e02ea34bebf40c018558e85fdcf407b3fae",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1af51c8-a651-4e7d-a032-5fd1c374aade/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1af51c8-a651-4e7d-a032-5fd1c374aade/qa.json",
+          "sample": 1895
+        },
+        "back": {
+          "file": "e1af51c8-a651-4e7d-a032-5fd1c374aade/back.jpg",
+          "sha256": "d68200039ea0917bd2c7beb14c3da2495539ca168c49cc74ffd417ecf2ed4ce9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1af51c8-a651-4e7d-a032-5fd1c374aade/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e1af51c8-a651-4e7d-a032-5fd1c374aade/qa.json",
+          "sample": 1895
+        }
+      },
+      "sample": 1895
+    }
+  ]
+}
