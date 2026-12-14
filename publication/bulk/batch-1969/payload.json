@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1969",
+  "created_at": "2026-12-14T08:25:23.121391+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ba618236-6a3e-40af-9431-342be0f54036",
+      "name": "Kısa Kollu V Yakalı Desenli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 36,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/356a256a7729afe56978.jpeg",
+        "https://modayakamoz.com/orj/9eac2747ce9f9b9b6f92.jpeg",
+        "https://modayakamoz.com/orj/a2d620ee978be1c6e8c0.jpeg",
+        "https://modayakamoz.com/orj/dde83e133766a37ce048.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/dde83e133766a37ce048.jpeg"
+      ],
+      "assets": {
+        "back": {
+          "file": "ba618236-6a3e-40af-9431-342be0f54036/back.jpg",
+          "sha256": "2af303ade891a8d1050b9696e2fae8a8729df4b5b0995572750e70811e463258",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba618236-6a3e-40af-9431-342be0f54036/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba618236-6a3e-40af-9431-342be0f54036/qa.json",
+          "sample": 1969
+        },
+        "size_chart": {
+          "file": "ba618236-6a3e-40af-9431-342be0f54036/size-chart.jpg",
+          "sha256": "b76b80178f58592b8d1a94425298c99294621ec61514985c11f79fee468058f9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba618236-6a3e-40af-9431-342be0f54036/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ba618236-6a3e-40af-9431-342be0f54036/qa.json",
+          "sample": 1969
+        }
+      },
+      "sample": 1969
+    },
+    {
+      "product_id": "317cb3ba-3b58-44ee-857e-2ded269cdff2",
+      "name": "File Astarlı Hızlı Kuruyan Deniz Şortu",
+      "active_at_poll": true,
+      "stock_at_poll": 4895,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69d7e5007b0e569d7e5007b0e7.webp",
+        "https://modayakamoz.com/orj/TY69d7e501afc1169d7e501afc14.webp",
+        "https://modayakamoz.com/orj/TY69d7e502a554969d7e502a554d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "317cb3ba-3b58-44ee-857e-2ded269cdff2/front.jpg",
+          "sha256": "8a4b3f9ac699c9222d8837ad42d2a78ae64d3c02f5f3eee60655bf47747340a7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-317cb3ba-3b58-44ee-857e-2ded269cdff2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-317cb3ba-3b58-44ee-857e-2ded269cdff2/qa.json",
+          "sample": 1969
+        },
+        "back": {
+          "file": "317cb3ba-3b58-44ee-857e-2ded269cdff2/back.jpg",
+          "sha256": "10027a2e77b2a19d0725e3d4a7651f9b11c11d8ad4c2421be817d030f66339c3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-317cb3ba-3b58-44ee-857e-2ded269cdff2/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-317cb3ba-3b58-44ee-857e-2ded269cdff2/qa.json",
+          "sample": 1969
+        },
+        "fashion_model": {
+          "file": "317cb3ba-3b58-44ee-857e-2ded269cdff2/model.jpg",
+          "sha256": "ce8496d182211d9dc0ed460768c2235f861215c855bc3d8bcc97f02763f978c3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-317cb3ba-3b58-44ee-857e-2ded269cdff2/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-317cb3ba-3b58-44ee-857e-2ded269cdff2/qa.json",
+          "sample": 1969
+        }
+      },
+      "sample": 1969
+    }
+  ]
+}
