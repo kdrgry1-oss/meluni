@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1860",
+  "published_at_utc": "2026-12-14T01:50:15.979505+00:00",
+  "products": [
+    {
+      "product_id": "0c839694-1378-4f40-ade6-f348e8ba88f7",
+      "sample": 1860,
+      "name": "Premium Motorcu Kurye Su Geçirmez PVC Kumaş Yağmurluk Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0c839694-1378-4f40-ade6-f348e8ba88f7-front-df04c9402863.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/0c839694-1378-4f40-ade6-f348e8ba88f7-back-9b460a496844.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0c839694-1378-4f40-ade6-f348e8ba88f7-model-76c8e17f5132.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "cf4a526e-0483-4254-ac65-5571fbf8bd28",
+      "sample": 1860,
+      "name": "Yüksel Bel Fermuarlı Desenli Pulpeyetlı Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/cf4a526e-0483-4254-ac65-5571fbf8bd28-front-3126ab6ceb28.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/cf4a526e-0483-4254-ac65-5571fbf8bd28-back-754b6260d548.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
