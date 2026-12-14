@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2051",
+  "published_at_utc": "2026-12-14T19:21:17.369785+00:00",
+  "products": [
+    {
+      "product_id": "2eecbbef-eac4-4085-81e9-3aa777d82506",
+      "sample": 2051,
+      "name": "Uzun Kollu Nope Baskılı Beli Ribanalı Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/2eecbbef-eac4-4085-81e9-3aa777d82506-front-097dcf713eea.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/2eecbbef-eac4-4085-81e9-3aa777d82506-size-chart-a411fc42fd8c.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "bda2c066-1317-4c22-8b8e-bdfd5f76b2b8",
+      "sample": 2051,
+      "name": "Ip Askılı V Yakalı Arkadan Çapraz Detaylı Yırtmaçlı Uzun Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/bda2c066-1317-4c22-8b8e-bdfd5f76b2b8-front-781ee6fba2ba.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
