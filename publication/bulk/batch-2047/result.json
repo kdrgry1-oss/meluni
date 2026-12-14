@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2047",
+  "published_at_utc": "2026-12-14T18:36:30.885407+00:00",
+  "products": [
+    {
+      "product_id": "a0317e99-20b5-4702-a5d6-f61ee56a1755",
+      "sample": 2047,
+      "name": "Askılı Gipe Detaylı Cepli Uzun Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/a0317e99-20b5-4702-a5d6-f61ee56a1755-front-0e19d4808ada.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/a0317e99-20b5-4702-a5d6-f61ee56a1755-back-38401f508996.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "a357b267-d10b-4ce6-9d1b-87b2cc38d83a",
+      "sample": 2047,
+      "name": "Ip Askılı Kruvaze Yakalı Yırtmaçlı Uzun Krep Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/a357b267-d10b-4ce6-9d1b-87b2cc38d83a-model-52f5e4f1f25c.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
