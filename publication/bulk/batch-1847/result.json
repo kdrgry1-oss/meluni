@@ -1,0 +1,45 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1847",
+  "published_at_utc": "2026-12-14T01:04:49.006568+00:00",
+  "products": [
+    {
+      "product_id": "b623ce3b-d370-4b10-9f1d-f2f1d94ba67a",
+      "sample": 1847,
+      "name": "Modanna Yaka Sırttan V Yakalı Beli Lastikli Viskon 2 Iplik Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b623ce3b-d370-4b10-9f1d-f2f1d94ba67a-front-b5b5cacc6f86.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b623ce3b-d370-4b10-9f1d-f2f1d94ba67a-back-8ac4fb697499.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "77093bad-af8a-4988-bf5c-c1461fd0740d",
+      "sample": 1847,
+      "name": "Madonna Yakalı Desenli Kol Ağzı Balon Triko Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/77093bad-af8a-4988-bf5c-c1461fd0740d-size-chart-7cbd37c0f535.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "a8849b71-1936-4874-95ff-5593ea8bd768",
+      "sample": 1847,
+      "name": "Kısa Kollu V Yakalı Yırtmaçlı Midi Boy Viskon Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/a8849b71-1936-4874-95ff-5593ea8bd768-size-chart-4a33425d6df3.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "80f2a562-b80b-489e-ae11-e8025c67b2c5",
+      "sample": 1847,
+      "name": "Kısa Kollu V Yakalı Yanları Şerit Detaylı Viskon Iki Iplik Midi Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/80f2a562-b80b-489e-ae11-e8025c67b2c5-size-chart-a02c6f3ecd9b.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
