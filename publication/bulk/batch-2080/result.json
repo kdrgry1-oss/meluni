@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2080",
+  "published_at_utc": "2026-12-14T22:40:46.519265+00:00",
+  "products": [
+    {
+      "product_id": "b2aab4a8-f663-486e-bb8a-3b86069726b4",
+      "sample": 2080,
+      "name": "Kısa Kollu Yakalı Düğmeli Gömlek",
+      "urls": {
+        "back": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-back-bcb895227990.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-front-801bca8a1cf1.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-model-ef7bc0b742c8.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-size-chart-53149ddb53da.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "f6898f8e-dee9-4b28-add2-c7116138c417",
+      "sample": 2080,
+      "name": "Askılı V Yakalı Çift Renkli Krep Kısa Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/f6898f8e-dee9-4b28-add2-c7116138c417-size-chart-e35a1a247c05.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "c67b656c-e1f5-479a-8e73-11746a3a478a",
+      "sample": 2080,
+      "name": "Kısa Kollu Yakalı Beli Kuşaklı Janjan Krep Kısa Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c67b656c-e1f5-479a-8e73-11746a3a478a-front-b62460756628.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c67b656c-e1f5-479a-8e73-11746a3a478a-back-a762aa0ff155.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c67b656c-e1f5-479a-8e73-11746a3a478a-size-chart-a3f53eeadadc.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
