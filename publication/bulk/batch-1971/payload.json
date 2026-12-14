@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1971",
+  "created_at": "2026-12-14T08:31:22.069787+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c4e38880-1f83-4344-8ef3-923a929f69b3",
+      "name": "Fitilli Sıfır Yaka Slim Fit Baskılı Spor Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 592,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6984582138d2c6984582138d2e.webp",
+        "https://modayakamoz.com/orj/TY69845822ccae269845822ccae5.webp",
+        "https://modayakamoz.com/orj/TY69845824912e369845824912e6.webp",
+        "https://modayakamoz.com/orj/TY69845826734b569845826734b7.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c4e38880-1f83-4344-8ef3-923a929f69b3/front.jpg",
+          "sha256": "c84fefa224759dbfcd64d228d1fec77ad957a3ccdb2214251ae6daac822694bf",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4e38880-1f83-4344-8ef3-923a929f69b3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4e38880-1f83-4344-8ef3-923a929f69b3/qa.json",
+          "sample": 1971
+        },
+        "back": {
+          "file": "c4e38880-1f83-4344-8ef3-923a929f69b3/back.jpg",
+          "sha256": "4b870e0b80a7ed1476892d2ac8b7c3d5e7b3d15ae5a828517d73315f1f70c5b2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4e38880-1f83-4344-8ef3-923a929f69b3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c4e38880-1f83-4344-8ef3-923a929f69b3/qa.json",
+          "sample": 1971
+        }
+      },
+      "sample": 1971
+    },
+    {
+      "product_id": "369692dd-326d-4f5a-94c7-3b6126617272",
+      "name": "Minimal Kedi Çizim Baskılı Tişört Kısa Kol T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 5986,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f33924eca1e69f33924eca21.webp",
+        "https://modayakamoz.com/orj/TY69f339276a43569f339276a438.webp",
+        "https://modayakamoz.com/orj/TY69f339295763069f3392957632.webp",
+        "https://modayakamoz.com/orj/TY69f3392b3277069f3392b32773.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "369692dd-326d-4f5a-94c7-3b6126617272/front.jpg",
+          "sha256": "1b70e1e7af60f04744d4e62c28f68c94f40637d44c324fa06be2cc97193a172c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-369692dd-326d-4f5a-94c7-3b6126617272/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-369692dd-326d-4f5a-94c7-3b6126617272/qa.json",
+          "sample": 1971
+        }
+      },
+      "sample": 1971
+    }
+  ]
+}
