@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1972",
+  "created_at": "2026-12-14T08:33:49.550264+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "68534b46-4bc7-43b9-91a7-fbb6c30d5544",
+      "name": "Fitilli Sıfır Yaka Slim Fit Baskılı Spor Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 590,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY698458118c626698458118c628.webp",
+        "https://modayakamoz.com/orj/TY6984581383749698458138374b.webp",
+        "https://modayakamoz.com/orj/TY69845814a368a69845814a368d.webp",
+        "https://modayakamoz.com/orj/TY698458166bd30698458166bd33.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "68534b46-4bc7-43b9-91a7-fbb6c30d5544/front.jpg",
+          "sha256": "3a09a9842c31843e9d33c73e730bb4815a59aa793a47b62fec76c54e68b0cde0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68534b46-4bc7-43b9-91a7-fbb6c30d5544/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68534b46-4bc7-43b9-91a7-fbb6c30d5544/qa.json",
+          "sample": 1972
+        },
+        "back": {
+          "file": "68534b46-4bc7-43b9-91a7-fbb6c30d5544/back.jpg",
+          "sha256": "e1472500c4141f2677f54c6073b09cccd6a9f342d75c2939215bc77120d7f282",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68534b46-4bc7-43b9-91a7-fbb6c30d5544/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68534b46-4bc7-43b9-91a7-fbb6c30d5544/qa.json",
+          "sample": 1972
+        },
+        "fashion_model": {
+          "file": "68534b46-4bc7-43b9-91a7-fbb6c30d5544/model.jpg",
+          "sha256": "52ebe2d2c5517026506fac2bffa29542694eb1811baf0881ecadf45bc667d5b1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68534b46-4bc7-43b9-91a7-fbb6c30d5544/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68534b46-4bc7-43b9-91a7-fbb6c30d5544/qa.json",
+          "sample": 1972
+        }
+      },
+      "sample": 1972
+    }
+  ]
+}
