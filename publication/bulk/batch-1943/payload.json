@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1943",
+  "created_at": "2026-12-14T07:17:46.618345+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e314a259-e591-4459-b213-3090a99a7868",
+      "name": "Sevgililer Günü Özel Bisiklet Yaka Baskılı Oversize Sweatshirt",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29469e475706a29469e47572.webp",
+        "https://modayakamoz.com/orj/TY6a2946a26305a6a2946a26305d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e314a259-e591-4459-b213-3090a99a7868/front.jpg",
+          "sha256": "0221c16cba456f5308055eac0bac6b168f4e7cae31cf5cc6bf9195b700a8541f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e314a259-e591-4459-b213-3090a99a7868/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e314a259-e591-4459-b213-3090a99a7868/qa.json",
+          "sample": 1943
+        }
+      },
+      "sample": 1943
+    }
+  ]
+}
