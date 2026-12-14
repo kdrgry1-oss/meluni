@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2082",
+  "created_at": "2026-12-14T22:47:30.740042+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "80ce1839-0a20-4138-bf3a-13ac5c9124cb",
+      "name": "Kısa Kollu Yakalı Beli Kuşaklı Janjan Krep Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 27,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/80ce1839-0a20-4138-bf3a-13ac5c9124cb-front-e8beeb611125.jpg",
+        "https://cdn.meluni.com.tr/ai-products/80ce1839-0a20-4138-bf3a-13ac5c9124cb-back-39954078b7e3.jpg",
+        "https://modayakamoz.com/orj/4dd1909a8d239748883c.jpeg",
+        "https://modayakamoz.com/orj/27b8a8d44864ebbbe805.jpeg",
+        "https://modayakamoz.com/orj/0b023db719ef611d1d20.jpeg",
+        "https://modayakamoz.com/orj/4b12459f20b1d5b2d576.jpeg",
+        {
+          "id": "61c8e51d-aad5-42b5-8e77-6f6dbafe164a",
+          "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-olcu-oto-d2862604.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:03.514669+00:00"
+        }
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "80ce1839-0a20-4138-bf3a-13ac5c9124cb/model.jpg",
+          "sha256": "6b0c34b5095e257f3f0340e82dd9eb6ed8873b4ab3055a536bb77e970c5e36ba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80ce1839-0a20-4138-bf3a-13ac5c9124cb/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80ce1839-0a20-4138-bf3a-13ac5c9124cb/qa.json",
+          "sample": 2082
+        },
+        "size_chart": {
+          "file": "80ce1839-0a20-4138-bf3a-13ac5c9124cb/size-chart.jpg",
+          "sha256": "a3f53eeadadc453850f90e7fd16b6ce51a2a159ee6dcc9ccef2bf6513f7249f3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80ce1839-0a20-4138-bf3a-13ac5c9124cb/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80ce1839-0a20-4138-bf3a-13ac5c9124cb/qa.json",
+          "sample": 2082
+        }
+      },
+      "sample": 2082,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/4b12459f20b1d5b2d576.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "61c8e51d-aad5-42b5-8e77-6f6dbafe164a",
+          "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-olcu-oto-d2862604.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:03.514669+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_front_back_for_model_and_chart": {
+        "front": "https://cdn.meluni.com.tr/ai-products/80ce1839-0a20-4138-bf3a-13ac5c9124cb-front-e8beeb611125.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/80ce1839-0a20-4138-bf3a-13ac5c9124cb-back-39954078b7e3.jpg"
+      }
+    }
+  ]
+}
