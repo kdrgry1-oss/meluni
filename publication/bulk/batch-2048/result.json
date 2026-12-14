@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2048",
+  "published_at_utc": "2026-12-14T18:47:19.677512+00:00",
+  "products": [
+    {
+      "product_id": "4860a9d5-75ca-4afb-92ed-5c593be6a384",
+      "sample": 2048,
+      "name": "Kısa Kollu Bisiklet Yaka Cepli Kısa Keten Elbise",
+      "urls": {
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4860a9d5-75ca-4afb-92ed-5c593be6a384-model-7cf60f30301f.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "e80a5841-bcb3-4492-ac32-2dd6470dbe7f",
+      "sample": 2048,
+      "name": "Askılı Kare Yakalı Kısa Modal Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/e80a5841-bcb3-4492-ac32-2dd6470dbe7f-size-chart-055f5e54ac93.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/e80a5841-bcb3-4492-ac32-2dd6470dbe7f-front-0501cadc875e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/e80a5841-bcb3-4492-ac32-2dd6470dbe7f-model-ecb26f8c67cd.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
