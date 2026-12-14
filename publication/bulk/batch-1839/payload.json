@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1839",
+  "created_at": "2026-12-14T00:18:25.143851+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b039f0dd-fe1e-42b2-bb71-e4adfe373a1c",
+      "name": "Uzun Kollu Asimetrik Yaka Detaylı Çift Renklı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 42,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192396-1-3feee6cd56.jpg",
+        "https://modayakamoz.com/orj/janes-192396-2-cf18181f29.jpg",
+        "https://modayakamoz.com/orj/janes-192396-3-d2ab931a63.jpg",
+        "https://modayakamoz.com/orj/janes-192396-4-63417b1ef6.jpg",
+        "https://modayakamoz.com/orj/janes-192396-5-6573b8eea5.jpg",
+        "https://modayakamoz.com/orj/janes-192396-7-aba2419428.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192396-7-aba2419428.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "b039f0dd-fe1e-42b2-bb71-e4adfe373a1c/front.jpg",
+          "sha256": "181c5e4985b1054ccd6b6ddd39d367f8e785b3bf8b390839b35d640bd325fb51",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b039f0dd-fe1e-42b2-bb71-e4adfe373a1c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b039f0dd-fe1e-42b2-bb71-e4adfe373a1c/qa.json",
+          "sample": 1839
+        },
+        "size_chart": {
+          "file": "b039f0dd-fe1e-42b2-bb71-e4adfe373a1c/size-chart.jpg",
+          "sha256": "76483c51969f57c7c313d194038dca1ba0ed55880362cac25e457b5931f0c8e3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b039f0dd-fe1e-42b2-bb71-e4adfe373a1c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b039f0dd-fe1e-42b2-bb71-e4adfe373a1c/qa.json",
+          "sample": 1839
+        }
+      },
+      "sample": 1839
+    },
+    {
+      "product_id": "6ae99006-48d4-40b8-90eb-b589ddc4c7f8",
+      "name": "V Yaka Basic Tişört Kısa Kol Regular Fit T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4946,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f73bbb9ed8869f73bbb9ed8b.webp",
+        "https://modayakamoz.com/orj/TY69f73bbd4edf069f73bbd4edf2.webp",
+        "https://modayakamoz.com/orj/TY69f73bbec8ab769f73bbec8aba.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "6ae99006-48d4-40b8-90eb-b589ddc4c7f8/front.jpg",
+          "sha256": "0bf5b5dede6e81bb31cf26241f24aa60c2727b3e230cd84d7dded42fdfd04af9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ae99006-48d4-40b8-90eb-b589ddc4c7f8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6ae99006-48d4-40b8-90eb-b589ddc4c7f8/qa.json",
+          "sample": 1839
+        }
+      },
+      "sample": 1839
+    },
+    {
+      "product_id": "561baf73-b296-4214-ac62-e5306b8280bc",
+      "name": "Kısa Kollu Hakim V Yakalı Dokuma Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 52,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/274f975f1e9c1cd9e576.jpeg",
+        "https://modayakamoz.com/orj/0cf7a119326277972c19.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/0cf7a119326277972c19.jpeg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "561baf73-b296-4214-ac62-e5306b8280bc/size-chart.jpg",
+          "sha256": "3d31ffd899e5745e7fc07d682b6f184ffde55105eac2ee21c1e092ccf97df455",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-561baf73-b296-4214-ac62-e5306b8280bc/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-561baf73-b296-4214-ac62-e5306b8280bc/qa.json",
+          "sample": 1839
+        }
+      },
+      "sample": 1839
+    },
+    {
+      "product_id": "07e3740d-4ca2-4774-90a9-64d17d63794c",
+      "name": "Su Geçirmez Softshell İçi Polar Çıkarılabilir Kapüşonlu 4 Cepli Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4991,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade2a687cb396ade2a687cb3c.webp",
+        "https://modayakamoz.com/orj/TY6ade2a69d93c36ade2a69d93c6.webp",
+        "https://modayakamoz.com/orj/TY6ade2a6bdd91c6ade2a6bdd91e.webp",
+        "https://modayakamoz.com/orj/TY6ade2a6dafe4b6ade2a6dafe4d.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "07e3740d-4ca2-4774-90a9-64d17d63794c/front.jpg",
+          "sha256": "a4236b54baa742a132b95d362e43b9bdbc940093b6657e13cf90327c55de51d7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07e3740d-4ca2-4774-90a9-64d17d63794c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07e3740d-4ca2-4774-90a9-64d17d63794c/qa.json",
+          "sample": 1839
+        },
+        "back": {
+          "file": "07e3740d-4ca2-4774-90a9-64d17d63794c/back.jpg",
+          "sha256": "87ace8ac3abc9d017d1a2f2aa33cf0b6cfc6f4faf39a6a0767cc50a0be593f50",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07e3740d-4ca2-4774-90a9-64d17d63794c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07e3740d-4ca2-4774-90a9-64d17d63794c/qa.json",
+          "sample": 1839
+        },
+        "fashion_model": {
+          "file": "07e3740d-4ca2-4774-90a9-64d17d63794c/model.jpg",
+          "sha256": "dec0e3b6a83f9e885cd0f4977741e8426307c46cb8fd104c1fb73299dedc2cdd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07e3740d-4ca2-4774-90a9-64d17d63794c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-07e3740d-4ca2-4774-90a9-64d17d63794c/qa.json",
+          "sample": 1839
+        }
+      },
+      "sample": 1839
+    }
+  ]
+}
