@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2061",
+  "created_at": "2026-12-14T20:39:02.039407+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "76d1e15e-cfe7-48a7-bbf7-e1ef168966d5",
+      "name": "Fitilli Kadife Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4993,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aebca3c93d8f6aebca3c93d90.webp",
+        "https://modayakamoz.com/orj/TY6aebca3f0ae766aebca3f0ae78.webp",
+        "https://modayakamoz.com/orj/TY6aebca4112fb56aebca4112fb8.webp",
+        "https://modayakamoz.com/orj/TY6aebca42955066aebca4295508.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/front.jpg",
+          "sha256": "3b5ab2c637c5c6249e985d9e4a40d39afdff58982370093343d644d65843d5cc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/qa.json",
+          "sample": 2061
+        },
+        "back": {
+          "file": "76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/back.jpg",
+          "sha256": "67c441522d6b3ecfe998af8f6c18977dca1fad60ad9f093a3a2512f7d924cc38",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/qa.json",
+          "sample": 2061
+        },
+        "fashion_model": {
+          "file": "76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/model.jpg",
+          "sha256": "4c7ddabc537c1c35f1637b34d7e0eb3a6290aa9440d2213d89db574578cfcdee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-76d1e15e-cfe7-48a7-bbf7-e1ef168966d5/qa.json",
+          "sample": 2061
+        }
+      },
+      "sample": 2061
+    },
+    {
+      "product_id": "e3cfda67-d5f5-4b74-bebc-5e265ad3d637",
+      "name": "Fitilli Kadife Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aebca456157d6aebca456157f.webp",
+        "https://modayakamoz.com/orj/TY6aebca46e914a6aebca46e914c.webp",
+        "https://modayakamoz.com/orj/TY6aebca485c1d86aebca485c1db.webp",
+        "https://modayakamoz.com/orj/TY6aebca4a533756aebca4a53377.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "e3cfda67-d5f5-4b74-bebc-5e265ad3d637/front.jpg",
+          "sha256": "1e288a5c734de2ae8c85c2a48e87842f543174fc1e2dee62288bc9729d90ca7e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3cfda67-d5f5-4b74-bebc-5e265ad3d637/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3cfda67-d5f5-4b74-bebc-5e265ad3d637/qa.json",
+          "sample": 2061
+        },
+        "back": {
+          "file": "e3cfda67-d5f5-4b74-bebc-5e265ad3d637/back.jpg",
+          "sha256": "138e77316602566684b7ac2c8365196524b6ef48a3850a0b9c3338ecbbfb1307",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3cfda67-d5f5-4b74-bebc-5e265ad3d637/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3cfda67-d5f5-4b74-bebc-5e265ad3d637/qa.json",
+          "sample": 2061
+        },
+        "fashion_model": {
+          "file": "e3cfda67-d5f5-4b74-bebc-5e265ad3d637/model.jpg",
+          "sha256": "56c51e5f6c061f7fbb8bcb3ac1981bda7793404f04658c9aa2ae3aac7b78b78d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3cfda67-d5f5-4b74-bebc-5e265ad3d637/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e3cfda67-d5f5-4b74-bebc-5e265ad3d637/qa.json",
+          "sample": 2061
+        }
+      },
+      "sample": 2061
+    },
+    {
+      "product_id": "39e76ad1-c680-4e06-8907-9b8fd98ed8e6",
+      "name": "Fitilli Kadife Kumaş Gömlek Yaka Çift Yönlü Fermuarlı Mont Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4992,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aebca4d6d5ce6aebca4d6d5d1.webp",
+        "https://modayakamoz.com/orj/TY6aebca4f542386aebca4f5423a.webp",
+        "https://modayakamoz.com/orj/TY6aebca51752ae6aebca51752b0.webp",
+        "https://modayakamoz.com/orj/TY6aebca534168d6aebca534168f.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "39e76ad1-c680-4e06-8907-9b8fd98ed8e6/front.jpg",
+          "sha256": "815e0719556722c8cecc61df923bac7aaec96fdbc0652a5faac5c655174829b6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39e76ad1-c680-4e06-8907-9b8fd98ed8e6/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39e76ad1-c680-4e06-8907-9b8fd98ed8e6/qa.json",
+          "sample": 2061
+        },
+        "back": {
+          "file": "39e76ad1-c680-4e06-8907-9b8fd98ed8e6/back.jpg",
+          "sha256": "5404439d7b4d85754d4b1fd09271a9dc0d2c59c0f65c4bd607ccf18603d9eb1d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39e76ad1-c680-4e06-8907-9b8fd98ed8e6/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39e76ad1-c680-4e06-8907-9b8fd98ed8e6/qa.json",
+          "sample": 2061
+        },
+        "fashion_model": {
+          "file": "39e76ad1-c680-4e06-8907-9b8fd98ed8e6/model.jpg",
+          "sha256": "3dee95b5b9df2bca9e7ba1eacc561d4b78ef7a43fb8e03643486cc121895c4ab",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39e76ad1-c680-4e06-8907-9b8fd98ed8e6/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39e76ad1-c680-4e06-8907-9b8fd98ed8e6/qa.json",
+          "sample": 2061
+        }
+      },
+      "sample": 2061
+    },
+    {
+      "product_id": "e034f36b-b7dd-4977-a558-1f3dce05fb7a",
+      "name": "Pelüş Kapüşonlu Düğmeli Kanguru Cepli Regular Fit Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 4987,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aebca56545926aebca5654595.webp",
+        "https://modayakamoz.com/orj/TY6aebca582a2d16aebca582a2d2.webp",
+        "https://modayakamoz.com/orj/TY6aebca5a611766aebca5a61178.webp",
+        "https://modayakamoz.com/orj/TY6aebca5c0e07d6aebca5c0e07f.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "e034f36b-b7dd-4977-a558-1f3dce05fb7a/front.jpg",
+          "sha256": "33ca7815e14da43dace42fe9ddd9d80520a7391f4fe21d2d1c4b0e826ac0fb3d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e034f36b-b7dd-4977-a558-1f3dce05fb7a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e034f36b-b7dd-4977-a558-1f3dce05fb7a/qa.json",
+          "sample": 2061
+        },
+        "back": {
+          "file": "e034f36b-b7dd-4977-a558-1f3dce05fb7a/back.jpg",
+          "sha256": "793b68f63a35b9a2038dbd31dd35e48838ac1a5dad3cd8c733d257805a25dd8a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e034f36b-b7dd-4977-a558-1f3dce05fb7a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e034f36b-b7dd-4977-a558-1f3dce05fb7a/qa.json",
+          "sample": 2061
+        }
+      },
+      "sample": 2061
+    },
+    {
+      "product_id": "6645466d-9e3c-4ecc-b77f-bf444e573f7f",
+      "name": "Pelüş Kapüşonlu Düğmeli Kanguru Cepli Regular Fit Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 4996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aebca71bcee96aebca71bceeb.webp",
+        "https://modayakamoz.com/orj/TY6aebca738f74f6aebca738f750.webp",
+        "https://modayakamoz.com/orj/TY6aebca752799c6aebca752799e.webp",
+        "https://modayakamoz.com/orj/TY6aebca775ee056aebca775ee07.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "6645466d-9e3c-4ecc-b77f-bf444e573f7f/front.jpg",
+          "sha256": "f225c699bca14d3e17b9408e8231f20bb9835d85fd15ec4c584fb270b85ad278",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6645466d-9e3c-4ecc-b77f-bf444e573f7f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6645466d-9e3c-4ecc-b77f-bf444e573f7f/qa.json",
+          "sample": 2061
+        },
+        "fashion_model": {
+          "file": "6645466d-9e3c-4ecc-b77f-bf444e573f7f/model.jpg",
+          "sha256": "4591c8ab77e6a3b58690882ef61e2cc23ca95ba8a34c1220eb4866b111251a8c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6645466d-9e3c-4ecc-b77f-bf444e573f7f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6645466d-9e3c-4ecc-b77f-bf444e573f7f/qa.json",
+          "sample": 2061
+        }
+      },
+      "sample": 2061
+    },
+    {
+      "product_id": "334fd036-eb6c-4d83-a2a2-22c740477d75",
+      "name": "Pelüş Kapüşonlu Düğmeli Kanguru Cepli Regular Fit Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aebca7a261f56aebca7a261f8.webp",
+        "https://modayakamoz.com/orj/TY6aebca7c6f5b86aebca7c6f5ba.webp",
+        "https://modayakamoz.com/orj/TY6aebca7e5d9b16aebca7e5d9b4.webp",
+        "https://modayakamoz.com/orj/TY6aebca806457e6aebca8064580.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "334fd036-eb6c-4d83-a2a2-22c740477d75/front.jpg",
+          "sha256": "aeb240ee9bd4c9dd145aa4761d5a108365c31df250b91f0d483f04c4343d8af4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-334fd036-eb6c-4d83-a2a2-22c740477d75/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-334fd036-eb6c-4d83-a2a2-22c740477d75/qa.json",
+          "sample": 2061
+        },
+        "fashion_model": {
+          "file": "334fd036-eb6c-4d83-a2a2-22c740477d75/model.jpg",
+          "sha256": "420a6b5d1039733b36adf28ec55fee4d0280ad3663f5e1e6c6f3aeffae17ab53",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-334fd036-eb6c-4d83-a2a2-22c740477d75/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-334fd036-eb6c-4d83-a2a2-22c740477d75/qa.json",
+          "sample": 2061
+        }
+      },
+      "sample": 2061
+    }
+  ]
+}
