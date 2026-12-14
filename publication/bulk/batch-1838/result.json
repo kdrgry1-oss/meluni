@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1838",
+  "published_at_utc": "2026-12-14T00:14:24.816883+00:00",
+  "products": [
+    {
+      "product_id": "3557a7af-498b-4ef4-ac87-d2e3a1f6f28d",
+      "sample": 1838,
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3557a7af-498b-4ef4-ac87-d2e3a1f6f28d-front-3fb97e6793c3.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/3557a7af-498b-4ef4-ac87-d2e3a1f6f28d-model-068181bef07d.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "7651799a-9f73-4728-b388-8623de975570",
+      "sample": 1838,
+      "name": "Kısa Kollu Bisiklet Yaka Yan Şerit Detaylı Midi Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7651799a-9f73-4728-b388-8623de975570-front-cf14e56221f8.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/7651799a-9f73-4728-b388-8623de975570-size-chart-544e37bb900a.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "f9e8eaa6-d0da-4c6c-983a-d7d271372ee4",
+      "sample": 1838,
+      "name": "V Yaka Basic Tişört Kısa Kol Regular Fit T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f9e8eaa6-d0da-4c6c-983a-d7d271372ee4-front-5d3f0382121f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f9e8eaa6-d0da-4c6c-983a-d7d271372ee4-model-8389f586378d.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
