@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1937",
+  "created_at": "2026-12-14T07:03:54.523892+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c5b19ca4-faf0-4b07-976c-7128025eef19",
+      "name": "Rahat Bisiklet Yaka Yaratıcı Karikatür Baskı Tişört,",
+      "active_at_poll": true,
+      "stock_at_poll": 4696,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680d54d2083d5680d54d2083d8.png",
+        "https://modayakamoz.com/orj/TY680d54d2e8874680d54d2e8877.png",
+        "https://modayakamoz.com/orj/TY680d54d3d74b3680d54d3d74b5.png",
+        "https://modayakamoz.com/orj/TY680d54d4afaea680d54d4afaed.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c5b19ca4-faf0-4b07-976c-7128025eef19/front.jpg",
+          "sha256": "62c4f111a74c10b6b6129c217f305f4fabbc9d899438edb229e1c1a685b02aee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5b19ca4-faf0-4b07-976c-7128025eef19/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5b19ca4-faf0-4b07-976c-7128025eef19/qa.json",
+          "sample": 1937
+        },
+        "back": {
+          "file": "c5b19ca4-faf0-4b07-976c-7128025eef19/back.jpg",
+          "sha256": "490710e883d4cea7b56d3ba391e77ca96cea25949cc1cd7cf5c987a2be0fe99c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5b19ca4-faf0-4b07-976c-7128025eef19/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c5b19ca4-faf0-4b07-976c-7128025eef19/qa.json",
+          "sample": 1937
+        }
+      },
+      "sample": 1937
+    }
+  ]
+}
