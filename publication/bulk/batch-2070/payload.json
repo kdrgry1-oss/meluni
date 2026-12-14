@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2070",
+  "created_at": "2026-12-14T21:51:31.908160+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6730c7d1-b3b0-4de5-9b0f-3b1857c27d8c",
+      "name": "Askılı V Yakalı Dantel Süprem Mini Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 157,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/3ecbded8863984a638ba.jpeg",
+        "https://modayakamoz.com/orj/88ca9c76ede06df3cd1e.jpeg",
+        "https://modayakamoz.com/orj/0c8e72057877fead9c57.jpeg",
+        "https://modayakamoz.com/orj/843880e12e42f0a363cc.jpeg",
+        "https://modayakamoz.com/orj/0ebc64da1bf37bbd3fbd.jpeg",
+        "https://modayakamoz.com/orj/90455404b768f0bf9899.jpeg",
+        {
+          "id": "e5825ad1-9fa9-447e-b010-bfc7d5ae5fe8",
+          "url": "https://cdn.meluni.com.tr/ai-products/08db6aa5-d775-4c5d-bc78-5f74c121b077-olcu-oto-334f82e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:21:41.377331+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "6730c7d1-b3b0-4de5-9b0f-3b1857c27d8c/size-chart.jpg",
+          "sha256": "458f236c4963a47ff763acbc30e891c4cd85c301a9dc6ae6f90ed654b195cf82",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6730c7d1-b3b0-4de5-9b0f-3b1857c27d8c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6730c7d1-b3b0-4de5-9b0f-3b1857c27d8c/qa.json",
+          "sample": 2070
+        }
+      },
+      "sample": 2070,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "e5825ad1-9fa9-447e-b010-bfc7d5ae5fe8",
+          "url": "https://cdn.meluni.com.tr/ai-products/08db6aa5-d775-4c5d-bc78-5f74c121b077-olcu-oto-334f82e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:21:41.377331+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/90455404b768f0bf9899.jpeg"
+      ]
+    },
+    {
+      "product_id": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09",
+      "name": "Uzun Kollu V Yakalı Kaşkorse Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 204,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-front-cf763d96c8ff.jpg",
+        "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-back-ee3a71a0e996.jpg",
+        "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-model-b6735c4515f8.jpg",
+        "https://modayakamoz.com/orj/c399278f4ee72f68b681.jpeg",
+        "https://modayakamoz.com/orj/33427e7d8c9e04683c9f.jpeg",
+        "https://modayakamoz.com/orj/237735a67ca2e0ef0a90.jpeg",
+        "https://modayakamoz.com/orj/02c192c75b09cf64eb7a.jpeg",
+        "https://modayakamoz.com/orj/5e66394ec7a322e8af8c.jpeg",
+        "https://modayakamoz.com/orj/8f5c1ffc93d138831b0f.jpeg",
+        {
+          "id": "425aeadd-97af-5a3f-94a9-dfc169778904",
+          "url": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-size-chart-736b77bfc954.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "db7b85ce-5dad-4c2f-911a-8cc8d044cd09/size-chart.jpg",
+          "sha256": "a2bf9a92cd19e847d13177f9c64c377bbb998a954f0b0805664e4b5ff377f1c9",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-db7b85ce-5dad-4c2f-911a-8cc8d044cd09/qa-size-chart-turkish-20261215.json",
+          "sample": 2070
+        }
+      },
+      "sample": 2070,
+      "replace_verified_live_chart_record": {
+        "id": "425aeadd-97af-5a3f-94a9-dfc169778904",
+        "url": "https://cdn.meluni.com.tr/ai-products/db7b85ce-5dad-4c2f-911a-8cc8d044cd09-size-chart-736b77bfc954.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:20:14.378903+00:00"
+      }
+    },
+    {
+      "product_id": "5b713ccd-0d46-4881-b51f-ea975ce3d094",
+      "name": "Uzun Kollu Yuvarlak Yaka Mini Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 62,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-front-b21159f743e1.jpg",
+        "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-back-f85eb8c9496d.jpg",
+        "https://cdn.meluni.com.tr/ai-products/5b713ccd-0d46-4881-b51f-ea975ce3d094-model-9f2a83c0d681.jpg",
+        "https://modayakamoz.com/orj/janes-192702-1-087927169f.png",
+        "https://modayakamoz.com/orj/janes-192702-2-4b91e46367.png",
+        "https://modayakamoz.com/orj/janes-192702-3-9d0cd7be4a.png",
+        "https://modayakamoz.com/orj/janes-192702-6-0c60877e18.png",
+        {
+          "id": "653572cc-3afd-46c3-b772-54a7f5babf35",
+          "url": "https://cdn.meluni.com.tr/ai-products/53d03b2e-1785-4355-9207-7be05785a9e7-size-chart-6fc0c23509b2.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:28:28.845788+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "5b713ccd-0d46-4881-b51f-ea975ce3d094/size-chart.jpg",
+          "sha256": "146f890e0ac939228eb58e5806963be0095f5373db10c8ad32fbadbe1231cf1c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5b713ccd-0d46-4881-b51f-ea975ce3d094/size-chart-tr-v1-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5b713ccd-0d46-4881-b51f-ea975ce3d094/size-chart-tr-v1-qa.json",
+          "sample": 2070
+        }
+      },
+      "sample": 2070,
+      "replace_verified_live_chart_record": {
+        "id": "653572cc-3afd-46c3-b772-54a7f5babf35",
+        "url": "https://cdn.meluni.com.tr/ai-products/53d03b2e-1785-4355-9207-7be05785a9e7-size-chart-6fc0c23509b2.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-03T05:28:28.845788+00:00"
+      },
+      "allow_cross_product_chart_replacement": true,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192702-6-0c60877e18.png"
+      ]
+    }
+  ]
+}

@@ -291,9 +291,14 @@ async def main(payload_file, assets_root, result_file):
         if verified_live_chart is not None:
             old=doc.get('images') or []
             previous=doc.get('ai_images_published_assets') or {}
+            chart_url=str(verified_live_chart.get('url','')) if isinstance(verified_live_chart,dict) else ''
+            same_product_chart=chart_url.startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-')
+            cross_product_chart=(p.get('allow_cross_product_chart_replacement') is True and
+                                 chart_url.startswith('https://cdn.meluni.com.tr/ai-products/') and
+                                 '-size-chart-' in chart_url)
             if (set(assets)!={'size_chart'} or not isinstance(verified_live_chart,dict) or
                 verified_live_chart.get('is_size_table') is not True or
-                not str(verified_live_chart.get('url','')).startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-') or
+                not (same_product_chart or cross_product_chart) or
                 old.count(verified_live_chart)!=1 or
                 sum(isinstance(v,dict) and v.get('is_size_table') is True for v in old)!=1 or
                 previous.get('size_chart') not in (None,verified_live_chart['url'])):
