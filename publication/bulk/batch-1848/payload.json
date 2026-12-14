@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1848",
+  "created_at": "2026-12-14T01:06:01.877862+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "80f2a562-b80b-489e-ae11-e8025c67b2c5",
+      "name": "Kısa Kollu V Yakalı Yanları Şerit Detaylı Viskon Iki Iplik Midi Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 40,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/80f2a562-b80b-489e-ae11-e8025c67b2c5-front-cd6ee58113e0.jpg",
+        "https://modayakamoz.com/orj/44a23de52432570f355c.jpeg",
+        "https://modayakamoz.com/orj/e3b1897c83d266422a51.jpeg",
+        "https://modayakamoz.com/orj/0703cc3937eb00e8e815.jpeg",
+        "https://modayakamoz.com/orj/29e680da7cdadae0e004.jpeg",
+        {
+          "id": "5db6d4c1-27cd-59ac-a213-5c4403f398a2",
+          "url": "https://cdn.meluni.com.tr/ai-products/80f2a562-b80b-489e-ae11-e8025c67b2c5-size-chart-a02c6f3ecd9b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-14T01:04:49.006568+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "preserve_leading_existing_count": 1,
+      "assets": {
+        "fashion_model": {
+          "file": "80f2a562-b80b-489e-ae11-e8025c67b2c5/model.jpg",
+          "sha256": "be22f19302e8dfed7951815c31b2a449bc76f9f0fb89bb3f6af0762dc674fa5a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80f2a562-b80b-489e-ae11-e8025c67b2c5/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-80f2a562-b80b-489e-ae11-e8025c67b2c5/qa.json",
+          "sample": 1848
+        }
+      },
+      "sample": 1848
+    },
+    {
+      "product_id": "b7638562-c11e-4a1b-8812-95474f0e0503",
+      "name": "Kısa Kollu V Yakalı Önden Büzgüü Uzun Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 28,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/b7638562-c11e-4a1b-8812-95474f0e0503-front-9356e079e9a3.jpg",
+        "https://modayakamoz.com/orj/cbc912b1a401011663aa.jpeg",
+        "https://modayakamoz.com/orj/4e8ab9d987db4dcc97ed.jpeg",
+        "https://modayakamoz.com/orj/5c9c3753c47488b582bd.jpeg",
+        "https://modayakamoz.com/orj/310e970890eafa8d7c8c.jpeg",
+        "https://modayakamoz.com/orj/16726502edc74ff13afe.jpeg",
+        "https://modayakamoz.com/orj/c50c2c700ad74c22537a.jpeg",
+        "https://modayakamoz.com/orj/db6865f77e6366a93328.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "preserve_leading_existing_count": 1,
+      "assets": {
+        "back": {
+          "file": "b7638562-c11e-4a1b-8812-95474f0e0503/back.jpg",
+          "sha256": "79dd249057dcd41f65726e0d65c330b4e9c7c629c7a8a3ee5722b2146ba604dd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7638562-c11e-4a1b-8812-95474f0e0503/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7638562-c11e-4a1b-8812-95474f0e0503/qa.json",
+          "sample": 1848
+        },
+        "fashion_model": {
+          "file": "b7638562-c11e-4a1b-8812-95474f0e0503/model.jpg",
+          "sha256": "77e823300e431c728f9bb02db210849ccf1387042f5e55055f39614a5e2eca94",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7638562-c11e-4a1b-8812-95474f0e0503/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7638562-c11e-4a1b-8812-95474f0e0503/qa.json",
+          "sample": 1848
+        }
+      },
+      "sample": 1848
+    }
+  ]
+}
