@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2076",
+  "created_at": "2026-12-14T22:23:04.249733+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "5d9ca270-304f-446a-9971-9544321ecdfd",
+      "name": "Kısa Kollu Yakalı Düğmeli Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 144,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-back-4b2afc48f711.jpg",
+        "https://modayakamoz.com/orj/0a3c3a995e0242f7e786.jpeg",
+        "https://modayakamoz.com/orj/b72ec85f11c5d30690f8.jpeg",
+        "https://modayakamoz.com/orj/214469a472c37995673a.jpeg",
+        "https://modayakamoz.com/orj/f7129d35183215d242cc.jpeg",
+        "https://modayakamoz.com/orj/f27c32ac562e5d702ff1.jpeg",
+        {
+          "id": "0abe419e-67de-4500-9ef2-a8bb17644658",
+          "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:16:53.400935+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "5d9ca270-304f-446a-9971-9544321ecdfd/front.jpg",
+          "sha256": "8d6bd6fa5c19e8fed82dae8ff962823795bcf32e5b6a26c6b42a847b74c38951",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5d9ca270-304f-446a-9971-9544321ecdfd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5d9ca270-304f-446a-9971-9544321ecdfd/qa.json",
+          "sample": 2076
+        }
+      },
+      "sample": 2076,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "0abe419e-67de-4500-9ef2-a8bb17644658",
+        "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-24T05:16:53.400935+00:00"
+      }
+    },
+    {
+      "product_id": "50c2a4e1-e3f9-4f2c-a738-4a27a7586853",
+      "name": "Askılı V Yaka Kuş Gözü Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 132,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/50c2a4e1-e3f9-4f2c-a738-4a27a7586853-back-44e4e349f937.jpg",
+        "https://cdn.meluni.com.tr/ai-products/50c2a4e1-e3f9-4f2c-a738-4a27a7586853-model-506d6530e624.jpg",
+        "https://modayakamoz.com/orj/a9241b26eba518d840feaf9f644d7411.jpeg",
+        "https://modayakamoz.com/orj/346a44ea7d876ddd95a46c73a02b9bdb.jpeg",
+        "https://modayakamoz.com/orj/99fb0ec99a78f963369544aaa6da3acc.jpeg",
+        "https://modayakamoz.com/orj/8138b0dc58a14fbb2401b3b35839307c.jpeg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "50c2a4e1-e3f9-4f2c-a738-4a27a7586853/size-chart.jpg",
+          "sha256": "8c17c1025af30e936f45a1d39d5988ff73784e9e4b97871fe7b971dcf2696700",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50c2a4e1-e3f9-4f2c-a738-4a27a7586853/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-50c2a4e1-e3f9-4f2c-a738-4a27a7586853/qa.json",
+          "sample": 2076
+        }
+      },
+      "sample": 2076,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/8138b0dc58a14fbb2401b3b35839307c.jpeg"
+      ]
+    }
+  ]
+}
