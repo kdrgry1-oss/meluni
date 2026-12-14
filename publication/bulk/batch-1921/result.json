@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1921",
+  "published_at_utc": "2026-12-14T06:26:55.898570+00:00",
+  "products": [
+    {
+      "product_id": "60ec2e3f-a834-4da5-a6e3-2a3d8b873409",
+      "sample": 1921,
+      "name": "Üç İplik Bisiklet Yaka Baskılı SweatShirt",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/60ec2e3f-a834-4da5-a6e3-2a3d8b873409-size-chart-fe16d3fe76cd.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "ccfcea2b-de55-4a0e-ba00-e13258062551",
+      "sample": 1921,
+      "name": "Kısa Kol Baskılı T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ccfcea2b-de55-4a0e-ba00-e13258062551-front-184b5561f76f.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
