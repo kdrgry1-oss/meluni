@@ -213,10 +213,16 @@ async def main(payload_file, assets_root, result_file):
                         allow_new_legacy=(p.get('allow_verified_legacy_auto_chart_without_existing_ai_asset') is True and
                                           p.get('replace_existing_size_chart') is None and
                                           not (doc.get('ai_images_published_assets') or {}).get('size_chart'))
-                        if ((p.get('replace_existing_size_chart') is None and not allow_new_legacy) or
+                        allow_auto_replacement=(p.get('replace_verified_legacy_auto_chart_with_new_chart') is True and
+                                                'size_chart' in urls and len(legacy_records)==1 and
+                                                p.get('replace_existing_size_chart') is None and
+                                                all(isinstance(x,dict) and x.get('is_size_table') is True for x in legacy_records))
+                        if ((p.get('replace_existing_size_chart') is None and not allow_new_legacy and not allow_auto_replacement) or
                             len(legacy_records)!=len({canon(x) for x in legacy_records}) or
                             not all(isinstance(x,dict) and x.get('is_size_table') is True and
-                                    '-olcu-oto-' in str(x.get('url','')) and x.get('url') not in previous_urls and
+                                    '-olcu-oto-' in str(x.get('url','')) and
+                                    (x.get('url') not in previous_urls or
+                                     (allow_auto_replacement and (doc.get('ai_images_published_assets') or {}).get('size_chart')==x.get('url'))) and
                                     x in old for x in legacy_records)):
                             raise RuntimeError(f'invalid legacy size chart records: {pid}')
                         new=[x for x in new if x not in legacy_records]

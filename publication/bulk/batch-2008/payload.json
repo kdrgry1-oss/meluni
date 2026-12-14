@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2008",
+  "created_at": "2026-12-14T11:24:07.731507+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "eab280a3-f6df-41e9-9383-9ab544370e43",
+      "name": "14 Şubat Tişört Sevgililer Günü İçin Özel Tasarım Love Baskılı T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29943c245026a29943c24504.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "eab280a3-f6df-41e9-9383-9ab544370e43/front.jpg",
+          "sha256": "ceabe4681203a010179ddbf6e3c90ad7ca4fd10dfa5679b5ed950df1cf5e11c6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eab280a3-f6df-41e9-9383-9ab544370e43/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-eab280a3-f6df-41e9-9383-9ab544370e43/qa.json",
+          "sample": 2008
+        }
+      },
+      "sample": 2008
+    },
+    {
+      "product_id": "f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f",
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 59,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c34f96694a0a47453fd8.jpeg",
+        "https://modayakamoz.com/orj/ec1a0ea6ce209906d2c1.jpeg",
+        "https://modayakamoz.com/orj/608f40dfd70bcc28d3fa.jpeg",
+        "https://modayakamoz.com/orj/521b44117a5ce177f3f5.jpeg",
+        "https://modayakamoz.com/orj/dabbab09dcc9f90648b6.jpeg",
+        {
+          "id": "6f0df507-0d2b-4bcf-b0bd-d867b7a12889",
+          "url": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-olcu-oto-50772186.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:24:50.728509+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/front.jpg",
+          "sha256": "e901cc4931f5840522ae1a4f03edbbd7d72bf66f3ea7e33a797b7a602a4ae732",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/qa.json",
+          "sample": 2008
+        },
+        "back": {
+          "file": "f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/back.jpg",
+          "sha256": "a202df899c0f5dc4640c7fa80df2dc1915d116ff432eac7e7e245c283709b870",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/qa.json",
+          "sample": 2008
+        },
+        "fashion_model": {
+          "file": "f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/model.jpg",
+          "sha256": "bdbf5d5a52eea785e0d1393999218da557b55bedaf2893e12cb3f8a8f83b6c94",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/qa.json",
+          "sample": 2008
+        },
+        "size_chart": {
+          "file": "f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/size-chart.jpg",
+          "sha256": "4a20c995ee205406681a4325e96b5d0c3955d7a256d0a79203ac27bb2979b699",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f/qa.json",
+          "sample": 2008
+        }
+      },
+      "sample": 2008,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "6f0df507-0d2b-4bcf-b0bd-d867b7a12889",
+          "url": "https://cdn.meluni.com.tr/ai-products/471dc68f-183c-45ca-8fe1-8c72e7e673b0-olcu-oto-50772186.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-23T05:24:50.728509+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
