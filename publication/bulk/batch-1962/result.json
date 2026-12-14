@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1962",
+  "published_at_utc": "2026-12-14T08:05:19.917738+00:00",
+  "products": [
+    {
+      "product_id": "6c788889-45cb-48fa-a74c-5dd4f75e932d",
+      "sample": 1962,
+      "name": "Uzun Kollu Yuvarlak Yakalı Tül Detaylı Krep Ikili Takım",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/6c788889-45cb-48fa-a74c-5dd4f75e932d-size-chart-57b240292e6e.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "35e2e415-da45-4926-8178-6030b821f6eb",
+      "sample": 1962,
+      "name": "Minimal Gülümseyen Yüz Baskılı Tişört Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/35e2e415-da45-4926-8178-6030b821f6eb-front-3acf9fdc7258.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
