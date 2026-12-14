@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1975",
+  "published_at_utc": "2026-12-14T08:43:16.700785+00:00",
+  "products": [
+    {
+      "product_id": "f15df14f-3da5-48ae-9bf3-68bd13df2856",
+      "sample": 1975,
+      "name": "Metallica İki İplik Kapüşonlu Ön ve Baskılı Hoodie",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f15df14f-3da5-48ae-9bf3-68bd13df2856-front-5dea731a6295.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f15df14f-3da5-48ae-9bf3-68bd13df2856-back-3e74e73b092b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f15df14f-3da5-48ae-9bf3-68bd13df2856-model-3c126e457834.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "1995a72c-b4e0-43a7-957a-a2328dcb6a10",
+      "sample": 1975,
+      "name": "Fitilli Sıfır Yaka Slim Fit Baskılı Spor Atlet",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1995a72c-b4e0-43a7-957a-a2328dcb6a10-front-872c443ba720.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/1995a72c-b4e0-43a7-957a-a2328dcb6a10-back-37ac009db168.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/1995a72c-b4e0-43a7-957a-a2328dcb6a10-model-f2ee4ac95736.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
