@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2091",
+  "created_at": "2026-12-14T23:29:51.963748+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "1446601e-472d-4ec5-afbe-2fb46cf2cb7b",
+      "name": "Kolsuz Yakalı Önden Tek Düğmeli Atlas Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 102,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/1446601e-472d-4ec5-afbe-2fb46cf2cb7b/30480fd8f0572b20.jpg",
+        "https://modayakamoz.com/orj/0c1cb999b50dfeb9bffe.jpeg",
+        "https://modayakamoz.com/orj/de5dc4f28da6b090cbac.jpeg",
+        "https://modayakamoz.com/orj/dceab57c911c779c3791.jpeg",
+        "https://modayakamoz.com/orj/600e8162cec30ffb9d14.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/1446601e-472d-4ec5-afbe-2fb46cf2cb7b/bf545e574a43c4d5.jpg",
+        {
+          "id": "ad1c10c8-fca1-4fff-96a5-3b34238a021e",
+          "url": "https://cdn.meluni.com.tr/ai-products/01f12bf5-6971-4aa1-9d53-b0f08f5c42f3-olcu-oto-9afbb8a9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:25:39.446644+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "1446601e-472d-4ec5-afbe-2fb46cf2cb7b/size-chart.jpg",
+          "sha256": "2d302fd941c8037b0e58e53670347868d9fda980a0b41d5ecae5629c853a5bbb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1446601e-472d-4ec5-afbe-2fb46cf2cb7b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1446601e-472d-4ec5-afbe-2fb46cf2cb7b/qa.json",
+          "sample": 2091
+        }
+      },
+      "sample": 2091,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/600e8162cec30ffb9d14.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "ad1c10c8-fca1-4fff-96a5-3b34238a021e",
+          "url": "https://cdn.meluni.com.tr/ai-products/01f12bf5-6971-4aa1-9d53-b0f08f5c42f3-olcu-oto-9afbb8a9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:25:39.446644+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
