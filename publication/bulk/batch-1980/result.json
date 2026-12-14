@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1980",
+  "published_at_utc": "2026-12-14T09:02:15.963026+00:00",
+  "products": [
+    {
+      "product_id": "880e5d95-89ee-4571-8dc1-3842fa329175",
+      "sample": 1980,
+      "name": "Motosiklet Baskılı Tişört Bisiklet Yaka Kısa Kol T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/880e5d95-89ee-4571-8dc1-3842fa329175-front-b768549cd4f6.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "73848f89-611f-4b30-8601-e860975d415f",
+      "sample": 1980,
+      "name": "3’lü Kolsuz Seti Yazlık Bisiklet Yakalı Sporcu Atlet",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/73848f89-611f-4b30-8601-e860975d415f-front-7d02fc6130b0.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/73848f89-611f-4b30-8601-e860975d415f-model-e6e8914e2023.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
