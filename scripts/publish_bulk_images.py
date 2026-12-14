@@ -192,7 +192,12 @@ async def main(payload_file, assets_root, result_file):
             previous=doc.get('ai_images_published_assets') or {}
             incoming=set(views)
             preserved_garment=None
-            if (incoming=={'fashion_model'} and p.get('preserve_leading_existing_count')==1 and
+            if (incoming=={'back'} and p.get('preserve_leading_existing_count')==1 and
+                old and isinstance(old[0],str) and
+                old[0].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-front-') and
+                previous.get('front') in (None,old[0])):
+                preserved_garment='front'
+            elif (incoming=={'fashion_model'} and p.get('preserve_leading_existing_count')==1 and
                 old and previous.get('front')==old[0]):
                 preserved_garment='front'
             elif (incoming=={'fashion_model'} and p.get('preserve_leading_existing_count')==2 and
@@ -320,7 +325,7 @@ async def main(payload_file, assets_root, result_file):
                         new=[urls[v] for v in ('front','back','fashion_model')]+old[3:]
                     elif prefix_count:
                         incoming={v for v in VIEWS if v in urls}
-                        if prefix_count not in (1,2) or incoming not in ({'fashion_model'},{'back','fashion_model'},{'back','fashion_model_back'},{'fashion_model','size_chart'}) or (incoming=={'back','fashion_model_back'} and prefix_count!=1) or (incoming=={'fashion_model','size_chart'} and (prefix_count!=2 or existing_front_back is None)) or len(old)<prefix_count or not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/') for x in old[:prefix_count]):
+                        if prefix_count not in (1,2) or incoming not in ({'back'},{'fashion_model'},{'back','fashion_model'},{'back','fashion_model_back'},{'fashion_model','size_chart'}) or (incoming=={'back'} and prefix_count!=1) or (incoming=={'back','fashion_model_back'} and prefix_count!=1) or (incoming=={'fashion_model','size_chart'} and (prefix_count!=2 or existing_front_back is None)) or len(old)<prefix_count or not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/') for x in old[:prefix_count]):
                             raise RuntimeError(f'invalid preserved gallery prefix: {pid}')
                         new=old[:prefix_count]+[urls[v] for v in VIEWS if v in urls]+old[prefix_count:]
                     else:
