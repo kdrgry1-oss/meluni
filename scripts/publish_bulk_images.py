@@ -253,7 +253,9 @@ async def main(payload_file, assets_root, result_file):
                 not isinstance(existing_front_back,dict) or
                 set(existing_front_back)!={'front','back'} or
                 len(old)<2 or old[:2]!=[existing_front_back['front'],existing_front_back['back']] or
-                not all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/uploads/') for x in old[:2]) or
+                not ((all(isinstance(x,str) and x.startswith('https://cdn.meluni.com.tr/uploads/') for x in old[:2])) or
+                     (isinstance(old[0],str) and old[0].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-front-') and
+                      isinstance(old[1],str) and old[1].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-back-'))) or
                 set(previous)-{'front','back','size_chart'} or
                 previous.get('front') not in (None,old[0]) or
                 previous.get('back') not in (None,old[1]) or

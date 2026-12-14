@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2054",
+  "created_at": "2026-12-14T19:45:42.774177+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34",
+      "name": "Uzun Kollu Arma Detaylı Iki Iplik Viskon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 88,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34-front-3d5d8adca022.jpg",
+        "https://cdn.meluni.com.tr/ai-products/3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34-back-ef7111e46bf8.jpg",
+        "https://modayakamoz.com/orj/74b5ac51bfaf0992087d.jpeg",
+        "https://modayakamoz.com/orj/4dacc4403dc9776d6995.jpeg",
+        "https://modayakamoz.com/orj/38ea45f0b61263e5fffd.jpeg",
+        "https://modayakamoz.com/orj/a4edfd1a65ea6a537809.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a4edfd1a65ea6a537809.jpeg"
+      ],
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_front_back_for_model_and_chart": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34-front-3d5d8adca022.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34-back-ef7111e46bf8.jpg"
+      },
+      "assets": {
+        "fashion_model": {
+          "file": "3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34/model.jpg",
+          "sha256": "23d050b4a5e2145773af5af8174d93442c2fc92e53824e1f39f467ec53d13a67",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34/qa.json",
+          "sample": 2054
+        },
+        "size_chart": {
+          "file": "3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34/size-chart.jpg",
+          "sha256": "42a2beb53045084cea19401a7abd10618ac3fde960829e8a7d382a0245b3ad60",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c1ada33-ed2d-4cc1-b8c3-3d51bfbd4c34/qa.json",
+          "sample": 2054
+        }
+      },
+      "sample": 2054
+    }
+  ]
+}
