@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1877",
+  "created_at": "2026-12-14T03:14:20.087637+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9d0be88a-4414-4c97-8baf-e8b0d47af9fd",
+      "name": "Fermuarlı Triko Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 978,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY693a9bda59aeb693a9bda59aee.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "9d0be88a-4414-4c97-8baf-e8b0d47af9fd/front.jpg",
+          "sha256": "07f840af2943bd1b17dda1457313c93446302175cbb88a6b02ee5cd0224bc320",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d0be88a-4414-4c97-8baf-e8b0d47af9fd/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d0be88a-4414-4c97-8baf-e8b0d47af9fd/qa.json",
+          "sample": 1877
+        },
+        "fashion_model": {
+          "file": "9d0be88a-4414-4c97-8baf-e8b0d47af9fd/model.jpg",
+          "sha256": "68fea50d58ec5b3ce0e9728b1634f6ca23fc8b1a8712fa91a3740b53df230c32",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d0be88a-4414-4c97-8baf-e8b0d47af9fd/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d0be88a-4414-4c97-8baf-e8b0d47af9fd/qa.json",
+          "sample": 1877
+        }
+      },
+      "sample": 1877
+    }
+  ]
+}
