@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2044",
+  "created_at": "2026-12-14T17:45:46.960821+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "2cab5e6b-9266-434e-a315-c2117bc7977c",
+      "name": "Uzun Kollu V Yakalı Kilos Midi Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194921-1-1e92b9ab8fed.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194921-32bca538835cde90.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194921-008715e386e1b949.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194921-c30d2ae5369c4ecb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194921-9fa4c7b911b0936e.jpg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194921-9fa4c7b911b0936e.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "2cab5e6b-9266-434e-a315-c2117bc7977c/front.jpg",
+          "sha256": "40f073582679d2daae61e19cb91c35505fad00068178bcec34f242453a3f33a0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/qa.json",
+          "sample": 2044
+        },
+        "back": {
+          "file": "2cab5e6b-9266-434e-a315-c2117bc7977c/back.jpg",
+          "sha256": "d894ac1c1418e52b921c6ff537375817f73665f569f4fa47b1f893bbaf776b33",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/qa.json",
+          "sample": 2044
+        },
+        "model": {
+          "file": "2cab5e6b-9266-434e-a315-c2117bc7977c/model.jpg",
+          "sha256": "43f966e57133921cbe1e36e2ac6c00bd5b40d34d43579df7bd60bde7913e6291",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/qa.json",
+          "sample": 2044
+        },
+        "size_chart": {
+          "file": "2cab5e6b-9266-434e-a315-c2117bc7977c/size-chart.jpg",
+          "sha256": "11c9f86fa49d3d35f96b87b3717801af0e2d267d89b7c7165f001b890f9d0f36",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cab5e6b-9266-434e-a315-c2117bc7977c/qa.json",
+          "sample": 2044
+        }
+      },
+      "sample": 2044
+    }
+  ]
+}
