@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1845",
+  "published_at_utc": "2026-12-14T00:56:22.704877+00:00",
+  "products": [
+    {
+      "product_id": "f81b3e92-1c0b-4faa-ac7d-6c39676392f8",
+      "sample": 1845,
+      "name": "Şifon Kumaş Astalı Kloş Kruvaze Yaka Midi Boy Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f81b3e92-1c0b-4faa-ac7d-6c39676392f8-front-e780dd14b38a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f81b3e92-1c0b-4faa-ac7d-6c39676392f8-model-df63a7f00174.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "c2b82832-98f5-4de6-80dc-121f861e289b",
+      "sample": 1845,
+      "name": "Uzun Kollu Yakalı Düğmeli Leopar Desenli Modal Gömlek Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c2b82832-98f5-4de6-80dc-121f861e289b-front-9bba658b2f01.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/c2b82832-98f5-4de6-80dc-121f861e289b-back-f63ee26c4a3a.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/c2b82832-98f5-4de6-80dc-121f861e289b-size-chart-23d124c7fcc0.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "befef524-80d7-4698-aae6-80a409bb56f6",
+      "sample": 1845,
+      "name": "Uzun Kollu Onden Fermuarlu Pulpayet Işlemeli Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/befef524-80d7-4698-aae6-80a409bb56f6-front-8bb1c371eebc.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/befef524-80d7-4698-aae6-80a409bb56f6-back-806ca59e0474.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/befef524-80d7-4698-aae6-80a409bb56f6-model-16d0c1dbfd67.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/befef524-80d7-4698-aae6-80a409bb56f6-size-chart-735098a2303d.jpg"
+      },
+      "gallery_image_count": 12
+    }
+  ],
+  "skipped": []
+}
