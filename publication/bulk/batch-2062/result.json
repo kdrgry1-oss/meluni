@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2062",
+  "published_at_utc": "2026-12-14T20:44:19.730395+00:00",
+  "products": [
+    {
+      "product_id": "a1e61e35-0396-4468-a70e-1132a6fbaf14",
+      "sample": 2062,
+      "name": "Yüksek Bel Düğmeli Desenli Dalgıç Tayt",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/a1e61e35-0396-4468-a70e-1132a6fbaf14-size-chart-23967554c51d.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "81672e18-ae8c-4727-b8df-40271dd4864d",
+      "sample": 2062,
+      "name": "Yüksek Bel Düğmeli Desenli Dalgıç Tayt",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/81672e18-ae8c-4727-b8df-40271dd4864d-size-chart-23967554c51d.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "6c8671ed-790b-4d45-b49d-18e24a447ff8",
+      "sample": 2062,
+      "name": "Modanna Yaka Sırttan V Yakalı Beli Lastikli Viskon 2 Iplik Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/6c8671ed-790b-4d45-b49d-18e24a447ff8-front-c3b2bf506811.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/6c8671ed-790b-4d45-b49d-18e24a447ff8-back-3317d78692de.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/6c8671ed-790b-4d45-b49d-18e24a447ff8-model-5cc66453f601.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
