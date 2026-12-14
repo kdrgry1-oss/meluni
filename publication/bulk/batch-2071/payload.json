@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2071",
+  "created_at": "2026-12-14T22:00:45.503579+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "958015a8-f228-4e31-91ea-7cd491651ff2",
+      "name": "Askılı V Yakalı Dantel Süprem Mini Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 191,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f6f8dfe0abaed6259437.jpeg",
+        "https://modayakamoz.com/orj/b6624ff4030d3f52baf3.jpeg",
+        "https://modayakamoz.com/orj/0f87404ec68304833149.jpeg",
+        "https://modayakamoz.com/orj/1ce7708f1f8ab7738c72.jpeg",
+        "https://modayakamoz.com/orj/6ec7d30602bed3b79ef8.jpeg",
+        {
+          "id": "00e18669-4ade-45ed-a132-9e1f9b8efb18",
+          "url": "https://cdn.meluni.com.tr/ai-products/08db6aa5-d775-4c5d-bc78-5f74c121b077-olcu-oto-334f82e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:21:41.422655+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "958015a8-f228-4e31-91ea-7cd491651ff2/size-chart.jpg",
+          "sha256": "458f236c4963a47ff763acbc30e891c4cd85c301a9dc6ae6f90ed654b195cf82",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958015a8-f228-4e31-91ea-7cd491651ff2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-958015a8-f228-4e31-91ea-7cd491651ff2/qa.json",
+          "sample": 2071
+        }
+      },
+      "sample": 2071,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/6ec7d30602bed3b79ef8.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "00e18669-4ade-45ed-a132-9e1f9b8efb18",
+          "url": "https://cdn.meluni.com.tr/ai-products/08db6aa5-d775-4c5d-bc78-5f74c121b077-olcu-oto-334f82e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:21:41.422655+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "f2424cc2-cec4-4648-a4cf-b690be46b9ad",
+      "name": "Kısa Kollu V Yakalı Bluz ve Short Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 178,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/f2424cc2-cec4-4648-a4cf-b690be46b9ad/1694921e79725544.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/f2424cc2-cec4-4648-a4cf-b690be46b9ad/278ed9b490f3c7a3.jpg",
+        "https://cdn.meluni.com.tr/products/f2424cc2-cec4-4648-a4cf-b690be46b9ad/f2424cc2-cec4-4648-a4cf-b690be46b9ad-hd0-6f1a057c.jpg",
+        "https://cdn.meluni.com.tr/products/f2424cc2-cec4-4648-a4cf-b690be46b9ad/f2424cc2-cec4-4648-a4cf-b690be46b9ad-hd1-11d7ba1b.jpg",
+        "https://cdn.meluni.com.tr/products/f2424cc2-cec4-4648-a4cf-b690be46b9ad/f2424cc2-cec4-4648-a4cf-b690be46b9ad-hd2-6c732ca0.jpg",
+        "https://cdn.meluni.com.tr/products/f2424cc2-cec4-4648-a4cf-b690be46b9ad/f2424cc2-cec4-4648-a4cf-b690be46b9ad-hd3-37c7ef13.jpg",
+        "https://cdn.meluni.com.tr/products/f2424cc2-cec4-4648-a4cf-b690be46b9ad/f2424cc2-cec4-4648-a4cf-b690be46b9ad-hd4-330df71e.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/f2424cc2-cec4-4648-a4cf-b690be46b9ad/b470e38fb4f913ee.jpg",
+        {
+          "id": "e9a639a3-c101-408e-bb1d-59b9c315aefc",
+          "url": "https://cdn.meluni.com.tr/ai-products/e480ca37-c2cf-4bc5-9c84-ad2c8a7998f2-olcu-oto-fa9359e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:30:17.336548+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "f2424cc2-cec4-4648-a4cf-b690be46b9ad/size-chart.jpg",
+          "sha256": "9cf045bda74231fedf264b69793ec7f50ee5883089defebd576c138b76f10262",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f2424cc2-cec4-4648-a4cf-b690be46b9ad/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f2424cc2-cec4-4648-a4cf-b690be46b9ad/qa-size-chart-turkish-20261215.json",
+          "sample": 2071
+        }
+      },
+      "sample": 2071,
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/products/f2424cc2-cec4-4648-a4cf-b690be46b9ad/f2424cc2-cec4-4648-a4cf-b690be46b9ad-hd4-330df71e.jpg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "e9a639a3-c101-408e-bb1d-59b9c315aefc",
+          "url": "https://cdn.meluni.com.tr/ai-products/e480ca37-c2cf-4bc5-9c84-ad2c8a7998f2-olcu-oto-fa9359e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:30:17.336548+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "71715429-62fb-4eb2-8ca5-6b1924160546",
+      "name": "Yüksek Bel Parlak Deri Tayt",
+      "active_at_poll": true,
+      "stock_at_poll": 33,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/71715429-62fb-4eb2-8ca5-6b1924160546-front-5ce5ac4039ba.jpg",
+        "https://cdn.meluni.com.tr/ai-products/71715429-62fb-4eb2-8ca5-6b1924160546-back-08e2e4a686de.jpg",
+        "https://cdn.meluni.com.tr/ai-products/71715429-62fb-4eb2-8ca5-6b1924160546-model-d9b1b2697ba8.jpg",
+        "https://modayakamoz.com/orj/janes-194525-1-6338706c8526.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194525-db18c4816afb84d2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194525-60fc5d4788486782.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194525-1095bec955567bd2.jpg",
+        {
+          "id": "0df930d4-583c-53e5-a380-43f219bcf11d",
+          "url": "https://cdn.meluni.com.tr/ai-products/71715429-62fb-4eb2-8ca5-6b1924160546-size-chart-ed8d2a08f0a1.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T12:57:21.469927+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "71715429-62fb-4eb2-8ca5-6b1924160546/size-chart.jpg",
+          "sha256": "43c5df9d9f4fc545a6e21e8edc49afbe8fc9fce9d27fefbf6883593fce9af84f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/size-chart-tr-v2-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-71715429-62fb-4eb2-8ca5-6b1924160546/size-chart-tr-v2-qa.json",
+          "sample": 2071
+        }
+      },
+      "sample": 2071,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194525-1095bec955567bd2.jpg"
+      ],
+      "replace_verified_live_chart_record": {
+        "id": "0df930d4-583c-53e5-a380-43f219bcf11d",
+        "url": "https://cdn.meluni.com.tr/ai-products/71715429-62fb-4eb2-8ca5-6b1924160546-size-chart-ed8d2a08f0a1.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-03T12:57:21.469927+00:00"
+      }
+    }
+  ]
+}
