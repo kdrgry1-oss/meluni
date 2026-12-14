@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1975",
+  "created_at": "2026-12-14T08:41:18.459488+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f15df14f-3da5-48ae-9bf3-68bd13df2856",
+      "name": "Metallica İki İplik Kapüşonlu Ön ve Baskılı Hoodie",
+      "active_at_poll": true,
+      "stock_at_poll": 300,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY689e52a38f9d6689e52a38f9d9.png",
+        "https://modayakamoz.com/orj/TY689e52a4cb790689e52a4cb792.png",
+        "https://modayakamoz.com/orj/TY689e52a5ccf07689e52a5ccf0a.png",
+        "https://modayakamoz.com/orj/TY689e52a6d69e6689e52a6d69ea.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f15df14f-3da5-48ae-9bf3-68bd13df2856/front.jpg",
+          "sha256": "5dea731a62951e6a89102232cbd2eaf545646844029499f607144cd9f7aab033",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f15df14f-3da5-48ae-9bf3-68bd13df2856/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f15df14f-3da5-48ae-9bf3-68bd13df2856/qa.json",
+          "sample": 1975
+        },
+        "back": {
+          "file": "f15df14f-3da5-48ae-9bf3-68bd13df2856/back.jpg",
+          "sha256": "3e74e73b092b02c988ee2649ffe8750f825e84d21bfa44fa9432a5baf0d4fa89",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f15df14f-3da5-48ae-9bf3-68bd13df2856/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f15df14f-3da5-48ae-9bf3-68bd13df2856/qa.json",
+          "sample": 1975
+        },
+        "fashion_model": {
+          "file": "f15df14f-3da5-48ae-9bf3-68bd13df2856/model.jpg",
+          "sha256": "3c126e457834ba62d36bfe484c9eed8f83aa22120e4d1c0e18389545b35f2dbd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f15df14f-3da5-48ae-9bf3-68bd13df2856/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f15df14f-3da5-48ae-9bf3-68bd13df2856/qa.json",
+          "sample": 1975
+        }
+      },
+      "sample": 1975
+    },
+    {
+      "product_id": "1995a72c-b4e0-43a7-957a-a2328dcb6a10",
+      "name": "Fitilli Sıfır Yaka Slim Fit Baskılı Spor Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 582,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY698457eda7a7e698457eda7a80.webp",
+        "https://modayakamoz.com/orj/TY698457ef0820c698457ef0820f.webp",
+        "https://modayakamoz.com/orj/TY698457f02bfb1698457f02bfb4.webp",
+        "https://modayakamoz.com/orj/TY698457f1b7a55698457f1b7a57.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "1995a72c-b4e0-43a7-957a-a2328dcb6a10/front.jpg",
+          "sha256": "872c443ba7208bd6dccddb38f300da03b5dd82ef00674ba4f22388b264c76a03",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1995a72c-b4e0-43a7-957a-a2328dcb6a10/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1995a72c-b4e0-43a7-957a-a2328dcb6a10/qa.json",
+          "sample": 1975
+        },
+        "back": {
+          "file": "1995a72c-b4e0-43a7-957a-a2328dcb6a10/back.jpg",
+          "sha256": "37ac009db16821c77e7c915164744686709bee631861d1cd6ff3f1a4be557477",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1995a72c-b4e0-43a7-957a-a2328dcb6a10/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1995a72c-b4e0-43a7-957a-a2328dcb6a10/qa.json",
+          "sample": 1975
+        },
+        "fashion_model": {
+          "file": "1995a72c-b4e0-43a7-957a-a2328dcb6a10/model.jpg",
+          "sha256": "f2ee4ac95736ca72f905fe50afe940259bcb1bda76c7cbade1a7115998e59319",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1995a72c-b4e0-43a7-957a-a2328dcb6a10/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-1995a72c-b4e0-43a7-957a-a2328dcb6a10/qa.json",
+          "sample": 1975
+        }
+      },
+      "sample": 1975
+    }
+  ]
+}
