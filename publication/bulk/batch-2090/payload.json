@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2090",
+  "created_at": "2026-12-14T23:25:31.755107+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e14fc8c7-4d44-4bc1-abed-8252bb49c9d8",
+      "name": "Kolsuz Yakalı Önden Tek Düğmeli Atlas Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 32,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/e14fc8c7-4d44-4bc1-abed-8252bb49c9d8/41028f83e8685511.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/e14fc8c7-4d44-4bc1-abed-8252bb49c9d8/e647ab0e52451b54.jpg",
+        "https://modayakamoz.com/orj/961e79d9fb29a0e685fe.jpeg",
+        "https://modayakamoz.com/orj/2eb954a5717b40a2be9d.jpeg",
+        "https://modayakamoz.com/orj/0b0103af91d831d4d06c.jpeg",
+        "https://modayakamoz.com/orj/a0e4d2df9f775ace0d55.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/e14fc8c7-4d44-4bc1-abed-8252bb49c9d8/bf545e574a43c4d5.jpg",
+        {
+          "id": "9538005a-0b0a-4af6-988a-77a4ec8f0205",
+          "url": "https://cdn.meluni.com.tr/ai-products/01f12bf5-6971-4aa1-9d53-b0f08f5c42f3-olcu-oto-9afbb8a9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:25:39.532099+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "e14fc8c7-4d44-4bc1-abed-8252bb49c9d8/size-chart.jpg",
+          "sha256": "2d302fd941c8037b0e58e53670347868d9fda980a0b41d5ecae5629c853a5bbb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e14fc8c7-4d44-4bc1-abed-8252bb49c9d8/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e14fc8c7-4d44-4bc1-abed-8252bb49c9d8/qa.json",
+          "sample": 2090
+        }
+      },
+      "sample": 2090,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "9538005a-0b0a-4af6-988a-77a4ec8f0205",
+          "url": "https://cdn.meluni.com.tr/ai-products/01f12bf5-6971-4aa1-9d53-b0f08f5c42f3-olcu-oto-9afbb8a9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:25:39.532099+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a0e4d2df9f775ace0d55.jpeg"
+      ]
+    },
+    {
+      "product_id": "3125f33e-c690-4ca3-9c1d-061ed51c2401",
+      "name": "Kısa Kollu Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 71,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/3125f33e-c690-4ca3-9c1d-061ed51c2401-front-e083e8c44621.jpg",
+        "https://cdn.meluni.com.tr/products/3125f33e-c690-4ca3-9c1d-061ed51c2401/3125f33e-c690-4ca3-9c1d-061ed51c2401-hd0-0f686e8e.jpg",
+        "https://cdn.meluni.com.tr/products/3125f33e-c690-4ca3-9c1d-061ed51c2401/3125f33e-c690-4ca3-9c1d-061ed51c2401-hd1-ce2310b5.jpg",
+        "https://cdn.meluni.com.tr/products/3125f33e-c690-4ca3-9c1d-061ed51c2401/3125f33e-c690-4ca3-9c1d-061ed51c2401-hd2-6925e18a.jpg",
+        "https://modayakamoz.com/orj/db966f21bccbf203736f.jpeg",
+        "https://cdn.meluni.com.tr/products/3125f33e-c690-4ca3-9c1d-061ed51c2401/3125f33e-c690-4ca3-9c1d-061ed51c2401-hd4-7164582e.jpg",
+        {
+          "id": "ff2b57c8-f9c3-49c1-8822-4cb521a8a872",
+          "url": "https://cdn.meluni.com.tr/ai-products/3125f33e-c690-4ca3-9c1d-061ed51c2401-olcu-oto-8fd1eb16.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:30:51.490685+00:00"
+        }
+      ],
+      "assets": {
+        "back": {
+          "file": "3125f33e-c690-4ca3-9c1d-061ed51c2401/back.jpg",
+          "sha256": "36794468077d8b87b125f49c4ac3102b14e57efa7ac0a0b572e8a913309887ce",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3125f33e-c690-4ca3-9c1d-061ed51c2401/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3125f33e-c690-4ca3-9c1d-061ed51c2401/qa.json",
+          "sample": 2090
+        },
+        "fashion_model": {
+          "file": "3125f33e-c690-4ca3-9c1d-061ed51c2401/model.jpg",
+          "sha256": "433f6af26fe9422bf1cf2eb14b44fa5fa75779301a1e981db1c820cb0eb85e17",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3125f33e-c690-4ca3-9c1d-061ed51c2401/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3125f33e-c690-4ca3-9c1d-061ed51c2401/qa.json",
+          "sample": 2090
+        },
+        "size_chart": {
+          "file": "3125f33e-c690-4ca3-9c1d-061ed51c2401/size-chart.jpg",
+          "sha256": "b9b3b9b6ed77270c50546f82b0a0f6bf0102494238ec6606da0f1ec80aa51452",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3125f33e-c690-4ca3-9c1d-061ed51c2401/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3125f33e-c690-4ca3-9c1d-061ed51c2401/qa.json",
+          "sample": 2090
+        }
+      },
+      "sample": 2090,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "ff2b57c8-f9c3-49c1-8822-4cb521a8a872",
+          "url": "https://cdn.meluni.com.tr/ai-products/3125f33e-c690-4ca3-9c1d-061ed51c2401-olcu-oto-8fd1eb16.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:30:51.490685+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
