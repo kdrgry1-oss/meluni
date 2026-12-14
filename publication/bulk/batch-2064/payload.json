@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2064",
+  "created_at": "2026-12-14T20:53:40.989457+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "30f5714e-3dbc-4ecc-9aaf-de421376a129",
+      "name": "Yarım Fermuarlı Selanik Örgü Dik Yaka Pamuklu Dokuma Oversize Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 4985,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6aee1176d315c6aee1176d315f.webp",
+        "https://modayakamoz.com/orj/TY6aee1177cc49c6aee1177cc49e.webp",
+        "https://modayakamoz.com/orj/TY6aee1178ca4bd6aee1178ca4c9.webp",
+        "https://modayakamoz.com/orj/TY6aee1179c5c7f6aee1179c5c82.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "30f5714e-3dbc-4ecc-9aaf-de421376a129/front.jpg",
+          "sha256": "85535e1ce90f883f204bf6dd3800f70bfe22622fb648adc0d3fca7825fb2c8a5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30f5714e-3dbc-4ecc-9aaf-de421376a129/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30f5714e-3dbc-4ecc-9aaf-de421376a129/source-and-qa-audit.json",
+          "sample": 2064
+        },
+        "back": {
+          "file": "30f5714e-3dbc-4ecc-9aaf-de421376a129/back.jpg",
+          "sha256": "bf92c08bbaabb5fcdf205274aca8dac25ea250e717206d09d048e59fdfd2ab40",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30f5714e-3dbc-4ecc-9aaf-de421376a129/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30f5714e-3dbc-4ecc-9aaf-de421376a129/source-and-qa-audit.json",
+          "sample": 2064
+        },
+        "fashion_model": {
+          "file": "30f5714e-3dbc-4ecc-9aaf-de421376a129/model.jpg",
+          "sha256": "158e112aef35c4c0577eb0d674c387c5ed276c80d524e8c29e19b6d978c541a3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30f5714e-3dbc-4ecc-9aaf-de421376a129/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30f5714e-3dbc-4ecc-9aaf-de421376a129/source-and-qa-audit.json",
+          "sample": 2064
+        }
+      },
+      "sample": 2064
+    }
+  ]
+}
