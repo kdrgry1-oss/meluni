@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1866",
+  "created_at": "2026-12-14T02:18:46.512387+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "96df47b6-b992-4703-a5a1-1c9b0fefca06",
+      "name": "3’lü Kolsuz Seti Yazlık Bisiklet Yaka Sporcu Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 4947,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a0df290166676a0df29016669.webp",
+        "https://modayakamoz.com/orj/TY6a0df29198d626a0df29198d66.webp",
+        "https://modayakamoz.com/orj/TY6a0df292a21966a0df292a219a.webp",
+        "https://modayakamoz.com/orj/TY6a0df293d4ce36a0df293d4ce6.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "96df47b6-b992-4703-a5a1-1c9b0fefca06/front.jpg",
+          "sha256": "088af553c49a05affd8a54fe769c0821d5ab80d9eb1123d7fe2d214368d3ff48",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-96df47b6-b992-4703-a5a1-1c9b0fefca06/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-96df47b6-b992-4703-a5a1-1c9b0fefca06/qa.json",
+          "sample": 1866
+        },
+        "fashion_model": {
+          "file": "96df47b6-b992-4703-a5a1-1c9b0fefca06/model.jpg",
+          "sha256": "7b0927118426bb3f46b73825155fd048f2e8141d2a302e4c964b9659b999dcc0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-96df47b6-b992-4703-a5a1-1c9b0fefca06/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-96df47b6-b992-4703-a5a1-1c9b0fefca06/qa.json",
+          "sample": 1866
+        }
+      },
+      "sample": 1866
+    },
+    {
+      "product_id": "4ffabe52-47ab-4cc3-aad5-7a4799f7d132",
+      "name": "Dik Yaka Yarım Fermuarlı Çizgili Selanik Örgü Triko Kazak",
+      "active_at_poll": true,
+      "stock_at_poll": 534,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6accf8e1b58046accf8e1b5806.webp",
+        "https://modayakamoz.com/orj/TY6accf8e33f7266accf8e33f727.webp",
+        "https://modayakamoz.com/orj/TY6accf8e4b4fe66accf8e4b4fe8.webp",
+        "https://modayakamoz.com/orj/TY6accf8e6b5c096accf8e6b5c0b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "4ffabe52-47ab-4cc3-aad5-7a4799f7d132/front.jpg",
+          "sha256": "f025b6ad572cbf0e4a27a1f7e36f590490a65702ecd90de7f222700b9b4d89f7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4ffabe52-47ab-4cc3-aad5-7a4799f7d132/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4ffabe52-47ab-4cc3-aad5-7a4799f7d132/qa.json",
+          "sample": 1866
+        },
+        "back": {
+          "file": "4ffabe52-47ab-4cc3-aad5-7a4799f7d132/back.jpg",
+          "sha256": "2db231a63c28a1409cabb010c8cbc9f2f715b58464f18ab97f08d29d1da37a74",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4ffabe52-47ab-4cc3-aad5-7a4799f7d132/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4ffabe52-47ab-4cc3-aad5-7a4799f7d132/qa.json",
+          "sample": 1866
+        }
+      },
+      "sample": 1866
+    }
+  ]
+}
