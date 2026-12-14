@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2020",
+  "created_at": "2026-12-14T12:28:29.657720+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e9f822e9-74aa-4bca-8b6a-5002a7377a5f",
+      "name": "Anneler Günü Hediye Mom Çiçek Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 3996,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29a2c7192c86a29a2c7192ca.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "e9f822e9-74aa-4bca-8b6a-5002a7377a5f/front.jpg",
+          "sha256": "3e1da970fe333a9a94aaefb0329d1a7f407a06c022ef72ef5301fed1713feffc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e9f822e9-74aa-4bca-8b6a-5002a7377a5f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e9f822e9-74aa-4bca-8b6a-5002a7377a5f/qa.json",
+          "sample": 2020
+        },
+        "fashion_model": {
+          "file": "e9f822e9-74aa-4bca-8b6a-5002a7377a5f/model.jpg",
+          "sha256": "d5ef178901584fbecf3fadc7652f5f4fa3d3dd99e01705515dae41e1dfc0b72c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e9f822e9-74aa-4bca-8b6a-5002a7377a5f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e9f822e9-74aa-4bca-8b6a-5002a7377a5f/qa.json",
+          "sample": 2020
+        }
+      },
+      "sample": 2020
+    },
+    {
+      "product_id": "030a944d-9174-42b2-a64d-4095d98bb783",
+      "name": "Omuzlardan Açık Boyundan Geçmelı Askı Detaylı Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 24,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/e4c6c04bbe0933cf5a85.jpeg",
+        "https://modayakamoz.com/orj/e2e1767600fd78403d39.jpeg",
+        "https://modayakamoz.com/orj/e8c9169e8c5f4480aed7.jpeg",
+        {
+          "id": "d146c7f8-5609-46d1-bf6f-1d438f3cfbd9",
+          "url": "https://cdn.meluni.com.tr/ai-products/416cfddc-12ba-46c1-8c0d-25cce8a981cc-olcu-oto-901e897b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:19:23.710721+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "030a944d-9174-42b2-a64d-4095d98bb783/front.jpg",
+          "sha256": "1b124894b44ae83bfc95e51c804a9962fb98d861dde6a0df5be6bd187d80af77",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-030a944d-9174-42b2-a64d-4095d98bb783/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-030a944d-9174-42b2-a64d-4095d98bb783/qa.json",
+          "sample": 2020
+        },
+        "size_chart": {
+          "file": "030a944d-9174-42b2-a64d-4095d98bb783/size-chart.jpg",
+          "sha256": "c0fb13b1e73e6a5349adfc041c75290446792e7d1d088969d7dbbf6e90aa7b95",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-030a944d-9174-42b2-a64d-4095d98bb783/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-030a944d-9174-42b2-a64d-4095d98bb783/qa.json",
+          "sample": 2020
+        }
+      },
+      "sample": 2020,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "d146c7f8-5609-46d1-bf6f-1d438f3cfbd9",
+          "url": "https://cdn.meluni.com.tr/ai-products/416cfddc-12ba-46c1-8c0d-25cce8a981cc-olcu-oto-901e897b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:19:23.710721+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
