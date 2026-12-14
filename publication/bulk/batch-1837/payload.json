@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1837",
+  "created_at": "2026-12-14T00:08:27.146592+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7d1724ac-aab7-4ef8-a5ea-bef1ac976729",
+      "name": "Uzun Kollu Yakalı Yakası, Kol Ağzı Trikoton Uzun Kaşkorse Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 45,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193876-1-1e5bb43a546e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193876-d3170f31773d4ba8.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193876-2e50642fb873ebcb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193876-1e5bb43a546e4aa3.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193876-b2d6d4a9ae9860ca.jpg",
+        "https://modayakamoz.com/orj/janes-extra-193876-9cfeb00d898d6790.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "7d1724ac-aab7-4ef8-a5ea-bef1ac976729/front.jpg",
+          "sha256": "72074585e422e264e004262c317144686c551f08f14840849d6df99464625353",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1724ac-aab7-4ef8-a5ea-bef1ac976729/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1724ac-aab7-4ef8-a5ea-bef1ac976729/qa.json",
+          "sample": 1837
+        }
+      },
+      "sample": 1837
+    },
+    {
+      "product_id": "d0bf9f06-169e-4835-9934-9e09018d16db",
+      "name": "Kısa Kollu Bisiklet Yaka Viskon Krop Bluz ve Uzun Etek Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 29,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/64ec125fd85b929ade06.jpeg",
+        "https://modayakamoz.com/orj/a670d6b2001c91ce6e5a.jpeg",
+        "https://modayakamoz.com/orj/2465e6d98278f2ee85f1.jpeg",
+        "https://modayakamoz.com/orj/dcc7f7973222f537f812.jpeg",
+        "https://modayakamoz.com/orj/915099d69d41c8246a33.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/915099d69d41c8246a33.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "d0bf9f06-169e-4835-9934-9e09018d16db/front.jpg",
+          "sha256": "b6a32647960587173ae9d8415fcddda2f8dc8ec09fb2b8e19b7838dfe734b1e8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0bf9f06-169e-4835-9934-9e09018d16db/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0bf9f06-169e-4835-9934-9e09018d16db/qa.json",
+          "sample": 1837
+        },
+        "fashion_model": {
+          "file": "d0bf9f06-169e-4835-9934-9e09018d16db/model.jpg",
+          "sha256": "3a537b36be8fa62a1e5ac6e9fbb699b49e877873475cfa74558298abab0e6b4f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0bf9f06-169e-4835-9934-9e09018d16db/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0bf9f06-169e-4835-9934-9e09018d16db/qa.json",
+          "sample": 1837
+        },
+        "size_chart": {
+          "file": "d0bf9f06-169e-4835-9934-9e09018d16db/size-chart.jpg",
+          "sha256": "dc57ddbb55471c698cad29f2783c02e33dc799349f40a9bce8eb4d4de7fd9bab",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0bf9f06-169e-4835-9934-9e09018d16db/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d0bf9f06-169e-4835-9934-9e09018d16db/qa.json",
+          "sample": 1837
+        }
+      },
+      "sample": 1837
+    },
+    {
+      "product_id": "f5b80348-36b9-4ba4-8119-b43ffeb4fe9f",
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad8a566867206ad8a56686726.webp",
+        "https://modayakamoz.com/orj/TY6ad8a56780ffb6ad8a56780ffd.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5685f90b6ad8a5685f90c.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5694e0476ad8a5694e049.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f5b80348-36b9-4ba4-8119-b43ffeb4fe9f/front.jpg",
+          "sha256": "c8d6b2a930d6da5fd26bcc4e7c584e7fcadd96cfba1f05e6457937ce5df4e225",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5b80348-36b9-4ba4-8119-b43ffeb4fe9f/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f5b80348-36b9-4ba4-8119-b43ffeb4fe9f/qa.json",
+          "sample": 1837
+        }
+      },
+      "sample": 1837
+    },
+    {
+      "product_id": "3c6e67fe-98d2-4cd1-869c-7328979e8675",
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad8a561929dc6ad8a561929de.webp",
+        "https://modayakamoz.com/orj/TY6ad8a56293deb6ad8a56293def.webp",
+        "https://modayakamoz.com/orj/TY6ad8a563736816ad8a56373684.webp",
+        "https://modayakamoz.com/orj/TY6ad8a5645faa46ad8a5645faa7.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "3c6e67fe-98d2-4cd1-869c-7328979e8675/front.jpg",
+          "sha256": "bcd6522ad34d520e348b79cb451802e1345c329942073bfa542ee5e400b24763",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c6e67fe-98d2-4cd1-869c-7328979e8675/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3c6e67fe-98d2-4cd1-869c-7328979e8675/qa.json",
+          "sample": 1837
+        }
+      },
+      "sample": 1837
+    }
+  ]
+}
