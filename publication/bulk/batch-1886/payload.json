@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1886",
+  "created_at": "2026-12-14T04:04:57.539085+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "19a860bd-d8f3-4251-9727-1a4c345fa4f4",
+      "name": "Kolsuz Bisiklet Yaka Beli Lastikli Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 23,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/3443e45c1fb26c9fbda6.jpeg",
+        "https://modayakamoz.com/orj/ef7aea3a70b5bd074e80.jpeg",
+        "https://modayakamoz.com/orj/26bb1a5a36a1b2402c00.jpeg",
+        "https://modayakamoz.com/orj/f58e9b83f6d04cffa94b.jpeg",
+        "https://modayakamoz.com/orj/f0aad469142d964be126.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/f0aad469142d964be126.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "19a860bd-d8f3-4251-9727-1a4c345fa4f4/front.jpg",
+          "sha256": "df3267b8dfc2e17d5fe6a08bcb9e945954d2a129cd7956d18142732ffc0b8eee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19a860bd-d8f3-4251-9727-1a4c345fa4f4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19a860bd-d8f3-4251-9727-1a4c345fa4f4/qa.json",
+          "sample": 1886
+        },
+        "back": {
+          "file": "19a860bd-d8f3-4251-9727-1a4c345fa4f4/back.jpg",
+          "sha256": "ca5eca58a8b531394c64439c00d048e971d8c0b9889edffac4e266c5e36cfd94",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19a860bd-d8f3-4251-9727-1a4c345fa4f4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19a860bd-d8f3-4251-9727-1a4c345fa4f4/qa.json",
+          "sample": 1886
+        },
+        "size_chart": {
+          "file": "19a860bd-d8f3-4251-9727-1a4c345fa4f4/size-chart.jpg",
+          "sha256": "360933fb6b00f555b9d261904409862354dc875d415890045229dcd1a83fae62",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19a860bd-d8f3-4251-9727-1a4c345fa4f4/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-19a860bd-d8f3-4251-9727-1a4c345fa4f4/qa.json",
+          "sample": 1886
+        }
+      },
+      "sample": 1886
+    },
+    {
+      "product_id": "b3c58002-f649-4950-8b2a-1690a9663c1b",
+      "name": "Pike Düğmeli Yaka Battal Büyük Beden Kısa Kol Tişört T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 182,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6968af804a1c66968af804a1c8.webp",
+        "https://modayakamoz.com/orj/TY6968af82b15fa6968af82b15fc.webp",
+        "https://modayakamoz.com/orj/TY6968af84a52386968af84a523c.webp",
+        "https://modayakamoz.com/orj/TY6968af877277c6968af8772780.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b3c58002-f649-4950-8b2a-1690a9663c1b/front.jpg",
+          "sha256": "a657b7c031d74a7b134a19350e704746018c7bf9a0990c1ff46b2eaa51ec1ed3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3c58002-f649-4950-8b2a-1690a9663c1b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b3c58002-f649-4950-8b2a-1690a9663c1b/qa.json",
+          "sample": 1886
+        }
+      },
+      "sample": 1886
+    }
+  ]
+}
