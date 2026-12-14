@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1931",
+  "published_at_utc": "2026-12-14T06:49:41.000075+00:00",
+  "products": [
+    {
+      "product_id": "855492f8-1017-4051-b574-94a2dcd91f6a",
+      "sample": 1931,
+      "name": "Oversize Yarım Farmuarlı Yakalı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/855492f8-1017-4051-b574-94a2dcd91f6a-front-0f8dbc045084.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/855492f8-1017-4051-b574-94a2dcd91f6a-model-06eab5d9bd04.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "fd1ba8e1-7f61-4b4c-b005-0ad2f977447c",
+      "sample": 1931,
+      "name": "Baskılı - Siyah T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/fd1ba8e1-7f61-4b4c-b005-0ad2f977447c-front-0dfd45c77c24.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/fd1ba8e1-7f61-4b4c-b005-0ad2f977447c-model-ce18a8cdfcb3.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
