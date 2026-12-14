@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2035",
+  "created_at": "2026-12-14T16:25:17.481788+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a5b5c115-c2e0-4896-818c-c591d0199124",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4693,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680c037dd7a40680c037dd7a42.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "back": {
+          "file": "a5b5c115-c2e0-4896-818c-c591d0199124/back.jpg",
+          "sha256": "5de95be2303ba35b2a69b1be0bcc39f30a76bd8d8d783b45a6eb522ac07d2cff",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b5c115-c2e0-4896-818c-c591d0199124/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b5c115-c2e0-4896-818c-c591d0199124/qa.json",
+          "sample": 2035
+        }
+      },
+      "sample": 2035
+    }
+  ]
+}
