@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1841",
+  "created_at": "2026-12-14T00:31:22.780093+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f48f995b-50c0-4275-ab09-3aeb4dc4b6ee",
+      "name": "Su Geçirmez Softshell İçi Polar Çıkarılabilir Kapüşonlu 4 Cepli Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade2a78cea2b6ade2a78cea2c.webp",
+        "https://modayakamoz.com/orj/TY6ade2a7a291ea6ade2a7a291ec.webp",
+        "https://modayakamoz.com/orj/TY6ade2a7bb9cb86ade2a7bb9cbb.webp",
+        "https://modayakamoz.com/orj/TY6ade2a7da1e3d6ade2a7da1e3f.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/front.jpg",
+          "sha256": "c4a9bbab5c2fed86b4bff505d541054a0f7881b67894555bbb8db1eb2883e8e4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/qa.json",
+          "sample": 1841
+        },
+        "back": {
+          "file": "f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/back.jpg",
+          "sha256": "00c716a19c0d022fbd1f70958d6e3532e7923d505c6728bad023a136caca2b09",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/qa.json",
+          "sample": 1841
+        },
+        "fashion_model": {
+          "file": "f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/model.jpg",
+          "sha256": "2709d32649907776b4098a12204d43cbaee85f30cabd5077e07d262ad37255c7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f48f995b-50c0-4275-ab09-3aeb4dc4b6ee/qa.json",
+          "sample": 1841
+        }
+      },
+      "sample": 1841
+    },
+    {
+      "product_id": "f1d473f3-c06a-4d74-9c42-08f2aba2dc57",
+      "name": "Wafıl Kumaş Tişört Regular Bisiklet Yaka Baskılı T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 495,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY699c19f45c5a8699c19f45c5aa.webp",
+        "https://modayakamoz.com/orj/TY699c19f5ccaed699c19f5ccaf1.webp",
+        "https://modayakamoz.com/orj/TY699c19f763b6c699c19f763b6f.webp",
+        "https://modayakamoz.com/orj/TY699c19f8e1056699c19f8e1058.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f1d473f3-c06a-4d74-9c42-08f2aba2dc57/front.jpg",
+          "sha256": "c9bb1fd41f58422716aabc797d500c4a11d8b4f989518ba899281064076e8531",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f1d473f3-c06a-4d74-9c42-08f2aba2dc57/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f1d473f3-c06a-4d74-9c42-08f2aba2dc57/qa.json",
+          "sample": 1841
+        },
+        "fashion_model": {
+          "file": "f1d473f3-c06a-4d74-9c42-08f2aba2dc57/model.jpg",
+          "sha256": "0d001c4bad0ef05c1df873604e45a1708a0ccfb91611219ba9ed7d24f5bd9949",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f1d473f3-c06a-4d74-9c42-08f2aba2dc57/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f1d473f3-c06a-4d74-9c42-08f2aba2dc57/qa.json",
+          "sample": 1841
+        }
+      },
+      "sample": 1841
+    },
+    {
+      "product_id": "30bc853c-c64d-4a67-990a-2baa35e3ba23",
+      "name": "Kısa Kollu V Hakim Yakalı Düğmeli Desenli Kısa Modal Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 80,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/bf0ed2a09fdce57dfaf0.jpeg",
+        "https://modayakamoz.com/orj/6bec5b2ade52da3e60ad.jpeg",
+        "https://modayakamoz.com/orj/3eccb57faf3ef44314b0.jpeg",
+        "https://modayakamoz.com/orj/095f72d3aecffa4b0406.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/095f72d3aecffa4b0406.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "30bc853c-c64d-4a67-990a-2baa35e3ba23/front.jpg",
+          "sha256": "4ddb7a9be13641b551354b486954887d041130347f3861ab737f3a074ce559d8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30bc853c-c64d-4a67-990a-2baa35e3ba23/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30bc853c-c64d-4a67-990a-2baa35e3ba23/qa.json",
+          "sample": 1841
+        },
+        "fashion_model": {
+          "file": "30bc853c-c64d-4a67-990a-2baa35e3ba23/model.jpg",
+          "sha256": "8befa2f7d3693b19018f2174adf50ed68777c12ca399a5c49dda249e0ffc1e41",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30bc853c-c64d-4a67-990a-2baa35e3ba23/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30bc853c-c64d-4a67-990a-2baa35e3ba23/qa.json",
+          "sample": 1841
+        },
+        "size_chart": {
+          "file": "30bc853c-c64d-4a67-990a-2baa35e3ba23/size-chart.jpg",
+          "sha256": "65d2d7d7d6ac05791e15351be763af8987456a2ef515e21c6a8185bfd0a12266",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30bc853c-c64d-4a67-990a-2baa35e3ba23/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-30bc853c-c64d-4a67-990a-2baa35e3ba23/qa.json",
+          "sample": 1841
+        }
+      },
+      "sample": 1841
+    },
+    {
+      "product_id": "0cdd2991-cf65-4138-8237-58dd323693c3",
+      "name": "Su Geçirmez Kumaşlı İçi Polar Astarlı Çıkarılabilir Kapüşonlu Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4993,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade316f843576ade316f84359.webp",
+        "https://modayakamoz.com/orj/TY6ade3170aea296ade3170aea2b.webp",
+        "https://modayakamoz.com/orj/TY6ade31720c9786ade31720c97a.webp",
+        "https://modayakamoz.com/orj/TY6ade3173ae6816ade3173ae684.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "0cdd2991-cf65-4138-8237-58dd323693c3/front.jpg",
+          "sha256": "c4a9bbab5c2fed86b4bff505d541054a0f7881b67894555bbb8db1eb2883e8e4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cdd2991-cf65-4138-8237-58dd323693c3/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cdd2991-cf65-4138-8237-58dd323693c3/qa.json",
+          "sample": 1841
+        },
+        "back": {
+          "file": "0cdd2991-cf65-4138-8237-58dd323693c3/back.jpg",
+          "sha256": "6840317ec80cef4f47e23c53af681db96cf4cc98ba1cbdf081a8dbf70ba6697b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cdd2991-cf65-4138-8237-58dd323693c3/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cdd2991-cf65-4138-8237-58dd323693c3/qa.json",
+          "sample": 1841
+        },
+        "fashion_model": {
+          "file": "0cdd2991-cf65-4138-8237-58dd323693c3/model.jpg",
+          "sha256": "6b67f1b8a9ea9d77728a89acadacba2bbcaaa086e5c17c782066e2622e982173",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cdd2991-cf65-4138-8237-58dd323693c3/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-0cdd2991-cf65-4138-8237-58dd323693c3/qa.json",
+          "sample": 1841
+        }
+      },
+      "sample": 1841
+    }
+  ]
+}
