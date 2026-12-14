@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1912",
+  "created_at": "2026-12-14T06:05:24.160801+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "40c6aa4d-35de-46e4-b4fb-1c48ab34dc99",
+      "name": "Fitilli Kadife Beli Lastikli Cepli Pantalon Eşofman",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1f5095a53a26b1f5095a53a4.webp",
+        "https://modayakamoz.com/orj/TY6b1f5096917e96b1f5096917eb.webp",
+        "https://modayakamoz.com/orj/TY6b1f509919a936b1f509919a94.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/front.jpg",
+          "sha256": "1a67a69e0cfa183a43aecc9c039fe1f2c2b5ef48b1819eb3b204496e6011482e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/qa.json",
+          "sample": 1912
+        },
+        "back": {
+          "file": "40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/back.jpg",
+          "sha256": "9bf5bad1076680b172318f434732d42b71820c436606aee29abbf1ada96563b8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/qa.json",
+          "sample": 1912
+        }
+      },
+      "sample": 1912
+    },
+    {
+      "product_id": "ad10e3e5-16d6-4a7e-8bbf-92037b92e543",
+      "name": "Nihilist Penguen Temalı Oversize Bisiklet Yaka Tişört",
+      "active_at_poll": true,
+      "stock_at_poll": 499,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY697b71dbcbb5b697b71dbcbb5d.webp",
+        "https://modayakamoz.com/orj/TY697b71dcd9179697b71dcd917b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ad10e3e5-16d6-4a7e-8bbf-92037b92e543/front.jpg",
+          "sha256": "c7c035101eeb15b401b15780394c03b91a458ab6172180f70decdc7e0c08a7e4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e3e5-16d6-4a7e-8bbf-92037b92e543/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e3e5-16d6-4a7e-8bbf-92037b92e543/qa.json",
+          "sample": 1912
+        },
+        "back": {
+          "file": "ad10e3e5-16d6-4a7e-8bbf-92037b92e543/back.jpg",
+          "sha256": "9c6a7f5d09ae5fb15fcd1091b2a04195f0d2993819802b78cdadfbd695f96560",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e3e5-16d6-4a7e-8bbf-92037b92e543/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e3e5-16d6-4a7e-8bbf-92037b92e543/qa.json",
+          "sample": 1912
+        },
+        "fashion_model": {
+          "file": "ad10e3e5-16d6-4a7e-8bbf-92037b92e543/model.jpg",
+          "sha256": "6c16f6e8ff009ae5b79091e8fed2c8a2cbb9d6058231e0c4671d14e2fc930d96",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e3e5-16d6-4a7e-8bbf-92037b92e543/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ad10e3e5-16d6-4a7e-8bbf-92037b92e543/qa.json",
+          "sample": 1912
+        }
+      },
+      "sample": 1912
+    }
+  ]
+}
