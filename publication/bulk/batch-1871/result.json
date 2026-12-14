@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1871",
+  "published_at_utc": "2026-12-14T02:45:38.515954+00:00",
+  "products": [
+    {
+      "product_id": "8c184984-0175-426f-a6a2-df954d0a6cc1",
+      "sample": 1871,
+      "name": "Askılı Degaje Yakalı Uzun Sandy Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8c184984-0175-426f-a6a2-df954d0a6cc1-front-e99f33136edd.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/8c184984-0175-426f-a6a2-df954d0a6cc1-model-d781f6c94d5f.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "1d524b7a-3570-4454-981d-6e12a1d0754f",
+      "sample": 1871,
+      "name": "Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/1d524b7a-3570-4454-981d-6e12a1d0754f-front-9e1e1365226a.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/1d524b7a-3570-4454-981d-6e12a1d0754f-model-b7c2e8d8bd75.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
