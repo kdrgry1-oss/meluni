@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2047",
+  "created_at": "2026-12-14T18:34:24.911237+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a0317e99-20b5-4702-a5d6-f61ee56a1755",
+      "name": "Askılı Gipe Detaylı Cepli Uzun Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 27,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a45f8b8530b03abf739e.jpeg",
+        "https://modayakamoz.com/orj/f01dfd9faa57d03217db.jpeg",
+        "https://modayakamoz.com/orj/ca583d0255ee588bb990.jpeg",
+        "https://modayakamoz.com/orj/9600f62bada5400af407.jpeg",
+        "https://modayakamoz.com/orj/fbd86e09f191814175b5.jpeg",
+        "https://modayakamoz.com/orj/9094288a233d2b57d6fb.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/a0317e99-20b5-4702-a5d6-f61ee56a1755/da3ec8edb199dc77.jpg",
+        {
+          "id": "5a1c491e-54c9-4fe7-a431-b4a526c26942",
+          "url": "https://cdn.meluni.com.tr/ai-products/910e5f54-6f9c-489f-9106-1c5749ad6928-olcu-oto-795e6f26.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:22:01.766622+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a0317e99-20b5-4702-a5d6-f61ee56a1755/front.jpg",
+          "sha256": "0e19d4808ada754a405cba16214b9594088b27e69dd2b25c3fc5882d75c66154",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0317e99-20b5-4702-a5d6-f61ee56a1755/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0317e99-20b5-4702-a5d6-f61ee56a1755/qa.json",
+          "sample": 2047
+        },
+        "back": {
+          "file": "a0317e99-20b5-4702-a5d6-f61ee56a1755/back.jpg",
+          "sha256": "38401f5089960714c7a226f3f9874c5eb6a06a96a986fa26ec74363a7ca71f21",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0317e99-20b5-4702-a5d6-f61ee56a1755/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a0317e99-20b5-4702-a5d6-f61ee56a1755/qa.json",
+          "sample": 2047
+        }
+      },
+      "sample": 2047,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "5a1c491e-54c9-4fe7-a431-b4a526c26942",
+        "url": "https://cdn.meluni.com.tr/ai-products/910e5f54-6f9c-489f-9106-1c5749ad6928-olcu-oto-795e6f26.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-31T05:22:01.766622+00:00"
+      }
+    },
+    {
+      "product_id": "a357b267-d10b-4ce6-9d1b-87b2cc38d83a",
+      "name": "Ip Askılı Kruvaze Yakalı Yırtmaçlı Uzun Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 19,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/a357b267-d10b-4ce6-9d1b-87b2cc38d83a/908f571b3fad91e7.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/a357b267-d10b-4ce6-9d1b-87b2cc38d83a/e78af212c0010e62.jpg",
+        "https://modayakamoz.com/orj/janes-192692-1-7126ad797e.png",
+        "https://modayakamoz.com/orj/janes-192692-2-f7256575a5.png",
+        "https://modayakamoz.com/orj/janes-192692-3-f1833bc1c8.png",
+        "https://modayakamoz.com/orj/janes-192692-4-60264942e3.png",
+        "https://modayakamoz.com/orj/janes-192692-5-8ddad47042.png",
+        "https://modayakamoz.com/orj/janes-192692-7-f71b0638c6.png",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/a357b267-d10b-4ce6-9d1b-87b2cc38d83a/dba4faab1ef0ea80.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "fashion_model": {
+          "file": "a357b267-d10b-4ce6-9d1b-87b2cc38d83a/model.jpg",
+          "sha256": "52f5e4f1f25cefe11f17c956e4d60e5d407046de15ff969bba8c8fbe56becb4a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a357b267-d10b-4ce6-9d1b-87b2cc38d83a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a357b267-d10b-4ce6-9d1b-87b2cc38d83a/qa.json",
+          "sample": 2047
+        }
+      },
+      "sample": 2047
+    }
+  ]
+}
