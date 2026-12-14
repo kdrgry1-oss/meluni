@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2046",
+  "created_at": "2026-12-14T18:20:01.447100+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6a5e12db-d1f7-4486-80ea-eb7e6a43e42a",
+      "name": "Askılı V Dantel Yakalı Bağcıklı Sandy Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 57,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-192693-1-6a9f9f1df7.png",
+        "https://modayakamoz.com/orj/janes-192693-2-cfcae4df70.png",
+        "https://modayakamoz.com/orj/janes-192693-3-a29f4a5c25.png",
+        "https://modayakamoz.com/orj/janes-192693-4-db2604bb74.png",
+        "https://modayakamoz.com/orj/janes-192693-5-2862809b7b.png",
+        "https://modayakamoz.com/orj/janes-192693-6-e540d85b3b.png",
+        "https://modayakamoz.com/orj/janes-192693-7-a189d71106.png",
+        "https://modayakamoz.com/orj/janes-192693-8-cd7aa955a0.png",
+        "https://modayakamoz.com/orj/janes-192693-9-24f8e510fb.png",
+        {
+          "id": "b40b7af3-9de3-44cd-b29a-ea67b638e3a7",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7ec70cc-5c6f-455f-bc57-61d0735937a7-olcu-oto-5ced5e6b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:17:05.706033+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192693-9-24f8e510fb.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/front.jpg",
+          "sha256": "556a91134b1dc683166e006e11fd232a1aa9e4fe67eb99b4c041784b35181f89",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/qa.json",
+          "sample": 2046
+        },
+        "fashion_model": {
+          "file": "6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/model.jpg",
+          "sha256": "8ad967813bdc3314ec38093e72fbe4a14c209da904f637b0787fb59d36f6f28a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/qa.json",
+          "sample": 2046
+        },
+        "size_chart": {
+          "file": "6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/size-chart.jpg",
+          "sha256": "4f6d4667c0b0e22cc9244ea08122daee1f7c84f91529cc8cc0ede390b11fe142",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6a5e12db-d1f7-4486-80ea-eb7e6a43e42a/qa.json",
+          "sample": 2046
+        }
+      },
+      "sample": 2046,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "b40b7af3-9de3-44cd-b29a-ea67b638e3a7",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7ec70cc-5c6f-455f-bc57-61d0735937a7-olcu-oto-5ced5e6b.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:17:05.706033+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    },
+    {
+      "product_id": "c2a858d2-dcce-4e14-accb-763bcea129ad",
+      "name": "Kısa Kollu V Yakalı Viskon Iki Iplik Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 96,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-hd0-b088aec6.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-hd1-bf9760ef.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-hd2-baa22bbd.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-hd3-1f1cc291.jpg",
+        "https://cdn.meluni.com.tr/ai-products/c2a858d2-dcce-4e14-accb-763bcea129ad-hd4-0af04337.jpg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c2a858d2-dcce-4e14-accb-763bcea129ad/front.jpg",
+          "sha256": "30799f82ca22893d1b6a28f104b8be131ca4e94fbef9ee856ba59b66d98fe87b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2a858d2-dcce-4e14-accb-763bcea129ad/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2a858d2-dcce-4e14-accb-763bcea129ad/qa.json",
+          "sample": 2046
+        },
+        "back": {
+          "file": "c2a858d2-dcce-4e14-accb-763bcea129ad/back.jpg",
+          "sha256": "881803dc00047548bc37702fe60b10d44b5d6f41e8faa196bd648de34ab37de5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2a858d2-dcce-4e14-accb-763bcea129ad/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2a858d2-dcce-4e14-accb-763bcea129ad/qa.json",
+          "sample": 2046
+        },
+        "fashion_model": {
+          "file": "c2a858d2-dcce-4e14-accb-763bcea129ad/model.jpg",
+          "sha256": "3625ce0f79e501dda0dc63fb4e65566d2e63be4de0634caf1814fb69df470305",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2a858d2-dcce-4e14-accb-763bcea129ad/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c2a858d2-dcce-4e14-accb-763bcea129ad/qa.json",
+          "sample": 2046
+        }
+      },
+      "sample": 2046
+    },
+    {
+      "product_id": "c47f7e2d-d1a0-481d-8b30-39e4f5d35993",
+      "name": "Askılı Bisiklet Yaka Yandan Açık Mini Aerobin Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 129,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a5e91bd2383b78029692.jpeg",
+        "https://modayakamoz.com/orj/4332f5b1c96b5ccb1bb6.jpeg",
+        "https://modayakamoz.com/orj/1af7467ae4fd9addd70b.jpeg",
+        "https://modayakamoz.com/orj/0b70f8a38d59057a9f9c.jpeg",
+        "https://modayakamoz.com/orj/cf01fce9615a7ffda077.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261018/c47f7e2d-d1a0-481d-8b30-39e4f5d35993/f51fd2792ba998e8.jpg",
+        {
+          "id": "91981b80-f989-45ef-88e4-30749d6c490d",
+          "url": "https://cdn.meluni.com.tr/ai-products/c47f7e2d-d1a0-481d-8b30-39e4f5d35993-olcu-oto-b9fd5dd3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:22:41.962106+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "c47f7e2d-d1a0-481d-8b30-39e4f5d35993/front.jpg",
+          "sha256": "4fa2d0e76dafff33c4d2965f144aba36b02095d9e13172bb710e37b77cdf9558",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c47f7e2d-d1a0-481d-8b30-39e4f5d35993/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c47f7e2d-d1a0-481d-8b30-39e4f5d35993/qa.json",
+          "sample": 2046
+        },
+        "back": {
+          "file": "c47f7e2d-d1a0-481d-8b30-39e4f5d35993/back.jpg",
+          "sha256": "9a380cb39618a09325637e9cb0460d2a0b26e7f9c522cccd310aead0d9eb9af7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c47f7e2d-d1a0-481d-8b30-39e4f5d35993/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c47f7e2d-d1a0-481d-8b30-39e4f5d35993/qa.json",
+          "sample": 2046
+        },
+        "fashion_model": {
+          "file": "c47f7e2d-d1a0-481d-8b30-39e4f5d35993/model.jpg",
+          "sha256": "9751b607ec1bb05fd0063debbe083ea73645e92dda33d2c9cc6e2a5a23ff708f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c47f7e2d-d1a0-481d-8b30-39e4f5d35993/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c47f7e2d-d1a0-481d-8b30-39e4f5d35993/qa.json",
+          "sample": 2046
+        }
+      },
+      "sample": 2046,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "91981b80-f989-45ef-88e4-30749d6c490d",
+        "url": "https://cdn.meluni.com.tr/ai-products/c47f7e2d-d1a0-481d-8b30-39e4f5d35993-olcu-oto-b9fd5dd3.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-12-03T05:22:41.962106+00:00"
+      }
+    }
+  ]
+}
