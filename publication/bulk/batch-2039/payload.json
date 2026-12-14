@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2039",
+  "created_at": "2026-12-14T17:00:16.346120+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "84bb311a-2616-45c9-b495-dd355c995a68",
+      "name": "Kısa Kollu V Hakim Yakalı Düğmeli Desenli Kısa Modal Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 41,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/7e0ad2e26999dd02e277.jpeg",
+        "https://modayakamoz.com/orj/4a5c72ea95e38bfb006f.jpeg",
+        "https://modayakamoz.com/orj/1f1c3c9b2c663d24bf8a.jpeg",
+        "https://modayakamoz.com/orj/ba242b71e85eef690edd.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/ba242b71e85eef690edd.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "84bb311a-2616-45c9-b495-dd355c995a68/front.jpg",
+          "sha256": "ae1a8ca6a3f1efdfd34ca252441dc30e53d3cb7ae535b914e19c93c2b162f548",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/qa.json",
+          "sample": 2039
+        },
+        "back": {
+          "file": "84bb311a-2616-45c9-b495-dd355c995a68/back.jpg",
+          "sha256": "ddf5242272f9220c227b0a7d603f435ebd1d0b467b3380738436717c7b32effa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/qa.json",
+          "sample": 2039
+        },
+        "fashion_model": {
+          "file": "84bb311a-2616-45c9-b495-dd355c995a68/model.jpg",
+          "sha256": "60ff547ff0405c8aba77c87d2d85184cb6b7f1b0f5a024399cd162c0b58a8b7d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/qa.json",
+          "sample": 2039
+        },
+        "size_chart": {
+          "file": "84bb311a-2616-45c9-b495-dd355c995a68/size-chart.jpg",
+          "sha256": "5ffcd1aceacf482cf124ed334facfe2c4d3e434f39b5c2f5cb6ca6d7db929519",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-84bb311a-2616-45c9-b495-dd355c995a68/qa.json",
+          "sample": 2039
+        }
+      },
+      "sample": 2039
+    }
+  ]
+}
