@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2055",
+  "created_at": "2026-12-14T19:50:53.187677+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7d28d7eb-5d4a-457f-965d-9f0dc67e2f95",
+      "name": "Uzun Kollu Bluz ve Yüksek Bel Etek Şardonlu Kaşkorse Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 225,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-hd0-7550b3eb.jpg",
+        "https://cdn.meluni.com.tr/products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-hd1-4ff29b0e.jpg",
+        "https://modayakamoz.com/orj/be1370505a91cecaf3a8.jpeg",
+        "https://cdn.meluni.com.tr/products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-hd3-b282b6e4.jpg",
+        "https://cdn.meluni.com.tr/products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-hd4-f057eb2b.jpg",
+        "https://cdn.meluni.com.tr/products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-hd5-48188f3d.jpg",
+        {
+          "id": "17dda844-6672-48a8-a1b3-a684710f3d1a",
+          "url": "https://cdn.meluni.com.tr/ai-products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-olcu-oto-9882fc51.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:30:30.023178+00:00"
+        }
+      ],
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-hd5-48188f3d.jpg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "17dda844-6672-48a8-a1b3-a684710f3d1a",
+          "url": "https://cdn.meluni.com.tr/ai-products/7d28d7eb-5d4a-457f-965d-9f0dc67e2f95-olcu-oto-9882fc51.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:30:30.023178+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "assets": {
+        "front": {
+          "file": "7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/front.jpg",
+          "sha256": "efc35de3b13082617516c26fdbf239bde75b96f86a8998fdd9e22174b80f3641",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/qa.json",
+          "sample": 2055
+        },
+        "size_chart": {
+          "file": "7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/size-chart.jpg",
+          "sha256": "aff80f6144dc6e95f3864aabb9ac1b06175ede4eeab4faeb4fdb0916d7afceba",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d28d7eb-5d4a-457f-965d-9f0dc67e2f95/qa.json",
+          "sample": 2055
+        }
+      },
+      "sample": 2055
+    }
+  ]
+}
