@@ -201,7 +201,18 @@ async def main(payload_file, assets_root, result_file):
                 preserved_garment='front_back'
             elif (incoming=={'front'} and old and previous.get('back')==old[0]):
                 preserved_garment='back'
-            allowed_previous={'size_chart'} | ({'front','back'} if preserved_garment=='front_back' else ({preserved_garment} if preserved_garment else set()))
+            if (incoming=={'front'} and len(old)>=3 and
+                all(isinstance(old[i],str) and old[i].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-{suffix}-')
+                    for i,suffix in enumerate(('back','model','model-back'))) and
+                set(previous)<={'back','fashion_model','fashion_model_back','size_chart'} and
+                previous.get('back') in (None,old[0]) and
+                previous.get('fashion_model') in (None,old[1]) and
+                previous.get('fashion_model_back') in (None,old[2])):
+                preserved_garment='back_model_bundle'
+            allowed_previous={'size_chart'} | (
+                {'front','back'} if preserved_garment=='front_back' else
+                {'back','fashion_model','fashion_model_back'} if preserved_garment=='back_model_bundle' else
+                ({preserved_garment} if preserved_garment else set()))
             if (not isinstance(preserved_chart,dict) or preserved_chart.get('is_size_table') is not True or
                 (p.get('require_existing_ai_garment_role') and p['require_existing_ai_garment_role']!=preserved_garment) or
                 not str(preserved_chart.get('url','')).startswith('https://cdn.meluni.com.tr/ai-products/') or
