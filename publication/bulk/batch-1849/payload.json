@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1849",
+  "created_at": "2026-12-14T01:08:37.684793+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "68ea76f0-adbc-4bac-bd17-08e883f64684",
+      "name": "Su Geçirmez Kumaşlı İçi Polar Astarlı Çıkarılabilir Kapüşonlu Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 4991,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ade3176c42e26ade3176c42e4.webp",
+        "https://modayakamoz.com/orj/TY6ade3177dde196ade3177dde1b.webp",
+        "https://modayakamoz.com/orj/TY6ade317934f996ade317934f9b.webp",
+        "https://modayakamoz.com/orj/TY6ade317ae54396ade317ae543b.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "68ea76f0-adbc-4bac-bd17-08e883f64684/front.jpg",
+          "sha256": "3b9bca4bbc3c839354a25c52c71ca1230d32bb54764905271cc49a858ff6a93b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68ea76f0-adbc-4bac-bd17-08e883f64684/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68ea76f0-adbc-4bac-bd17-08e883f64684/qa.json",
+          "sample": 1849
+        },
+        "back": {
+          "file": "68ea76f0-adbc-4bac-bd17-08e883f64684/back.jpg",
+          "sha256": "2c7a93c4ff24f006bdf10d667173542cf180a48e273f932b36b9bee05738b0d2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68ea76f0-adbc-4bac-bd17-08e883f64684/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68ea76f0-adbc-4bac-bd17-08e883f64684/qa.json",
+          "sample": 1849
+        }
+      },
+      "sample": 1849
+    }
+  ]
+}
