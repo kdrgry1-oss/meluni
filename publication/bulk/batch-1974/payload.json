@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1974",
+  "created_at": "2026-12-14T08:38:31.460948+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "e48ab8f8-18f9-42b7-88a5-31ebeaa125a2",
+      "name": "Omuz Dekolteli Halter Yaka Desenli Maxi Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 116,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/f842f7a66c87f088687474436d41dd65.jpeg",
+        "https://modayakamoz.com/orj/e93aea0bf594af0e4f36d0b075cfbae4.jpeg",
+        "https://modayakamoz.com/orj/2c2e3e48d26bdfe64391dc48e537f2a4.jpeg",
+        "https://modayakamoz.com/orj/47a1cb50864e9ceb126d57352404f4ba.jpeg",
+        "https://modayakamoz.com/orj/d8c2bb136104f9efc4e565cd60aa4268.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/d8c2bb136104f9efc4e565cd60aa4268.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "e48ab8f8-18f9-42b7-88a5-31ebeaa125a2/front.jpg",
+          "sha256": "d90d62446e7e60e5088111ccb815cb66df0919ebf776ffab16a0dfaf9ebed3df",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e48ab8f8-18f9-42b7-88a5-31ebeaa125a2/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e48ab8f8-18f9-42b7-88a5-31ebeaa125a2/qa.json",
+          "sample": 1974
+        },
+        "size_chart": {
+          "file": "e48ab8f8-18f9-42b7-88a5-31ebeaa125a2/size-chart.jpg",
+          "sha256": "91a9286cc6c172147c41d0a38bf4872a352bb9de1e2c4aba993bffc63c91bf02",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e48ab8f8-18f9-42b7-88a5-31ebeaa125a2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e48ab8f8-18f9-42b7-88a5-31ebeaa125a2/qa.json",
+          "sample": 1974
+        }
+      },
+      "sample": 1974
+    },
+    {
+      "product_id": "8679d63f-a9ad-479f-b63f-273a084c7a0d",
+      "name": "Fitilli Sıfır Yaka Slim Fit Baskılı Spor Atlet",
+      "active_at_poll": true,
+      "stock_at_poll": 595,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY698457fbc4650698457fbc4652.webp",
+        "https://modayakamoz.com/orj/TY698457fd9a13e698457fd9a141.webp",
+        "https://modayakamoz.com/orj/TY698457ff12563698457ff12566.webp",
+        "https://modayakamoz.com/orj/TY69845800b795469845800b7957.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "8679d63f-a9ad-479f-b63f-273a084c7a0d/front.jpg",
+          "sha256": "50dd1febd060e2950a0c37a658b787f67df0a4870c1c28772c4cb29901a99d7e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8679d63f-a9ad-479f-b63f-273a084c7a0d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8679d63f-a9ad-479f-b63f-273a084c7a0d/qa.json",
+          "sample": 1974
+        },
+        "back": {
+          "file": "8679d63f-a9ad-479f-b63f-273a084c7a0d/back.jpg",
+          "sha256": "0c52b546634fea2c1ce34f2d5119f4ce5af635a416e7a863f9fce36aac9d17d0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8679d63f-a9ad-479f-b63f-273a084c7a0d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8679d63f-a9ad-479f-b63f-273a084c7a0d/qa.json",
+          "sample": 1974
+        },
+        "fashion_model": {
+          "file": "8679d63f-a9ad-479f-b63f-273a084c7a0d/model.jpg",
+          "sha256": "adb1bd0f74e01432e8a9f73b4a5f5822e6d6ea2802b6ae811d4f7e37b83a93f4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8679d63f-a9ad-479f-b63f-273a084c7a0d/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8679d63f-a9ad-479f-b63f-273a084c7a0d/qa.json",
+          "sample": 1974
+        }
+      },
+      "sample": 1974
+    }
+  ]
+}
