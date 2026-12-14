@@ -1,0 +1,51 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1841",
+  "published_at_utc": "2026-12-14T00:32:44.626004+00:00",
+  "products": [
+    {
+      "product_id": "f48f995b-50c0-4275-ab09-3aeb4dc4b6ee",
+      "sample": 1841,
+      "name": "Su Geçirmez Softshell İçi Polar Çıkarılabilir Kapüşonlu 4 Cepli Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f48f995b-50c0-4275-ab09-3aeb4dc4b6ee-front-c4a9bbab5c2f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f48f995b-50c0-4275-ab09-3aeb4dc4b6ee-back-00c716a19c0d.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f48f995b-50c0-4275-ab09-3aeb4dc4b6ee-model-2709d3264990.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "f1d473f3-c06a-4d74-9c42-08f2aba2dc57",
+      "sample": 1841,
+      "name": "Wafıl Kumaş Tişört Regular Bisiklet Yaka Baskılı T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f1d473f3-c06a-4d74-9c42-08f2aba2dc57-front-c9bb1fd41f58.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f1d473f3-c06a-4d74-9c42-08f2aba2dc57-model-0d001c4bad0e.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "30bc853c-c64d-4a67-990a-2baa35e3ba23",
+      "sample": 1841,
+      "name": "Kısa Kollu V Hakim Yakalı Düğmeli Desenli Kısa Modal Tulum",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/30bc853c-c64d-4a67-990a-2baa35e3ba23-front-4ddb7a9be136.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/30bc853c-c64d-4a67-990a-2baa35e3ba23-model-8befa2f7d369.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/30bc853c-c64d-4a67-990a-2baa35e3ba23-size-chart-65d2d7d7d6ac.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "0cdd2991-cf65-4138-8237-58dd323693c3",
+      "sample": 1841,
+      "name": "Su Geçirmez Kumaşlı İçi Polar Astarlı Çıkarılabilir Kapüşonlu Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0cdd2991-cf65-4138-8237-58dd323693c3-front-c4a9bbab5c2f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/0cdd2991-cf65-4138-8237-58dd323693c3-back-6840317ec80c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0cdd2991-cf65-4138-8237-58dd323693c3-model-6b67f1b8a9ea.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
