@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2008",
+  "published_at_utc": "2026-12-14T11:26:21.379241+00:00",
+  "products": [
+    {
+      "product_id": "eab280a3-f6df-41e9-9383-9ab544370e43",
+      "sample": 2008,
+      "name": "14 Şubat Tişört Sevgililer Günü İçin Özel Tasarım Love Baskılı T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/eab280a3-f6df-41e9-9383-9ab544370e43-front-ceabe4681203.jpg"
+      },
+      "gallery_image_count": 2
+    },
+    {
+      "product_id": "f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f",
+      "sample": 2008,
+      "name": "Kısa Kollu V Yakalı Etnik Desen Şerit Detaylı Viskon Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f-front-e901cc4931f5.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f-back-a202df899c0f.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f-model-bdbf5d5a52ee.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/f6a9c1a1-bb79-4b2a-bcf0-ebd7e61c3e7f-size-chart-4a20c995ee20.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
