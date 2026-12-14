@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2059",
+  "created_at": "2026-12-14T20:25:55.442244+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "6e1d7d03-eab3-4b96-b32d-2b7cdc59402d",
+      "name": "Kolsuz Düğmeli Yelek ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 119,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-front-42a7f13fcc43.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-back-12050629102b.jpg",
+        "https://cdn.meluni.com.tr/ai-products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-model-28c257ef2036.jpg",
+        "https://cdn.meluni.com.tr/products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-hd0-973e6159.jpg",
+        "https://cdn.meluni.com.tr/products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-hd1-c6995151.jpg",
+        "https://cdn.meluni.com.tr/products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-hd2-4dc07eef.jpg",
+        "https://cdn.meluni.com.tr/products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-hd3-453294c3.jpg",
+        "https://cdn.meluni.com.tr/products/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d/6e1d7d03-eab3-4b96-b32d-2b7cdc59402d-hd4-d462e6d2.jpg",
+        {
+          "id": "6cb68f8c-065b-41dd-92c9-fb22e0bfc669",
+          "url": "https://cdn.meluni.com.tr/ai-products/0068dcf6-33f7-49aa-ac4a-989be98f7db3-olcu-oto-27b5d487.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:35:02.102534+00:00"
+        }
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "6cb68f8c-065b-41dd-92c9-fb22e0bfc669",
+          "url": "https://cdn.meluni.com.tr/ai-products/0068dcf6-33f7-49aa-ac4a-989be98f7db3-olcu-oto-27b5d487.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:35:02.102534+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "assets": {
+        "size_chart": {
+          "file": "6e1d7d03-eab3-4b96-b32d-2b7cdc59402d/size-chart.jpg",
+          "sha256": "4e8283ade2cf8658ab8d5e3abc878126aca93f6921e7c859e325cc5e9b3407bd",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6e1d7d03/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6e1d7d03/qa.json",
+          "sample": 2059
+        }
+      },
+      "sample": 2059
+    }
+  ]
+}
