@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1938",
+  "published_at_utc": "2026-12-14T07:07:27.515310+00:00",
+  "products": [
+    {
+      "product_id": "b7b99543-550c-4aa3-9c33-b1d18f98a467",
+      "sample": 1938,
+      "name": "Baskılı - Siyah T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b7b99543-550c-4aa3-9c33-b1d18f98a467-front-5dda220106c0.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b7b99543-550c-4aa3-9c33-b1d18f98a467-back-1397c88e82db.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b7b99543-550c-4aa3-9c33-b1d18f98a467-model-d9dde2da902b.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
