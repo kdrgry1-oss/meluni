@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1903",
+  "created_at": "2026-12-14T05:26:49.734711+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "628a3aee-3d88-4ba5-98e1-d47a0d59d2bf",
+      "name": "Tropikal Desenli File Astarlı Hızlı Kuruyan Deniz Şortu",
+      "active_at_poll": true,
+      "stock_at_poll": 4991,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a6b71068e8c06a6b71068e8c2.webp",
+        "https://modayakamoz.com/orj/TY6a6b71090609f6a6b7109060a1.webp",
+        "https://modayakamoz.com/orj/TY6a6b710b4b1516a6b710b4b153.webp",
+        "https://modayakamoz.com/orj/TY6a6b7117863036a6b711786305.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "628a3aee-3d88-4ba5-98e1-d47a0d59d2bf/front.jpg",
+          "sha256": "16b9082be577a5c7f3f510a9e0423a2db381d41018a8a210aa698b91b15b390a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-628a3aee-3d88-4ba5-98e1-d47a0d59d2bf/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-628a3aee-3d88-4ba5-98e1-d47a0d59d2bf/qa.json",
+          "sample": 1903
+        },
+        "back": {
+          "file": "628a3aee-3d88-4ba5-98e1-d47a0d59d2bf/back.jpg",
+          "sha256": "654ca0ee7c3317347ff155497aac8226983e9c3505b505d9d79d0ed54f1556d3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-628a3aee-3d88-4ba5-98e1-d47a0d59d2bf/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-628a3aee-3d88-4ba5-98e1-d47a0d59d2bf/qa.json",
+          "sample": 1903
+        }
+      },
+      "sample": 1903
+    }
+  ]
+}
