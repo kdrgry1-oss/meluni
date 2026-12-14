@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1862",
+  "published_at_utc": "2026-12-14T02:00:44.705177+00:00",
+  "products": [
+    {
+      "product_id": "b7d79bdc-f1df-47eb-b853-6e0b7d018cd3",
+      "sample": 1862,
+      "name": "24/1 Düz A Kalite Oversize T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b7d79bdc-f1df-47eb-b853-6e0b7d018cd3-front-9006973f805f.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b7d79bdc-f1df-47eb-b853-6e0b7d018cd3-back-d1562f4378f2.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b7d79bdc-f1df-47eb-b853-6e0b7d018cd3-model-7edf1bf59f05.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "544bb48e-0cad-490a-a264-8e7eee8d1934",
+      "sample": 1862,
+      "name": "Yüksel Bel Fermuarlı Desenli Pulpeyetlı Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/544bb48e-0cad-490a-a264-8e7eee8d1934-front-1ffb7a876934.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/544bb48e-0cad-490a-a264-8e7eee8d1934-back-83b4e97ab760.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
