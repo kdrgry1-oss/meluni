@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2005",
+  "published_at_utc": "2026-12-14T11:04:52.919801+00:00",
+  "products": [
+    {
+      "product_id": "7e0c050a-9687-4009-a494-89b86bedfd00",
+      "sample": 2005,
+      "name": "Baskılı Oversize T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7e0c050a-9687-4009-a494-89b86bedfd00-front-046544ef65aa.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/7e0c050a-9687-4009-a494-89b86bedfd00-back-f73d8f2c23b7.jpg"
+      },
+      "gallery_image_count": 4
+    },
+    {
+      "product_id": "82b4c45f-befc-424e-a6a8-83488c05cff6",
+      "sample": 2005,
+      "name": "Yılbaşı Merry Christmas Baskılı Oversize Kapüşonlu Hoodie Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/82b4c45f-befc-424e-a6a8-83488c05cff6-front-748216a7c7b8.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/82b4c45f-befc-424e-a6a8-83488c05cff6-model-892999d162b9.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
