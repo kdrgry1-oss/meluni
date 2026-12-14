@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1883",
+  "published_at_utc": "2026-12-14T03:50:41.737268+00:00",
+  "products": [
+    {
+      "product_id": "b34f26e1-1a43-44fc-9137-40d1cfc648b9",
+      "sample": 1883,
+      "name": "Ip Askılı V Yakalı Kuşaklı Uzun Desenli Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b34f26e1-1a43-44fc-9137-40d1cfc648b9-front-d3744807c142.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b34f26e1-1a43-44fc-9137-40d1cfc648b9-back-1dbd9110ae9c.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b34f26e1-1a43-44fc-9137-40d1cfc648b9-model-9e619f93a1e7.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b34f26e1-1a43-44fc-9137-40d1cfc648b9-size-chart-f6422bd74dc0.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "0f92d7f5-ed1e-47c1-b086-c61014c07932",
+      "sample": 1883,
+      "name": "Pike Düğmeli Yaka Regular Kısa Kol Tişört T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/0f92d7f5-ed1e-47c1-b086-c61014c07932-front-c40b1c9d3941.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0f92d7f5-ed1e-47c1-b086-c61014c07932-model-684f6fdd8036.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
