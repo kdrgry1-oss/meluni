@@ -1,0 +1,19 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1987",
+  "published_at_utc": "2026-12-14T09:28:02.182443+00:00",
+  "products": [
+    {
+      "product_id": "ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb",
+      "sample": 1987,
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb-front-955bb831971d.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb-back-275b788d645b.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/ddd8cfe0-02e5-4300-bc13-bbeabb0c1adb-model-f02132d87cc6.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
