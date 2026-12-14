@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2086",
+  "created_at": "2026-12-14T23:05:55.179964+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "45b0dd05-74f6-4178-b855-8b2f0f21d648",
+      "name": "Kolsuz Yaka Onu Düğmeli Kuşaklı Uzun Trikoton Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 210,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/45b0dd05-74f6-4178-b855-8b2f0f21d648-front-7d45dbca1686.jpg",
+        "https://cdn.meluni.com.tr/ai-products/45b0dd05-74f6-4178-b855-8b2f0f21d648-back-8f54455c1dbb.jpg",
+        "https://cdn.meluni.com.tr/ai-products/45b0dd05-74f6-4178-b855-8b2f0f21d648-model-73f76d853fd2.jpg",
+        "https://modayakamoz.com/orj/80bf0a1b0e5e268bfd04.jpeg",
+        "https://modayakamoz.com/orj/463d4b2bfbf79ac4d2a3.jpeg",
+        "https://modayakamoz.com/orj/94733a06a0c98f1fcde0.jpeg",
+        "https://modayakamoz.com/orj/54f4649b330713cdc249.jpeg",
+        {
+          "id": "d5070939-5e43-4525-baf0-8b3407b5acbf",
+          "url": "https://cdn.meluni.com.tr/ai-products/72713973-321e-424a-abcd-7aea884b2cb9-olcu-oto-64aa56c9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:16:41.537935+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "45b0dd05-74f6-4178-b855-8b2f0f21d648/size-chart.jpg",
+          "sha256": "f9facfb1b5e39b0f318a102e56d4deb924c2109f22bfb097d4668e6bacaeb61d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45b0dd05-74f6-4178-b855-8b2f0f21d648/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-45b0dd05-74f6-4178-b855-8b2f0f21d648/qa.json",
+          "sample": 2086
+        }
+      },
+      "sample": 2086,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/54f4649b330713cdc249.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "d5070939-5e43-4525-baf0-8b3407b5acbf",
+          "url": "https://cdn.meluni.com.tr/ai-products/72713973-321e-424a-abcd-7aea884b2cb9-olcu-oto-64aa56c9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-12-03T05:16:41.537935+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
