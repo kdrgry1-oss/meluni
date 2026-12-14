@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1938",
+  "created_at": "2026-12-14T07:06:06.337046+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b7b99543-550c-4aa3-9c33-b1d18f98a467",
+      "name": "Baskılı - Siyah T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4597,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8c3c85dc967bf8c3c85dcb.png",
+        "https://modayakamoz.com/orj/TY67bf8c3ec96eb67bf8c3ec96ed.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b7b99543-550c-4aa3-9c33-b1d18f98a467/front.jpg",
+          "sha256": "5dda220106c031ddf8f62542436010629e0e2ccd971cfaa29ab143232c509c19",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7b99543-550c-4aa3-9c33-b1d18f98a467/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7b99543-550c-4aa3-9c33-b1d18f98a467/qa.json",
+          "sample": 1938
+        },
+        "back": {
+          "file": "b7b99543-550c-4aa3-9c33-b1d18f98a467/back.jpg",
+          "sha256": "1397c88e82db484eea6c0bde4d2e719bec0249fa14d44aafd4a16b97babb7ea3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7b99543-550c-4aa3-9c33-b1d18f98a467/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7b99543-550c-4aa3-9c33-b1d18f98a467/qa.json",
+          "sample": 1938
+        },
+        "fashion_model": {
+          "file": "b7b99543-550c-4aa3-9c33-b1d18f98a467/model.jpg",
+          "sha256": "d9dde2da902bde908889da0aa511a13c319f2027d4f8d9ac6d2eedbaefaf1ee3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7b99543-550c-4aa3-9c33-b1d18f98a467/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7b99543-550c-4aa3-9c33-b1d18f98a467/qa.json",
+          "sample": 1938
+        }
+      },
+      "sample": 1938
+    }
+  ]
+}
