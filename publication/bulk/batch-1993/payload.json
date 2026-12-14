@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1993",
+  "created_at": "2026-12-14T09:57:16.862694+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b8f7f679-8ee1-433d-8d76-8b016e3830a9",
+      "name": "Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4594,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY680c0360effc0680c0360effc1.png",
+        "https://modayakamoz.com/orj/TY680c0361e2873680c0361e2874.png",
+        "https://modayakamoz.com/orj/TY680c0362c3a32680c0362c3a33.png",
+        "https://modayakamoz.com/orj/TY680c036405498680c03640549a.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "b8f7f679-8ee1-433d-8d76-8b016e3830a9/front.jpg",
+          "sha256": "4edc34926ddcd020a27de417607b84c51093a02ab824d03b738d8b6b47cf8152",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8f7f679-8ee1-433d-8d76-8b016e3830a9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8f7f679-8ee1-433d-8d76-8b016e3830a9/qa.json",
+          "sample": 1993
+        },
+        "back": {
+          "file": "b8f7f679-8ee1-433d-8d76-8b016e3830a9/back.jpg",
+          "sha256": "53a835b4ff6c0fc648d76bdf28ae00b7b052cb2aaa0c7d68f0178f8c88fadb6e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8f7f679-8ee1-433d-8d76-8b016e3830a9/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b8f7f679-8ee1-433d-8d76-8b016e3830a9/qa.json",
+          "sample": 1993
+        }
+      },
+      "sample": 1993
+    },
+    {
+      "product_id": "b4b2ebcb-88da-41d5-b762-8a7326af006b",
+      "name": "Kışlık Bisiklet Yaka Ön ve Baskılı SweatShirt",
+      "active_at_poll": true,
+      "stock_at_poll": 242,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY66fdb8a979ac266fdb8a979ac5.png",
+        "https://modayakamoz.com/orj/TY66fdb8ac574dd66fdb8ac574df.png",
+        "https://modayakamoz.com/orj/TY66fdb8af289fb66fdb8af289fd.png",
+        "https://modayakamoz.com/orj/TY66fdb8b11ca5f66fdb8b11ca61.png"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY66fdb8af289fb66fdb8af289fd.png"
+      ],
+      "assets": {
+        "front": {
+          "file": "b4b2ebcb-88da-41d5-b762-8a7326af006b/front.jpg",
+          "sha256": "8abb4a9d95838f23bfe9247ba72eeafb8e477fdeef862ed34be83201b2043384",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4b2ebcb-88da-41d5-b762-8a7326af006b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4b2ebcb-88da-41d5-b762-8a7326af006b/qa.json",
+          "sample": 1993
+        },
+        "size_chart": {
+          "file": "b4b2ebcb-88da-41d5-b762-8a7326af006b/size-chart.jpg",
+          "sha256": "1d792a0735092abb423fe3c69f519b43512a11eb77746b64c1f3dfdfeaba70b0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4b2ebcb-88da-41d5-b762-8a7326af006b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b4b2ebcb-88da-41d5-b762-8a7326af006b/qa.json",
+          "sample": 1993
+        }
+      },
+      "sample": 1993
+    }
+  ]
+}
