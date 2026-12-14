@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1884",
+  "created_at": "2026-12-14T03:54:31.276176+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d",
+      "name": "Ip Askılı Yuvarlak Yakalı Desenli Büzgülü Midi Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 67,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/addb1df3f631656217db.jpeg",
+        "https://modayakamoz.com/orj/86efc60ace9047f8e841.jpeg",
+        "https://modayakamoz.com/orj/63a7ef7f0034c8556bba.jpeg",
+        "https://modayakamoz.com/orj/08c3aa5ce05cc668139d.jpeg",
+        "https://modayakamoz.com/orj/ddd92ee7234ce17aa437.jpeg"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d/front.jpg",
+          "sha256": "5bb7c8755924668db27c4f8b0b0def349f9f4f2f11586cfb549adab4dbdeeee1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d/qa.json",
+          "sample": 1884
+        },
+        "back": {
+          "file": "ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d/back.jpg",
+          "sha256": "13facd76aa4cabec8075fa14585fcf70e5490e7964da8ae0a7aa275519a5fdfa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-ccf2dc92-1d2f-42dd-9f4f-00fa47038e7d/qa.json",
+          "sample": 1884
+        }
+      },
+      "sample": 1884
+    },
+    {
+      "product_id": "a12de15c-8764-4275-a6f4-1cc0d1fdf459",
+      "name": "Pike Düğmeli Yaka Regular Kısa Kol Tişört T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 2266,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6968a8836b65b6968a8836b65d.webp",
+        "https://modayakamoz.com/orj/TY6968a88503e466968a88503e49.webp",
+        "https://modayakamoz.com/orj/TY6968a886a64c46968a886a64c6.webp",
+        "https://modayakamoz.com/orj/TY6968a887b224f6968a887b2252.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "a12de15c-8764-4275-a6f4-1cc0d1fdf459/front.jpg",
+          "sha256": "65fa552aeebb4add067d5b12e9912c8c6c40300bca570bfadc88f9445b27b475",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a12de15c-8764-4275-a6f4-1cc0d1fdf459/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a12de15c-8764-4275-a6f4-1cc0d1fdf459/qa.json",
+          "sample": 1884
+        },
+        "fashion_model": {
+          "file": "a12de15c-8764-4275-a6f4-1cc0d1fdf459/model.jpg",
+          "sha256": "4266f74ef292650037c6e8ea6ca79e52216a53b7500402a69cda306de7de9974",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a12de15c-8764-4275-a6f4-1cc0d1fdf459/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a12de15c-8764-4275-a6f4-1cc0d1fdf459/qa.json",
+          "sample": 1884
+        }
+      },
+      "sample": 1884
+    }
+  ]
+}
