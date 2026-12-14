@@ -1,0 +1,37 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1840",
+  "published_at_utc": "2026-12-14T00:24:54.945273+00:00",
+  "products": [
+    {
+      "product_id": "d6e83f66-0afd-4135-9b85-5d83cd11426e",
+      "sample": 1840,
+      "name": "Çan Dokuma Kumaş V Yaka Asimetrik Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d6e83f66-0afd-4135-9b85-5d83cd11426e-front-514071661adc.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d6e83f66-0afd-4135-9b85-5d83cd11426e-model-1502542db163.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "25cae609-7ad9-4a87-bd73-788facd17702",
+      "sample": 1840,
+      "name": "Su Geçirmez Softshell İçi Polar Çıkarılabilir Kapüşonlu 4 Cepli Ceket",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/25cae609-7ad9-4a87-bd73-788facd17702-front-182731b49bd9.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/25cae609-7ad9-4a87-bd73-788facd17702-back-78c03b28adc2.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "7cec3117-1509-4ce7-9b2a-022cc8a9ddb8",
+      "sample": 1840,
+      "name": "Wafıl Kumaş Tişört Regular Bisiklet Yaka Baskılı T-Shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7cec3117-1509-4ce7-9b2a-022cc8a9ddb8-front-d8449f117c28.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
