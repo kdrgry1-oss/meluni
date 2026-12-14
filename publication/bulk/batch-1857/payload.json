@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1857",
+  "created_at": "2026-12-14T01:37:52.378878+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "f8c0214d-a211-488c-b04f-aa396cb4495c",
+      "name": "Gögüs Fileli Slim Fit T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 1247,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY65d4a5354fd5f65d4a5354fd61.webp",
+        "https://modayakamoz.com/orj/TY65d4a5378491b65d4a5378491e.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f8c0214d-a211-488c-b04f-aa396cb4495c/front.jpg",
+          "sha256": "83d32b9e84c7c29f37394baaa56d99bc6ba9269fe73f7b76ac80bf6ebd93fee7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8c0214d-a211-488c-b04f-aa396cb4495c/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8c0214d-a211-488c-b04f-aa396cb4495c/qa.json",
+          "sample": 1857
+        },
+        "fashion_model": {
+          "file": "f8c0214d-a211-488c-b04f-aa396cb4495c/model.jpg",
+          "sha256": "6502c0cd9a7fedc63b28274e04666e66718e4ece8bd3be42a12189e7103ec0b6",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8c0214d-a211-488c-b04f-aa396cb4495c/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f8c0214d-a211-488c-b04f-aa396cb4495c/qa.json",
+          "sample": 1857
+        }
+      },
+      "sample": 1857
+    }
+  ]
+}
