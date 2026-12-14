@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2062",
+  "created_at": "2026-12-14T20:42:37.484099+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a1e61e35-0396-4468-a70e-1132a6fbaf14",
+      "name": "Yüksek Bel Düğmeli Desenli Dalgıç Tayt",
+      "active_at_poll": true,
+      "stock_at_poll": 74,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194119-1-6c78fb9f9551.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194119-0ee2d4176ce7aab9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194119-068fbcd2a8613c8e.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194119-6748c2f9d3563888.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194119-d00682740847232c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194119-74cbb439ca1a2bcf.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "a1e61e35-0396-4468-a70e-1132a6fbaf14/size-chart.jpg",
+          "sha256": "23967554c51d3548d61f3ea9c9042aac6c6a6da0e6db81659a043028e2875903",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1e61e35-0396-4468-a70e-1132a6fbaf14/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a1e61e35-0396-4468-a70e-1132a6fbaf14/source-and-qa-audit.json",
+          "sample": 2062
+        }
+      },
+      "sample": 2062,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194119-74cbb439ca1a2bcf.jpg"
+      ]
+    },
+    {
+      "product_id": "81672e18-ae8c-4727-b8df-40271dd4864d",
+      "name": "Yüksek Bel Düğmeli Desenli Dalgıç Tayt",
+      "active_at_poll": true,
+      "stock_at_poll": 179,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194120-1-22ab1d49db39.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194120-d01cd3fbfe927087.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194120-e1bc080180810ef9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194120-1802cbd53079ff39.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194120-000576e0a215864c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194120-f595d40f85339610.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194120-74cbb439ca1a2bcf.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "81672e18-ae8c-4727-b8df-40271dd4864d/size-chart.jpg",
+          "sha256": "23967554c51d3548d61f3ea9c9042aac6c6a6da0e6db81659a043028e2875903",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-81672e18-ae8c-4727-b8df-40271dd4864d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-81672e18-ae8c-4727-b8df-40271dd4864d/source-and-qa-audit.json",
+          "sample": 2062
+        }
+      },
+      "sample": 2062,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194120-74cbb439ca1a2bcf.jpg"
+      ]
+    },
+    {
+      "product_id": "6c8671ed-790b-4d45-b49d-18e24a447ff8",
+      "name": "Modanna Yaka Sırttan V Yakalı Beli Lastikli Viskon 2 Iplik Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 131,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193290-1-19b946c21fca.jpg",
+        "https://modayakamoz.com/orj/janes-193290-2-f9fbbd2a0763.jpg",
+        "https://modayakamoz.com/orj/janes-193290-3-625ed7987502.jpg",
+        "https://modayakamoz.com/orj/janes-193290-4-c4e2aea8130c.jpg",
+        "https://modayakamoz.com/orj/janes-193290-5-fdd41ef0e420.jpg",
+        "https://modayakamoz.com/orj/janes-193290-6-22b1924f0983.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "6c8671ed-790b-4d45-b49d-18e24a447ff8/front.jpg",
+          "sha256": "c3b2bf506811fedf17b2c740d0db2d56e6f156c645d8da32fd6d5bfd3e8aaf92",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6c8671ed-790b-4d45-b49d-18e24a447ff8/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6c8671ed-790b-4d45-b49d-18e24a447ff8/source-and-qa-audit.json",
+          "sample": 2062
+        },
+        "back": {
+          "file": "6c8671ed-790b-4d45-b49d-18e24a447ff8/back.jpg",
+          "sha256": "3317d78692de8a31ced6af04b93e9a690ca9ec68dca8f060c0b19ca0abdf8a1b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6c8671ed-790b-4d45-b49d-18e24a447ff8/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6c8671ed-790b-4d45-b49d-18e24a447ff8/source-and-qa-audit.json",
+          "sample": 2062
+        },
+        "fashion_model": {
+          "file": "6c8671ed-790b-4d45-b49d-18e24a447ff8/model.jpg",
+          "sha256": "5cc66453f601936e4ecaccb43d2dc56b1045703972f75d3146b1b71ed7b188a5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6c8671ed-790b-4d45-b49d-18e24a447ff8/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-6c8671ed-790b-4d45-b49d-18e24a447ff8/source-and-qa-audit.json",
+          "sample": 2062
+        }
+      },
+      "sample": 2062
+    }
+  ]
+}
