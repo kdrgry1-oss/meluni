@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1838",
+  "created_at": "2026-12-14T00:13:09.939111+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3557a7af-498b-4ef4-ac87-d2e3a1f6f28d",
+      "name": "Dik Yaka Saten Astarlı Fermuarlı Cepli Uzun Oval Şişme Yelek",
+      "active_at_poll": true,
+      "stock_at_poll": 547,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6ad8a56ba95e86ad8a56ba95ea.webp",
+        "https://modayakamoz.com/orj/TY6ad8a56c8947c6ad8a56c8947e.webp",
+        "https://modayakamoz.com/orj/TY6ad8a56d6eeec6ad8a56d6eeee.webp",
+        "https://modayakamoz.com/orj/TY6ad8a56e67ed66ad8a56e67ed9.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "3557a7af-498b-4ef4-ac87-d2e3a1f6f28d/front.jpg",
+          "sha256": "3fb97e6793c31681bd787e77ffdddfca6e6b087c7e873f185c9d1721f39e172a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3557a7af-498b-4ef4-ac87-d2e3a1f6f28d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3557a7af-498b-4ef4-ac87-d2e3a1f6f28d/qa.json",
+          "sample": 1838
+        },
+        "fashion_model": {
+          "file": "3557a7af-498b-4ef4-ac87-d2e3a1f6f28d/model.jpg",
+          "sha256": "068181bef07d28c5d2a27033c041b53de85929901cec431f3a61402fd85524e3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3557a7af-498b-4ef4-ac87-d2e3a1f6f28d/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3557a7af-498b-4ef4-ac87-d2e3a1f6f28d/qa.json",
+          "sample": 1838
+        }
+      },
+      "sample": 1838
+    },
+    {
+      "product_id": "7651799a-9f73-4728-b388-8623de975570",
+      "name": "Kısa Kollu Bisiklet Yaka Yan Şerit Detaylı Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 163,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/5d17271831d6dd7b177b.jpeg",
+        "https://modayakamoz.com/orj/e76c152f838f9971b112.jpeg",
+        "https://modayakamoz.com/orj/f1c7e2c737b156755ec3.jpeg",
+        "https://modayakamoz.com/orj/896a9dff42439756708d.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/896a9dff42439756708d.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "7651799a-9f73-4728-b388-8623de975570/front.jpg",
+          "sha256": "cf14e56221f820b95947e07803a9fa320154f38798056bb53d79bddf2e4c56fa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7651799a-9f73-4728-b388-8623de975570/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7651799a-9f73-4728-b388-8623de975570/qa.json",
+          "sample": 1838
+        },
+        "size_chart": {
+          "file": "7651799a-9f73-4728-b388-8623de975570/size-chart.jpg",
+          "sha256": "544e37bb900a9121970f28347b9a1f3fd9cdd1282ab03e56886af67c90f0411a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7651799a-9f73-4728-b388-8623de975570/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7651799a-9f73-4728-b388-8623de975570/qa.json",
+          "sample": 1838
+        }
+      },
+      "sample": 1838
+    },
+    {
+      "product_id": "f9e8eaa6-d0da-4c6c-983a-d7d271372ee4",
+      "name": "V Yaka Basic Tişört Kısa Kol Regular Fit T-Shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4968,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY69f73bc1c2b2269f73bc1c2b24.webp",
+        "https://modayakamoz.com/orj/TY69f73bc36766069f73bc367662.webp",
+        "https://modayakamoz.com/orj/TY69f73bc54445969f73bc54445c.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "f9e8eaa6-d0da-4c6c-983a-d7d271372ee4/front.jpg",
+          "sha256": "5d3f0382121f5b95ae34c6885e97cf3339a1a89737e12efc93fdc0a85e6a2d2c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9e8eaa6-d0da-4c6c-983a-d7d271372ee4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9e8eaa6-d0da-4c6c-983a-d7d271372ee4/qa.json",
+          "sample": 1838
+        },
+        "fashion_model": {
+          "file": "f9e8eaa6-d0da-4c6c-983a-d7d271372ee4/model.jpg",
+          "sha256": "8389f586378d9e930278038ed673b5b5ef751f2d571bf4390ee29f8229891b06",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9e8eaa6-d0da-4c6c-983a-d7d271372ee4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f9e8eaa6-d0da-4c6c-983a-d7d271372ee4/qa.json",
+          "sample": 1838
+        }
+      },
+      "sample": 1838
+    }
+  ]
+}
