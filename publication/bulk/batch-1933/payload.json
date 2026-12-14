@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-1933",
+  "created_at": "2026-12-14T06:52:50.515498+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fbb0bb12-afb4-4a9d-9490-a0810c76ff5b",
+      "name": "Baskılı - Siyah T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 4497,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY67bf8c5ab597967bf8c5ab597b.png",
+        "https://modayakamoz.com/orj/TY67bf8c5d61e5c67bf8c5d61e5e.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "fbb0bb12-afb4-4a9d-9490-a0810c76ff5b/front.jpg",
+          "sha256": "f57ace72a5f905d4e1a81b463357c27ee7bddb118e90a29cf570e935935827ea",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbb0bb12-afb4-4a9d-9490-a0810c76ff5b/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbb0bb12-afb4-4a9d-9490-a0810c76ff5b/qa.json",
+          "sample": 1933
+        }
+      },
+      "sample": 1933
+    },
+    {
+      "product_id": "cf7a07c0-5019-495e-9583-a89133ed56ee",
+      "name": "Oversize Pubg Bape X Shark Nakışlı Cepli Şort Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 4998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a00ca8dbc4016a00ca8dbc403.webp",
+        "https://modayakamoz.com/orj/TY6a00ca8eaa4e96a00ca8eaa4eb.webp",
+        "https://modayakamoz.com/orj/TY6a00ca8fab9376a00ca8fab93a.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "cf7a07c0-5019-495e-9583-a89133ed56ee/front.jpg",
+          "sha256": "17fc0f467d6c137da62ddd599ef086daeb9889ad44ee592ecfdccde7937103f3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf7a07c0-5019-495e-9583-a89133ed56ee/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf7a07c0-5019-495e-9583-a89133ed56ee/qa.json",
+          "sample": 1933
+        },
+        "back": {
+          "file": "cf7a07c0-5019-495e-9583-a89133ed56ee/back.jpg",
+          "sha256": "92453cac618dae1bbfd24018fb5e8a0bf3da83ceb7f8082c3608c33d84b4dda0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf7a07c0-5019-495e-9583-a89133ed56ee/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf7a07c0-5019-495e-9583-a89133ed56ee/qa.json",
+          "sample": 1933
+        }
+      },
+      "sample": 1933
+    },
+    {
+      "product_id": "d3c5be48-5730-4b50-95db-54a158819d29",
+      "name": "Üç İplik Baskılı Fermuarlı Kapşonlu Hırka",
+      "active_at_poll": true,
+      "stock_at_poll": 1650,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6712d0a947abc6712d0a947abf.png"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "d3c5be48-5730-4b50-95db-54a158819d29/front.jpg",
+          "sha256": "b7c71a3de30ef6fd2c6eae6053d2d3a7a22b48be3aafb30254330c9e1f90edd1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d3c5be48-5730-4b50-95db-54a158819d29/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d3c5be48-5730-4b50-95db-54a158819d29/qa.json",
+          "sample": 1933
+        },
+        "fashion_model": {
+          "file": "d3c5be48-5730-4b50-95db-54a158819d29/model.jpg",
+          "sha256": "9b047700530dd8e34511277ab53600a867a9c31d3be72afef60df607614a6889",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d3c5be48-5730-4b50-95db-54a158819d29/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d3c5be48-5730-4b50-95db-54a158819d29/qa.json",
+          "sample": 1933
+        }
+      },
+      "sample": 1933
+    }
+  ]
+}
