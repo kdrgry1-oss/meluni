@@ -1,0 +1,27 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1892",
+  "published_at_utc": "2026-12-14T04:28:16.642703+00:00",
+  "products": [
+    {
+      "product_id": "62b92486-d901-4a1d-a1a7-d6c3c68d0d2f",
+      "sample": 1892,
+      "name": "Askılı Yuvarlak Yakalı Desenli Süprem Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/62b92486-d901-4a1d-a1a7-d6c3c68d0d2f-front-869fe4d93a6f.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/62b92486-d901-4a1d-a1a7-d6c3c68d0d2f-size-chart-7e6f13db2e8d.jpg"
+      },
+      "gallery_image_count": 3
+    },
+    {
+      "product_id": "274c9e55-19e9-4c00-875e-05ad26241ea8",
+      "sample": 1892,
+      "name": "Oversize Bisiklet Yaka T-shirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/274c9e55-19e9-4c00-875e-05ad26241ea8-front-2f595e853bc0.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
