@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2078",
+  "created_at": "2026-12-14T22:30:42.163494+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a6f1c1ed-4b71-4ac5-9753-ee06a0b72b33",
+      "name": "Askılı V Yaka Kuş Gözü Detaylı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 133,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/d0a6265f6a1bf0b9fe3b2c89b32a3645.png",
+        "https://modayakamoz.com/orj/2528daba33093e03a2fec8f6482dcac3.png",
+        "https://modayakamoz.com/orj/47c0f6441291cc43735065ec413f391a.png",
+        "https://modayakamoz.com/orj/1b24a5a5a2f8be26af734bc7e95b8e4d.png",
+        "https://modayakamoz.com/orj/a4bdd7af3aa387666f5691612b096e53.jpeg",
+        {
+          "id": "44364be6-9cbd-42b7-a644-7deababbf3ef",
+          "url": "https://cdn.meluni.com.tr/ai-products/14652dfa-8ebf-4f70-9c92-269eb8a679f3-olcu-oto-f3c8eec9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:24:27.687893+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "a6f1c1ed-4b71-4ac5-9753-ee06a0b72b33/size-chart.jpg",
+          "sha256": "1a19178a669d10c43b94d552ca998f709a27297f16d1db058bf524162a24126d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6f1c1ed-4b71-4ac5-9753-ee06a0b72b33/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a6f1c1ed-4b71-4ac5-9753-ee06a0b72b33/qa.json",
+          "sample": 2078
+        }
+      },
+      "sample": 2078,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/a4bdd7af3aa387666f5691612b096e53.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "44364be6-9cbd-42b7-a644-7deababbf3ef",
+          "url": "https://cdn.meluni.com.tr/ai-products/14652dfa-8ebf-4f70-9c92-269eb8a679f3-olcu-oto-f3c8eec9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-18T05:24:27.687893+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
