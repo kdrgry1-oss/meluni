@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2040",
+  "created_at": "2026-12-14T17:06:04.720066+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "dad0e863-0cb1-4fd1-af8b-d1420185ea07",
+      "name": "Kısa Kollu V Leopar Yakalı Cepli Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 95,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/eec9fb355d9eeacdc729.jpeg",
+        "https://modayakamoz.com/orj/43465f6f7be4e7e9ceb5.jpeg",
+        "https://modayakamoz.com/orj/22fef45b60ec387d908d.jpeg",
+        "https://modayakamoz.com/orj/c361e6b0adbbfd13d250.jpeg"
+      ],
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/c361e6b0adbbfd13d250.jpeg"
+      ],
+      "assets": {
+        "front": {
+          "file": "dad0e863-0cb1-4fd1-af8b-d1420185ea07/front.jpg",
+          "sha256": "59838d4e7e2c9fbc8176cba6ca67f22bd246fd4e4aabb086286dc03f71815653",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dad0e863-0cb1-4fd1-af8b-d1420185ea07/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dad0e863-0cb1-4fd1-af8b-d1420185ea07/qa.json",
+          "sample": 2040
+        },
+        "size_chart": {
+          "file": "dad0e863-0cb1-4fd1-af8b-d1420185ea07/size-chart.jpg",
+          "sha256": "a88f2d076cdbe9a53c603fdcf7772a55e972725fa09257e9b82d6a3a056aa4d4",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dad0e863-0cb1-4fd1-af8b-d1420185ea07/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-dad0e863-0cb1-4fd1-af8b-d1420185ea07/qa.json",
+          "sample": 2040
+        }
+      },
+      "sample": 2040
+    }
+  ]
+}
