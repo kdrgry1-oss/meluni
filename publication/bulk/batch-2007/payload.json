@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2007",
+  "created_at": "2026-12-14T11:17:43.821902+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "809ac381-c6b8-42a8-ab92-43673a57f63d",
+      "name": "14 Şubat Sevgililer Günü Love Baskılı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 3999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a2994365fb116a2994365fb13.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "809ac381-c6b8-42a8-ab92-43673a57f63d/front.jpg",
+          "sha256": "03e02eb6909517e24d522889adf6e99cece45638c79a20972ad49cc8bae08456",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-809ac381-c6b8-42a8-ab92-43673a57f63d/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-809ac381-c6b8-42a8-ab92-43673a57f63d/qa.json",
+          "sample": 2007
+        }
+      },
+      "sample": 2007
+    }
+  ]
+}
