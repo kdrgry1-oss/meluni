@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2010",
+  "created_at": "2026-12-14T11:33:19.340393+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "03345bb2-3c81-48ae-9724-5cae6b13a9b0",
+      "name": "24 Kasım Öğretmenler Günü Hediye Temalı Oversize Bisiklet Yaka T-shirt",
+      "active_at_poll": true,
+      "stock_at_poll": 3998,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6a29a24578b9f6a29a24578ba1.webp"
+      ],
+      "remove_original_size_chart_urls": [],
+      "assets": {
+        "front": {
+          "file": "03345bb2-3c81-48ae-9724-5cae6b13a9b0/front.jpg",
+          "sha256": "e2ee3ec6b6b5dbc39fccf3f74ba64ccf51d98b08eff9ab459dab91ba01867a3b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03345bb2-3c81-48ae-9724-5cae6b13a9b0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-03345bb2-3c81-48ae-9724-5cae6b13a9b0/qa.json",
+          "sample": 2010
+        }
+      },
+      "sample": 2010
+    }
+  ]
+}
