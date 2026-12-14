@@ -1,0 +1,26 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1907",
+  "published_at_utc": "2026-12-14T05:50:34.289549+00:00",
+  "products": [
+    {
+      "product_id": "9410b9b0-7b75-408f-8e95-d9a4a03ba99f",
+      "sample": 1907,
+      "name": "Fitilli Kadife Düğmeli Cepli Oversize Gömlek",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9410b9b0-7b75-408f-8e95-d9a4a03ba99f-front-a8763f1a2bdd.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "4521ee08-8506-4ece-ab06-d0f2038f30ed",
+      "sample": 1907,
+      "name": "Üç İplik Şardonlu Düz Bisiklet Yaka Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4521ee08-8506-4ece-ab06-d0f2038f30ed-front-95613774d437.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
