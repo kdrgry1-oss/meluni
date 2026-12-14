@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2079",
+  "created_at": "2026-12-14T22:33:21.955480+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b2aab4a8-f663-486e-bb8a-3b86069726b4",
+      "name": "Kısa Kollu Yakalı Düğmeli Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 41,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/b2aab4a8-f663-486e-bb8a-3b86069726b4-back-bcb895227990.jpg",
+        "https://modayakamoz.com/orj/56bb5363f8309d3cc031.jpeg",
+        "https://modayakamoz.com/orj/84501c44cd0ec0a023bd.jpeg",
+        "https://modayakamoz.com/orj/1677bd609ff1d89da1a9.jpeg",
+        "https://modayakamoz.com/orj/c1cbc34dcced809d52b7.jpeg",
+        "https://modayakamoz.com/orj/60d966a66192fe9ecd60.jpeg",
+        "https://modayakamoz.com/orj/08f557730baeb0920964.jpeg",
+        {
+          "id": "d66cc5ee-c05b-4bf0-8dfe-db1ff1309581",
+          "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:16:53.595698+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "b2aab4a8-f663-486e-bb8a-3b86069726b4/front.jpg",
+          "sha256": "801bca8a1cf1cfffe586a886b6d05f4eb17f5dac8905795161ab0d04c54082f2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aab4a8-f663-486e-bb8a-3b86069726b4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b2aab4a8-f663-486e-bb8a-3b86069726b4/qa.json",
+          "sample": 2079
+        }
+      },
+      "sample": 2079,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "d66cc5ee-c05b-4bf0-8dfe-db1ff1309581",
+        "url": "https://cdn.meluni.com.tr/ai-products/5d9ca270-304f-446a-9971-9544321ecdfd-olcu-oto-92ee5119.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-24T05:16:53.595698+00:00"
+      }
+    },
+    {
+      "product_id": "7822b6c5-3a28-4fdd-94d6-5c6eeabf655a",
+      "name": "Askılı V Yakalı Renkli Triko Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 34,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c48ccdfe2b53f7b8e998.jpeg",
+        "https://modayakamoz.com/orj/925acb3706c511931305.jpeg",
+        "https://modayakamoz.com/orj/0964d48e2c80ead07856.jpeg",
+        "https://modayakamoz.com/orj/b3fa553f2eb6bc649fd5.jpeg",
+        {
+          "id": "16548bd8-35ab-41a3-ac31-ddc4c49f814f",
+          "url": "https://cdn.meluni.com.tr/ai-products/c79873b2-f625-4325-bee4-4c1caadfe5bb-olcu-oto-43539589.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:24:45.002475+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "7822b6c5-3a28-4fdd-94d6-5c6eeabf655a/size-chart.jpg",
+          "sha256": "157976e7c304b28cd19f3c08da0c69dc0590f0c7bfac9bd23628037e242ac373",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7822b6c5-3a28-4fdd-94d6-5c6eeabf655a/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7822b6c5-3a28-4fdd-94d6-5c6eeabf655a/qa.json",
+          "sample": 2079
+        }
+      },
+      "sample": 2079,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/b3fa553f2eb6bc649fd5.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "16548bd8-35ab-41a3-ac31-ddc4c49f814f",
+          "url": "https://cdn.meluni.com.tr/ai-products/c79873b2-f625-4325-bee4-4c1caadfe5bb-olcu-oto-43539589.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:24:45.002475+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
