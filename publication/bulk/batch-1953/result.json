@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-1953",
+  "published_at_utc": "2026-12-14T07:42:18.905123+00:00",
+  "products": [
+    {
+      "product_id": "935e0c0f-0647-4137-a28b-7218a78d246f",
+      "sample": 1953,
+      "name": "Baskılı Kapüşonlu Sweatshirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/935e0c0f-0647-4137-a28b-7218a78d246f-front-42f00f5e1e68.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/935e0c0f-0647-4137-a28b-7218a78d246f-back-cfb23b947036.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/935e0c0f-0647-4137-a28b-7218a78d246f-model-1ed125227be6.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "f7d03a51-d017-4a50-a200-f277924dc4dd",
+      "sample": 1953,
+      "name": "Üç İplik Penye Uzun Kol Kapşonlu Baskılı SweatShirt",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/f7d03a51-d017-4a50-a200-f277924dc4dd-front-199678fe353a.jpg"
+      },
+      "gallery_image_count": 4
+    }
+  ],
+  "skipped": []
+}
