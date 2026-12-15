@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2096",
+  "created_at": "2026-12-15T00:10:27.563266+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fe97c13c-8074-4b3c-a158-d785d838c85d",
+      "name": "Kısa Kollu Asimetrik Yakalı Düğme Detaylı Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 73,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/fe97c13c-8074-4b3c-a158-d785d838c85d/56d37f635c43abe8.jpg",
+        "https://modayakamoz.com/orj/934e140b0086493bd571.jpeg",
+        "https://modayakamoz.com/orj/2df5c03dcaa44bd0c274.jpeg",
+        "https://modayakamoz.com/orj/cff831fecf5a1b56c74f.jpeg",
+        "https://modayakamoz.com/orj/b441e0340d20a344aeca.jpeg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261021-reconcile/fe97c13c-8074-4b3c-a158-d785d838c85d/9d1f595729bcbe7b.jpg",
+        {
+          "id": "ef9888e5-ec98-4d00-b461-80abea1b7bd3",
+          "url": "https://cdn.meluni.com.tr/ai-products/fdc00e7c-6104-4c27-affe-167cadc1bb79-olcu-oto-cc60853d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:19:31.013573+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "fe97c13c-8074-4b3c-a158-d785d838c85d/size-chart.jpg",
+          "sha256": "e5d7b9158c25b8b4dca2a6ea2ae93acb5dff4b4a7c63b06270db4b305b1ad822",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe97c13c-8074-4b3c-a158-d785d838c85d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fe97c13c-8074-4b3c-a158-d785d838c85d/qa.json",
+          "sample": 2096
+        }
+      },
+      "sample": 2096,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/b441e0340d20a344aeca.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "ef9888e5-ec98-4d00-b461-80abea1b7bd3",
+          "url": "https://cdn.meluni.com.tr/ai-products/fdc00e7c-6104-4c27-affe-167cadc1bb79-olcu-oto-cc60853d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-30T05:19:31.013573+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true
+    }
+  ]
+}
