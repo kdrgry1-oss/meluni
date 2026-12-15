@@ -31,9 +31,11 @@ async def cleanup_duplicate_ai_size_charts(payload, result_file):
         raise RuntimeError('unexpected duplicate chart cleanup scope')
     prepared=[]
     for p in products:
-        pid=p['product_id'];old=p['expected_images'];obsolete=p['old_record'];approved=p['new_record']
+        pid=p['product_id'];old=p['expected_images'];obsolete=p['old_record'];approved=p['new_record'];extra=p.get('extra_remove_records') or []
         if (not isinstance(old,list) or not isinstance(obsolete,dict) or not isinstance(approved,dict) or
             old.count(obsolete)!=1 or old.count(approved)!=1 or
+            not isinstance(extra,list) or len(extra)>3 or len({canon(x) for x in extra})!=len(extra) or
+            any(not isinstance(x,dict) or x.get('is_size_table') is not True or old.count(x)!=1 or x in (obsolete,approved) or not str(x.get('url','')).startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-') for x in extra) or
             obsolete.get('is_size_table') is not True or approved.get('is_size_table') is not True or
             '-olcu-oto-' not in str(obsolete.get('url','')) or
             not str(approved.get('url','')).startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-') or
@@ -50,7 +52,7 @@ async def cleanup_duplicate_ai_size_charts(payload, result_file):
             (doc.get('ai_images_published_assets') or {}).get('size_chart') not in (None,obsolete['url'],approved['url'])):
             raise RuntimeError(f'live product or gallery changed: {pid}; checks='
                                f"{canon({'active':bool(doc and doc.get('is_active',doc.get('active')) is True),'stock':bool(doc and float(doc.get('stock') or 0)>0),'sizes':len({v.get('size') for v in (doc.get('variants') or []) if float(v.get('stock') or 0)>0}) if doc else 0,'female':bool(doc and any(a.get('name')=='Cinsiyet' and a.get('value')=='Kadın' for a in (doc.get('attributes') or []))),'custom':doc.get('images_custom') if doc else None,'gallery_equal':bool(doc and canon(doc.get('images') or [])==canon(old)),'asset_equal':bool(doc and (doc.get('ai_images_published_assets') or {}).get('size_chart')==approved['url'])})}")
-        prepared.append((p,doc,[x for x in old if x!=obsolete]))
+        prepared.append((p,doc,[x for x in old if x!=obsolete and x not in extra]))
     now=datetime.now(timezone.utc).isoformat()
     async with await client.start_session() as session:
         async with session.start_transaction():
@@ -69,7 +71,7 @@ async def cleanup_duplicate_ai_size_charts(payload, result_file):
         if (not check or canon(check.get('images'))!=canon(new) or check.get('images_custom') is not True or
             canon(check.get('ai_images_published_assets'))!=canon({**(doc.get('ai_images_published_assets') or {}),'size_chart':p['new_record']['url']})):
             raise RuntimeError(f'post-cleanup verification failed: {pid}')
-        done.append({'product_id':pid,'removed_url':p['old_record']['url'],'kept_url':p['new_record']['url'],'gallery_image_count':len(new)})
+        done.append({'product_id':pid,'removed_url':p['old_record']['url'],'removed_extra_urls':[x['url'] for x in (p.get('extra_remove_records') or [])],'kept_url':p['new_record']['url'],'gallery_image_count':len(new)})
     result={'status':'duplicate_ai_size_charts_removed_and_verified','publication_id':pub,'verified_at_utc':now,'products':done}
     result_file.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({'status':result['status'],'cleaned':len(done)}))

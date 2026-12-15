@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "mode": "cleanup_duplicate_ai_size_charts",
+  "publication_id": "meluni-images-20261110-v3-2102",
+  "created_at": "2026-12-15T01:00:10.761552+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "190bab9a-a6af-48ef-bb97-985c91de2e25",
+      "name": "Kısa Kollu V Yakalı Arkası Derin Bağcıklı Uzun Aerobin Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 26,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-front-f6e90978ae21.jpg",
+        "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-back-e17917d0fd4f.jpg",
+        "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-model-a593e6484af0.jpg",
+        "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-front-b63cedacf52f.jpg",
+        "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-back-97cfea611cff.jpg",
+        "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-model-bd3c3721b5f6.jpg",
+        "https://modayakamoz.com/orj/0c72f97e7c5fa5b6abac.jpeg",
+        "https://modayakamoz.com/orj/fed30470cc388fd74039.jpeg",
+        "https://modayakamoz.com/orj/8217edbe37b6c183248e.jpeg",
+        "https://modayakamoz.com/orj/e1ce7cfad32a28d69906.jpeg",
+        "https://modayakamoz.com/orj/e3001237a57b0267ef80.jpeg",
+        {
+          "id": "2d6f8c0f-979a-489f-8108-6ab608e1be6e",
+          "url": "https://cdn.meluni.com.tr/ai-products/d3c5336f-0d61-41a8-8ce8-5078cbffb5ca-olcu-oto-22d712c5.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-28T05:20:05.262197+00:00"
+        },
+        {
+          "id": "f44138a0-9a53-513f-8cc0-b96b56f4e90a",
+          "url": "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-size-chart-54de263f9ca5.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-16T05:56:56.058354+00:00"
+        },
+        {
+          "id": "52d0cbbc-f252-5589-bd19-afab27fa5e13",
+          "url": "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-size-chart-26d7f7636aca.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-18T18:42:26.936139+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "2d6f8c0f-979a-489f-8108-6ab608e1be6e",
+        "url": "https://cdn.meluni.com.tr/ai-products/d3c5336f-0d61-41a8-8ce8-5078cbffb5ca-olcu-oto-22d712c5.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-28T05:20:05.262197+00:00"
+      },
+      "new_record": {
+        "id": "52d0cbbc-f252-5589-bd19-afab27fa5e13",
+        "url": "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-size-chart-26d7f7636aca.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-18T18:42:26.936139+00:00"
+      },
+      "extra_remove_records": [
+        {
+          "id": "f44138a0-9a53-513f-8cc0-b96b56f4e90a",
+          "url": "https://cdn.meluni.com.tr/ai-products/190bab9a-a6af-48ef-bb97-985c91de2e25-size-chart-54de263f9ca5.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-16T05:56:56.058354+00:00"
+        }
+      ],
+      "new_master_sha256": "26d7f7636acaef22f88664faf02824cd829bb9ce197454815155d0221083f608",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-190bab9a-a6af-48ef-bb97-985c91de2e25/size-chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-190bab9a/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "f89170d1-fef1-4b45-8868-38ed3ac6be95",
+      "name": "Kısa Kollu V Yakalı Düğmeli Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 97,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/f89170d1-fef1-4b45-8868-38ed3ac6be95-model-5fe0ec64363b.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/f89170d1-fef1-4b45-8868-38ed3ac6be95/caed969f55019508.jpg",
+        "https://cdn.meluni.com.tr/uploads/meluni-photo-20261020/f89170d1-fef1-4b45-8868-38ed3ac6be95/175df17e2095b6fa.jpg",
+        "https://modayakamoz.com/orj/a9d001fb0c079f442701.jpeg",
+        "https://modayakamoz.com/orj/0472ab19c98954428708.jpeg",
+        "https://modayakamoz.com/orj/ff8e42301c28beec0be7.jpeg",
+        "https://modayakamoz.com/orj/b9883d7bc14538c7b20d.jpeg",
+        "https://modayakamoz.com/orj/03e4c19cb96cd46eec72.jpeg",
+        {
+          "id": "97e3a625-f92c-49d1-ae94-797d276c65c0",
+          "url": "https://cdn.meluni.com.tr/ai-products/f89170d1-fef1-4b45-8868-38ed3ac6be95-olcu-oto-201fd186.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-24T05:26:25.649252+00:00"
+        },
+        {
+          "id": "8b0256f3-febf-5105-a9cb-17cf167ca1f2",
+          "url": "https://cdn.meluni.com.tr/ai-products/f89170d1-fef1-4b45-8868-38ed3ac6be95-size-chart-d656c33a2673.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:17:30.364541+00:00"
+        },
+        {
+          "id": "d6cbed42-33f9-5343-9805-76c4a71c330a",
+          "url": "https://cdn.meluni.com.tr/ai-products/f89170d1-fef1-4b45-8868-38ed3ac6be95-size-chart-d656c33a2673.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T20:20:58.013049+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "97e3a625-f92c-49d1-ae94-797d276c65c0",
+        "url": "https://cdn.meluni.com.tr/ai-products/f89170d1-fef1-4b45-8868-38ed3ac6be95-olcu-oto-201fd186.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-24T05:26:25.649252+00:00"
+      },
+      "new_record": {
+        "id": "8b0256f3-febf-5105-a9cb-17cf167ca1f2",
+        "url": "https://cdn.meluni.com.tr/ai-products/f89170d1-fef1-4b45-8868-38ed3ac6be95-size-chart-d656c33a2673.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:17:30.364541+00:00"
+      },
+      "extra_remove_records": [
+        {
+          "id": "d6cbed42-33f9-5343-9805-76c4a71c330a",
+          "url": "https://cdn.meluni.com.tr/ai-products/f89170d1-fef1-4b45-8868-38ed3ac6be95-size-chart-d656c33a2673.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T20:20:58.013049+00:00"
+        }
+      ],
+      "new_master_sha256": "d656c33a267392914ca8117a9011c91844777a3f1b4ed953c7877fa74e63f82e",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/size-chart-836-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/ghost-manifest.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    }
+  ]
+}
