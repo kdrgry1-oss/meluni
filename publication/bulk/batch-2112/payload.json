@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2112",
+  "created_at": "2026-12-15T13:04:47.229169+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7352a7aa-26fd-4895-8a3c-831938499255",
+      "name": "Fitilli Kadife Gömlekli Boru Paça Oversize Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 4997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1fba2cad2306b1fba2cad232.webp",
+        "https://modayakamoz.com/orj/TY6b1fba2db10e26b1fba2db10e5.webp",
+        "https://modayakamoz.com/orj/TY6b1fba2eead096b1fba2eead0c.webp",
+        "https://modayakamoz.com/orj/TY6b1fba2fcc9116b1fba2fcc913.webp",
+        "https://modayakamoz.com/orj/TY6b1fba30ab3fb6b1fba30ab3fd.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "7352a7aa-26fd-4895-8a3c-831938499255/front.jpg",
+          "sha256": "35db738b871ad9cd4982a5e4e50b43437b791b2323bcb2fe30cd3f7b300bbefa",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7352a7aa-26fd-4895-8a3c-831938499255/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7352a7aa-26fd-4895-8a3c-831938499255/qa.json",
+          "sample": 2112
+        }
+      },
+      "sample": 2112
+    }
+  ]
+}
