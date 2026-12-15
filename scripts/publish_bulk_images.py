@@ -363,7 +363,10 @@ async def main(payload_file, assets_root, result_file):
                                        x.startswith('https://cdn.meluni.com.tr/ai-products/') and
                                        '-olcu-oto-' in x and x not in previous_urls and
                                        p.get('replace_existing_size_chart') is not None)
-                            return x.startswith('https://') and x in old and (not x.startswith('https://cdn.meluni.com.tr/ai-products/') or legacy_ai)
+                            supplier_ai=(p.get('remove_verified_ai_hd_supplier_chart_url')==x and
+                                         x.startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-hd3-') and
+                                         x not in previous_urls and 'size_chart' in urls)
+                            return x.startswith('https://') and x in old and (not x.startswith('https://cdn.meluni.com.tr/ai-products/') or legacy_ai or supplier_ai)
                         conflicting_chart_without_replacement=(
                             p.get('remove_verified_conflicting_source_chart_without_replacement') is True and
                             'size_chart' not in urls and

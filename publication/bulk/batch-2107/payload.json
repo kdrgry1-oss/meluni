@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2107",
+  "created_at": "2026-12-15T02:09:40.589357+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b257a7d2-19c3-4f79-a0c7-5214a20da00b",
+      "name": "Askılı V Yakalı Bağlamalı Desenli Bluz ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/b257a7d2-19c3-4f79-a0c7-5214a20da00b/b257a7d2-19c3-4f79-a0c7-5214a20da00b-hd0-8d37f7d3.jpg",
+        "https://cdn.meluni.com.tr/products/b257a7d2-19c3-4f79-a0c7-5214a20da00b/b257a7d2-19c3-4f79-a0c7-5214a20da00b-hd1-d80d1bcc.jpg",
+        "https://cdn.meluni.com.tr/products/b257a7d2-19c3-4f79-a0c7-5214a20da00b/b257a7d2-19c3-4f79-a0c7-5214a20da00b-hd2-1641bd0a.jpg",
+        "https://cdn.meluni.com.tr/products/b257a7d2-19c3-4f79-a0c7-5214a20da00b/b257a7d2-19c3-4f79-a0c7-5214a20da00b-hd3-21607800.jpg",
+        {
+          "id": "f940ec39-2814-4a0e-b069-671e23c23c62",
+          "url": "https://cdn.meluni.com.tr/ai-products/b257a7d2-19c3-4f79-a0c7-5214a20da00b-olcu-oto-cafe3990.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:25:53.893244+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "b257a7d2-19c3-4f79-a0c7-5214a20da00b/size_chart.jpg",
+          "sha256": "2b5d81fc7f7fecbeb92684540b459986b381a643b3f8815e2fdf5032ac02f176",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b257a7d2-19c3-4f79-a0c7-5214a20da00b/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b257a7d2-19c3-4f79-a0c7-5214a20da00b/size-chart-qa.json",
+          "sample": 2107
+        }
+      },
+      "sample": 2107,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "f940ec39-2814-4a0e-b069-671e23c23c62",
+          "url": "https://cdn.meluni.com.tr/ai-products/b257a7d2-19c3-4f79-a0c7-5214a20da00b-olcu-oto-cafe3990.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:25:53.893244+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
+    },
+    {
+      "product_id": "e628b63b-3fee-45bc-9c99-05dde2cd667c",
+      "name": "Kolsuz Düğmeli Yelek ve Pantolon Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 109,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/e628b63b-3fee-45bc-9c99-05dde2cd667c-front-317202fc9623.jpg",
+        "https://cdn.meluni.com.tr/ai-products/e628b63b-3fee-45bc-9c99-05dde2cd667c-back-949f1566fbcb.jpg",
+        "https://cdn.meluni.com.tr/ai-products/e628b63b-3fee-45bc-9c99-05dde2cd667c-model-d87062453298.jpg",
+        "https://cdn.meluni.com.tr/products/e628b63b-3fee-45bc-9c99-05dde2cd667c/e628b63b-3fee-45bc-9c99-05dde2cd667c-hd0-5e09690c.jpg",
+        "https://cdn.meluni.com.tr/products/e628b63b-3fee-45bc-9c99-05dde2cd667c/e628b63b-3fee-45bc-9c99-05dde2cd667c-hd1-9a6e8841.jpg",
+        "https://cdn.meluni.com.tr/products/e628b63b-3fee-45bc-9c99-05dde2cd667c/e628b63b-3fee-45bc-9c99-05dde2cd667c-hd2-e3dbc95d.jpg",
+        "https://cdn.meluni.com.tr/products/e628b63b-3fee-45bc-9c99-05dde2cd667c/e628b63b-3fee-45bc-9c99-05dde2cd667c-hd3-18545b61.jpg",
+        {
+          "id": "1d60ea1a-14d4-45f6-8fd8-3246db968ea8",
+          "url": "https://cdn.meluni.com.tr/ai-products/0068dcf6-33f7-49aa-ac4a-989be98f7db3-olcu-oto-27b5d487.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:35:02.211439+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "e628b63b-3fee-45bc-9c99-05dde2cd667c/size_chart.jpg",
+          "sha256": "2db21f3eca5b5d34eb77591fcbf8d7cbae523099471ee6c985ba765f94014bfc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e628b63b-3fee-45bc-9c99-05dde2cd667c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e628b63b-3fee-45bc-9c99-05dde2cd667c/size-chart-qa.json",
+          "sample": 2107
+        }
+      },
+      "sample": 2107,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "1d60ea1a-14d4-45f6-8fd8-3246db968ea8",
+          "url": "https://cdn.meluni.com.tr/ai-products/0068dcf6-33f7-49aa-ac4a-989be98f7db3-olcu-oto-27b5d487.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:35:02.211439+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/products/e628b63b-3fee-45bc-9c99-05dde2cd667c/e628b63b-3fee-45bc-9c99-05dde2cd667c-hd3-18545b61.jpg"
+      ]
+    },
+    {
+      "product_id": "4f12f3bc-d73c-4311-b3cf-c0a96812d64c",
+      "name": "Kısa Kollu V Yakalı Desenli Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 86,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ad7ce7640ac5ca5406215152947f3771.jpeg",
+        "https://modayakamoz.com/orj/51ee6b19f060cc1afa1f.jpeg",
+        "https://modayakamoz.com/orj/86ccd1131165ab37b6ff.jpeg",
+        "https://modayakamoz.com/orj/0cdcad7c4217aa452b2a.jpeg",
+        "https://modayakamoz.com/orj/7e508859dd658fc2ecae.jpeg",
+        {
+          "id": "aecb86fe-daca-4bbf-ac34-0f09ba796019",
+          "url": "https://cdn.meluni.com.tr/ai-products/f5be7b84-c5ec-4eab-8596-561b1fad16cc-olcu-oto-5f83791d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:17:50.835676+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "4f12f3bc-d73c-4311-b3cf-c0a96812d64c/size_chart.jpg",
+          "sha256": "e736ebdefcdc8b70a051413fb8e1f3c8c60483e7673fdfa4cc362010d4580938",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f12f3bc-d73c-4311-b3cf-c0a96812d64c/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4f12f3bc-d73c-4311-b3cf-c0a96812d64c/size-chart-qa.json",
+          "sample": 2107
+        }
+      },
+      "sample": 2107,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "aecb86fe-daca-4bbf-ac34-0f09ba796019",
+          "url": "https://cdn.meluni.com.tr/ai-products/f5be7b84-c5ec-4eab-8596-561b1fad16cc-olcu-oto-5f83791d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:17:50.835676+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/7e508859dd658fc2ecae.jpeg"
+      ]
+    },
+    {
+      "product_id": "565507ca-2e93-4f90-81fd-cebcd9c293af",
+      "name": "Yüksel Bel Lastikli Yandan Dügme Detaylı Midi Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/565507ca-2e93-4f90-81fd-cebcd9c293af-hd0-76ff5ce4.jpg",
+        "https://cdn.meluni.com.tr/ai-products/565507ca-2e93-4f90-81fd-cebcd9c293af-hd1-bcb214ff.jpg",
+        "https://cdn.meluni.com.tr/ai-products/565507ca-2e93-4f90-81fd-cebcd9c293af-hd2-88fb100f.jpg",
+        "https://cdn.meluni.com.tr/ai-products/565507ca-2e93-4f90-81fd-cebcd9c293af-hd3-92b38118.jpg",
+        {
+          "id": "3afc7449-4f29-4585-9675-8e59bbb2a6fd",
+          "url": "https://cdn.meluni.com.tr/ai-products/4ca3296d-d7c7-4731-8352-1ef6fcbb2423-olcu-oto-1e71b543.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T02:02:57.852115+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "565507ca-2e93-4f90-81fd-cebcd9c293af/size_chart.jpg",
+          "sha256": "08dd0e70b3841000714fb1b3c232d5e97426cf1d27be10d21db4b7ff33a2b19f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-565507ca-2e93-4f90-81fd-cebcd9c293af/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-565507ca-2e93-4f90-81fd-cebcd9c293af/size-chart-qa.json",
+          "sample": 2107
+        }
+      },
+      "sample": 2107,
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "3afc7449-4f29-4585-9675-8e59bbb2a6fd",
+          "url": "https://cdn.meluni.com.tr/ai-products/4ca3296d-d7c7-4731-8352-1ef6fcbb2423-olcu-oto-1e71b543.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T02:02:57.852115+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true,
+      "remove_original_size_chart_urls": [
+        "https://cdn.meluni.com.tr/ai-products/565507ca-2e93-4f90-81fd-cebcd9c293af-hd3-92b38118.jpg"
+      ],
+      "remove_verified_ai_hd_supplier_chart_url": "https://cdn.meluni.com.tr/ai-products/565507ca-2e93-4f90-81fd-cebcd9c293af-hd3-92b38118.jpg"
+    }
+  ]
+}
