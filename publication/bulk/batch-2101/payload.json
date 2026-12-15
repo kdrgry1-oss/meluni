@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "mode": "cleanup_duplicate_ai_size_charts",
+  "publication_id": "meluni-images-20261110-v3-2101",
+  "created_at": "2026-12-15T00:40:06.856104+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "fbb6f06c-05d5-4794-8271-fdf66d7dbb4d",
+      "name": "Ip Askılı Kruvaze Yakalı Yırtmaçlı Midi Bürümcük Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/fbb6f06c-05d5-4794-8271-fdf66d7dbb4d-front-95c356ddcfaf.jpg",
+        "https://cdn.meluni.com.tr/ai-products/fbb6f06c-05d5-4794-8271-fdf66d7dbb4d-back-c71204cee2e4.jpg",
+        "https://cdn.meluni.com.tr/ai-products/fbb6f06c-05d5-4794-8271-fdf66d7dbb4d-model-53803af0d5fe.jpg",
+        "https://modayakamoz.com/orj/339d2d679ddd896a3073.jpeg",
+        "https://modayakamoz.com/orj/757da80a0dd61ca000b7.jpeg",
+        "https://modayakamoz.com/orj/e9e13760a432ba09fd0d.jpeg",
+        "https://modayakamoz.com/orj/812ed3b580226185801c.jpeg",
+        {
+          "id": "861d39c8-2c16-4656-b6df-4589e7e3fc80",
+          "url": "https://cdn.meluni.com.tr/ai-products/fbb6f06c-05d5-4794-8271-fdf66d7dbb4d-olcu-oto-135546bc.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-12T05:19:20.716165+00:00"
+        },
+        {
+          "id": "6f642f7d-e1c7-5b2b-8a37-63bd55e0d04a",
+          "url": "https://cdn.meluni.com.tr/ai-products/fbb6f06c-05d5-4794-8271-fdf66d7dbb4d-size-chart-39fdd9b1ab28.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T12:59:22.743134+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "861d39c8-2c16-4656-b6df-4589e7e3fc80",
+        "url": "https://cdn.meluni.com.tr/ai-products/fbb6f06c-05d5-4794-8271-fdf66d7dbb4d-olcu-oto-135546bc.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-12T05:19:20.716165+00:00"
+      },
+      "new_record": {
+        "id": "6f642f7d-e1c7-5b2b-8a37-63bd55e0d04a",
+        "url": "https://cdn.meluni.com.tr/ai-products/fbb6f06c-05d5-4794-8271-fdf66d7dbb4d-size-chart-39fdd9b1ab28.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T12:59:22.743134+00:00"
+      },
+      "new_master_sha256": "39fdd9b1ab28112ba5d9e2b33f71de5527082568a22cc17880cdd9cd9bd26d37",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbb6f06c-05d5-4794-8271-fdf66d7dbb4d/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-fbb6f06c-05d5-4794-8271-fdf66d7dbb4d/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "8068b912-ed33-4c20-a15f-b6fb5d92fb2b",
+      "name": "Ip Askılı Yaka Dantel Detaylı Kısa Kaşkorse Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 51,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/8068b912-ed33-4c20-a15f-b6fb5d92fb2b-front-610aa263fa34.jpg",
+        "https://cdn.meluni.com.tr/ai-products/8068b912-ed33-4c20-a15f-b6fb5d92fb2b-back-6e9ef6191f5a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/8068b912-ed33-4c20-a15f-b6fb5d92fb2b-model-bb50d4bb2666.jpg",
+        "https://modayakamoz.com/orj/e2c8c2b3b3980e055cc3.jpeg",
+        "https://modayakamoz.com/orj/1e4131e0e9a2b4c7daf1.jpeg",
+        "https://modayakamoz.com/orj/8df3ad09479fff4858ac.jpeg",
+        {
+          "id": "ce1427f8-eb9d-4983-b56e-1870d668ff51",
+          "url": "https://cdn.meluni.com.tr/ai-products/5b1d236e-72d4-4a00-8e6b-8005e91b15c3-olcu-oto-c65a917f.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-28T05:23:06.662265+00:00"
+        },
+        {
+          "id": "44e0e67e-50a0-5c69-bb63-3f027f246908",
+          "url": "https://cdn.meluni.com.tr/ai-products/8068b912-ed33-4c20-a15f-b6fb5d92fb2b-size-chart-125ff3973e46.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T15:48:44.837436+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "ce1427f8-eb9d-4983-b56e-1870d668ff51",
+        "url": "https://cdn.meluni.com.tr/ai-products/5b1d236e-72d4-4a00-8e6b-8005e91b15c3-olcu-oto-c65a917f.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-28T05:23:06.662265+00:00"
+      },
+      "new_record": {
+        "id": "44e0e67e-50a0-5c69-bb63-3f027f246908",
+        "url": "https://cdn.meluni.com.tr/ai-products/8068b912-ed33-4c20-a15f-b6fb5d92fb2b-size-chart-125ff3973e46.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T15:48:44.837436+00:00"
+      },
+      "new_master_sha256": "125ff3973e461ebb90d93f1533d93b31802f3f04317e7afb51a57289bc31c3cc",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8068b912-ed33-4c20-a15f-b6fb5d92fb2b/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-8068b912-ed33-4c20-a15f-b6fb5d92fb2b/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "e284122f-abf0-4bcf-8c67-8f3fba278ac2",
+      "name": "Ip Askılı Yaka Dantel Detaylı Kısa Viskon Gecelik",
+      "active_at_poll": true,
+      "stock_at_poll": 77,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/e284122f-abf0-4bcf-8c67-8f3fba278ac2-front-31d81ddbf1da.jpg",
+        "https://cdn.meluni.com.tr/ai-products/e284122f-abf0-4bcf-8c67-8f3fba278ac2-back-123ff35ae37c.jpg",
+        "https://cdn.meluni.com.tr/ai-products/e284122f-abf0-4bcf-8c67-8f3fba278ac2-model-a1c388110b6f.jpg",
+        "https://modayakamoz.com/orj/5dba742c432f7a377e54.jpeg",
+        "https://modayakamoz.com/orj/7796443bdf0bd3662e7f.jpeg",
+        "https://modayakamoz.com/orj/13db07292beb333d310e.jpeg",
+        "https://modayakamoz.com/orj/21f24dfcecaad0d6e641.jpeg",
+        "https://modayakamoz.com/orj/0496a8c6f6dc785468b0.jpeg",
+        "https://modayakamoz.com/orj/e144b3703c49c83bc75e.jpeg",
+        "https://modayakamoz.com/orj/35c3902821ab88c6c729.jpeg",
+        {
+          "id": "934ca500-ae63-40c7-a1f8-aa5843f0a933",
+          "url": "https://cdn.meluni.com.tr/ai-products/8d7e732b-54a6-4245-905a-e0b73a9d979f-olcu-oto-b9c7d831.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:21:42.980416+00:00"
+        },
+        {
+          "id": "762ca413-ef02-57e7-b486-b11973298b88",
+          "url": "https://cdn.meluni.com.tr/ai-products/e284122f-abf0-4bcf-8c67-8f3fba278ac2-size-chart-4cea82641ec4.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T15:55:17.908580+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "934ca500-ae63-40c7-a1f8-aa5843f0a933",
+        "url": "https://cdn.meluni.com.tr/ai-products/8d7e732b-54a6-4245-905a-e0b73a9d979f-olcu-oto-b9c7d831.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-08T05:21:42.980416+00:00"
+      },
+      "new_record": {
+        "id": "762ca413-ef02-57e7-b486-b11973298b88",
+        "url": "https://cdn.meluni.com.tr/ai-products/e284122f-abf0-4bcf-8c67-8f3fba278ac2-size-chart-4cea82641ec4.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T15:55:17.908580+00:00"
+      },
+      "new_master_sha256": "4cea82641ec48e8bd6386401aa6ad890e749f0957718d7d929b6ea84567cc384",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e284122f-abf0-4bcf-8c67-8f3fba278ac2/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-e284122f-abf0-4bcf-8c67-8f3fba278ac2/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "d4b15a36-b310-478c-b4e4-cd66f7d74d93",
+      "name": "Kısa Kollu Dantel Detaylı Kısa Viskon Iki Iplik Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 26,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/d4b15a36-b310-478c-b4e4-cd66f7d74d93-front-7abc12b5b741.jpg",
+        "https://cdn.meluni.com.tr/ai-products/d4b15a36-b310-478c-b4e4-cd66f7d74d93-back-895a93f2170d.jpg",
+        "https://cdn.meluni.com.tr/ai-products/d4b15a36-b310-478c-b4e4-cd66f7d74d93-model-e26ee55ba2af.jpg",
+        "https://modayakamoz.com/orj/509cb71ee637faa8aa05.jpeg",
+        "https://modayakamoz.com/orj/a9984d6c7dde02f274fd.jpeg",
+        "https://modayakamoz.com/orj/37da0570e6fd7ea81770.jpeg",
+        {
+          "id": "a14a1fdd-178b-4052-a1b6-a8e2ce41262a",
+          "url": "https://cdn.meluni.com.tr/ai-products/22599491-3d93-4e33-a9fa-af9726e2b0d4-olcu-oto-9d6a38e9.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-08T05:17:28.272066+00:00"
+        },
+        {
+          "id": "190c70f5-2e93-5620-9170-527ee6c9a82f",
+          "url": "https://cdn.meluni.com.tr/ai-products/d4b15a36-b310-478c-b4e4-cd66f7d74d93-size-chart-81f54fea94fe.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T17:33:17.200020+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "a14a1fdd-178b-4052-a1b6-a8e2ce41262a",
+        "url": "https://cdn.meluni.com.tr/ai-products/22599491-3d93-4e33-a9fa-af9726e2b0d4-olcu-oto-9d6a38e9.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-08T05:17:28.272066+00:00"
+      },
+      "new_record": {
+        "id": "190c70f5-2e93-5620-9170-527ee6c9a82f",
+        "url": "https://cdn.meluni.com.tr/ai-products/d4b15a36-b310-478c-b4e4-cd66f7d74d93-size-chart-81f54fea94fe.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T17:33:17.200020+00:00"
+      },
+      "new_master_sha256": "81f54fea94fe4bffa274f53fa69e0188f0321c6dddef5741b71c4cdeee818be6",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d4b15a36-b310-478c-b4e4-cd66f7d74d93/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d4b15a36-b310-478c-b4e4-cd66f7d74d93/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "2cb26b5c-97df-4ca8-81c0-1274eb19f1ef",
+      "name": "Kısa Kollu Fermuarlı Kol Ucu Işıltılı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 108,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/2cb26b5c-97df-4ca8-81c0-1274eb19f1ef-front-701b87bbc6dd.jpg",
+        "https://cdn.meluni.com.tr/ai-products/2cb26b5c-97df-4ca8-81c0-1274eb19f1ef-back-03aa204b8f1a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/2cb26b5c-97df-4ca8-81c0-1274eb19f1ef-model-86d0ea4182a4.jpg",
+        "https://modayakamoz.com/orj/f9f5a9a2bd8a4977edbb.jpeg",
+        "https://modayakamoz.com/orj/9b5a15e3e24a99310ffc.jpeg",
+        "https://modayakamoz.com/orj/6a246f396a385a9f82b3.jpeg",
+        "https://modayakamoz.com/orj/dcd730f87bb86d21b2a1.jpeg",
+        {
+          "id": "d52fdac1-2d7e-498a-b35f-239192bb11e5",
+          "url": "https://cdn.meluni.com.tr/ai-products/0da32db9-5000-4eff-b664-2f09c3e60509-olcu-oto-15542324.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-01T05:20:13.176793+00:00"
+        },
+        {
+          "id": "905431ea-59e0-5ad7-9049-d0dd4aa842c7",
+          "url": "https://cdn.meluni.com.tr/ai-products/2cb26b5c-97df-4ca8-81c0-1274eb19f1ef-size-chart-842232c9a901.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T18:05:33.866023+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "d52fdac1-2d7e-498a-b35f-239192bb11e5",
+        "url": "https://cdn.meluni.com.tr/ai-products/0da32db9-5000-4eff-b664-2f09c3e60509-olcu-oto-15542324.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-01T05:20:13.176793+00:00"
+      },
+      "new_record": {
+        "id": "905431ea-59e0-5ad7-9049-d0dd4aa842c7",
+        "url": "https://cdn.meluni.com.tr/ai-products/2cb26b5c-97df-4ca8-81c0-1274eb19f1ef-size-chart-842232c9a901.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T18:05:33.866023+00:00"
+      },
+      "new_master_sha256": "842232c9a901ef6e7bc066f2c6f0928f600401db946678a5601399a1938fdbde",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cb26b5c-97df-4ca8-81c0-1274eb19f1ef/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-2cb26b5c-97df-4ca8-81c0-1274eb19f1ef/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "109815ed-8741-40e7-a59a-41106a6333ab",
+      "name": "Kısa Kollu Fermuarlı Kol Ucu Işıltılı Viskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 65,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/109815ed-8741-40e7-a59a-41106a6333ab-front-cbf01883caa5.jpg",
+        "https://cdn.meluni.com.tr/ai-products/109815ed-8741-40e7-a59a-41106a6333ab-back-c55dae077ee9.jpg",
+        "https://cdn.meluni.com.tr/ai-products/109815ed-8741-40e7-a59a-41106a6333ab-model-0be10e9ce17f.jpg",
+        "https://modayakamoz.com/orj/97d2f4f11200ade82afa.jpeg",
+        "https://modayakamoz.com/orj/9d531015811d85fd10d4.jpeg",
+        "https://modayakamoz.com/orj/0ece8c2299272747b31b.jpeg",
+        {
+          "id": "d2ee132d-3fb0-49d2-80e2-3f56fde12815",
+          "url": "https://cdn.meluni.com.tr/ai-products/0da32db9-5000-4eff-b664-2f09c3e60509-olcu-oto-15542324.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-01T05:20:13.134954+00:00"
+        },
+        {
+          "id": "50568abf-646a-5b84-a9b2-89ec2717b2bc",
+          "url": "https://cdn.meluni.com.tr/ai-products/109815ed-8741-40e7-a59a-41106a6333ab-size-chart-842232c9a901.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T18:10:30.150155+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "d2ee132d-3fb0-49d2-80e2-3f56fde12815",
+        "url": "https://cdn.meluni.com.tr/ai-products/0da32db9-5000-4eff-b664-2f09c3e60509-olcu-oto-15542324.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-01T05:20:13.134954+00:00"
+      },
+      "new_record": {
+        "id": "50568abf-646a-5b84-a9b2-89ec2717b2bc",
+        "url": "https://cdn.meluni.com.tr/ai-products/109815ed-8741-40e7-a59a-41106a6333ab-size-chart-842232c9a901.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T18:10:30.150155+00:00"
+      },
+      "new_master_sha256": "842232c9a901ef6e7bc066f2c6f0928f600401db946678a5601399a1938fdbde",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-109815ed-8741-40e7-a59a-41106a6333ab/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-109815ed-8741-40e7-a59a-41106a6333ab/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "39dec33e-b1ec-40df-845c-171303316999",
+      "name": "Kısa Kollu Kare Yakalı Cep Detaylı Dalgıç Elbise Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 35,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/39dec33e-b1ec-40df-845c-171303316999-front-322e8ecc6a79.jpg",
+        "https://cdn.meluni.com.tr/ai-products/39dec33e-b1ec-40df-845c-171303316999-back-00002e6d78f0.jpg",
+        "https://cdn.meluni.com.tr/ai-products/39dec33e-b1ec-40df-845c-171303316999-model-5639009cb18c.jpg",
+        "https://modayakamoz.com/orj/ead0f0911fffca74b0ed.jpeg",
+        "https://modayakamoz.com/orj/afe3e4031c7a11d1e9c7.jpeg",
+        "https://modayakamoz.com/orj/30838b50bb4e9a682346.jpeg",
+        "https://modayakamoz.com/orj/f60adf1d7703e68e5043.jpeg",
+        {
+          "id": "c56b4f39-f34f-42c1-ad3c-5369f8ddea85",
+          "url": "https://cdn.meluni.com.tr/ai-products/4112dd8d-50d1-4aa3-b8df-687cbfdc27e2-olcu-oto-8c7179ba.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:23:46.102827+00:00"
+        },
+        {
+          "id": "7f3ceb43-ee31-58ba-9520-96ad7a69c45d",
+          "url": "https://cdn.meluni.com.tr/ai-products/39dec33e-b1ec-40df-845c-171303316999-size-chart-b77705945002.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T18:23:09.513937+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "c56b4f39-f34f-42c1-ad3c-5369f8ddea85",
+        "url": "https://cdn.meluni.com.tr/ai-products/4112dd8d-50d1-4aa3-b8df-687cbfdc27e2-olcu-oto-8c7179ba.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-27T05:23:46.102827+00:00"
+      },
+      "new_record": {
+        "id": "7f3ceb43-ee31-58ba-9520-96ad7a69c45d",
+        "url": "https://cdn.meluni.com.tr/ai-products/39dec33e-b1ec-40df-845c-171303316999-size-chart-b77705945002.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T18:23:09.513937+00:00"
+      },
+      "new_master_sha256": "b77705945002ceb97282a5e2dba1f2b0bd22a5918c7f1dee30ab73a6379bd889",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39dec33e-b1ec-40df-845c-171303316999/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-39dec33e-b1ec-40df-845c-171303316999/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "f7290e60-66f3-42ca-9183-9254969db076",
+      "name": "Kısa Kollu Kare Yakalı Cep Detaylı Dalgıç Elbise Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 44,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/f7290e60-66f3-42ca-9183-9254969db076-front-7670ec91840e.jpg",
+        "https://cdn.meluni.com.tr/ai-products/f7290e60-66f3-42ca-9183-9254969db076-back-c54811c0363a.jpg",
+        "https://cdn.meluni.com.tr/ai-products/f7290e60-66f3-42ca-9183-9254969db076-model-ef844c6701d2.jpg",
+        "https://modayakamoz.com/orj/63134e013567b4b29874.jpeg",
+        "https://modayakamoz.com/orj/6a0d6fa1c2efac9c9ebe.jpeg",
+        "https://modayakamoz.com/orj/ab3b3363f65c550dfc37.jpeg",
+        "https://modayakamoz.com/orj/171fbf91df6a4555e59f.jpeg",
+        {
+          "id": "1ae53cff-b3c0-456d-9076-eca567b2fc9c",
+          "url": "https://cdn.meluni.com.tr/ai-products/4112dd8d-50d1-4aa3-b8df-687cbfdc27e2-olcu-oto-8c7179ba.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:23:46.247982+00:00"
+        },
+        {
+          "id": "9b5be79f-78e7-5e48-b83d-f6249c9c4510",
+          "url": "https://cdn.meluni.com.tr/ai-products/f7290e60-66f3-42ca-9183-9254969db076-size-chart-b77705945002.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T18:31:59.649781+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "1ae53cff-b3c0-456d-9076-eca567b2fc9c",
+        "url": "https://cdn.meluni.com.tr/ai-products/4112dd8d-50d1-4aa3-b8df-687cbfdc27e2-olcu-oto-8c7179ba.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-27T05:23:46.247982+00:00"
+      },
+      "new_record": {
+        "id": "9b5be79f-78e7-5e48-b83d-f6249c9c4510",
+        "url": "https://cdn.meluni.com.tr/ai-products/f7290e60-66f3-42ca-9183-9254969db076-size-chart-b77705945002.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T18:31:59.649781+00:00"
+      },
+      "new_master_sha256": "b77705945002ceb97282a5e2dba1f2b0bd22a5918c7f1dee30ab73a6379bd889",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7290e60-66f3-42ca-9183-9254969db076/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-f7290e60-66f3-42ca-9183-9254969db076/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "4cfd506a-5a20-4739-a8e6-1edf66b1fd13",
+      "name": "Kısa Kollu Kare Yakalı Cep Detaylı Dalgıç Elbise Tulum",
+      "active_at_poll": true,
+      "stock_at_poll": 70,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/4cfd506a-5a20-4739-a8e6-1edf66b1fd13-front-8be59645570f.jpg",
+        "https://cdn.meluni.com.tr/ai-products/4cfd506a-5a20-4739-a8e6-1edf66b1fd13-back-299b94685696.jpg",
+        "https://cdn.meluni.com.tr/ai-products/4cfd506a-5a20-4739-a8e6-1edf66b1fd13-model-4e56878827f8.jpg",
+        "https://modayakamoz.com/orj/2774cf1da640267428c3.jpeg",
+        "https://modayakamoz.com/orj/b8eb24a68479b7b64fef.jpeg",
+        "https://modayakamoz.com/orj/328af842804df2da14d8.jpeg",
+        "https://modayakamoz.com/orj/35912887ff71431b1db4.jpeg",
+        "https://modayakamoz.com/orj/99335ee07298993cff8a.jpeg",
+        "https://modayakamoz.com/orj/95b7c5ad1226503a7457.jpeg",
+        {
+          "id": "11426814-4d13-494c-a924-5d74b950d029",
+          "url": "https://cdn.meluni.com.tr/ai-products/4112dd8d-50d1-4aa3-b8df-687cbfdc27e2-olcu-oto-8c7179ba.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:23:46.151169+00:00"
+        },
+        {
+          "id": "9388dfbb-835e-57a7-86a4-debeb77a27cf",
+          "url": "https://cdn.meluni.com.tr/ai-products/4cfd506a-5a20-4739-a8e6-1edf66b1fd13-size-chart-b77705945002.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-21T18:37:39.489907+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "11426814-4d13-494c-a924-5d74b950d029",
+        "url": "https://cdn.meluni.com.tr/ai-products/4112dd8d-50d1-4aa3-b8df-687cbfdc27e2-olcu-oto-8c7179ba.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-27T05:23:46.151169+00:00"
+      },
+      "new_record": {
+        "id": "9388dfbb-835e-57a7-86a4-debeb77a27cf",
+        "url": "https://cdn.meluni.com.tr/ai-products/4cfd506a-5a20-4739-a8e6-1edf66b1fd13-size-chart-b77705945002.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-21T18:37:39.489907+00:00"
+      },
+      "new_master_sha256": "b77705945002ceb97282a5e2dba1f2b0bd22a5918c7f1dee30ab73a6379bd889",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4cfd506a-5a20-4739-a8e6-1edf66b1fd13/size_chart-1200x1800.jpg",
+      "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4cfd506a-5a20-4739-a8e6-1edf66b1fd13/size_chart-qa.json",
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    }
+  ]
+}
