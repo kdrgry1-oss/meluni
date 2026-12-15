@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "mode": "cleanup_duplicate_ai_size_charts",
+  "publication_id": "meluni-images-20261110-v3-2099",
+  "created_at": "2026-12-15T00:25:44.073329+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "bae7f863-d6a9-40ae-9db0-40d551a2f698",
+      "name": "Kısa Kollu Yakalı Beli Kuşaklı Janjan Krep Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 76,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-model-9262a300d815.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-front-3acf82315901.jpg",
+        "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-back-ba7b9b991666.jpg",
+        "https://modayakamoz.com/orj/859a0b62c10dabb31b44.jpeg",
+        "https://modayakamoz.com/orj/1af7157adf0f0c12d7cb.jpeg",
+        "https://modayakamoz.com/orj/03c9e6c6660123474101.jpeg",
+        "https://modayakamoz.com/orj/2ae20a222dd88d9b7f9d.jpeg",
+        {
+          "id": "60609685-eca7-4205-8043-133d1c99bf3b",
+          "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-olcu-oto-d2862604.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:03.364235+00:00"
+        },
+        {
+          "id": "e6942237-2324-59df-ad7e-24fe6961cdf3",
+          "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-size-chart-083c3791e401.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:10:33.476029+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "60609685-eca7-4205-8043-133d1c99bf3b",
+        "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-olcu-oto-d2862604.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-25T05:17:03.364235+00:00"
+      },
+      "new_record": {
+        "id": "e6942237-2324-59df-ad7e-24fe6961cdf3",
+        "url": "https://cdn.meluni.com.tr/ai-products/bae7f863-d6a9-40ae-9db0-40d551a2f698-size-chart-083c3791e401.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:10:33.476029+00:00"
+      },
+      "new_master_sha256": "083c3791e40107409261ee0074f5698168023a2721311ec8e73d84f2906b869d",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/size-chart-931-1200x1800.jpg",
+      "source_qa": null,
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    },
+    {
+      "product_id": "de19adad-9cbf-4b73-93eb-a7c64d932714",
+      "name": "Kısa Kollu Yakalı Düğmeli Kısa Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 139,
+      "stocked_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://cdn.meluni.com.tr/ai-products/de19adad-9cbf-4b73-93eb-a7c64d932714-front-0afbd45176be.jpg",
+        "https://cdn.meluni.com.tr/ai-products/de19adad-9cbf-4b73-93eb-a7c64d932714-model-5580fc3aca93.jpg",
+        "https://modayakamoz.com/orj/cb8c0b8f8e88c85d5ace.jpeg",
+        "https://modayakamoz.com/orj/0324bae40ade9aa7eeaa.jpeg",
+        "https://modayakamoz.com/orj/7e283eef5d45801df830.jpeg",
+        {
+          "id": "5b0d9a29-1ec5-4e43-8d4f-22f50bc68e52",
+          "url": "https://cdn.meluni.com.tr/ai-products/de19adad-9cbf-4b73-93eb-a7c64d932714-olcu-oto-c85772e4.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-12T05:27:17.633906+00:00"
+        },
+        {
+          "id": "18121c51-f7ee-5015-a287-e2391a47490a",
+          "url": "https://cdn.meluni.com.tr/ai-products/de19adad-9cbf-4b73-93eb-a7c64d932714-size-chart-888145b3c1be.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:27:53.340712+00:00"
+        }
+      ],
+      "old_record": {
+        "id": "5b0d9a29-1ec5-4e43-8d4f-22f50bc68e52",
+        "url": "https://cdn.meluni.com.tr/ai-products/de19adad-9cbf-4b73-93eb-a7c64d932714-olcu-oto-c85772e4.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-12T05:27:17.633906+00:00"
+      },
+      "new_record": {
+        "id": "18121c51-f7ee-5015-a287-e2391a47490a",
+        "url": "https://cdn.meluni.com.tr/ai-products/de19adad-9cbf-4b73-93eb-a7c64d932714-size-chart-888145b3c1be.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:27:53.340712+00:00"
+      },
+      "new_master_sha256": "888145b3c1be4a34943318826987927f71bbb9ad2f96a44e594d6a8a242f2f18",
+      "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/candidate-952/chart-1200x1800.jpg",
+      "source_qa": null,
+      "numeric_check": "new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction"
+    }
+  ]
+}
