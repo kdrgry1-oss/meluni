@@ -1,0 +1,40 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2104",
+  "published_at_utc": "2026-12-15T01:17:08.276854+00:00",
+  "products": [
+    {
+      "product_id": "0a954e36-1997-449d-9016-f8db78399dd5",
+      "sample": 1043,
+      "name": "Askılı Kare Yakalı Kısa Viskon Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/0a954e36-1997-449d-9016-f8db78399dd5-size-chart-73cc139a1736.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/0a954e36-1997-449d-9016-f8db78399dd5-front-a7828454d3c0.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/0a954e36-1997-449d-9016-f8db78399dd5-model-2ccc4ba39eef.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "465f98cc-b604-48a1-b524-a9d663637a4c",
+      "sample": 1046,
+      "name": "Askılı Kolludantel Detaylı Yakalı Midi Viskon Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/465f98cc-b604-48a1-b524-a9d663637a4c-size-chart-d3dcd913bb77.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/465f98cc-b604-48a1-b524-a9d663637a4c-front-67f00717f689.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/465f98cc-b604-48a1-b524-a9d663637a4c-model-c2c427b3399b.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "5fe7ce65-689c-48ec-a32e-6c9f8fe72876",
+      "sample": 1048,
+      "name": "Askılı Kruvaze Yakalı Uzun Yırtmaçlı Janjan Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/5fe7ce65-689c-48ec-a32e-6c9f8fe72876-size-chart-886affbdc809.jpg",
+        "front": "https://cdn.meluni.com.tr/ai-products/5fe7ce65-689c-48ec-a32e-6c9f8fe72876-front-725e82b4e15e.jpg"
+      },
+      "gallery_image_count": 5
+    }
+  ],
+  "skipped": []
+}
