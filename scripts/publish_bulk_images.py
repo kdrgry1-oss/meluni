@@ -48,7 +48,8 @@ async def cleanup_duplicate_ai_size_charts(payload, result_file):
             not any(a.get('name')=='Cinsiyet' and a.get('value')=='Kadın' for a in (doc.get('attributes') or [])) or
             doc.get('images_custom') is not True or canon(doc.get('images') or [])!=canon(old) or
             (doc.get('ai_images_published_assets') or {}).get('size_chart')!=approved['url']):
-            raise RuntimeError(f'live product or gallery changed: {pid}')
+            raise RuntimeError(f'live product or gallery changed: {pid}; checks='
+                               f"{canon({'active':bool(doc and doc.get('is_active',doc.get('active')) is True),'stock':bool(doc and float(doc.get('stock') or 0)>0),'sizes':len({v.get('size') for v in (doc.get('variants') or []) if float(v.get('stock') or 0)>0}) if doc else 0,'female':bool(doc and any(a.get('name')=='Cinsiyet' and a.get('value')=='Kadın' for a in (doc.get('attributes') or []))),'custom':doc.get('images_custom') if doc else None,'gallery_equal':bool(doc and canon(doc.get('images') or [])==canon(old)),'asset_equal':bool(doc and (doc.get('ai_images_published_assets') or {}).get('size_chart')==approved['url'])})}")
         prepared.append((p,doc,[x for x in old if x!=obsolete]))
     now=datetime.now(timezone.utc).isoformat()
     async with await client.start_session() as session:
