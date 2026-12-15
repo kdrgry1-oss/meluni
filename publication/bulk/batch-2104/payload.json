@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2104",
+  "created_at": "2026-12-15T01:15:13.427723+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "0a954e36-1997-449d-9016-f8db78399dd5",
+      "name": "Askılı Kare Yakalı Kısa Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 41,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/af96d844c3dbeaa3d49d.jpeg",
+        "https://modayakamoz.com/orj/3666e7839bbeaf61f294.jpeg",
+        "https://modayakamoz.com/orj/bd33a586b1497b49094c.jpeg",
+        {
+          "id": "3bb9a90a-5d10-5b0b-9165-137371558215",
+          "url": "https://cdn.meluni.com.tr/ai-products/0a954e36-1997-449d-9016-f8db78399dd5-size-chart-73cc139a1736.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "0a954e36-1997-449d-9016-f8db78399dd5/front.jpg",
+          "sha256": "a7828454d3c0677b26bd59d6b7b4021f9bbc48534ecb694f3d93d83c74eb80b7",
+          "qa_status": "visual_source_qa_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/ghost-1043-front-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/source-1043/1043-front-qa.json",
+          "sample": 1043
+        },
+        "fashion_model": {
+          "file": "0a954e36-1997-449d-9016-f8db78399dd5/fashion_model.jpg",
+          "sha256": "2ccc4ba39eef588cc1ddbffd0fff1717e6b449ccc748d8d68c52f3318a1b17b0",
+          "qa_status": "visual_source_qa_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1043-model-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/source-1043/1043-model-qa.json",
+          "sample": 1043
+        }
+      },
+      "sample": 1043,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "3bb9a90a-5d10-5b0b-9165-137371558215",
+        "url": "https://cdn.meluni.com.tr/ai-products/0a954e36-1997-449d-9016-f8db78399dd5-size-chart-73cc139a1736.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:20:14.378903+00:00"
+      }
+    },
+    {
+      "product_id": "465f98cc-b604-48a1-b524-a9d663637a4c",
+      "name": "Askılı Kolludantel Detaylı Yakalı Midi Viskon Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 90,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8f1329916db7ce1cf022.jpeg",
+        "https://modayakamoz.com/orj/c179c3e15d2040e75d9c.jpeg",
+        "https://modayakamoz.com/orj/9f5f06333f465006af46.jpeg",
+        "https://modayakamoz.com/orj/7b6c2f0460bbece35a88.jpeg",
+        {
+          "id": "00fb9951-34f7-514b-bc1d-0b22375f52d7",
+          "url": "https://cdn.meluni.com.tr/ai-products/465f98cc-b604-48a1-b524-a9d663637a4c-size-chart-d3dcd913bb77.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "465f98cc-b604-48a1-b524-a9d663637a4c/front.jpg",
+          "sha256": "67f00717f6891301d27adc55e62fdd0a117ffb6fff498c87277585be0995b37f",
+          "qa_status": "visual_source_qa_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/ghost-1046-front-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/source-1046/1046-front-qa.json",
+          "sample": 1046
+        },
+        "fashion_model": {
+          "file": "465f98cc-b604-48a1-b524-a9d663637a4c/fashion_model.jpg",
+          "sha256": "c2c427b3399b89ef2a825c173d9f8686de807fbae2940c62ce504c8f8114c586",
+          "qa_status": "visual_source_qa_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/fashion-1046-model-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/source-1046/1046-model-qa.json",
+          "sample": 1046
+        }
+      },
+      "sample": 1046,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "00fb9951-34f7-514b-bc1d-0b22375f52d7",
+        "url": "https://cdn.meluni.com.tr/ai-products/465f98cc-b604-48a1-b524-a9d663637a4c-size-chart-d3dcd913bb77.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:20:14.378903+00:00"
+      }
+    },
+    {
+      "product_id": "5fe7ce65-689c-48ec-a32e-6c9f8fe72876",
+      "name": "Askılı Kruvaze Yakalı Uzun Yırtmaçlı Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 142,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6c0719d588ef6800928d.jpeg",
+        "https://modayakamoz.com/orj/b83f4824698fb6b9567e.jpeg",
+        "https://modayakamoz.com/orj/843744770bd83ccb8eae.jpeg",
+        {
+          "id": "039435fb-7b37-5356-8315-38491b703815",
+          "url": "https://cdn.meluni.com.tr/ai-products/5fe7ce65-689c-48ec-a32e-6c9f8fe72876-size-chart-886affbdc809.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-10T00:20:14.378903+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "5fe7ce65-689c-48ec-a32e-6c9f8fe72876/front.jpg",
+          "sha256": "725e82b4e15ebd588ff8e1cb1eb824fc0c03e77727b811e9fc0500bf91e9b25e",
+          "qa_status": "visual_source_qa_pass",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/ghost-1048-front-1200x1800.png",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/source-1048/1048-front-qa.json",
+          "sample": 1048
+        }
+      },
+      "sample": 1048,
+      "preserve_existing_ai_size_chart_record": {
+        "id": "039435fb-7b37-5356-8315-38491b703815",
+        "url": "https://cdn.meluni.com.tr/ai-products/5fe7ce65-689c-48ec-a32e-6c9f8fe72876-size-chart-886affbdc809.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-10T00:20:14.378903+00:00"
+      }
+    }
+  ]
+}
