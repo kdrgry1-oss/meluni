@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2109",
+  "published_at_utc": "2026-12-15T12:36:57.419224+00:00",
+  "products": [
+    {
+      "product_id": "275601ca-1519-44f1-98da-24d1783acead",
+      "sample": 2109,
+      "name": "Fitilli Kadife Gömlekli Boru Paça Oversize Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/275601ca-1519-44f1-98da-24d1783acead-front-38499753ed43.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/275601ca-1519-44f1-98da-24d1783acead-back-403ca3697522.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "4485f4dd-d5df-4209-9a7b-6f6eb125d949",
+      "sample": 2109,
+      "name": "Fitilli Kadife Gömlekli Boru Paça Oversize Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/4485f4dd-d5df-4209-9a7b-6f6eb125d949-front-91d718bf3c5d.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/4485f4dd-d5df-4209-9a7b-6f6eb125d949-back-0bd6adf763c0.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/4485f4dd-d5df-4209-9a7b-6f6eb125d949-model-883627645bce.jpg"
+      },
+      "gallery_image_count": 8
+    }
+  ],
+  "skipped": []
+}
