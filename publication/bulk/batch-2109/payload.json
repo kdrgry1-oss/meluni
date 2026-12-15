@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2109",
+  "created_at": "2026-12-15T12:34:49.383137+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "275601ca-1519-44f1-98da-24d1783acead",
+      "name": "Fitilli Kadife Gömlekli Boru Paça Oversize Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1fba1ff41f46b1fba1ff41f5.webp",
+        "https://modayakamoz.com/orj/TY6b1fba20c2c906b1fba20c2c92.webp",
+        "https://modayakamoz.com/orj/TY6b1fba218c1696b1fba218c16b.webp",
+        "https://modayakamoz.com/orj/TY6b1fba22eab896b1fba22eab8b.webp",
+        "https://modayakamoz.com/orj/TY6b1fba23b77e16b1fba23b77e3.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "275601ca-1519-44f1-98da-24d1783acead/front.jpg",
+          "sha256": "38499753ed4376e9e4372f9973fd4ff5387145e64e96a7f6279e8343d170cb13",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-275601ca-1519-44f1-98da-24d1783acead/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-275601ca-1519-44f1-98da-24d1783acead/qa.json",
+          "sample": 2109
+        },
+        "back": {
+          "file": "275601ca-1519-44f1-98da-24d1783acead/back.jpg",
+          "sha256": "403ca369752250d7e2a2b005b73d29c455e3d87e2bd9ed5378e060607893c32c",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-275601ca-1519-44f1-98da-24d1783acead/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-275601ca-1519-44f1-98da-24d1783acead/qa.json",
+          "sample": 2109
+        }
+      },
+      "sample": 2109
+    },
+    {
+      "product_id": "4485f4dd-d5df-4209-9a7b-6f6eb125d949",
+      "name": "Fitilli Kadife Gömlekli Boru Paça Oversize Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 4997,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b1fba261d5116b1fba261d513.webp",
+        "https://modayakamoz.com/orj/TY6b1fba272c4d96b1fba272c4dc.webp",
+        "https://modayakamoz.com/orj/TY6b1fba286074f6b1fba2860752.webp",
+        "https://modayakamoz.com/orj/TY6b1fba29547226b1fba2954724.webp",
+        "https://modayakamoz.com/orj/TY6b1fba2a52eaf6b1fba2a52eb3.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "4485f4dd-d5df-4209-9a7b-6f6eb125d949/front.jpg",
+          "sha256": "91d718bf3c5dcf01b96f7dd712d531ae3e8de66f9dda2efe4c88559396b5468e",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4485f4dd-d5df-4209-9a7b-6f6eb125d949/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4485f4dd-d5df-4209-9a7b-6f6eb125d949/qa.json",
+          "sample": 2109
+        },
+        "back": {
+          "file": "4485f4dd-d5df-4209-9a7b-6f6eb125d949/back.jpg",
+          "sha256": "0bd6adf763c06e1ae6906afc8cf0c1706d397ac5cbe076c83097d76eda75869f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4485f4dd-d5df-4209-9a7b-6f6eb125d949/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4485f4dd-d5df-4209-9a7b-6f6eb125d949/qa.json",
+          "sample": 2109
+        },
+        "fashion_model": {
+          "file": "4485f4dd-d5df-4209-9a7b-6f6eb125d949/fashion_model.jpg",
+          "sha256": "883627645bceacae332efc38430963c10ee7a6535c09ecbed8c42a1336a81132",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4485f4dd-d5df-4209-9a7b-6f6eb125d949/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4485f4dd-d5df-4209-9a7b-6f6eb125d949/qa.json",
+          "sample": 2109
+        }
+      },
+      "sample": 2109
+    }
+  ]
+}
