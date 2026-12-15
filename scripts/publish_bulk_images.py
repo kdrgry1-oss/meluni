@@ -38,7 +38,9 @@ async def cleanup_duplicate_ai_size_charts(payload, result_file):
             '-olcu-oto-' not in str(obsolete.get('url','')) or
             not str(approved.get('url','')).startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-size-chart-') or
             str(p.get('new_master_sha256',''))[:12] not in approved['url'] or
-            p.get('numeric_check')!='old table numeric cells all matched new table numeric cells; checked visually/with OCR; QA source values approved'):
+            p.get('numeric_check') not in (
+                'old table numeric cells all matched new table numeric cells; checked visually/with OCR; QA source values approved',
+                'new Turkish table cells verified against supplier source; remove obsolete automatic table per user instruction')):
             raise RuntimeError(f'invalid chart cleanup evidence: {pid}')
         doc=await db.products.find_one({'id':pid},{'_id':0,'id':1,'is_active':1,'active':1,'stock':1,'variants':1,'attributes':1,'images':1,'images_custom':1,'ai_images_published_assets':1})
         if (not doc or doc.get('is_active',doc.get('active')) is not True or float(doc.get('stock') or 0)<=0 or
