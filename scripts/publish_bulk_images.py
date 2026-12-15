@@ -47,7 +47,7 @@ async def cleanup_duplicate_ai_size_charts(payload, result_file):
             len({v.get('size') for v in (doc.get('variants') or []) if float(v.get('stock') or 0)>0})<3 or
             not any(a.get('name')=='Cinsiyet' and a.get('value')=='Kadın' for a in (doc.get('attributes') or [])) or
             doc.get('images_custom') is not True or canon(doc.get('images') or [])!=canon(old) or
-            (doc.get('ai_images_published_assets') or {}).get('size_chart')!=approved['url']):
+            (doc.get('ai_images_published_assets') or {}).get('size_chart') not in (None,obsolete['url'],approved['url'])):
             raise RuntimeError(f'live product or gallery changed: {pid}; checks='
                                f"{canon({'active':bool(doc and doc.get('is_active',doc.get('active')) is True),'stock':bool(doc and float(doc.get('stock') or 0)>0),'sizes':len({v.get('size') for v in (doc.get('variants') or []) if float(v.get('stock') or 0)>0}) if doc else 0,'female':bool(doc and any(a.get('name')=='Cinsiyet' and a.get('value')=='Kadın' for a in (doc.get('attributes') or []))),'custom':doc.get('images_custom') if doc else None,'gallery_equal':bool(doc and canon(doc.get('images') or [])==canon(old)),'asset_equal':bool(doc and (doc.get('ai_images_published_assets') or {}).get('size_chart')==approved['url'])})}")
         prepared.append((p,doc,[x for x in old if x!=obsolete]))
@@ -58,13 +58,16 @@ async def cleanup_duplicate_ai_size_charts(payload, result_file):
                 pid=p['product_id'];filt={'id':pid,'images':doc['images'],'images_custom':True,'stock':{'$gt':0}}
                 if doc.get('is_active') is not None:filt['is_active']=True
                 else:filt['active']=True
-                res=await db.products.update_one(filt,{'$set':{'images':new,'images_custom':True,'images_custom_at':now}},session=session)
+                if 'ai_images_published_assets' in doc:filt['ai_images_published_assets']=doc['ai_images_published_assets']
+                else:filt['ai_images_published_assets']={'$exists':False}
+                assets={**(doc.get('ai_images_published_assets') or {}),'size_chart':p['new_record']['url']}
+                res=await db.products.update_one(filt,{'$set':{'images':new,'images_custom':True,'images_custom_at':now,'ai_images_published_assets':assets}},session=session)
                 if res.modified_count!=1:raise RuntimeError(f'concurrent chart gallery change: {pid}')
     done=[]
     for p,doc,new in prepared:
         pid=p['product_id'];check=await db.products.find_one({'id':pid},{'_id':0,'images':1,'images_custom':1,'ai_images_published_assets':1})
         if (not check or canon(check.get('images'))!=canon(new) or check.get('images_custom') is not True or
-            canon(check.get('ai_images_published_assets'))!=canon(doc.get('ai_images_published_assets'))):
+            canon(check.get('ai_images_published_assets'))!=canon({**(doc.get('ai_images_published_assets') or {}),'size_chart':p['new_record']['url']})):
             raise RuntimeError(f'post-cleanup verification failed: {pid}')
         done.append({'product_id':pid,'removed_url':p['old_record']['url'],'kept_url':p['new_record']['url'],'gallery_image_count':len(new)})
     result={'status':'duplicate_ai_size_charts_removed_and_verified','publication_id':pub,'verified_at_utc':now,'products':done}
