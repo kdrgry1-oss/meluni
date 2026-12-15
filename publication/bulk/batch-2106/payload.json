@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2106",
+  "created_at": "2026-12-15T01:51:20.984788+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "66fa6236-899c-4873-bfef-9a037d28e18d",
+      "name": "Askılı Kare Yaka Fermuarlı Geniş Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 66,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/8a8077c83ed835e95bec.jpeg",
+        "https://modayakamoz.com/orj/c0e829474d8b6b90837a.jpeg",
+        "https://modayakamoz.com/orj/5cae06e94952ed7b4ea1.jpeg",
+        "https://modayakamoz.com/orj/5d10df51e29d76a20d96.jpeg",
+        "https://modayakamoz.com/orj/9551192fc040593d3997.jpeg",
+        {
+          "id": "ddf816e0-8dc3-46b2-a240-470c2776325b",
+          "url": "https://cdn.meluni.com.tr/ai-products/58885de0-e832-4bd6-a7d3-9a3cd859add8-olcu-oto-9e64a7e1.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-23T05:18:35.931984+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "66fa6236-899c-4873-bfef-9a037d28e18d/size_chart.jpg",
+          "sha256": "e9c4e97b650ce5d0ef8b2e9c5c6bf775f71f654152784eb09247361dbf63cdfb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66fa6236-899c-4873-bfef-9a037d28e18d/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-66fa6236-899c-4873-bfef-9a037d28e18d/size-chart-qa.json",
+          "sample": 2106
+        }
+      },
+      "sample": 2106,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/9551192fc040593d3997.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "ddf816e0-8dc3-46b2-a240-470c2776325b",
+          "url": "https://cdn.meluni.com.tr/ai-products/58885de0-e832-4bd6-a7d3-9a3cd859add8-olcu-oto-9e64a7e1.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-23T05:18:35.931984+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
+    },
+    {
+      "product_id": "cf3c8394-4642-4fc4-9275-fb86f69cd132",
+      "name": "Kısa Kollu V Yakalı Desenli Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 30,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/ae47c8b7c79dcb215bf92da9f41291ba.jpeg",
+        "https://modayakamoz.com/orj/bd69fea477f31de15387.jpeg",
+        "https://modayakamoz.com/orj/b01202abcf25a8db4d78.jpeg",
+        "https://modayakamoz.com/orj/96fc8e938476fa9337cd.jpeg",
+        "https://modayakamoz.com/orj/b76023dd0360a0cc7a15.jpeg",
+        {
+          "id": "a63dd081-6ab5-4cb2-90ff-a12c337c05f2",
+          "url": "https://cdn.meluni.com.tr/ai-products/f5be7b84-c5ec-4eab-8596-561b1fad16cc-olcu-oto-5f83791d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:16:53.882596+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "cf3c8394-4642-4fc4-9275-fb86f69cd132/size_chart.jpg",
+          "sha256": "e736ebdefcdc8b70a051413fb8e1f3c8c60483e7673fdfa4cc362010d4580938",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf3c8394-4642-4fc4-9275-fb86f69cd132/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-cf3c8394-4642-4fc4-9275-fb86f69cd132/size-chart-qa.json",
+          "sample": 2106
+        }
+      },
+      "sample": 2106,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/b76023dd0360a0cc7a15.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "a63dd081-6ab5-4cb2-90ff-a12c337c05f2",
+          "url": "https://cdn.meluni.com.tr/ai-products/f5be7b84-c5ec-4eab-8596-561b1fad16cc-olcu-oto-5f83791d.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:16:53.882596+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
+    },
+    {
+      "product_id": "27faf3e0-6234-442e-9891-9937b71b4473",
+      "name": "Uzun Kollu Göğüs Pencere Detay Yaka Boğazlı Kolları Tüllü Sandy Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 824,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/6f8d00ab4180633bf603.jpeg",
+        "https://modayakamoz.com/orj/9a72c1adbaa833d1eb3a.jpeg",
+        "https://modayakamoz.com/orj/bbde9c0cd1360d42f424.jpeg",
+        "https://modayakamoz.com/orj/9d4708d48e040e7cf6e2.jpeg",
+        "https://modayakamoz.com/orj/c42612a970126c0f1ad4.jpeg",
+        "https://modayakamoz.com/orj/3e224a11f467c71f0456.jpeg",
+        "https://modayakamoz.com/orj/7d60b4ccc6c9586d9a05.jpeg",
+        "https://modayakamoz.com/orj/19c96616043aaf7fd544.jpeg",
+        "https://modayakamoz.com/orj/aeeb214a20a5833d3313.jpeg",
+        {
+          "id": "01fcdfd1-6072-440b-a59d-db9b72944513",
+          "url": "https://cdn.meluni.com.tr/ai-products/263feed2-70be-4490-86ef-fdf5382e2198-olcu-oto-e1bea0bd.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-21T05:25:39.773241+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "27faf3e0-6234-442e-9891-9937b71b4473/size_chart.jpg",
+          "sha256": "36b34dd055330a370e5aa5bc2a599a364667fdd1e20c1f887dbfff0011122e86",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27faf3e0-6234-442e-9891-9937b71b4473/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27faf3e0-6234-442e-9891-9937b71b4473/size-chart-qa.json",
+          "sample": 2106
+        }
+      },
+      "sample": 2106,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/aeeb214a20a5833d3313.jpeg"
+      ],
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "01fcdfd1-6072-440b-a59d-db9b72944513",
+          "url": "https://cdn.meluni.com.tr/ai-products/263feed2-70be-4490-86ef-fdf5382e2198-olcu-oto-e1bea0bd.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-21T05:25:39.773241+00:00"
+        }
+      ],
+      "replace_verified_legacy_auto_chart_with_new_chart": true,
+      "allow_verified_legacy_auto_chart_without_existing_ai_asset": true
+    }
+  ]
+}
