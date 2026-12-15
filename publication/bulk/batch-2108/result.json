@@ -1,0 +1,29 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2108",
+  "published_at_utc": "2026-12-15T12:28:00.686187+00:00",
+  "products": [
+    {
+      "product_id": "5f71e9ad-0dfc-453a-aaf2-ef68ff7a319a",
+      "sample": 2108,
+      "name": "Selanik Örgü Bisiklet Yaka Uzun Kollu Regular Fit Triko Kazak",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5f71e9ad-0dfc-453a-aaf2-ef68ff7a319a-front-89d4c586d8b4.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5f71e9ad-0dfc-453a-aaf2-ef68ff7a319a-back-5b046273a6a5.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "3fa47e37-ebb8-4353-9f62-e7efc831e868",
+      "sample": 2108,
+      "name": "Uzun Kollu V Yakalı Triko Bluz ve Pantolon Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3fa47e37-ebb8-4353-9f62-e7efc831e868-front-fcf1816be13a.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/3fa47e37-ebb8-4353-9f62-e7efc831e868-back-77d5c3f0e0ad.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/3fa47e37-ebb8-4353-9f62-e7efc831e868-size-chart-47680dba7014.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
