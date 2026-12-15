@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2105",
+  "created_at": "2026-12-15T01:30:05.855554+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "b7deeaa3-e18d-4174-bb2d-236778f3cb9a",
+      "name": "Ip Askılı Arkadan Çapraz Detaylı Uzun Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 78,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-front-1a2c821fb644.jpg",
+        "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-back-1a56023e4a35.jpg",
+        "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-model-7b3642de3d16.jpg",
+        "https://modayakamoz.com/orj/d3f75e938d0645e2991a.jpeg",
+        "https://modayakamoz.com/orj/40822dcfa984dc205d4f.jpeg",
+        "https://modayakamoz.com/orj/73f54607f0194d81f6a0.jpeg",
+        "https://modayakamoz.com/orj/0c7669b31c402a1c1903.jpeg",
+        "https://modayakamoz.com/orj/0192d5a352024cb85686.jpeg",
+        "https://modayakamoz.com/orj/56f4acd7c2dcdc03b877.jpeg",
+        {
+          "id": "7d83f664-b4ce-4049-859c-410acf6ba777",
+          "url": "https://cdn.meluni.com.tr/ai-products/1f539f7d-f432-447f-b6dd-545b310bc6e8-olcu-oto-e33ccff3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:10.670122+00:00"
+        },
+        {
+          "id": "4cdc35ac-38e9-5e78-8c78-be4759fb9c40",
+          "url": "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-size-chart-393479975b2a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-30T04:09:01.807279+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "b7deeaa3-e18d-4174-bb2d-236778f3cb9a/size_chart.jpg",
+          "sha256": "8341f10e5487ba85300eb31aebff18faeb95e750ab2bc10e716c00603ec7065a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7deeaa3-e18d-4174-bb2d-236778f3cb9a/size_chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-b7deeaa3-e18d-4174-bb2d-236778f3cb9a/size_chart-qa.json",
+          "sample": 2105
+        }
+      },
+      "sample": 2105,
+      "replace_existing_size_chart": {
+        "id": "4cdc35ac-38e9-5e78-8c78-be4759fb9c40",
+        "url": "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-size-chart-393479975b2a.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-30T04:09:01.807279+00:00"
+      },
+      "expected_previous_ai_assets": {
+        "front": "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-front-1a2c821fb644.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-back-1a56023e4a35.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-model-7b3642de3d16.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/b7deeaa3-e18d-4174-bb2d-236778f3cb9a-size-chart-393479975b2a.jpg"
+      },
+      "expected_previous_publication_id": "meluni-images-20261110-v3-1191",
+      "remove_verified_legacy_size_chart_records": [
+        {
+          "id": "7d83f664-b4ce-4049-859c-410acf6ba777",
+          "url": "https://cdn.meluni.com.tr/ai-products/1f539f7d-f432-447f-b6dd-545b310bc6e8-olcu-oto-e33ccff3.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-25T05:17:10.670122+00:00"
+        }
+      ]
+    }
+  ]
+}
