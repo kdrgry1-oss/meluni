@@ -1,0 +1,35 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2106",
+  "published_at_utc": "2026-12-15T01:53:11.616636+00:00",
+  "products": [
+    {
+      "product_id": "66fa6236-899c-4873-bfef-9a037d28e18d",
+      "sample": 2106,
+      "name": "Askılı Kare Yaka Fermuarlı Geniş Janjan Krep Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/66fa6236-899c-4873-bfef-9a037d28e18d-size-chart-e9c4e97b650c.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "cf3c8394-4642-4fc4-9275-fb86f69cd132",
+      "sample": 2106,
+      "name": "Kısa Kollu V Yakalı Desenli Uzun Süprem Elbise",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/cf3c8394-4642-4fc4-9275-fb86f69cd132-size-chart-e736ebdefcdc.jpg"
+      },
+      "gallery_image_count": 5
+    },
+    {
+      "product_id": "27faf3e0-6234-442e-9891-9937b71b4473",
+      "sample": 2106,
+      "name": "Uzun Kollu Göğüs Pencere Detay Yaka Boğazlı Kolları Tüllü Sandy Bluz",
+      "urls": {
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/27faf3e0-6234-442e-9891-9937b71b4473-size-chart-36b34dd05533.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
