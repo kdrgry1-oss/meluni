@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2135",
+  "created_at": "2026-12-16T21:09:08.185487+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "d7cd1398-aaef-47f9-ba90-9365be7bc24e",
+      "name": "Uzun Kollu Bisiklet Yakalı Fırfırlı Uzun Janjan Krep Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 167,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/d7cd1398-aaef-47f9-ba90-9365be7bc24e-front-60dcf06f8719.jpg",
+        "https://cdn.meluni.com.tr/ai-products/d7cd1398-aaef-47f9-ba90-9365be7bc24e-back-610ae6e31e3e.jpg",
+        "https://cdn.meluni.com.tr/ai-products/d7cd1398-aaef-47f9-ba90-9365be7bc24e-model-bf4c199a8b7e.jpg",
+        "https://modayakamoz.com/orj/janes-192867-1-95353be121.jpg",
+        "https://modayakamoz.com/orj/janes-192867-2-859414f2ad.jpg",
+        "https://modayakamoz.com/orj/janes-192867-3-343b8b7df5.jpg",
+        "https://modayakamoz.com/orj/janes-192867-4-8f3387bec4.jpg",
+        "https://modayakamoz.com/orj/janes-192867-6-55122c12af.jpg",
+        "https://modayakamoz.com/orj/janes-192867-7-2d0d3c7a53.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "d7cd1398-aaef-47f9-ba90-9365be7bc24e/size_chart.jpg",
+          "sha256": "ebaf18db55aec233658ae5ce920d80b78d43b847136c50af78abab3ff859e4eb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d7cd1398-aaef-47f9-ba90-9365be7bc24e/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-d7cd1398-aaef-47f9-ba90-9365be7bc24e/qa.json",
+          "sample": 2135
+        }
+      },
+      "sample": 2135,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-192867-7-2d0d3c7a53.jpg"
+      ],
+      "preserve_leading_existing_count": 3,
+      "preserve_existing_front_back_model_for_chart": {
+        "front": "https://cdn.meluni.com.tr/ai-products/d7cd1398-aaef-47f9-ba90-9365be7bc24e-front-60dcf06f8719.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/d7cd1398-aaef-47f9-ba90-9365be7bc24e-back-610ae6e31e3e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/d7cd1398-aaef-47f9-ba90-9365be7bc24e-model-bf4c199a8b7e.jpg"
+      }
+    }
+  ]
+}
