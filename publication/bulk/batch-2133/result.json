@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2133",
+  "published_at_utc": "2026-12-16T20:37:36.597452+00:00",
+  "products": [
+    {
+      "product_id": "40c6aa4d-35de-46e4-b4fb-1c48ab34dc99",
+      "sample": 2133,
+      "name": "Fitilli Kadife Beli Lastikli Cepli Pantalon Eşofman",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/40c6aa4d-35de-46e4-b4fb-1c48ab34dc99-front-1a67a69e0cfa.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/40c6aa4d-35de-46e4-b4fb-1c48ab34dc99-back-9bf5bad10766.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/40c6aa4d-35de-46e4-b4fb-1c48ab34dc99-model-b1be842a2217.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "5e90468b-be14-4733-980e-556db69ba510",
+      "sample": 2133,
+      "name": "Fitilli Kadife Beli Lastikli Cepli Pantalon Eşofman",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-front-88eea6295ef4.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-back-605b8a8c3e7e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-model-da10ab4b3e9e.jpg"
+      },
+      "gallery_image_count": 6
+    }
+  ],
+  "skipped": []
+}
