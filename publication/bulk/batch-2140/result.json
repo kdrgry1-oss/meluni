@@ -1,0 +1,38 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2140",
+  "published_at_utc": "2026-12-16T21:52:03.879228+00:00",
+  "products": [
+    {
+      "product_id": "c1073246-68a5-46af-b4ff-ea676dd91df1",
+      "sample": 2140,
+      "name": "Kısa Kollu Bisiklet Yakalı Kedi Desenli Viskon Kısa Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/c1073246-68a5-46af-b4ff-ea676dd91df1-front-a5f044560474.jpg"
+      },
+      "gallery_image_count": 7
+    },
+    {
+      "product_id": "7d1419c2-c379-4c5a-a022-8348ee9360c4",
+      "sample": 2140,
+      "name": "Omuzlardan Açık Madonna Yaka Çiçek Desenli Yırtmaçlı Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/7d1419c2-c379-4c5a-a022-8348ee9360c4-front-fd05314ab1b5.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/7d1419c2-c379-4c5a-a022-8348ee9360c4-back-0884ea99195e.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/7d1419c2-c379-4c5a-a022-8348ee9360c4-model-91b6c1073e47.jpg"
+      },
+      "gallery_image_count": 9
+    },
+    {
+      "product_id": "83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1",
+      "sample": 2140,
+      "name": "Kısa Kollu V Yakalı Çiçek Desenli Kısa Uzun Süprem Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1-front-bdff20f2e195.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1-back-3fda6d147256.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
