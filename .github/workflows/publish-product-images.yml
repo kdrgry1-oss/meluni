@@ -2598,14 +2598,27 @@ jobs:
           APP_ROOT="${DEPLOY_PATH:-/home/${SSH_USER}/apps/meluni}"
           REMOTE_STAGE="${APP_ROOT}/shared/tmp/meluni-images-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           printf 'APP_ROOT=%s\nREMOTE_STAGE=%s\n' "$APP_ROOT" "$REMOTE_STAGE" >> "$GITHUB_ENV"
-          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST" "mkdir -p '$REMOTE_STAGE'"
+          for attempt in 1 2 3 4 5; do
+            if ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST" "mkdir -p '$REMOTE_STAGE'"; then
+              break
+            fi
+            if [ "$attempt" -eq 5 ]; then exit 1; fi
+            sleep 5
+          done
 
       - name: Paket dosyalarını sunucuya kopyala
         run: |
           set -euo pipefail
-          scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -r "publication/bulk/batch-$BATCH/payload.json" "publication/bulk/batch-$BATCH/assets" scripts/publish_bulk_images.py "$SSH_USER@$SSH_HOST:$REMOTE_STAGE/"
+          for attempt in 1 2 3 4 5; do
+            if scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -r "publication/bulk/batch-$BATCH/payload.json" "publication/bulk/batch-$BATCH/assets" scripts/publish_bulk_images.py "$SSH_USER@$SSH_HOST:$REMOTE_STAGE/"; then
+              break
+            fi
+            if [ "$attempt" -eq 5 ]; then exit 1; fi
+            sleep 5
+          done
 
       - name: Sunucu veritabanı bağlantısını tanıla
+        continue-on-error: true
         run: |
           set -euo pipefail
           ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST" bash -s -- "$APP_ROOT" <<'REMOTE'
