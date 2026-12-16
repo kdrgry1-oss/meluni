@@ -1,0 +1,41 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2124",
+  "published_at_utc": "2026-12-16T19:21:30.234953+00:00",
+  "products": [
+    {
+      "product_id": "8c9273ae-7bc9-42ca-a71c-71a89ba0b10a",
+      "sample": 2124,
+      "name": "Uzun Kollu Dantel Yakalı Midi Janjan Krep Elbise",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/8c9273ae-7bc9-42ca-a71c-71a89ba0b10a-front-cfecf5fd21f3.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/8c9273ae-7bc9-42ca-a71c-71a89ba0b10a-back-82050135a3e7.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/8c9273ae-7bc9-42ca-a71c-71a89ba0b10a-size-chart-9a32662bf8fa.jpg"
+      },
+      "gallery_image_count": 6
+    },
+    {
+      "product_id": "2a565e8e-7c39-4054-940e-e9cfbce8de9c",
+      "sample": 2124,
+      "name": "Uzun Kollu V Yakalı Jakarlı Tül Detaylı Krep Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/2a565e8e-7c39-4054-940e-e9cfbce8de9c-front-0e412419a45e.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/2a565e8e-7c39-4054-940e-e9cfbce8de9c-back-33d267d1fffe.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/2a565e8e-7c39-4054-940e-e9cfbce8de9c-size-chart-612b88f7a48e.jpg"
+      },
+      "gallery_image_count": 10
+    },
+    {
+      "product_id": "dd7d1dd1-60f3-4b41-8d1d-077c0f036889",
+      "sample": 2124,
+      "name": "Uzun Kollu Omuzlardan Açık Büzgülü Kaşkorse Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/dd7d1dd1-60f3-4b41-8d1d-077c0f036889-front-7e91cc6a3374.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/dd7d1dd1-60f3-4b41-8d1d-077c0f036889-back-e52e10400adf.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/dd7d1dd1-60f3-4b41-8d1d-077c0f036889-size-chart-d4f1ed1af13b.jpg"
+      },
+      "gallery_image_count": 7
+    }
+  ],
+  "skipped": []
+}
