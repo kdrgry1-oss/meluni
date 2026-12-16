@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2130",
+  "created_at": "2026-12-16T20:03:38.971734+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "737323c7-4d49-46ae-bde4-dad1e6e2d7c1",
+      "name": "Uzun Kollu Balıkçı Yaka Bağcıklı Desenli Şardonlu Dalgıç Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 40,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-193386-1-15851a177ec1.jpg",
+        "https://modayakamoz.com/orj/janes-193386-2-b3a3992b29de.jpg",
+        "https://modayakamoz.com/orj/janes-193386-3-7d251b8f4480.jpg",
+        "https://modayakamoz.com/orj/janes-193386-4-447ac91f3509.jpg",
+        "https://modayakamoz.com/orj/janes-193386-5-45413f531329.jpg",
+        "https://modayakamoz.com/orj/janes-193386-6-6baaf3e48c8c.jpg",
+        "https://modayakamoz.com/orj/janes-193386-8-ac87c7087d3c.jpg"
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "737323c7-4d49-46ae-bde4-dad1e6e2d7c1/size_chart.jpg",
+          "sha256": "a927e709911a11cbe264c66c507b66d2ac7ce6a84062a22d8610dd0bb83bfef8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-737323c7-4d49-46ae-bde4-dad1e6e2d7c1/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-737323c7-4d49-46ae-bde4-dad1e6e2d7c1/qa.json",
+          "sample": 2130
+        }
+      },
+      "sample": 2130,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-193386-8-ac87c7087d3c.jpg"
+      ]
+    }
+  ]
+}
