@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2134",
+  "created_at": "2026-12-16T20:38:53.283507+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "275601ca-1519-44f1-98da-24d1783acead",
+      "name": "Fitilli Kadife Gömlekli Boru Paça Oversize Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/275601ca-1519-44f1-98da-24d1783acead-front-38499753ed43.jpg",
+        "https://cdn.meluni.com.tr/ai-products/275601ca-1519-44f1-98da-24d1783acead-back-403ca3697522.jpg",
+        "https://modayakamoz.com/orj/TY6b1fba1ff41f46b1fba1ff41f5.webp",
+        "https://modayakamoz.com/orj/TY6b1fba20c2c906b1fba20c2c92.webp",
+        "https://modayakamoz.com/orj/TY6b1fba218c1696b1fba218c16b.webp",
+        "https://modayakamoz.com/orj/TY6b1fba22eab896b1fba22eab8b.webp",
+        "https://modayakamoz.com/orj/TY6b1fba23b77e16b1fba23b77e3.webp"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "275601ca-1519-44f1-98da-24d1783acead/fashion_model.jpg",
+          "sha256": "8ad6e4e5c1440c77c49b1e6f1187eabbd38303fea910608201d011250653ef44",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-275601ca-1519-44f1-98da-24d1783acead/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-275601ca-1519-44f1-98da-24d1783acead/qa.json",
+          "sample": 2134
+        }
+      },
+      "sample": 2134,
+      "remove_original_size_chart_urls": [],
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_front_back_for_model": {
+        "front": "https://cdn.meluni.com.tr/ai-products/275601ca-1519-44f1-98da-24d1783acead-front-38499753ed43.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/275601ca-1519-44f1-98da-24d1783acead-back-403ca3697522.jpg"
+      }
+    }
+  ]
+}
