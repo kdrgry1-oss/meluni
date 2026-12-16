@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2129",
+  "created_at": "2026-12-16T19:54:31.844873+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "78952ad7-d36b-441c-a8a6-f9b54a4724c0",
+      "name": "Uzun Kollu V Yakalı Bluz ve Çiçekli Uzun Süprem Pantolon",
+      "active_at_poll": true,
+      "stock_at_poll": 98,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194177-1-0764beee32dc.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194177-b5654369835610f6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194177-bc6906cfad702fd7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194177-af93c2d9807d5aee.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194177-ce8ff30966e9b53c.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194177-b567ccf761ffa333.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194177-12c134ae510b7bdf.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194177-e58ccaba9d451d4e.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "78952ad7-d36b-441c-a8a6-f9b54a4724c0/front.jpg",
+          "sha256": "9a3513b33dd135973bb490a33f2ea8d95cde5b720e23b22086e364ec1daec5f8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-78952ad7-d36b-441c-a8a6-f9b54a4724c0/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-78952ad7-d36b-441c-a8a6-f9b54a4724c0/qa.json",
+          "sample": 2129
+        },
+        "back": {
+          "file": "78952ad7-d36b-441c-a8a6-f9b54a4724c0/back.jpg",
+          "sha256": "5fa5693f02ceb88f00203700c986a4a86058bab2d5f61e5e2c65177c5775c16a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-78952ad7-d36b-441c-a8a6-f9b54a4724c0/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-78952ad7-d36b-441c-a8a6-f9b54a4724c0/qa.json",
+          "sample": 2129
+        },
+        "fashion_model": {
+          "file": "78952ad7-d36b-441c-a8a6-f9b54a4724c0/fashion_model.jpg",
+          "sha256": "b984d3514f75b469f1b7b3d39a6775cb3a0787526e5c4a71a2a1f0776f44c170",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-78952ad7-d36b-441c-a8a6-f9b54a4724c0/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-78952ad7-d36b-441c-a8a6-f9b54a4724c0/qa.json",
+          "sample": 2129
+        }
+      },
+      "sample": 2129,
+      "remove_original_size_chart_urls": []
+    },
+    {
+      "product_id": "58009fc2-e21c-41fb-87cd-0ceaf5e8ae99",
+      "name": "Truvakar Kollu V Yakalı Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 120,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194208-1-d869eeaf9e4a.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194208-d869eeaf9e4ada83.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194208-550a039ccde0429d.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194208-1083f2ac3d7c4942.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194208-c18a87d72d9647b6.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194208-a83f00963c4d3c70.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194208-37ba0f7d0b38be08.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194208-0c2b4c5de7a3ac16.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/front.jpg",
+          "sha256": "3f30c27bd6b157e0bab97b9ad3c5a17ae8a78818b597e2ae4f68aa6c9dd856cc",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/qa.json",
+          "sample": 2129
+        },
+        "back": {
+          "file": "58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/back.jpg",
+          "sha256": "842d757a55cccf83ae2eaa7a522f94724c74d0afc2079892792292b2644ef64a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/qa.json",
+          "sample": 2129
+        },
+        "size_chart": {
+          "file": "58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/size_chart.jpg",
+          "sha256": "9b6de507c09969ee14418770234a952b46fe0f15ddc84b34f375a5bb713b16d0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-58009fc2-e21c-41fb-87cd-0ceaf5e8ae99/qa.json",
+          "sample": 2129
+        }
+      },
+      "sample": 2129,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194208-0c2b4c5de7a3ac16.jpg"
+      ]
+    }
+  ]
+}
