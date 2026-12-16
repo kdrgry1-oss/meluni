@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2127",
+  "created_at": "2026-12-16T19:34:52.327529+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "a5b13f81-ac50-45fb-a76a-4cf2b10e8800",
+      "name": "Uzun Kollu V Fırfır Yakalı Bağcıklı Leopar Desenli Süprem Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 29,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194072-1-1e01f42b9b6b.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194072-917577badbd7d9c2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194072-e98d30524b08c1e2.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194072-978cca771e51dae7.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194072-ab3692349d9ae0f1.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194072-eaa8420975c1f96f.jpg"
+      ],
+      "assets": {
+        "front": {
+          "file": "a5b13f81-ac50-45fb-a76a-4cf2b10e8800/front.jpg",
+          "sha256": "507c9da07baf6b10d1534a26591a007241249805a148620922361cd6f258564d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/qa.json",
+          "sample": 2127
+        },
+        "back": {
+          "file": "a5b13f81-ac50-45fb-a76a-4cf2b10e8800/back.jpg",
+          "sha256": "1a8db6f0059a03cd6ac7b9fde7fc02c18415915e67ebc2210e0a4fac33c37278",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/qa.json",
+          "sample": 2127
+        },
+        "fashion_model": {
+          "file": "a5b13f81-ac50-45fb-a76a-4cf2b10e8800/fashion_model.jpg",
+          "sha256": "881343c891540c7f0372d9dce364efb301214668ba55aa7e88273beb9aa8a73a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/qa.json",
+          "sample": 2127
+        },
+        "size_chart": {
+          "file": "a5b13f81-ac50-45fb-a76a-4cf2b10e8800/size_chart.jpg",
+          "sha256": "8d1ae89c229c3167176b26bcdbd09b11f9fbcab55613d04f556751ba5afe4100",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-a5b13f81-ac50-45fb-a76a-4cf2b10e8800/qa.json",
+          "sample": 2127
+        }
+      },
+      "sample": 2127,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194072-eaa8420975c1f96f.jpg"
+      ]
+    }
+  ]
+}
