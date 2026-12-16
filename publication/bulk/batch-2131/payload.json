@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2131",
+  "created_at": "2026-12-16T20:14:01.826123+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "27788a4d-1f2e-447b-911b-fb7b6ed209f7",
+      "name": "Uzun Kollu Önü Açık Yakalı Süet Ceket",
+      "active_at_poll": true,
+      "stock_at_poll": 301,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/27788a4d-1f2e-447b-911b-fb7b6ed209f7-front-2bbe5059c8c0.jpg",
+        "https://cdn.meluni.com.tr/ai-products/27788a4d-1f2e-447b-911b-fb7b6ed209f7-back-a43063daca8b.jpg",
+        "https://cdn.meluni.com.tr/ai-products/27788a4d-1f2e-447b-911b-fb7b6ed209f7-model-9d9364aa61e4.jpg",
+        "https://modayakamoz.com/orj/janes-192496-1-41011d6fa7.jpg",
+        "https://modayakamoz.com/orj/janes-192496-2-18cdd543ef.jpg",
+        "https://modayakamoz.com/orj/janes-192496-3-a065482ac6.jpg",
+        {
+          "id": "5e1753bc-1115-55a8-a31c-086a8a8a15b0",
+          "url": "https://cdn.meluni.com.tr/ai-products/27788a4d-1f2e-447b-911b-fb7b6ed209f7-size-chart-03d6069e46bc.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-11-19T06:58:49.500544+00:00"
+        }
+      ],
+      "assets": {
+        "size_chart": {
+          "file": "27788a4d-1f2e-447b-911b-fb7b6ed209f7/size_chart.jpg",
+          "sha256": "df5875d83dbdfd4f0c7608facf281b62f74aa58c40f164448e87e1303c88ed9b",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27788a4d-1f2e-447b-911b-fb7b6ed209f7/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-27788a4d-1f2e-447b-911b-fb7b6ed209f7/qa.json",
+          "sample": 2131
+        }
+      },
+      "sample": 2131,
+      "remove_original_size_chart_urls": [],
+      "replace_verified_live_chart_record": {
+        "id": "5e1753bc-1115-55a8-a31c-086a8a8a15b0",
+        "url": "https://cdn.meluni.com.tr/ai-products/27788a4d-1f2e-447b-911b-fb7b6ed209f7-size-chart-03d6069e46bc.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-11-19T06:58:49.500544+00:00"
+      },
+      "preserve_leading_existing_count": 3
+    }
+  ]
+}
