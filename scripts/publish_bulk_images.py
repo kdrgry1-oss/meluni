@@ -121,6 +121,57 @@ async def cleanup_old_size_charts(payload, result_file):
     result_file.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({'status':result['status'],'cleaned':len(done),'skipped':len(skipped)}))
 
+async def retract_mismatched_size_chart(payload, result_file):
+    pub=payload.get('publication_id','')
+    products=payload.get('products') or []
+    if (not pub.startswith('meluni-images-20261110-v3-') or
+        payload.get('publish_authorized_by_user') is not True or
+        not 1<=len(products)<=40 or
+        len({p.get('product_id') for p in products})!=len(products)):
+        raise RuntimeError('unexpected chart retraction scope')
+    prepared=[]
+    for p in products:
+        pid=p['product_id'];old=p['expected_images'];chart=p['remove_chart_record']
+        if (not p.get('reason') or not isinstance(old,list) or
+            not isinstance(chart,dict) or chart.get('is_size_table') is not True or
+            old.count(chart)!=1 or
+            not str(chart.get('url','')).startswith('https://cdn.meluni.com.tr/ai-products/') or
+            '-olcu-oto-' not in chart['url'] or
+            chart['url'].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-') or
+            sum(isinstance(x,dict) and x.get('is_size_table') is True for x in old)!=1):
+            raise RuntimeError(f'invalid mismatched chart retraction: {pid}')
+        doc=await db.products.find_one({'id':pid},{'_id':0,'id':1,'name':1,'is_active':1,'active':1,'stock':1,'images':1,'ai_images_published_assets':1,'ai_images_publication_id':1})
+        if (not doc or doc.get('is_active',doc.get('active')) is not True or
+            float(doc.get('stock') or 0)<=0 or
+            canon(doc.get('images') or [])!=canon(old) or
+            canon(doc.get('name'))!=canon(p.get('name'))):
+            raise RuntimeError(f'live chart state changed: {pid}')
+        assets=doc.get('ai_images_published_assets') or {}
+        if assets.get('size_chart') not in (None,chart['url']):
+            raise RuntimeError(f'chart asset marker changed: {pid}')
+        new=[x for x in old if x!=chart]
+        prepared.append((p,doc,new,{k:v for k,v in assets.items() if k!='size_chart'}))
+    now=datetime.now(timezone.utc).isoformat()
+    async with await client.start_session() as session:
+        async with session.start_transaction():
+            for p,doc,new,assets in prepared:
+                pid=p['product_id'];marker=pub+'-chart-retracted-'+pid[:8]
+                filt={'id':pid,'images':doc['images'],'stock':{'$gt':0}}
+                if doc.get('is_active') is not None:filt['is_active']=True
+                else:filt['active']=True
+                res=await db.products.update_one(filt,{'$set':{'images':new,'images_custom':True,'images_custom_at':now,'ai_images_published_assets':assets,'ai_images_publication_id':marker},'$push':{'ai_image_retractions':{'publication_id':pub,'view':'size_chart','removed_url':p['remove_chart_record']['url'],'reason':p['reason'],'at':now}}},session=session)
+                if res.modified_count!=1:raise RuntimeError(f'concurrent gallery change: {pid}')
+    done=[]
+    for p,doc,new,assets in prepared:
+        pid=p['product_id'];check=await db.products.find_one({'id':pid},{'_id':0,'images':1,'images_custom':1,'ai_images_publication_id':1,'ai_images_published_assets':1})
+        if (not check or canon(check.get('images'))!=canon(new) or check.get('images_custom') is not True or
+            check.get('ai_images_publication_id')!=pub+'-chart-retracted-'+pid[:8] or
+            canon(check.get('ai_images_published_assets') or {})!=canon(assets)):
+            raise RuntimeError(f'post-retraction verification failed: {pid}')
+        done.append({'product_id':pid,'removed_url':p['remove_chart_record']['url'],'gallery_image_count':len(new)})
+    result_file.write_text(json.dumps({'status':'mismatched_size_charts_retracted_and_verified','publication_id':pub,'verified_at_utc':now,'products':done},ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps({'status':'mismatched_size_charts_retracted_and_verified','products':len(done)}))
+
 async def retract_qa_failed_models(payload, result_file):
     pub=payload.get('publication_id','')
     products=payload.get('products') or []
@@ -165,6 +216,9 @@ async def main(payload_file, assets_root, result_file):
         return
     if payload.get('mode')=='cleanup_old_size_charts':
         await cleanup_old_size_charts(payload,result_file)
+        return
+    if payload.get('mode')=='retract_mismatched_size_chart':
+        await retract_mismatched_size_chart(payload,result_file)
         return
     if payload.get('mode')=='retract_qa_failed_models':
         await retract_qa_failed_models(payload,result_file)

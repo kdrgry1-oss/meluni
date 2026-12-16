@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "mode": "retract_mismatched_size_chart",
+  "publication_id": "meluni-images-20261110-v3-2137",
+  "created_at": "2026-12-16T21:25:17.184290+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "96cb59bf-7f43-4c64-8b14-be20f1a16c15",
+      "name": "Ip Askılı Kruvaze Yakalı Önden Yırmaçlı Uzun Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 39,
+      "variant_sizes_at_poll": [
+        "2XL-3XL",
+        "L-XL",
+        "S-M"
+      ],
+      "expected_images": [
+        "https://modayakamoz.com/orj/3581eeadef73bd8a5363.jpeg",
+        "https://modayakamoz.com/orj/93b332d5a0ad42cfd7d5.jpeg",
+        "https://modayakamoz.com/orj/a1f9393f58ad221ad724.jpeg",
+        "https://modayakamoz.com/orj/0bcc215989328fdc4643.jpeg",
+        "https://modayakamoz.com/orj/861d4dc2456dc58db96f.jpeg",
+        "https://modayakamoz.com/orj/87fedb6f7d820e706a2c.jpeg",
+        {
+          "id": "30bf0d7f-f740-4aa8-9428-13bbe5a7762c",
+          "url": "https://cdn.meluni.com.tr/ai-products/35fd75a2-0ec3-4a57-b12d-44b22906a053-olcu-oto-d31a7744.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-31T05:22:25.170427+00:00"
+        }
+      ],
+      "remove_chart_record": {
+        "id": "30bf0d7f-f740-4aa8-9428-13bbe5a7762c",
+        "url": "https://cdn.meluni.com.tr/ai-products/35fd75a2-0ec3-4a57-b12d-44b22906a053-olcu-oto-d31a7744.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-31T05:22:25.170427+00:00"
+      },
+      "reason": "Live size chart references another product and has trouser columns İç Bacak Boyu and Paça Genişliği for this dress; all supplier garment sources returned HTTP 404, so no verified replacement measurements exist."
+    }
+  ]
+}
