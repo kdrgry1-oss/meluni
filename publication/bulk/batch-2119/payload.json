@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2119",
+  "created_at": "2026-12-16T16:36:48.526258+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c30a7003-76df-4d9a-89ce-6d61f5c3d5f2",
+      "name": "Uzun Kollu Omuzlardan Açık Askılı Fırfırlıviskon Bluz",
+      "active_at_poll": true,
+      "stock_at_poll": 145,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/janes-194028-1-f00c65d82be9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194028-f00c65d82be90deb.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194028-482c7cfae04bdbc5.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194028-739c8974183c32a9.jpg",
+        "https://modayakamoz.com/orj/janes-extra-194028-169cd596305939d8.jpg"
+      ],
+      "assets": {
+        "back": {
+          "file": "c30a7003-76df-4d9a-89ce-6d61f5c3d5f2/back.jpg",
+          "sha256": "0ae1e2d56560acada435fde10d44e26fbb8be27f9fdd2c18a0a45c9cd3705df0",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c30a7003-76df-4d9a-89ce-6d61f5c3d5f2/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c30a7003-76df-4d9a-89ce-6d61f5c3d5f2/qa.json",
+          "sample": 2119
+        },
+        "size_chart": {
+          "file": "c30a7003-76df-4d9a-89ce-6d61f5c3d5f2/size_chart.jpg",
+          "sha256": "4c2c79736dd5882759777a4c18d5d6ac2465d5822fe1a237ce82c0fec79d6890",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c30a7003-76df-4d9a-89ce-6d61f5c3d5f2/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c30a7003-76df-4d9a-89ce-6d61f5c3d5f2/qa.json",
+          "sample": 2119
+        }
+      },
+      "sample": 2119,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/janes-extra-194028-169cd596305939d8.jpg"
+      ]
+    }
+  ]
+}
