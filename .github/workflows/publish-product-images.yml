@@ -2650,7 +2650,9 @@ jobs:
       - name: Güncel stok ve galeriyle karşılaştırıp yayımla
         run: |
           set -euo pipefail
-          ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST" bash -s -- "$APP_ROOT" "$REMOTE_STAGE" <<'REMOTE'
+          for attempt in 1 2 3 4 5; do
+          log="$(mktemp)"
+          if ssh -p "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST" bash -s -- "$APP_ROOT" "$REMOTE_STAGE" >"$log" 2>&1 <<'REMOTE'
           set -euo pipefail
           APP_ROOT="$1"
           REMOTE_STAGE="$2"
@@ -2668,6 +2670,19 @@ jobs:
           os.execve(sys.executable,[sys.executable,f'{stage}/publish_bulk_images.py',f'{stage}/payload.json',f'{stage}/assets',f'{stage}/status.json'],env)
           PY
           REMOTE
+          then
+            cat "$log"
+            rm -f "$log"
+            break
+          fi
+          cat "$log"
+          if [ "$attempt" -eq 5 ] || ! grep -q 'kex_exchange_identification:' "$log"; then
+            rm -f "$log"
+            exit 1
+          fi
+          rm -f "$log"
+          sleep 5
+          done
 
       - name: Yayın sonucunu geri al
         run: |
