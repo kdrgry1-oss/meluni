@@ -1,0 +1,19 @@
+{
+  "status": "mismatched_size_chart_retracted_live_api_verified",
+  "publication_id": "meluni-images-20261110-v3-2137",
+  "workflow_run_id": 49908701604,
+  "workflow_job_publish_output": "mismatched_size_charts_retracted_and_verified, products=1",
+  "workflow_conclusion": "failure_after_server_publish_during_result_scp_ssh_reset",
+  "product_id": "96cb59bf-7f43-4c64-8b14-be20f1a16c15",
+  "removed_chart_url": "https://cdn.meluni.com.tr/ai-products/35fd75a2-0ec3-4a57-b12d-44b22906a053-olcu-oto-d31a7744.jpg",
+  "remaining_gallery_images": [
+    "https://modayakamoz.com/orj/3581eeadef73bd8a5363.jpeg",
+    "https://modayakamoz.com/orj/93b332d5a0ad42cfd7d5.jpeg",
+    "https://modayakamoz.com/orj/a1f9393f58ad221ad724.jpeg",
+    "https://modayakamoz.com/orj/0bcc215989328fdc4643.jpeg",
+    "https://modayakamoz.com/orj/861d4dc2456dc58db96f.jpeg",
+    "https://modayakamoz.com/orj/87fedb6f7d820e706a2c.jpeg"
+  ],
+  "verified_at_utc": "2026-12-16T21:30:10.754326+00:00",
+  "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-96cb59bf-7f43-4c64-8b14-be20f1a16c15/qa.json"
+}

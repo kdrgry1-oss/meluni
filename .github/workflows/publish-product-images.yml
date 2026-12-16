@@ -2708,12 +2708,12 @@ jobs:
       - name: Yayın sonucunu geri al
         run: |
           set -euo pipefail
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5; do
             if scp -P "$SSH_PORT" -i "$HOME/.ssh/id_meluni_publish" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST:$REMOTE_STAGE/status.json" "publication/bulk/batch-$BATCH/result.json"; then
               break
             fi
-            if [ "$attempt" -eq 3 ]; then exit 1; fi
-            sleep 3
+            if [ "$attempt" -eq 5 ]; then exit 1; fi
+            sleep 5
           done
           cat "publication/bulk/batch-$BATCH/result.json"
 
