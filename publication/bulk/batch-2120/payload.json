@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2120",
+  "created_at": "2026-12-16T17:04:13.329320+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a",
+      "name": "Kapüşonlu PU Deri Boydan Fermuarlı Cepli Uzun Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b2112917607c6b2112917607e.webp",
+        "https://modayakamoz.com/orj/TY6b2112926d53f6b2112926d541.webp",
+        "https://modayakamoz.com/orj/TY6b21129348fa16b21129348fa3.webp",
+        "https://modayakamoz.com/orj/TY6b2112943d0756b2112943d078.webp",
+        "https://modayakamoz.com/orj/TY6b2112950ad9c6b2112950ad9e.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/front.jpg",
+          "sha256": "4f492990e5de832e1e65ba6f3e693c8ff3cae9b7b48ba5a64aca04994cd95f07",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/qa.json",
+          "sample": 2120
+        },
+        "back": {
+          "file": "4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/back.jpg",
+          "sha256": "9184d2c005d3f3743b0eda7d3dcbb262dbab64fc2830c0180162b587f8e3b8d1",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/qa.json",
+          "sample": 2120
+        },
+        "fashion_model": {
+          "file": "4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/fashion_model.jpg",
+          "sha256": "696c7079a713a8f478e3e841f0c88478be97ec60929c83aadf1e39bd32495670",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-4fc14beb-4e99-4df9-b6d6-befdf5cc6b5a/qa.json",
+          "sample": 2120
+        }
+      },
+      "sample": 2120,
+      "remove_original_size_chart_urls": []
+    }
+  ]
+}
