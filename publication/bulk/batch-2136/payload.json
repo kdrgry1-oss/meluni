@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2136",
+  "created_at": "2026-12-16T21:13:52.019068+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "7f3500ab-7de9-4975-bc7f-7c2f522420ee",
+      "name": "Kısa Kollu Derin V Yakalı Dantel Detaylı Çiçek Desenli Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 95,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/1fb76bb77c2159aa1440.jpeg",
+        "https://modayakamoz.com/orj/7b5dfb352529495df97c.jpeg",
+        "https://modayakamoz.com/orj/904faba13e7c25d58a72.jpeg",
+        "https://modayakamoz.com/orj/996f5a8ee65184eee945.jpeg",
+        "https://modayakamoz.com/orj/c37f51ae27529b585dcd.jpeg",
+        "https://modayakamoz.com/orj/d9e055a6e1e614db49e7.jpeg",
+        {
+          "id": "1370935f-1b9b-4ee3-afed-8b9e19b5cb17",
+          "url": "https://cdn.meluni.com.tr/ai-products/7f3500ab-7de9-4975-bc7f-7c2f522420ee-olcu-oto-b586a33a.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-29T05:22:24.347465+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "7f3500ab-7de9-4975-bc7f-7c2f522420ee/front.jpg",
+          "sha256": "1ad8222bb415084a80eed765169b2833e051e8a5dfcb51923ee39a6cd068a1eb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f3500ab-7de9-4975-bc7f-7c2f522420ee/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f3500ab-7de9-4975-bc7f-7c2f522420ee/qa.json",
+          "sample": 2136
+        },
+        "back": {
+          "file": "7f3500ab-7de9-4975-bc7f-7c2f522420ee/back.jpg",
+          "sha256": "bc43181f631d4ed50889f8bd425d52f304002822b4b69c6143fdce09c75b7263",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f3500ab-7de9-4975-bc7f-7c2f522420ee/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7f3500ab-7de9-4975-bc7f-7c2f522420ee/qa.json",
+          "sample": 2136
+        }
+      },
+      "sample": 2136,
+      "remove_original_size_chart_urls": [],
+      "preserve_existing_ai_size_chart_record": {
+        "id": "1370935f-1b9b-4ee3-afed-8b9e19b5cb17",
+        "url": "https://cdn.meluni.com.tr/ai-products/7f3500ab-7de9-4975-bc7f-7c2f522420ee-olcu-oto-b586a33a.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-29T05:22:24.347465+00:00"
+      }
+    }
+  ]
+}
