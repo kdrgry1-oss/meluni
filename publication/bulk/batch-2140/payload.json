@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2140",
+  "created_at": "2026-12-16T21:50:13.487305+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "c1073246-68a5-46af-b4ff-ea676dd91df1",
+      "name": "Kısa Kollu Bisiklet Yakalı Kedi Desenli Viskon Kısa Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 104,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/026ff97956a0ff78d137a9619589c3c7.jpeg",
+        "https://modayakamoz.com/orj/569d068f5f1a5bbe606c.jpeg",
+        "https://modayakamoz.com/orj/f68ee251df6cbff5f107.jpeg",
+        "https://modayakamoz.com/orj/b2ce1c3e46e22f9d5626.jpeg",
+        "https://modayakamoz.com/orj/43210f9597b4c45f0f89.jpeg",
+        {
+          "id": "5f850b2d-3f5b-482a-a87a-36982ea9053d",
+          "url": "https://cdn.meluni.com.tr/ai-products/130d8bff-795b-4011-823f-36c9bc6394bf-olcu-oto-bd1c0577.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-03T05:18:03.345151+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "c1073246-68a5-46af-b4ff-ea676dd91df1/front.jpg",
+          "sha256": "a5f0445604746b8d302d88d77805bd8c05e2148c81bf99a22e30978ed269daea",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c1073246-68a5-46af-b4ff-ea676dd91df1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-c1073246-68a5-46af-b4ff-ea676dd91df1/qa.json",
+          "sample": 2140
+        }
+      },
+      "sample": 2140,
+      "remove_original_size_chart_urls": [],
+      "preserve_existing_ai_size_chart_record": {
+        "id": "5f850b2d-3f5b-482a-a87a-36982ea9053d",
+        "url": "https://cdn.meluni.com.tr/ai-products/130d8bff-795b-4011-823f-36c9bc6394bf-olcu-oto-bd1c0577.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-03T05:18:03.345151+00:00"
+      }
+    },
+    {
+      "product_id": "7d1419c2-c379-4c5a-a022-8348ee9360c4",
+      "name": "Omuzlardan Açık Madonna Yaka Çiçek Desenli Yırtmaçlı Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 34,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/a36a396cfde41722e155.jpeg",
+        "https://modayakamoz.com/orj/2e6834ba6c466c21c038.jpeg",
+        "https://modayakamoz.com/orj/f720f39c8bad007272db.jpeg",
+        "https://modayakamoz.com/orj/1fe41b8c81d671579eb6.jpeg",
+        "https://modayakamoz.com/orj/b9269905cf3bf4ab5ec1.jpeg",
+        {
+          "id": "126b0f12-7ab3-488a-8205-a3b4045854ca",
+          "url": "https://cdn.meluni.com.tr/ai-products/7d1419c2-c379-4c5a-a022-8348ee9360c4-olcu-oto-a69806f6.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-14T05:20:52.819114+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "7d1419c2-c379-4c5a-a022-8348ee9360c4/front.jpg",
+          "sha256": "fd05314ab1b5303b6d65c7fe9b6ac63b79c429f02792a06d8927b3abc390392f",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1419c2-c379-4c5a-a022-8348ee9360c4/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1419c2-c379-4c5a-a022-8348ee9360c4/qa.json",
+          "sample": 2140
+        },
+        "back": {
+          "file": "7d1419c2-c379-4c5a-a022-8348ee9360c4/back.jpg",
+          "sha256": "0884ea99195e355afa77f3d7f607a1c9b1b3fffdeba8f65f2e05ef8745e6c4d3",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1419c2-c379-4c5a-a022-8348ee9360c4/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1419c2-c379-4c5a-a022-8348ee9360c4/qa.json",
+          "sample": 2140
+        },
+        "fashion_model": {
+          "file": "7d1419c2-c379-4c5a-a022-8348ee9360c4/fashion_model.jpg",
+          "sha256": "91b6c1073e47943aa6f02e045e015013ad4d373834d36c225148a5607ca8adf7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1419c2-c379-4c5a-a022-8348ee9360c4/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-7d1419c2-c379-4c5a-a022-8348ee9360c4/qa.json",
+          "sample": 2140
+        }
+      },
+      "sample": 2140,
+      "remove_original_size_chart_urls": [],
+      "preserve_existing_ai_size_chart_record": {
+        "id": "126b0f12-7ab3-488a-8205-a3b4045854ca",
+        "url": "https://cdn.meluni.com.tr/ai-products/7d1419c2-c379-4c5a-a022-8348ee9360c4-olcu-oto-a69806f6.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-14T05:20:52.819114+00:00"
+      }
+    },
+    {
+      "product_id": "83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1",
+      "name": "Kısa Kollu V Yakalı Çiçek Desenli Kısa Uzun Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 293,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/c9c6bf665f716d6a7958.jpeg",
+        "https://modayakamoz.com/orj/598487ba1db187f9611d.jpeg",
+        "https://modayakamoz.com/orj/f2feaad7f82a789340ad.jpeg",
+        "https://modayakamoz.com/orj/c138ee54b0e3a99fb56b.jpeg",
+        "https://modayakamoz.com/orj/3c187251768b29758f47.jpeg",
+        "https://modayakamoz.com/orj/ad9513852a11b6d75c17.jpeg",
+        {
+          "id": "fed78a27-89f8-46f1-a656-23d4c45bde5e",
+          "url": "https://cdn.meluni.com.tr/ai-products/83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1-olcu-oto-2fa9b1ee.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-27T05:19:31.210840+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1/front.jpg",
+          "sha256": "bdff20f2e1959ba2230cbe9f75b1dee2cc26088f120a13eac861bc291a2254d2",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1/qa.json",
+          "sample": 2140
+        },
+        "back": {
+          "file": "83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1/back.jpg",
+          "sha256": "3fda6d1472567b94f9d08a34f58258ddb89acf9c75e8deeab4f006a640e6c916",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1/qa.json",
+          "sample": 2140
+        }
+      },
+      "sample": 2140,
+      "remove_original_size_chart_urls": [],
+      "preserve_existing_ai_size_chart_record": {
+        "id": "fed78a27-89f8-46f1-a656-23d4c45bde5e",
+        "url": "https://cdn.meluni.com.tr/ai-products/83b55f9a-d0a4-4e72-be03-bd79b9ddc5e1-olcu-oto-2fa9b1ee.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-27T05:19:31.210840+00:00"
+      }
+    }
+  ]
+}
