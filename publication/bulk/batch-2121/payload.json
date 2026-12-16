@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2121",
+  "created_at": "2026-12-16T18:26:31.928536+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "68aec54a-dc2b-4f51-ba54-c3bc0efd5021",
+      "name": "Kapüşonlu PU Deri Boydan Fermuarlı Cepli Uzun Mont Kaban",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b2112973fc716b2112973fc73.webp",
+        "https://modayakamoz.com/orj/TY6b2112981a8ed6b2112981a8ef.webp",
+        "https://modayakamoz.com/orj/TY6b211299020706b21129902072.webp",
+        "https://modayakamoz.com/orj/TY6b211299d94166b211299d9418.webp",
+        "https://modayakamoz.com/orj/TY6b21129ab735f6b21129ab7362.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "68aec54a-dc2b-4f51-ba54-c3bc0efd5021/front.jpg",
+          "sha256": "8399fb5a6d1052c993b8c37d5a8b2ec851b1903b1daa22b8e8b89bbcf26dd22d",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68aec54a-dc2b-4f51-ba54-c3bc0efd5021/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68aec54a-dc2b-4f51-ba54-c3bc0efd5021/qa.json",
+          "sample": 2121
+        },
+        "back": {
+          "file": "68aec54a-dc2b-4f51-ba54-c3bc0efd5021/back.jpg",
+          "sha256": "0dd17418f3b1fb5ee3240ce18ad681051c734f7f63197b3352093bcc6df6263a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68aec54a-dc2b-4f51-ba54-c3bc0efd5021/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-68aec54a-dc2b-4f51-ba54-c3bc0efd5021/qa.json",
+          "sample": 2121
+        }
+      },
+      "sample": 2121,
+      "remove_original_size_chart_urls": []
+    }
+  ]
+}
