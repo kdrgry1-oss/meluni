@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2132",
+  "created_at": "2026-12-16T20:29:15.723711+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "9410b9b0-7b75-408f-8e95-d9a4a03ba99f",
+      "name": "Fitilli Kadife Düğmeli Cepli Oversize Gömlek",
+      "active_at_poll": true,
+      "stock_at_poll": 5000,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/9410b9b0-7b75-408f-8e95-d9a4a03ba99f-front-a8763f1a2bdd.jpg",
+        "https://modayakamoz.com/orj/TY6b1f349644c5e6b1f349644c5f.webp",
+        "https://modayakamoz.com/orj/TY6b1f3497291176b1f34972911a.webp",
+        "https://modayakamoz.com/orj/TY6b1f34981c9946b1f34981c997.webp",
+        "https://modayakamoz.com/orj/TY6b1f349949c3e6b1f349949c40.webp",
+        "https://modayakamoz.com/orj/TY6b1f349a28d776b1f349a28d79.webp"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "9410b9b0-7b75-408f-8e95-d9a4a03ba99f/fashion_model.jpg",
+          "sha256": "1b931a44eb50bcfd8203e8ba5e3f6013f78ba6c5d3697b8d61cc67b34d6a1487",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9410b9b0-7b75-408f-8e95-d9a4a03ba99f/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9410b9b0-7b75-408f-8e95-d9a4a03ba99f/qa.json",
+          "sample": 2132
+        }
+      },
+      "sample": 2132,
+      "remove_original_size_chart_urls": [],
+      "preserve_leading_existing_count": 1,
+      "preserve_existing_front_for_model": "https://cdn.meluni.com.tr/ai-products/9410b9b0-7b75-408f-8e95-d9a4a03ba99f-front-a8763f1a2bdd.jpg"
+    }
+  ]
+}
