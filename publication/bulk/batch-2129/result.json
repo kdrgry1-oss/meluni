@@ -1,0 +1,30 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2129",
+  "published_at_utc": "2026-12-16T19:57:12.305620+00:00",
+  "products": [
+    {
+      "product_id": "78952ad7-d36b-441c-a8a6-f9b54a4724c0",
+      "sample": 2129,
+      "name": "Uzun Kollu V Yakalı Bluz ve Çiçekli Uzun Süprem Pantolon",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/78952ad7-d36b-441c-a8a6-f9b54a4724c0-front-9a3513b33dd1.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/78952ad7-d36b-441c-a8a6-f9b54a4724c0-back-5fa5693f02ce.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/78952ad7-d36b-441c-a8a6-f9b54a4724c0-model-b984d3514f75.jpg"
+      },
+      "gallery_image_count": 11
+    },
+    {
+      "product_id": "58009fc2-e21c-41fb-87cd-0ceaf5e8ae99",
+      "sample": 2129,
+      "name": "Truvakar Kollu V Yakalı Desenli Süprem Bluz",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/58009fc2-e21c-41fb-87cd-0ceaf5e8ae99-front-3f30c27bd6b1.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/58009fc2-e21c-41fb-87cd-0ceaf5e8ae99-back-842d757a55cc.jpg",
+        "size_chart": "https://cdn.meluni.com.tr/ai-products/58009fc2-e21c-41fb-87cd-0ceaf5e8ae99-size-chart-9b6de507c099.jpg"
+      },
+      "gallery_image_count": 10
+    }
+  ],
+  "skipped": []
+}
