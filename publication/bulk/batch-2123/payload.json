@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2123",
+  "created_at": "2026-12-16T18:58:19.453620+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3dd06033-6520-4793-a710-65ded99af617",
+      "name": "Tesettür PU Deri Kapüşonlu Uzun MONT CEKET",
+      "active_at_poll": true,
+      "stock_at_poll": 6000,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/TY6b2112a2b6e686b2112a2b6e6a.webp",
+        "https://modayakamoz.com/orj/TY6b2112a38ee556b2112a38ee58.webp",
+        "https://modayakamoz.com/orj/TY6b2112a46b89a6b2112a46b89d.webp",
+        "https://modayakamoz.com/orj/TY6b2112a561c1d6b2112a561c21.webp",
+        "https://modayakamoz.com/orj/TY6b2112a65b8596b2112a65b85c.webp"
+      ],
+      "assets": {
+        "front": {
+          "file": "3dd06033-6520-4793-a710-65ded99af617/front.jpg",
+          "sha256": "18aea7cbc20f2b95566a238aacd8b7ad5e87e1476fe1cbde1aafc7056b965c05",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3dd06033-6520-4793-a710-65ded99af617/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3dd06033-6520-4793-a710-65ded99af617/qa.json",
+          "sample": 2123
+        },
+        "fashion_model": {
+          "file": "3dd06033-6520-4793-a710-65ded99af617/fashion_model.jpg",
+          "sha256": "8a3a11af2dbf3598839b7f3ae336c10b8b3b67ccbb9c3e0c95e179ffbc13bcee",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3dd06033-6520-4793-a710-65ded99af617/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3dd06033-6520-4793-a710-65ded99af617/qa.json",
+          "sample": 2123
+        },
+        "size_chart": {
+          "file": "3dd06033-6520-4793-a710-65ded99af617/size_chart.jpg",
+          "sha256": "76a8aefbf1f20546d8cc53d1b5579c5c4d5fdd531720fb7b95b3e17c6363ab1a",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3dd06033-6520-4793-a710-65ded99af617/size-chart-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3dd06033-6520-4793-a710-65ded99af617/qa.json",
+          "sample": 2123
+        }
+      },
+      "sample": 2123,
+      "remove_original_size_chart_urls": [
+        "https://modayakamoz.com/orj/TY6b2112a561c1d6b2112a561c21.webp"
+      ]
+    }
+  ]
+}
