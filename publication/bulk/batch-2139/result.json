@@ -1,0 +1,28 @@
+{
+  "status": "published_and_verified",
+  "publication_id": "meluni-images-20261110-v3-2139",
+  "published_at_utc": "2026-12-16T21:47:11.316517+00:00",
+  "products": [
+    {
+      "product_id": "3cf67d3d-5948-460b-b116-b2794d7106a9",
+      "sample": 2139,
+      "name": "Ip Askılı Yuvarlak Yaka Bluz ve Desenli Yırtmaçlı Süprem Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/3cf67d3d-5948-460b-b116-b2794d7106a9-front-5a3f0672b2ff.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/3cf67d3d-5948-460b-b116-b2794d7106a9-back-a2b7d8aa6d21.jpg"
+      },
+      "gallery_image_count": 13
+    },
+    {
+      "product_id": "9d51402b-3ec1-47db-8c0b-3632c72b5778",
+      "sample": 2139,
+      "name": "Ip Askılı Yuvarlak Yaka Bluz ve Desenli Yırtmaçlı Süprem Ikili Takım",
+      "urls": {
+        "front": "https://cdn.meluni.com.tr/ai-products/9d51402b-3ec1-47db-8c0b-3632c72b5778-front-86ed5568ac99.jpg",
+        "fashion_model": "https://cdn.meluni.com.tr/ai-products/9d51402b-3ec1-47db-8c0b-3632c72b5778-model-baea14d7b46a.jpg"
+      },
+      "gallery_image_count": 9
+    }
+  ],
+  "skipped": []
+}
