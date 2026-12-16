@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2139",
+  "created_at": "2026-12-16T21:44:57.541883+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "3cf67d3d-5948-460b-b116-b2794d7106a9",
+      "name": "Ip Askılı Yuvarlak Yaka Bluz ve Desenli Yırtmaçlı Süprem Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 52,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd0-078d4aa4.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd1-9c209aa3.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd2-fe23d33b.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd3-d14130e9.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd4-f4d094b5.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd5-e8e07301.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd6-56b07370.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd7-6385795c.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd8-edaba25a.jpg",
+        "https://cdn.meluni.com.tr/products/3cf67d3d-5948-460b-b116-b2794d7106a9/3cf67d3d-5948-460b-b116-b2794d7106a9-hd9-1c5942cc.jpg",
+        {
+          "id": "b23d77f2-9faf-4a24-b324-34dc6224c45a",
+          "url": "https://cdn.meluni.com.tr/ai-products/3cf67d3d-5948-460b-b116-b2794d7106a9-olcu-oto-00c72390.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:32:18.938565+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "3cf67d3d-5948-460b-b116-b2794d7106a9/front.jpg",
+          "sha256": "5a3f0672b2ff9f8b79369752c6cf01b0fab023fe5ac7d16adb60e95cf8a17927",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3cf67d3d-5948-460b-b116-b2794d7106a9/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3cf67d3d-5948-460b-b116-b2794d7106a9/qa.json",
+          "sample": 2139
+        },
+        "back": {
+          "file": "3cf67d3d-5948-460b-b116-b2794d7106a9/back.jpg",
+          "sha256": "a2b7d8aa6d217662701a8b1d56392a987c84b7180048af25cc8cac748d87efa8",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3cf67d3d-5948-460b-b116-b2794d7106a9/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-3cf67d3d-5948-460b-b116-b2794d7106a9/qa.json",
+          "sample": 2139
+        }
+      },
+      "sample": 2139,
+      "remove_original_size_chart_urls": [],
+      "preserve_existing_ai_size_chart_record": {
+        "id": "b23d77f2-9faf-4a24-b324-34dc6224c45a",
+        "url": "https://cdn.meluni.com.tr/ai-products/3cf67d3d-5948-460b-b116-b2794d7106a9-olcu-oto-00c72390.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-16T00:32:18.938565+00:00"
+      }
+    },
+    {
+      "product_id": "9d51402b-3ec1-47db-8c0b-3632c72b5778",
+      "name": "Ip Askılı Yuvarlak Yaka Bluz ve Desenli Yırtmaçlı Süprem Ikili Takım",
+      "active_at_poll": true,
+      "stock_at_poll": 72,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/products/9d51402b-3ec1-47db-8c0b-3632c72b5778/9d51402b-3ec1-47db-8c0b-3632c72b5778-hd0-2bbd5d0b.jpg",
+        "https://cdn.meluni.com.tr/products/9d51402b-3ec1-47db-8c0b-3632c72b5778/9d51402b-3ec1-47db-8c0b-3632c72b5778-hd1-86f41b97.jpg",
+        "https://cdn.meluni.com.tr/products/9d51402b-3ec1-47db-8c0b-3632c72b5778/9d51402b-3ec1-47db-8c0b-3632c72b5778-hd2-32243386.jpg",
+        "https://cdn.meluni.com.tr/products/9d51402b-3ec1-47db-8c0b-3632c72b5778/9d51402b-3ec1-47db-8c0b-3632c72b5778-hd3-584b2dec.jpg",
+        "https://cdn.meluni.com.tr/products/9d51402b-3ec1-47db-8c0b-3632c72b5778/9d51402b-3ec1-47db-8c0b-3632c72b5778-hd4-07396d81.jpg",
+        "https://cdn.meluni.com.tr/products/9d51402b-3ec1-47db-8c0b-3632c72b5778/9d51402b-3ec1-47db-8c0b-3632c72b5778-hd5-94305876.jpg",
+        {
+          "id": "068f9ba7-c93a-46a5-ac4d-75e90e64b877",
+          "url": "https://cdn.meluni.com.tr/ai-products/3cf67d3d-5948-460b-b116-b2794d7106a9-olcu-oto-00c72390.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-08-16T00:32:19.138754+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "9d51402b-3ec1-47db-8c0b-3632c72b5778/front.jpg",
+          "sha256": "86ed5568ac99b6695ae86f9613d23023e772f4c90eb034cc4d6674e1bda17a68",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d51402b-3ec1-47db-8c0b-3632c72b5778/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d51402b-3ec1-47db-8c0b-3632c72b5778/qa.json",
+          "sample": 2139
+        },
+        "fashion_model": {
+          "file": "9d51402b-3ec1-47db-8c0b-3632c72b5778/fashion_model.jpg",
+          "sha256": "baea14d7b46a14f2d8dbfc64c5a2af0c4bd125cd5eb1c6125bd5aa0c952b49a7",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d51402b-3ec1-47db-8c0b-3632c72b5778/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-9d51402b-3ec1-47db-8c0b-3632c72b5778/qa.json",
+          "sample": 2139
+        }
+      },
+      "sample": 2139,
+      "remove_original_size_chart_urls": [],
+      "preserve_existing_ai_size_chart_record": {
+        "id": "068f9ba7-c93a-46a5-ac4d-75e90e64b877",
+        "url": "https://cdn.meluni.com.tr/ai-products/3cf67d3d-5948-460b-b116-b2794d7106a9-olcu-oto-00c72390.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-08-16T00:32:19.138754+00:00"
+      }
+    }
+  ]
+}
