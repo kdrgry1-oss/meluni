@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2138",
+  "created_at": "2026-12-16T21:30:55.044515+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "25c9f702-f7e0-4907-b1ad-06e4a67dd491",
+      "name": "Ip Askılı V Yakalı Bel Güpür Çiçek Desenli Yırtmaçlı Süprem Elbise",
+      "active_at_poll": true,
+      "stock_at_poll": 110,
+      "expected_original_images": [
+        "https://modayakamoz.com/orj/d4657ce7ff5fa5fea247.jpeg",
+        "https://modayakamoz.com/orj/7737f534d824f7db4d89.jpeg",
+        "https://modayakamoz.com/orj/cd0d50d5b461e52429d6.jpeg",
+        "https://modayakamoz.com/orj/71f01ad59c6e694996d6.jpeg",
+        "https://modayakamoz.com/orj/a20ad9ad1efac3955020.jpeg",
+        {
+          "id": "58c1d6b0-3915-48a1-94e1-51c647b6d542",
+          "url": "https://cdn.meluni.com.tr/ai-products/25c9f702-f7e0-4907-b1ad-06e4a67dd491-olcu-oto-67f8d368.jpg",
+          "is_size_table": true,
+          "alt": "Ölçü Tablosu",
+          "created_at": "2026-09-17T05:31:09.230025+00:00"
+        }
+      ],
+      "assets": {
+        "front": {
+          "file": "25c9f702-f7e0-4907-b1ad-06e4a67dd491/front.jpg",
+          "sha256": "413fe9d6e92507a8ef70e98a6e906a0332aaa683b7938d5c0d738c62d7715439",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25c9f702-f7e0-4907-b1ad-06e4a67dd491/front-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25c9f702-f7e0-4907-b1ad-06e4a67dd491/qa.json",
+          "sample": 2138
+        },
+        "back": {
+          "file": "25c9f702-f7e0-4907-b1ad-06e4a67dd491/back.jpg",
+          "sha256": "f34d1ec63e2196b2c821df184388332350721f21359d19263a73bd3f2f2eb0eb",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25c9f702-f7e0-4907-b1ad-06e4a67dd491/back-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25c9f702-f7e0-4907-b1ad-06e4a67dd491/qa.json",
+          "sample": 2138
+        },
+        "fashion_model": {
+          "file": "25c9f702-f7e0-4907-b1ad-06e4a67dd491/fashion_model.jpg",
+          "sha256": "bca89bc13d690577f275d41397b1e0a1a3b58c1ac53b4412ccc230082f86d722",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25c9f702-f7e0-4907-b1ad-06e4a67dd491/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-25c9f702-f7e0-4907-b1ad-06e4a67dd491/qa.json",
+          "sample": 2138
+        }
+      },
+      "sample": 2138,
+      "remove_original_size_chart_urls": [],
+      "preserve_existing_ai_size_chart_record": {
+        "id": "58c1d6b0-3915-48a1-94e1-51c647b6d542",
+        "url": "https://cdn.meluni.com.tr/ai-products/25c9f702-f7e0-4907-b1ad-06e4a67dd491-olcu-oto-67f8d368.jpg",
+        "is_size_table": true,
+        "alt": "Ölçü Tablosu",
+        "created_at": "2026-09-17T05:31:09.230025+00:00"
+      }
+    }
+  ]
+}
