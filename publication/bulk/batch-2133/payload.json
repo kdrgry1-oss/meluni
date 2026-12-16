@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "publication_id": "meluni-images-20261110-v3-2133",
+  "created_at": "2026-12-16T20:34:05.314116+00:00",
+  "publish_authorized_by_user": true,
+  "products": [
+    {
+      "product_id": "40c6aa4d-35de-46e4-b4fb-1c48ab34dc99",
+      "name": "Fitilli Kadife Beli Lastikli Cepli Pantalon Eşofman",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/40c6aa4d-35de-46e4-b4fb-1c48ab34dc99-front-1a67a69e0cfa.jpg",
+        "https://cdn.meluni.com.tr/ai-products/40c6aa4d-35de-46e4-b4fb-1c48ab34dc99-back-9bf5bad10766.jpg",
+        "https://modayakamoz.com/orj/TY6b1f5095a53a26b1f5095a53a4.webp",
+        "https://modayakamoz.com/orj/TY6b1f5096917e96b1f5096917eb.webp",
+        "https://modayakamoz.com/orj/TY6b1f509919a936b1f509919a94.webp"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/fashion_model.jpg",
+          "sha256": "b1be842a2217a6e1da1759069660d46cfb23c9f2fabf88b41402dcde1cb9e2c5",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-40c6aa4d-35de-46e4-b4fb-1c48ab34dc99/qa.json",
+          "sample": 2133
+        }
+      },
+      "sample": 2133,
+      "remove_original_size_chart_urls": [],
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_front_back_for_model": {
+        "front": "https://cdn.meluni.com.tr/ai-products/40c6aa4d-35de-46e4-b4fb-1c48ab34dc99-front-1a67a69e0cfa.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/40c6aa4d-35de-46e4-b4fb-1c48ab34dc99-back-9bf5bad10766.jpg"
+      }
+    },
+    {
+      "product_id": "5e90468b-be14-4733-980e-556db69ba510",
+      "name": "Fitilli Kadife Beli Lastikli Cepli Pantalon Eşofman",
+      "active_at_poll": true,
+      "stock_at_poll": 4999,
+      "expected_original_images": [
+        "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-front-88eea6295ef4.jpg",
+        "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-back-605b8a8c3e7e.jpg",
+        "https://modayakamoz.com/orj/TY6b1f509b6487d6b1f509b6487f.webp",
+        "https://modayakamoz.com/orj/TY6b1f509c450d46b1f509c450d7.webp",
+        "https://modayakamoz.com/orj/TY6b1f509d42f7d6b1f509d42f7f.webp"
+      ],
+      "assets": {
+        "fashion_model": {
+          "file": "5e90468b-be14-4733-980e-556db69ba510/fashion_model.jpg",
+          "sha256": "da10ab4b3e9e5b58692744028a71b1f76256d98ddffb4986a00a6e10ef6d1925",
+          "qa_status": "passed",
+          "source_master": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e90468b-be14-4733-980e-556db69ba510/model-1200x1800.jpg",
+          "source_qa": "/Users/kdrgry/Documents/ChatGPT/meluni-photo-assets-20261012/product-5e90468b-be14-4733-980e-556db69ba510/qa.json",
+          "sample": 2133
+        }
+      },
+      "sample": 2133,
+      "remove_original_size_chart_urls": [],
+      "preserve_leading_existing_count": 2,
+      "preserve_existing_front_back_for_model": {
+        "front": "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-front-88eea6295ef4.jpg",
+        "back": "https://cdn.meluni.com.tr/ai-products/5e90468b-be14-4733-980e-556db69ba510-back-605b8a8c3e7e.jpg"
+      }
+    }
+  ]
+}

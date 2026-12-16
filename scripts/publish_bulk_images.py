@@ -305,6 +305,17 @@ async def main(payload_file, assets_root, result_file):
                 not preserved_front_for_model.startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-front-') or
                 previous.get('front') not in (None,preserved_front_for_model)):
                 skipped[pid]='existing_front_changed';continue
+        preserved_front_back_for_model=p.get('preserve_existing_front_back_for_model')
+        if preserved_front_back_for_model is not None:
+            old=doc.get('images') or []
+            previous=doc.get('ai_images_published_assets') or {}
+            if (set(assets)!={'fashion_model'} or p.get('preserve_leading_existing_count')!=2 or
+                not isinstance(preserved_front_back_for_model,dict) or
+                set(preserved_front_back_for_model)!={'front','back'} or
+                len(old)<2 or old[:2]!=[preserved_front_back_for_model['front'],preserved_front_back_for_model['back']] or
+                not all(isinstance(old[i],str) and old[i].startswith(f'https://cdn.meluni.com.tr/ai-products/{pid}-{suffix}-') for i,suffix in enumerate(('front','back'))) or
+                any(previous.get(k) not in (None,v) for k,v in preserved_front_back_for_model.items())):
+                skipped[pid]='existing_front_back_changed';continue
         verified_live_chart=p.get('replace_verified_live_chart_record')
         if verified_live_chart is not None:
             old=doc.get('images') or []
@@ -434,6 +445,8 @@ async def main(payload_file, assets_root, result_file):
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     if p.get('preserve_existing_front_for_model') is not None:
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
+                    if p.get('preserve_existing_front_back_for_model') is not None:
+                        public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     if (obsolete or p.get('replace_existing_size_chart') is not None or p.get('replace_verified_live_chart_record') is not None or p.get('replace_verified_legacy_auto_chart_with_new_chart') is True) and set(public_urls)=={'size_chart'}:
                         public_urls={**(doc.get('ai_images_published_assets') or {}),**public_urls}
                     res=await db.products.update_one(filt,{'$set':{'images':new,'images_custom':True,'images_custom_at':now,'ai_images_generated_at':now,'ai_images_publication_id':pub,'ai_images_published_assets':public_urls}},session=session)
@@ -447,7 +460,7 @@ async def main(payload_file, assets_root, result_file):
         pid=p['product_id']
         if pid in skipped:continue
         doc=await db.products.find_one({'id':pid},{'_id':0,'images':1,'ai_images_publication_id':1,'ai_images_published_assets':1})
-        expected=already.get(pid) or ({**(eligible[pid].get('ai_images_published_assets') or {}),**{v:staged[pid][v] for v in VIEWS if v in staged[pid]}} if ((p.get('remove_original_size_chart_urls') or p.get('replace_existing_size_chart') is not None or p.get('replace_verified_live_chart_record') is not None or p.get('replace_verified_legacy_auto_chart_with_new_chart') is True) and set(p['assets'])=={'size_chart'}) or p.get('preserve_existing_ai_size_chart_record') is not None or p.get('preserve_existing_ai_size_chart_records') is not None or p.get('preserve_existing_ai_garment_prefix_for_chart') is not None or p.get('preserve_existing_front_back_for_model_and_chart') is not None or p.get('preserve_existing_front_for_model') is not None else {v:staged[pid][v] for v in VIEWS if v in staged[pid]})
+        expected=already.get(pid) or ({**(eligible[pid].get('ai_images_published_assets') or {}),**{v:staged[pid][v] for v in VIEWS if v in staged[pid]}} if ((p.get('remove_original_size_chart_urls') or p.get('replace_existing_size_chart') is not None or p.get('replace_verified_live_chart_record') is not None or p.get('replace_verified_legacy_auto_chart_with_new_chart') is True) and set(p['assets'])=={'size_chart'}) or p.get('preserve_existing_ai_size_chart_record') is not None or p.get('preserve_existing_ai_size_chart_records') is not None or p.get('preserve_existing_ai_garment_prefix_for_chart') is not None or p.get('preserve_existing_front_back_for_model_and_chart') is not None or p.get('preserve_existing_front_for_model') is not None or p.get('preserve_existing_front_back_for_model') is not None else {v:staged[pid][v] for v in VIEWS if v in staged[pid]})
         if not doc or doc.get('ai_images_publication_id')!=pub or doc.get('ai_images_published_assets')!=expected:
             raise RuntimeError(f'post-write verification failed: {pid}')
         done.append({'product_id':pid,'sample':p['sample'],'name':p['name'],'urls':expected,'gallery_image_count':len(doc.get('images') or [])})
